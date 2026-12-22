@@ -1,0 +1,8276 @@
+{
+ "about": "Jefes de Tombs of Terror (ULDA) para la run del remix (remix.9, tanda 2; remix/bosses/tombs-of-terror.md). No entran en remix.7: make_remix.py --adventure-files elige los archivos. Los datos de las cartas dan 10 de vida a todos, así que las rondas salen de la fuerza del poder (ver el .md). 'deck' lo genera make_bosses.py --adventure-decks a partir de 'pool', 'prefer', 'race' y 'spells'; es fijo (sin parte al azar).",
+ "baseHealth": {
+  "1": 10,
+  "2": 20,
+  "3": 20,
+  "4": 35,
+  "5": 35,
+  "6": 50,
+  "7": 50
+ },
+ "deckRules": {
+  "size": 30,
+  "maxCopies": 2,
+  "maxLegendaryCopies": 1,
+  "curve": {
+   "1": 2,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "preferShare": 0.5,
+  "aboutCurve": "Cada mazo sigue esta curva (cartas por coste; 10 incluye lo que cuesta más). Cada hueco se llena con una carta del pool de ese coste, después de ±1 y ±2. Hasta 'preferShare' del mazo sale de cartas que tienen un tag de 'prefer' o la raza 'race'; el resto, de cualquier carta del pool. Sembrado por id del jefe: el mismo mazo cada vez que se genera."
+ },
+ "tagNames": {
+  "187": "Durability (solo armas)",
+  "189": "Windfury",
+  "190": "Taunt",
+  "191": "Stealth",
+  "194": "Divine Shield",
+  "217": "Deathrattle",
+  "218": "Battlecry",
+  "220": "Combo",
+  "415": "Discover",
+  "443": "Choose One",
+  "685": "Lifesteal",
+  "1085": "Reborn"
+ },
+ "raceNames": {
+  "14": "Murloc",
+  "15": "Demon",
+  "17": "Mech",
+  "18": "Elemental",
+  "20": "Beast",
+  "21": "Totem",
+  "23": "Pirate",
+  "24": "Dragon"
+ },
+ "bosses": [
+  {
+   "id": "snakeflinger-scalesnout",
+   "hero": "ULDA_BOSS_13h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Snakeflinger_Scalesnout",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "hunter-secrets"
+   ],
+   "race": 20,
+   "why": "Una serpiente venenosa por 2: un primer jefe. Mazo curado: Jauría, Muchas bestias chicas que se potencian entre ellas y pegan rápido.",
+   "deck": [
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "BT_213",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "UNG_915",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "EX1_539",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "WORK_018",
+     "count": 2
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "YOG_506",
+     "count": 1
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "ONY_009",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-jauria",
+   "core": [
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "UNG_915",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "suspicious-palm-tree",
+   "hero": "ULDA_BOSS_24h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Suspicious_Palm_Tree",
+   "sourceChecked": true,
+   "pool": [
+    "druid-giant-army",
+    "druid-wise-decisions"
+   ],
+   "why": "Dos ents a la mano por 2: un primer jefe. Mazo curado: Enjambre, Llena la mesa de ents y bichitos, y los agranda a todos a la vez.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "TTN_950",
+     "count": 1
+    },
+    {
+     "id": "AV_294",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "DRG_312",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "CS2_011",
+     "count": 2
+    },
+    {
+     "id": "MIS_301",
+     "count": 2
+    },
+    {
+     "id": "YOG_403",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "OG_202",
+     "count": 1
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "YOP_026",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-enjambre",
+   "core": [
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "CS2_011",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "AV_294",
+     "count": 2
+    },
+    {
+     "id": "DAL_354",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "beetle-herder-zenda",
+   "hero": "ULDA_BOSS_25h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Beetle_Herder_Zenda",
+   "sourceChecked": true,
+   "pool": [
+    "druid-swarm",
+    "druid-jungle-king"
+   ],
+   "race": 20,
+   "why": "Un escarabajo acorazado por 2: un primer jefe. Mazo curado: Enjambre, Llena la mesa de ents y bichitos, y los agranda a todos a la vez.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "TTN_950",
+     "count": 2
+    },
+    {
+     "id": "AV_294",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "DRG_312",
+     "count": 1
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "CS2_011",
+     "count": 1
+    },
+    {
+     "id": "MIS_301",
+     "count": 2
+    },
+    {
+     "id": "YOG_403",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "GDB_882",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-enjambre",
+   "core": [
+    {
+     "id": "CS2_011",
+     "count": 1
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "edra",
+   "hero": "ULDA_BOSS_32h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Edra",
+   "sourceChecked": true,
+   "pool": [
+    "druid-swarm",
+    "druid-wise-decisions"
+   ],
+   "why": "Un fuego fatuo con robo de vida por 1: un primer jefe. Mazo curado: Enjambre, Llena la mesa de ents y bichitos, y los agranda a todos a la vez.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "TTN_950",
+     "count": 1
+    },
+    {
+     "id": "AV_294",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "DRG_312",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "MIS_301",
+     "count": 2
+    },
+    {
+     "id": "YOG_403",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 1
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "YOP_026",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-enjambre",
+   "core": [
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "AV_294",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "water-toting-murlocs",
+   "hero": "ULDA_BOSS_55h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Water-Toting_Murlocs",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-murlocs",
+    "shaman-totems"
+   ],
+   "race": 14,
+   "why": "Cura 2 a los múrlocs: un primer jefe flojo. Mazo curado: Marea de múrlocs, Múrlocs baratos que se llaman unos a otros.",
+   "deck": [
+    {
+     "id": "BAR_751",
+     "count": 1
+    },
+    {
+     "id": "DAL_077",
+     "count": 2
+    },
+    {
+     "id": "EX1_508",
+     "count": 2
+    },
+    {
+     "id": "BAR_043",
+     "count": 2
+    },
+    {
+     "id": "BAR_062",
+     "count": 2
+    },
+    {
+     "id": "DAL_049",
+     "count": 2
+    },
+    {
+     "id": "DAL_710",
+     "count": 2
+    },
+    {
+     "id": "UNG_073",
+     "count": 2
+    },
+    {
+     "id": "UNG_937",
+     "count": 2
+    },
+    {
+     "id": "TID_004",
+     "count": 2
+    },
+    {
+     "id": "UNG_938",
+     "count": 1
+    },
+    {
+     "id": "BAR_860",
+     "count": 1
+    },
+    {
+     "id": "BT_010",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "TRL_520",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 2
+    },
+    {
+     "id": "DAL_726",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-murlocs",
+   "core": [
+    {
+     "id": "DAL_710",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 2
+    },
+    {
+     "id": "EX1_508",
+     "count": 2
+    },
+    {
+     "id": "UNG_937",
+     "count": 2
+    },
+    {
+     "id": "UNG_073",
+     "count": 2
+    },
+    {
+     "id": "DAL_077",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "DAL_049",
+     "count": 2
+    },
+    {
+     "id": "TRL_520",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "waste-wanderer-cardish",
+   "hero": "ULDA_BOSS_01h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Waste_Wanderer_Cardish",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-mechanized",
+    "hunter-destruction"
+   ],
+   "race": 17,
+   "why": "Bombas goblin que crecen; mazo de mecas. Mazo curado: Taller de bombas, Mechas que explotan al morir y limpian la mesa sin gastar cartas.",
+   "deck": [
+    {
+     "id": "BOT_031",
+     "count": 2
+    },
+    {
+     "id": "BOT_079",
+     "count": 1
+    },
+    {
+     "id": "BOT_038",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "TSC_001",
+     "count": 2
+    },
+    {
+     "id": "BOT_251",
+     "count": 2
+    },
+    {
+     "id": "BOT_606",
+     "count": 2
+    },
+    {
+     "id": "DAL_604",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "YOD_004",
+     "count": 1
+    },
+    {
+     "id": "BOT_312",
+     "count": 2
+    },
+    {
+     "id": "BOT_532",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "TSC_645",
+     "count": 2
+    },
+    {
+     "id": "DMF_085",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-mechas",
+   "core": [
+    {
+     "id": "BOT_532",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "BOT_312",
+     "count": 2
+    },
+    {
+     "id": "BOT_606",
+     "count": 2
+    },
+    {
+     "id": "BOT_251",
+     "count": 2
+    },
+    {
+     "id": "DAL_604",
+     "count": 2
+    },
+    {
+     "id": "BOT_038",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "squeamlish",
+   "hero": "ULDA_BOSS_07h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Squeamlish_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "druid-swarm",
+    "druid-giant-army"
+   ],
+   "why": "Enjambre de bichitos que su poder agranda cada turno (+1/+1 a todos).",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "AV_294",
+     "count": 2
+    },
+    {
+     "id": "BAR_533",
+     "count": 1
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "DRG_312",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 1
+    },
+    {
+     "id": "YOG_403",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 1
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 1
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "YOP_026",
+     "count": 1
+    },
+    {
+     "id": "OG_195",
+     "count": 1
+    },
+    {
+     "id": "DAL_256",
+     "count": 1
+    },
+    {
+     "id": "ICC_085",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-enjambre",
+   "core": [
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 1
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "demolisher-3v-11",
+   "hero": "ULDA_BOSS_09h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Demolisher_3V-11",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-armor",
+    "warrior-taunt"
+   ],
+   "why": "Armadura 4 por 2 hasta tener 10. Mazo curado: Fortaleza, Junta armadura y la usa como arma.",
+   "deck": [
+    {
+     "id": "BOT_059",
+     "count": 2
+    },
+    {
+     "id": "ETC_355",
+     "count": 2
+    },
+    {
+     "id": "EX1_410",
+     "count": 2
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_606",
+     "count": 2
+    },
+    {
+     "id": "EX1_402",
+     "count": 2
+    },
+    {
+     "id": "TTN_469",
+     "count": 2
+    },
+    {
+     "id": "LOOT_364",
+     "count": 2
+    },
+    {
+     "id": "SW_030",
+     "count": 2
+    },
+    {
+     "id": "ONY_024",
+     "count": 2
+    },
+    {
+     "id": "BT_249",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "GVG_053",
+     "count": 2
+    },
+    {
+     "id": "MAW_028",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-armadura",
+   "core": [
+    {
+     "id": "CORE_EX1_606",
+     "count": 2
+    },
+    {
+     "id": "BOT_059",
+     "count": 2
+    },
+    {
+     "id": "GVG_053",
+     "count": 2
+    },
+    {
+     "id": "LOOT_364",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_402",
+     "count": 2
+    },
+    {
+     "id": "EX1_410",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "terraviss",
+   "hero": "ULDA_BOSS_10h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Terraviss",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-bag-of-tricks",
+    "rogue-thief"
+   ],
+   "why": "Un hechizo o arma de pícaro por turno. Mazo curado: Arsenal pirata, Siempre con un arma en la mano, y piratas que la afilan.",
+   "deck": [
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "CFM_637",
+     "count": 1
+    },
+    {
+     "id": "LOOT_542",
+     "count": 1
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "TSC_963",
+     "count": 1
+    },
+    {
+     "id": "LOOT_033",
+     "count": 2
+    },
+    {
+     "id": "TOY_505",
+     "count": 1
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "TRL_124",
+     "count": 1
+    },
+    {
+     "id": "TSC_085",
+     "count": 2
+    },
+    {
+     "id": "VAC_701",
+     "count": 1
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "TSC_932",
+     "count": 2
+    },
+    {
+     "id": "VAC_924",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-armas",
+   "core": [
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "LOOT_542",
+     "count": 1
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "TRL_124",
+     "count": 1
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "lt-herring",
+   "hero": "ULDA_BOSS_15h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Lt._Herring",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-murlocs",
+    "shaman-battlecrier"
+   ],
+   "race": 14,
+   "why": "Embestida a sus múrlocs: mazo de múrlocs. Mazo curado: Marea de múrlocs, Múrlocs baratos que se llaman unos a otros.",
+   "deck": [
+    {
+     "id": "DAL_077",
+     "count": 2
+    },
+    {
+     "id": "EX1_508",
+     "count": 2
+    },
+    {
+     "id": "BAR_040",
+     "count": 1
+    },
+    {
+     "id": "BAR_043",
+     "count": 2
+    },
+    {
+     "id": "DAL_049",
+     "count": 2
+    },
+    {
+     "id": "UNG_073",
+     "count": 2
+    },
+    {
+     "id": "UNG_937",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "UNG_938",
+     "count": 1
+    },
+    {
+     "id": "BAR_860",
+     "count": 1
+    },
+    {
+     "id": "BT_010",
+     "count": 2
+    },
+    {
+     "id": "CFM_310",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "TRL_520",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 2
+    },
+    {
+     "id": "DAL_726",
+     "count": 1
+    },
+    {
+     "id": "OG_161",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-murlocs",
+   "core": [
+    {
+     "id": "DAL_049",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "EX1_508",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 2
+    },
+    {
+     "id": "UNG_073",
+     "count": 2
+    },
+    {
+     "id": "UNG_937",
+     "count": 2
+    },
+    {
+     "id": "CFM_310",
+     "count": 2
+    },
+    {
+     "id": "TRL_520",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "ichabod-the-cursed",
+   "hero": "ULDA_BOSS_17h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ichabod_the_Cursed",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-adrenaline-rush",
+    "rogue-death-dealer"
+   ],
+   "why": "Un gnomo leproso con embestida por 2. Mazo curado: Muerte lenta, Bichos con Último aliento que se disparan dos y tres veces.",
+   "deck": [
+    {
+     "id": "BOT_031",
+     "count": 2
+    },
+    {
+     "id": "RLK_833",
+     "count": 2
+    },
+    {
+     "id": "EX1_124",
+     "count": 2
+    },
+    {
+     "id": "ULD_174",
+     "count": 1
+    },
+    {
+     "id": "YOD_016",
+     "count": 2
+    },
+    {
+     "id": "BOT_286",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "ICC_702",
+     "count": 2
+    },
+    {
+     "id": "LOE_019",
+     "count": 2
+    },
+    {
+     "id": "BOT_565",
+     "count": 2
+    },
+    {
+     "id": "BT_728",
+     "count": 1
+    },
+    {
+     "id": "GVG_078",
+     "count": 2
+    },
+    {
+     "id": "AV_400",
+     "count": 2
+    },
+    {
+     "id": "BOT_508",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "BOT_066",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-veneno",
+   "core": [
+    {
+     "id": "BOT_508",
+     "count": 2
+    },
+    {
+     "id": "LOE_019",
+     "count": 2
+    },
+    {
+     "id": "BOT_066",
+     "count": 2
+    },
+    {
+     "id": "BOT_286",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "BOT_565",
+     "count": 2
+    },
+    {
+     "id": "GVG_078",
+     "count": 2
+    },
+    {
+     "id": "ICC_702",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "twizzleflux",
+   "hero": "ULDA_BOSS_18h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Twizzleflux",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-swarm",
+    "warlock-sacrifice"
+   ],
+   "why": "Estertor de 2 a la cara del rival a cualquier esbirro. Mazo curado: Sacrificios, Sus bichos mueren a propósito y cada muerte le da algo.",
+   "deck": [
+    {
+     "id": "BAR_910",
+     "count": 2
+    },
+    {
+     "id": "GIL_608",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "SCH_147",
+     "count": 2
+    },
+    {
+     "id": "VAC_939",
+     "count": 2
+    },
+    {
+     "id": "AV_312",
+     "count": 2
+    },
+    {
+     "id": "EX1_304",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "ICC_469",
+     "count": 2
+    },
+    {
+     "id": "UNG_047",
+     "count": 2
+    },
+    {
+     "id": "UNG_083",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "LOE_089",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sacrificio",
+   "core": [
+    {
+     "id": "LOE_089",
+     "count": 2
+    },
+    {
+     "id": "EX1_304",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "UNG_047",
+     "count": 2
+    },
+    {
+     "id": "ICC_469",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "UNG_083",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "sothis",
+   "hero": "ULDA_BOSS_19h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sothis",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "warrior-pirates"
+   ],
+   "why": "Dos cultistas mogu por 2. Mazo curado: Filo y saqueo, Un arma tras otra, con piratas que las mejoran.",
+   "deck": [
+    {
+     "id": "OG_312",
+     "count": 2
+    },
+    {
+     "id": "SW_027",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "GVG_075",
+     "count": 2
+    },
+    {
+     "id": "ICC_281",
+     "count": 2
+    },
+    {
+     "id": "SW_029",
+     "count": 1
+    },
+    {
+     "id": "DED_519",
+     "count": 2
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "OG_315",
+     "count": 2
+    },
+    {
+     "id": "SW_093",
+     "count": 1
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "ICC_018",
+     "count": 2
+    },
+    {
+     "id": "ICC_064",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "OG_033",
+     "count": 2
+    },
+    {
+     "id": "TSC_943",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-filo",
+   "core": [
+    {
+     "id": "OG_315",
+     "count": 2
+    },
+    {
+     "id": "ICC_018",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "ICC_064",
+     "count": 2
+    },
+    {
+     "id": "OG_033",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "GVG_075",
+     "count": 2
+    },
+    {
+     "id": "ICC_281",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "colossus-of-the-sun",
+   "hero": "ULDA_BOSS_22h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Colossus_of_the_Sun",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-everybody-hurts",
+    "warrior-armor"
+   ],
+   "why": "1 a los esbirros heridos por 0: mazo que hiere a todos. Mazo curado: Heridos y furiosos, Su poder lastima a todos, y sus bichos crecen cuando los lastiman.",
+   "deck": [
+    {
+     "id": "BAR_843",
+     "count": 2
+    },
+    {
+     "id": "GVG_051",
+     "count": 1
+    },
+    {
+     "id": "TRL_327",
+     "count": 2
+    },
+    {
+     "id": "BT_715",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "REV_332",
+     "count": 2
+    },
+    {
+     "id": "BT_140",
+     "count": 2
+    },
+    {
+     "id": "ICC_408",
+     "count": 2
+    },
+    {
+     "id": "OG_276",
+     "count": 2
+    },
+    {
+     "id": "BRM_016",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "RLK_603",
+     "count": 2
+    },
+    {
+     "id": "BAR_073",
+     "count": 1
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "ICC_450",
+     "count": 1
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "REV_934",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-heridos",
+   "core": [
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "ICC_450",
+     "count": 1
+    },
+    {
+     "id": "REV_934",
+     "count": 1
+    },
+    {
+     "id": "ICC_408",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "BRM_016",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "BT_140",
+     "count": 2
+    },
+    {
+     "id": "RLK_603",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "skarik",
+   "hero": "ULDA_BOSS_23h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Skarik",
+   "sourceChecked": true,
+   "pool": [
+    "druid-jungle-king",
+    "druid-swarm"
+   ],
+   "race": 20,
+   "why": "Abarata las bestias de la mano: mazo de bestias. Mazo curado: Bestias guardianas, Muro de bestias con Provocar que vuelven cuando las matás.",
+   "deck": [
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "BAR_536",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "UNG_109",
+     "count": 1
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "ICC_054",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-bestias",
+   "core": [
+    {
+     "id": "ICC_054",
+     "count": 2
+    },
+    {
+     "id": "UNG_109",
+     "count": 1
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "thudd-lockspring",
+   "hero": "ULDA_BOSS_26h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Thudd_Lockspring",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "mage-destruction"
+   ],
+   "spells": 10,
+   "why": "2 repartidos entre esbirros rivales. Mazo curado: Fuego a la cara, Daño de hechizo acumulado y fuego directo a tu héroe.",
+   "deck": [
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "LOOT_231",
+     "count": 2
+    },
+    {
+     "id": "RLK_548",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "DAL_603",
+     "count": 2
+    },
+    {
+     "id": "DAL_748",
+     "count": 1
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "SW_112",
+     "count": 1
+    },
+    {
+     "id": "BOT_254",
+     "count": 2
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "LOE_002",
+     "count": 2
+    },
+    {
+     "id": "TRL_315",
+     "count": 1
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "LOE_003",
+     "count": 2
+    },
+    {
+     "id": "SW_111",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-fuego",
+   "core": [
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "LOE_002",
+     "count": 2
+    },
+    {
+     "id": "LOE_003",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "ol-toomba-uldum",
+   "hero": "ULDA_BOSS_27h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ol'_Toomba_(Tombs_of_Terror)",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-thief",
+    "rogue-greed"
+   ],
+   "why": "Copia una carta de la mano del jugador. Mazo curado: Ladrón de mazos, Juega con tus cartas, y las suyas premian eso.",
+   "deck": [
+    {
+     "id": "CFM_637",
+     "count": 1
+    },
+    {
+     "id": "VAC_335",
+     "count": 2
+    },
+    {
+     "id": "DAL_714",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "OG_330",
+     "count": 2
+    },
+    {
+     "id": "ULD_328",
+     "count": 1
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "LOOT_165",
+     "count": 1
+    },
+    {
+     "id": "VAC_332",
+     "count": 2
+    },
+    {
+     "id": "VAC_463",
+     "count": 2
+    },
+    {
+     "id": "BOT_087",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "GIL_672",
+     "count": 2
+    },
+    {
+     "id": "KAR_070",
+     "count": 2
+    },
+    {
+     "id": "ULD_327",
+     "count": 1
+    },
+    {
+     "id": "GVG_028",
+     "count": 1
+    },
+    {
+     "id": "GVG_115",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-ladron",
+   "core": [
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "KAR_070",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "BOT_087",
+     "count": 2
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "GIL_672",
+     "count": 2
+    },
+    {
+     "id": "DAL_714",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "OG_330",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "pillager-drasar",
+   "hero": "ULDA_BOSS_31h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Pillager_Drasar",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-battlecrier",
+    "shaman-mutations"
+   ],
+   "why": "+1/+1, escudo divino o provocar a un esbirro. Mazo curado: Gritos de batalla, Cada bicho hace algo al entrar, y con la reliquia lo hace dos veces.",
+   "deck": [
+    {
+     "id": "DAL_433",
+     "count": 2
+    },
+    {
+     "id": "OG_123",
+     "count": 1
+    },
+    {
+     "id": "DAL_748",
+     "count": 1
+    },
+    {
+     "id": "GIL_815",
+     "count": 2
+    },
+    {
+     "id": "TRL_523",
+     "count": 2
+    },
+    {
+     "id": "ULD_158",
+     "count": 1
+    },
+    {
+     "id": "WW_327",
+     "count": 2
+    },
+    {
+     "id": "BRM_033",
+     "count": 2
+    },
+    {
+     "id": "DED_509",
+     "count": 1
+    },
+    {
+     "id": "TID_710",
+     "count": 2
+    },
+    {
+     "id": "UNG_938",
+     "count": 2
+    },
+    {
+     "id": "CFM_697",
+     "count": 2
+    },
+    {
+     "id": "CFM_715",
+     "count": 1
+    },
+    {
+     "id": "LOE_016",
+     "count": 2
+    },
+    {
+     "id": "REV_936",
+     "count": 1
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "UNG_816",
+     "count": 2
+    },
+    {
+     "id": "CFM_312",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-gritos",
+   "core": [
+    {
+     "id": "LOE_016",
+     "count": 2
+    },
+    {
+     "id": "CFM_697",
+     "count": 2
+    },
+    {
+     "id": "UNG_816",
+     "count": 2
+    },
+    {
+     "id": "UNG_938",
+     "count": 2
+    },
+    {
+     "id": "TRL_523",
+     "count": 2
+    },
+    {
+     "id": "CFM_312",
+     "count": 2
+    },
+    {
+     "id": "DAL_433",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "alda-petrik",
+   "hero": "ULDA_BOSS_41h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Alda_Petrik",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "hunter-summoner"
+   ],
+   "race": 20,
+   "why": "Roba un esbirro y duplica las bestias: mazo de bestias. Mazo curado: Jauría, Muchas bestias chicas que se potencian entre ellas y pegan rápido.",
+   "deck": [
+    {
+     "id": "CFM_315",
+     "count": 1
+    },
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "SCH_617",
+     "count": 1
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "BT_213",
+     "count": 1
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "UNG_915",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "EX1_538",
+     "count": 1
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "WORK_018",
+     "count": 2
+    },
+    {
+     "id": "AV_334",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "ONY_009",
+     "count": 2
+    },
+    {
+     "id": "DAL_378",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-jauria",
+   "core": [
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "UNG_915",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "DAL_378",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "totally-normal-jar",
+   "hero": "ULDA_BOSS_47h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Totally_Normal_Jar",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-dire-demons",
+    "warlock-greed"
+   ],
+   "why": "Copia 1/1 de cualquier esbirro. Mazo curado: Señores demonio, Pocos demonios, grandes, y los pone en mesa sin pagarlos.",
+   "deck": [
+    {
+     "id": "VAC_940",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "OG_109",
+     "count": 1
+    },
+    {
+     "id": "TOY_886",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "DMF_113",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    },
+    {
+     "id": "ICC_218",
+     "count": 1
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "DMF_110",
+     "count": 2
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    },
+    {
+     "id": "GDB_320",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-demonios",
+   "core": [
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "craz",
+   "hero": "ULDA_BOSS_49h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Craz",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-dire-demons",
+    "warlock-swarm"
+   ],
+   "race": 15,
+   "why": "Un demonio de coste 3 o menos por 2. Mazo curado: Nido de diablillos, Diablillos por todos lados desde el primer turno.",
+   "deck": [
+    {
+     "id": "GIL_608",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 1
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "BAR_914",
+     "count": 1
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "AV_309",
+     "count": 1
+    },
+    {
+     "id": "BOT_224",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "JAM_032",
+     "count": 1
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "DMF_533",
+     "count": 2
+    },
+    {
+     "id": "ONY_033",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-diablillos",
+   "core": [
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "BOT_224",
+     "count": 2
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "taskmaster-maru",
+   "hero": "ULDA_BOSS_53h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Taskmaster_Maru",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-outlaws",
+    "rogue-bag-of-tricks"
+   ],
+   "prefer": [
+    218
+   ],
+   "why": "Un lacayo por 1: mazo de gritos de batalla. Mazo curado: Monedas y golpes bajos, Cartas baratas seguidas y combos simples, con bichos que crecen.",
+   "deck": [
+    {
+     "id": "CFM_630",
+     "count": 2
+    },
+    {
+     "id": "AT_029",
+     "count": 1
+    },
+    {
+     "id": "DMF_519",
+     "count": 2
+    },
+    {
+     "id": "RLK_573",
+     "count": 1
+    },
+    {
+     "id": "BAR_319",
+     "count": 2
+    },
+    {
+     "id": "EX1_124",
+     "count": 2
+    },
+    {
+     "id": "GIL_506",
+     "count": 2
+    },
+    {
+     "id": "AV_201",
+     "count": 2
+    },
+    {
+     "id": "DAL_415",
+     "count": 2
+    },
+    {
+     "id": "EX1_613",
+     "count": 1
+    },
+    {
+     "id": "GIL_677",
+     "count": 1
+    },
+    {
+     "id": "ICC_850",
+     "count": 1
+    },
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "TRL_092",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "YOD_017",
+     "count": 1
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-monedas",
+   "core": [
+    {
+     "id": "TRL_092",
+     "count": 2
+    },
+    {
+     "id": "DAL_415",
+     "count": 2
+    },
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "GIL_506",
+     "count": 2
+    },
+    {
+     "id": "CFM_630",
+     "count": 2
+    },
+    {
+     "id": "GIL_677",
+     "count": 1
+    },
+    {
+     "id": "EX1_613",
+     "count": 1
+    },
+    {
+     "id": "EX1_124",
+     "count": 2
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "janak",
+   "hero": "ULDA_BOSS_54h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Janak",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "warrior-weapons"
+   ],
+   "why": "1 de daño y carga a un esbirro. Mazo curado: A la carga, Todo lo que baja ataca en el mismo turno.",
+   "deck": [
+    {
+     "id": "GIL_580",
+     "count": 2
+    },
+    {
+     "id": "TRL_327",
+     "count": 2
+    },
+    {
+     "id": "AV_219",
+     "count": 1
+    },
+    {
+     "id": "DMF_520",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 2
+    },
+    {
+     "id": "BAR_060",
+     "count": 2
+    },
+    {
+     "id": "BAR_847",
+     "count": 1
+    },
+    {
+     "id": "BT_140",
+     "count": 2
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "LOOT_389",
+     "count": 1
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "GIL_803",
+     "count": 1
+    },
+    {
+     "id": "ULD_206",
+     "count": 1
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-embestida",
+   "core": [
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "TRL_327",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "sand-puffer-frog",
+   "hero": "ULDA_BOSS_56h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sand_Puffer_Frog",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-summoner",
+    "hunter-beast-training"
+   ],
+   "why": "Sigilo a sus esbirros de coste 1. Mazo curado: Jauría, Muchas bestias chicas que se potencian entre ellas y pegan rápido.",
+   "deck": [
+    {
+     "id": "BT_202",
+     "count": 1
+    },
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "SCH_604",
+     "count": 2
+    },
+    {
+     "id": "SCH_617",
+     "count": 1
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 1
+    },
+    {
+     "id": "WORK_018",
+     "count": 2
+    },
+    {
+     "id": "AV_334",
+     "count": 1
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "ONY_009",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-jauria",
+   "core": [
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "winged-guardian",
+   "hero": "ULDA_BOSS_57h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Winged_Guardian_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "paladin-divine-shield",
+    "paladin-silver-hand"
+   ],
+   "why": "Deja un esbirro en 3/3. Mazo curado: El estandarte, Mesa ancha de bichos baratos, todos con bonificación.",
+   "deck": [
+    {
+     "id": "BOT_909",
+     "count": 2
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "BAR_871",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "CFM_905",
+     "count": 2
+    },
+    {
+     "id": "SW_315",
+     "count": 1
+    },
+    {
+     "id": "AV_344",
+     "count": 1
+    },
+    {
+     "id": "BAR_881",
+     "count": 2
+    },
+    {
+     "id": "DMF_235",
+     "count": 2
+    },
+    {
+     "id": "EX1_093",
+     "count": 2
+    },
+    {
+     "id": "LOOT_093",
+     "count": 2
+    },
+    {
+     "id": "GVG_062",
+     "count": 2
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-estandarte",
+   "core": [
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "EX1_093",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "LOOT_093",
+     "count": 2
+    },
+    {
+     "id": "BOT_909",
+     "count": 2
+    },
+    {
+     "id": "CFM_905",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "dire-bat",
+   "hero": "ULDA_BOSS_59h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Dire_Bat",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-destruction",
+    "hunter-beast-training"
+   ],
+   "why": "2 de daño, cura 5 si mata. Mazo curado: Tiro a quemarropa, Le dispara a todo lo que bajás y remata con daño directo.",
+   "deck": [
+    {
+     "id": "LOOT_222",
+     "count": 2
+    },
+    {
+     "id": "REV_356",
+     "count": 1
+    },
+    {
+     "id": "RLK_818",
+     "count": 1
+    },
+    {
+     "id": "ETC_833",
+     "count": 2
+    },
+    {
+     "id": "YOP_027",
+     "count": 2
+    },
+    {
+     "id": "EX1_539",
+     "count": 2
+    },
+    {
+     "id": "SW_321",
+     "count": 2
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "TRL_901",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "DAL_372",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "TRL_347",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-quemarropa",
+   "core": [
+    {
+     "id": "EX1_539",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "TRL_347",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "LOOT_222",
+     "count": 2
+    },
+    {
+     "id": "DAL_372",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "weaponized-wasp",
+   "hero": "ULDA_BOSS_68h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Weaponized_Wasp_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "druid-jungle-king",
+    "druid-giant-army"
+   ],
+   "race": 20,
+   "why": "Daño por cada bestia propia: mazo de bestias. Mazo curado: Bestias guardianas, Muro de bestias con Provocar que vuelven cuando las matás.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 1
+    },
+    {
+     "id": "OG_123",
+     "count": 1
+    },
+    {
+     "id": "BAR_536",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "UNG_109",
+     "count": 1
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    },
+    {
+     "id": "YOD_003",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-bestias",
+   "core": [
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "UNG_109",
+     "count": 1
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "ammunae",
+   "hero": "ULDA_BOSS_71h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ammunae_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "druid-wise-decisions",
+    "druid-giant-army"
+   ],
+   "why": "Cura a tope un esbirro: mazo de esbirros grandes. Mazo curado: Bestias guardianas, Muro de bestias con Provocar que vuelven cuando las matás.",
+   "deck": [
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "BAR_536",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "UNG_109",
+     "count": 1
+    },
+    {
+     "id": "VAC_518",
+     "count": 2
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "ICC_054",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-bestias",
+   "core": [
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "ICC_054",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "nash-the-greatworm",
+   "hero": "ULDA_BOSS_04h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Nash_the_Greatworm",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-deathrattle",
+    "hunter-summoner"
+   ],
+   "why": "Revive un esbirro muerto de cualquier lado por 3. Mazo curado: Últimos alientos, Sus bichos dejan algo al morir, y después los trae de vuelta.",
+   "deck": [
+    {
+     "id": "BT_202",
+     "count": 1
+    },
+    {
+     "id": "OG_179",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "KAR_005",
+     "count": 2
+    },
+    {
+     "id": "UNG_800",
+     "count": 2
+    },
+    {
+     "id": "BOT_251",
+     "count": 2
+    },
+    {
+     "id": "LOE_020",
+     "count": 2
+    },
+    {
+     "id": "SCH_340",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 1
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "SW_455",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 1
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "SCH_244",
+     "count": 1
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "GIL_616",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-estertores",
+   "core": [
+    {
+     "id": "KAR_005",
+     "count": 2
+    },
+    {
+     "id": "OG_179",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "BOT_251",
+     "count": 2
+    },
+    {
+     "id": "GIL_616",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "UNG_800",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "r-o-b-o-l-d",
+   "hero": "ULDA_BOSS_11h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/R.O.B.O.L.D.",
+   "sourceChecked": true,
+   "pool": [
+    "mage-arcane",
+    "mage-fire"
+   ],
+   "race": 17,
+   "why": "Cada meca propio hace 2 a un enemigo al azar. Mazo curado: Tormenta arcana, Muchos hechizos baratos por turno: cada uno dispara su poder y sus bichos.",
+   "deck": [
+    {
+     "id": "BOT_453",
+     "count": 2
+    },
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "SCH_310",
+     "count": 2
+    },
+    {
+     "id": "VAC_520",
+     "count": 2
+    },
+    {
+     "id": "BT_014",
+     "count": 1
+    },
+    {
+     "id": "NEW1_012",
+     "count": 2
+    },
+    {
+     "id": "BOT_103",
+     "count": 1
+    },
+    {
+     "id": "DRG_104",
+     "count": 1
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "NX2_002",
+     "count": 1
+    },
+    {
+     "id": "TRL_546",
+     "count": 1
+    },
+    {
+     "id": "VAC_435",
+     "count": 1
+    },
+    {
+     "id": "GIL_664",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "BOT_544",
+     "count": 1
+    },
+    {
+     "id": "SCH_400",
+     "count": 1
+    },
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "UNG_002",
+     "count": 2
+    },
+    {
+     "id": "ONY_007",
+     "count": 1
+    },
+    {
+     "id": "EX1_279",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-tormenta",
+   "core": [
+    {
+     "id": "BOT_453",
+     "count": 2
+    },
+    {
+     "id": "SCH_310",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "NEW1_012",
+     "count": 2
+    },
+    {
+     "id": "GIL_664",
+     "count": 2
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "VAC_520",
+     "count": 2
+    },
+    {
+     "id": "BOT_103",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "ozara",
+   "hero": "ULDA_BOSS_29h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ozara",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-overload",
+    "shaman-totems"
+   ],
+   "why": "Cada carta con Sobrecarga le regala un Dust Devil 3/1 con Viento furioso.",
+   "deck": [
+    {
+     "id": "GIL_600",
+     "count": 1
+    },
+    {
+     "id": "CFM_313",
+     "count": 2
+    },
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "SW_095",
+     "count": 1
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    },
+    {
+     "id": "BOT_093",
+     "count": 1
+    },
+    {
+     "id": "EX1_565",
+     "count": 1
+    },
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 1
+    },
+    {
+     "id": "WC_020",
+     "count": 2
+    },
+    {
+     "id": "EX1_241",
+     "count": 1
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "BAR_750",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "ETC_371",
+     "count": 1
+    },
+    {
+     "id": "NEW1_010",
+     "count": 1
+    },
+    {
+     "id": "ICC_090",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-sobrecarga",
+   "core": [
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "EX1_241",
+     "count": 1
+    },
+    {
+     "id": "CFM_313",
+     "count": 2
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "dovo-fastfuse",
+   "hero": "ULDA_BOSS_34h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Dovo_Fastfuse",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-destruction",
+    "warrior-chaos"
+   ],
+   "why": "4 repartidos entre todos los personajes. Mazo curado: Heridos y furiosos, Su poder lastima a todos, y sus bichos crecen cuando los lastiman.",
+   "deck": [
+    {
+     "id": "EX1_400",
+     "count": 2
+    },
+    {
+     "id": "OG_312",
+     "count": 1
+    },
+    {
+     "id": "TRL_327",
+     "count": 1
+    },
+    {
+     "id": "BT_117",
+     "count": 2
+    },
+    {
+     "id": "BT_715",
+     "count": 2
+    },
+    {
+     "id": "DED_518",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 1
+    },
+    {
+     "id": "REV_332",
+     "count": 2
+    },
+    {
+     "id": "REV_930",
+     "count": 2
+    },
+    {
+     "id": "OG_276",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "FP1_031",
+     "count": 1
+    },
+    {
+     "id": "BAR_073",
+     "count": 2
+    },
+    {
+     "id": "ICC_450",
+     "count": 1
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "REV_934",
+     "count": 1
+    },
+    {
+     "id": "OG_220",
+     "count": 1
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-heridos",
+   "core": [
+    {
+     "id": "REV_332",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 1
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "EX1_400",
+     "count": 2
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    },
+    {
+     "id": "ICC_450",
+     "count": 1
+    },
+    {
+     "id": "REV_934",
+     "count": 1
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "OG_276",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "jolene-knottley",
+   "hero": "ULDA_BOSS_43h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Jolene_Knottley",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-discard",
+    "warlock-destruction"
+   ],
+   "why": "Copia un hechizo de la mano del jugador, 2 más barato. Mazo curado: Descarte, Tira cartas para bajar cosas enormes antes de tiempo.",
+   "deck": [
+    {
+     "id": "DMF_119",
+     "count": 1
+    },
+    {
+     "id": "EX1_308",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "OG_109",
+     "count": 2
+    },
+    {
+     "id": "SCH_147",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "DAL_605",
+     "count": 1
+    },
+    {
+     "id": "KAR_205",
+     "count": 2
+    },
+    {
+     "id": "RLK_532",
+     "count": 1
+    },
+    {
+     "id": "TRL_252",
+     "count": 1
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "ONY_035",
+     "count": 2
+    },
+    {
+     "id": "RLK_535",
+     "count": 2
+    },
+    {
+     "id": "BT_300",
+     "count": 2
+    },
+    {
+     "id": "TRL_247",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-descarte",
+   "core": [
+    {
+     "id": "OG_109",
+     "count": 2
+    },
+    {
+     "id": "KAR_205",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "EX1_308",
+     "count": 2
+    },
+    {
+     "id": "TRL_247",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "DAL_605",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "belloc-brightblade",
+   "hero": "ULDA_BOSS_45h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Belloc_Brightblade",
+   "sourceChecked": true,
+   "pool": [
+    "paladin-silver-hand",
+    "paladin-many-blessings"
+   ],
+   "why": "Se queda una copia de cada hechizo del jugador. Mazo curado: Bendiciones, Un par de bichos con muchas bendiciones encima; hay que sacárselos ya.",
+   "deck": [
+    {
+     "id": "EX1_363",
+     "count": 2
+    },
+    {
+     "id": "DAL_568",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "SW_316",
+     "count": 1
+    },
+    {
+     "id": "AV_338",
+     "count": 2
+    },
+    {
+     "id": "GIL_685",
+     "count": 2
+    },
+    {
+     "id": "ICC_801",
+     "count": 2
+    },
+    {
+     "id": "ONY_020",
+     "count": 2
+    },
+    {
+     "id": "TID_098",
+     "count": 2
+    },
+    {
+     "id": "BOT_234",
+     "count": 1
+    },
+    {
+     "id": "BRM_001",
+     "count": 2
+    },
+    {
+     "id": "EX1_355",
+     "count": 2
+    },
+    {
+     "id": "ICC_858",
+     "count": 1
+    },
+    {
+     "id": "LOE_053",
+     "count": 2
+    },
+    {
+     "id": "SCH_138",
+     "count": 2
+    },
+    {
+     "id": "LOOT_500",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-bendiciones",
+   "core": [
+    {
+     "id": "DAL_568",
+     "count": 2
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "ICC_858",
+     "count": 1
+    },
+    {
+     "id": "EX1_355",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "LOE_053",
+     "count": 2
+    },
+    {
+     "id": "GIL_685",
+     "count": 2
+    },
+    {
+     "id": "EX1_363",
+     "count": 2
+    },
+    {
+     "id": "BRM_001",
+     "count": 2
+    },
+    {
+     "id": "BOT_234",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "thrud",
+   "hero": "ULDA_BOSS_65h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Thrud",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-thief",
+    "rogue-evasive"
+   ],
+   "why": "Roba una carta del mazo del jugador por 3. Mazo curado: Ladrón de mazos, Juega con tus cartas, y las suyas premian eso.",
+   "deck": [
+    {
+     "id": "CFM_637",
+     "count": 1
+    },
+    {
+     "id": "VAC_335",
+     "count": 2
+    },
+    {
+     "id": "CS2_233",
+     "count": 1
+    },
+    {
+     "id": "DAL_714",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "ULD_328",
+     "count": 1
+    },
+    {
+     "id": "WW_416",
+     "count": 1
+    },
+    {
+     "id": "AT_033",
+     "count": 2
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "VAC_332",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "UNG_061",
+     "count": 2
+    },
+    {
+     "id": "KAR_070",
+     "count": 1
+    },
+    {
+     "id": "ULD_327",
+     "count": 1
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    },
+    {
+     "id": "GVG_028",
+     "count": 1
+    },
+    {
+     "id": "GIL_598",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-ladron",
+   "core": [
+    {
+     "id": "GIL_598",
+     "count": 1
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "UNG_061",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "DAL_714",
+     "count": 2
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "AT_033",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "CS2_233",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "rajh",
+   "hero": "ULDA_BOSS_70h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Rajh_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "mage-big-spells"
+   ],
+   "spells": 10,
+   "why": "Daño de hechizos +3 un turno: mazo de hechizos. Mazo curado: Fuego a la cara, Daño de hechizo acumulado y fuego directo a tu héroe.",
+   "deck": [
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "LOOT_231",
+     "count": 1
+    },
+    {
+     "id": "RLK_548",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "DAL_603",
+     "count": 2
+    },
+    {
+     "id": "DAL_748",
+     "count": 1
+    },
+    {
+     "id": "GDB_456",
+     "count": 1
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "LOE_002",
+     "count": 2
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "TOY_370",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "SW_111",
+     "count": 1
+    },
+    {
+     "id": "CFM_623",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-fuego",
+   "core": [
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "CFM_623",
+     "count": 2
+    },
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "LOE_002",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "tarkus",
+   "hero": "ULDA_BOSS_76h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Tarkus",
+   "sourceChecked": true,
+   "pool": [
+    "paladin-divine-shield",
+    "paladin-greed"
+   ],
+   "why": "Un esbirro rival recibe su propio ataque. Mazo curado: Escudos divinos, Bichos con Escudo divino que cuestan dos golpes cada uno.",
+   "deck": [
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "OG_221",
+     "count": 2
+    },
+    {
+     "id": "RLK_921",
+     "count": 1
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "WW_344",
+     "count": 2
+    },
+    {
+     "id": "EX1_590",
+     "count": 2
+    },
+    {
+     "id": "ICC_801",
+     "count": 2
+    },
+    {
+     "id": "OG_310",
+     "count": 2
+    },
+    {
+     "id": "ETC_324",
+     "count": 2
+    },
+    {
+     "id": "ICC_071",
+     "count": 2
+    },
+    {
+     "id": "SCH_143",
+     "count": 1
+    },
+    {
+     "id": "SW_305",
+     "count": 1
+    },
+    {
+     "id": "BOT_234",
+     "count": 1
+    },
+    {
+     "id": "BOT_548",
+     "count": 1
+    },
+    {
+     "id": "ICC_858",
+     "count": 1
+    },
+    {
+     "id": "LOOT_313",
+     "count": 2
+    },
+    {
+     "id": "SCH_139",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-escudos",
+   "core": [
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "OG_221",
+     "count": 2
+    },
+    {
+     "id": "ICC_858",
+     "count": 1
+    },
+    {
+     "id": "BOT_548",
+     "count": 1
+    },
+    {
+     "id": "OG_310",
+     "count": 2
+    },
+    {
+     "id": "LOOT_313",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "ICC_071",
+     "count": 2
+    },
+    {
+     "id": "ICC_801",
+     "count": 2
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "BOT_234",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "octosari",
+   "hero": "ULDA_BOSS_78h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Octosari_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "druid-swarm",
+    "druid-giant-army"
+   ],
+   "why": "Con 8 esbirros en la mesa, los destruye a todos. Mazo curado: Rampa y gigantes, Junta maná rápido y baja un bicho gordo por turno hasta el final.",
+   "deck": [
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "BOT_419",
+     "count": 2
+    },
+    {
+     "id": "BT_134",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 1
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "BT_130",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "BOT_563",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "VAC_950",
+     "count": 2
+    },
+    {
+     "id": "BOT_523",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-gigantes",
+   "core": [
+    {
+     "id": "BOT_523",
+     "count": 2
+    },
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "battrund",
+   "hero": "ULDA_BOSS_16h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Battrund",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "warrior-everybody-hurts"
+   ],
+   "why": "Todo lo que juega tiene reencarnar. Mazo curado: Muralla de Provocar, Muros con Provocar que dejan algo al morir.",
+   "deck": [
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 1
+    },
+    {
+     "id": "TOY_605",
+     "count": 2
+    },
+    {
+     "id": "TSC_941",
+     "count": 2
+    },
+    {
+     "id": "WW_367",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "OG_276",
+     "count": 2
+    },
+    {
+     "id": "BRM_016",
+     "count": 2
+    },
+    {
+     "id": "OG_249",
+     "count": 2
+    },
+    {
+     "id": "TTN_711",
+     "count": 1
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "ICC_027",
+     "count": 2
+    },
+    {
+     "id": "OG_131",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-vendas",
+   "core": [
+    {
+     "id": "OG_249",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    },
+    {
+     "id": "OG_131",
+     "count": 1
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "ICC_027",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "ermavar",
+   "hero": "ULDA_BOSS_30h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ermavar",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "mage-big-spells"
+   ],
+   "spells": 10,
+   "why": "Cada hechizo suyo reparte 2 más entre los enemigos. Mazo curado: Tormenta arcana, Muchos hechizos baratos por turno: cada uno dispara su poder y sus bichos.",
+   "deck": [
+    {
+     "id": "DAL_577",
+     "count": 2
+    },
+    {
+     "id": "DAL_608",
+     "count": 2
+    },
+    {
+     "id": "LOOT_231",
+     "count": 2
+    },
+    {
+     "id": "SCH_310",
+     "count": 1
+    },
+    {
+     "id": "VAC_520",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "NEW1_012",
+     "count": 2
+    },
+    {
+     "id": "BRM_002",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "SCH_348",
+     "count": 1
+    },
+    {
+     "id": "WC_805",
+     "count": 2
+    },
+    {
+     "id": "GIL_664",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "AT_090",
+     "count": 1
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "LOOT_172",
+     "count": 1
+    },
+    {
+     "id": "SCH_400",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_032",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-tormenta",
+   "core": [
+    {
+     "id": "DAL_608",
+     "count": 2
+    },
+    {
+     "id": "GIL_664",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "LOOT_231",
+     "count": 2
+    },
+    {
+     "id": "NEW1_012",
+     "count": 2
+    },
+    {
+     "id": "DAL_577",
+     "count": 2
+    },
+    {
+     "id": "BRM_002",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "LOOT_172",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_032",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "wildtooth",
+   "hero": "ULDA_BOSS_46h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Wildtooth",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "hunter-greed"
+   ],
+   "why": "Solo bestias de mucha vida: su poder (0) mata al bicho con menos vida, que casi siempre es tuyo.",
+   "deck": [
+    {
+     "id": "LOOT_222",
+     "count": 1
+    },
+    {
+     "id": "EX1_557",
+     "count": 1
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 1
+    },
+    {
+     "id": "EX1_539",
+     "count": 1
+    },
+    {
+     "id": "EX1_617",
+     "count": 1
+    },
+    {
+     "id": "ICC_415",
+     "count": 1
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "TRL_546",
+     "count": 2
+    },
+    {
+     "id": "BAR_032",
+     "count": 1
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 1
+    },
+    {
+     "id": "GIL_828",
+     "count": 1
+    },
+    {
+     "id": "LOE_047",
+     "count": 1
+    },
+    {
+     "id": "LOOT_077",
+     "count": 1
+    },
+    {
+     "id": "CFM_333",
+     "count": 1
+    },
+    {
+     "id": "DS1_178",
+     "count": 1
+    },
+    {
+     "id": "EX1_537",
+     "count": 1
+    },
+    {
+     "id": "SCH_244",
+     "count": 1
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "UNG_919",
+     "count": 1
+    },
+    {
+     "id": "GVG_049",
+     "count": 1
+    },
+    {
+     "id": "TOY_356",
+     "count": 1
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    },
+    {
+     "id": "EX1_543",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-enormes",
+   "core": [
+    {
+     "id": "TRL_546",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "CFM_333",
+     "count": 1
+    },
+    {
+     "id": "GIL_828",
+     "count": 1
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "UNG_919",
+     "count": 1
+    },
+    {
+     "id": "GVG_049",
+     "count": 1
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    },
+    {
+     "id": "TOY_356",
+     "count": 1
+    },
+    {
+     "id": "EX1_543",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "zaraam",
+   "hero": "ULDA_BOSS_60h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Zaraam",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-sacrifice",
+    "warlock-swarm"
+   ],
+   "why": "Sus bichos mueren a propósito: cada muerte sube el daño de su poder y le deja algo.",
+   "deck": [
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 1
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 2
+    },
+    {
+     "id": "BAR_915",
+     "count": 1
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "EX1_304",
+     "count": 1
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "ICC_469",
+     "count": 1
+    },
+    {
+     "id": "UNG_083",
+     "count": 1
+    },
+    {
+     "id": "VAC_943",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    },
+    {
+     "id": "LOOT_161",
+     "count": 1
+    },
+    {
+     "id": "LOOT_306",
+     "count": 1
+    },
+    {
+     "id": "REV_372",
+     "count": 1
+    },
+    {
+     "id": "DMF_533",
+     "count": 1
+    },
+    {
+     "id": "LOE_089",
+     "count": 1
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
+    },
+    {
+     "id": "TOY_914",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sacrificio",
+   "core": [
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "EX1_304",
+     "count": 1
+    },
+    {
+     "id": "ICC_469",
+     "count": 1
+    },
+    {
+     "id": "UNG_083",
+     "count": 1
+    },
+    {
+     "id": "LOOT_161",
+     "count": 1
+    },
+    {
+     "id": "LOOT_306",
+     "count": 1
+    },
+    {
+     "id": "ICC_041",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "general-husam",
+   "hero": "ULDA_BOSS_73h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/General_Husam",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "warrior-taunt"
+   ],
+   "why": "Todos sus esbirros tienen embestida.",
+   "deck": [
+    {
+     "id": "BOT_020",
+     "count": 2
+    },
+    {
+     "id": "AT_068",
+     "count": 1
+    },
+    {
+     "id": "BOT_067",
+     "count": 1
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 1
+    },
+    {
+     "id": "GIL_155",
+     "count": 1
+    },
+    {
+     "id": "BOT_021",
+     "count": 1
+    },
+    {
+     "id": "DAL_773",
+     "count": 1
+    },
+    {
+     "id": "TLC_101",
+     "count": 2
+    },
+    {
+     "id": "BOT_296",
+     "count": 2
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "KAR_037",
+     "count": 1
+    },
+    {
+     "id": "BOT_102",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "DAL_592",
+     "count": 2
+    },
+    {
+     "id": "TRL_329",
+     "count": 1
+    },
+    {
+     "id": "BOT_069",
+     "count": 1
+    },
+    {
+     "id": "DAL_070",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "high-prophet-barim",
+   "hero": "ULDA_BOSS_74h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Prophet_Barim",
+   "sourceChecked": true,
+   "pool": [
+    "priest-holy",
+    "priest-discipline"
+   ],
+   "why": "1 a los esbirros rivales con robo de vida. Mazo curado: Muralla que se cura, Bichos de mucha vida que se curan cada turno y roban cartas al curarse.",
+   "deck": [
+    {
+     "id": "DEEP_023",
+     "count": 2
+    },
+    {
+     "id": "EX1_341",
+     "count": 2
+    },
+    {
+     "id": "GVG_072",
+     "count": 2
+    },
+    {
+     "id": "ULD_714",
+     "count": 2
+    },
+    {
+     "id": "CFM_626",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "UNG_037",
+     "count": 2
+    },
+    {
+     "id": "EX1_335",
+     "count": 2
+    },
+    {
+     "id": "UNG_963",
+     "count": 1
+    },
+    {
+     "id": "YOP_008",
+     "count": 2
+    },
+    {
+     "id": "CFM_662",
+     "count": 1
+    },
+    {
+     "id": "EX1_399",
+     "count": 2
+    },
+    {
+     "id": "LOE_111",
+     "count": 1
+    },
+    {
+     "id": "EX1_624",
+     "count": 2
+    },
+    {
+     "id": "GDB_452",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "TRL_513",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-muralla",
+   "core": [
+    {
+     "id": "EX1_335",
+     "count": 2
+    },
+    {
+     "id": "TRL_513",
+     "count": 2
+    },
+    {
+     "id": "EX1_399",
+     "count": 2
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "CFM_626",
+     "count": 2
+    },
+    {
+     "id": "GVG_072",
+     "count": 2
+    },
+    {
+     "id": "UNG_037",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "UNG_963",
+     "count": 1
+    },
+    {
+     "id": "LOE_111",
+     "count": 1
+    },
+    {
+     "id": "CFM_662",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "glack-the-scorpid",
+   "hero": "ULDA_BOSS_05h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Glack_the_Scorpid",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-destruction",
+    "hunter-beast-training"
+   ],
+   "why": "Picadura por 2: el esbirro muere con el primer daño. Mazo curado: Tiro a quemarropa, Le dispara a todo lo que bajás y remata con daño directo.",
+   "deck": [
+    {
+     "id": "LOOT_222",
+     "count": 2
+    },
+    {
+     "id": "TSC_023",
+     "count": 2
+    },
+    {
+     "id": "ETC_833",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "EX1_617",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "SW_321",
+     "count": 2
+    },
+    {
+     "id": "TID_075",
+     "count": 2
+    },
+    {
+     "id": "DAL_372",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "LOOT_077",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-quemarropa",
+   "core": [
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "LOOT_222",
+     "count": 2
+    },
+    {
+     "id": "EX1_617",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "LOOT_077",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "DAL_372",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "mister-chu",
+   "hero": "ULDA_BOSS_06h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Mister_Chu",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-weapons",
+    "warrior-charge"
+   ],
+   "why": "Si su héroe mata un esbirro atacando, se equipa un arma al azar: mazo de armas. Mazo curado: Filo y saqueo, Un arma tras otra, con piratas que las mejoran.",
+   "deck": [
+    {
+     "id": "OG_312",
+     "count": 2
+    },
+    {
+     "id": "SW_027",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 2
+    },
+    {
+     "id": "ICC_281",
+     "count": 2
+    },
+    {
+     "id": "SW_029",
+     "count": 2
+    },
+    {
+     "id": "WC_024",
+     "count": 2
+    },
+    {
+     "id": "CS2_106",
+     "count": 2
+    },
+    {
+     "id": "MAW_029",
+     "count": 2
+    },
+    {
+     "id": "OG_315",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "ICC_018",
+     "count": 2
+    },
+    {
+     "id": "ICC_064",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "OG_033",
+     "count": 2
+    },
+    {
+     "id": "TSC_943",
+     "count": 1
+    },
+    {
+     "id": "TSC_917",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-filo",
+   "core": [
+    {
+     "id": "ICC_064",
+     "count": 2
+    },
+    {
+     "id": "OG_315",
+     "count": 2
+    },
+    {
+     "id": "OG_312",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "ICC_018",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "CS2_106",
+     "count": 2
+    },
+    {
+     "id": "OG_033",
+     "count": 2
+    },
+    {
+     "id": "ICC_281",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "sinkhole",
+   "hero": "ULDA_BOSS_08h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sinkhole",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-secrets",
+    "hunter-summoner"
+   ],
+   "why": "Baraja trampas de arena en el mazo del jugador: al robarlas, pierde dos cartas. Mazo curado: Trampas, Siempre tiene secretos puestos, y sus cartas crecen con cada uno.",
+   "deck": [
+    {
+     "id": "BOT_402",
+     "count": 2
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "BT_203",
+     "count": 2
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "KAR_004",
+     "count": 2
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "AV_335",
+     "count": 2
+    },
+    {
+     "id": "DMF_086",
+     "count": 2
+    },
+    {
+     "id": "EX1_536",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 1
+    },
+    {
+     "id": "KAR_006",
+     "count": 2
+    },
+    {
+     "id": "ICC_204",
+     "count": 1
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "ULD_154",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "LOOT_080",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-trampas",
+   "core": [
+    {
+     "id": "LOOT_080",
+     "count": 2
+    },
+    {
+     "id": "ICC_204",
+     "count": 1
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "KAR_004",
+     "count": 2
+    },
+    {
+     "id": "EX1_536",
+     "count": 2
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "KAR_006",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "BOT_402",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "kham",
+   "hero": "ULDA_BOSS_20h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Kham",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-outlaws",
+    "rogue-evasive"
+   ],
+   "prefer": [
+    187
+   ],
+   "why": "Sigilo mientras tenga arma: mazo de armas de pícaro (prefer 187, DURABILITY: solo las armas lo tienen). Mazo curado: Arsenal pirata, Siempre con un arma en la mano, y piratas que la afilan.",
+   "deck": [
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "CFM_637",
+     "count": 1
+    },
+    {
+     "id": "LOOT_542",
+     "count": 1
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "TSC_963",
+     "count": 1
+    },
+    {
+     "id": "DEEP_014",
+     "count": 1
+    },
+    {
+     "id": "LOOT_033",
+     "count": 2
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "BAR_061",
+     "count": 1
+    },
+    {
+     "id": "EX1_133",
+     "count": 2
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "SCH_622",
+     "count": 1
+    },
+    {
+     "id": "TSC_085",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "REV_940",
+     "count": 1
+    },
+    {
+     "id": "TRL_127",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-armas",
+   "core": [
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "LOOT_542",
+     "count": 1
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "EX1_133",
+     "count": 2
+    },
+    {
+     "id": "LOOT_033",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "illidara-sunsdawn",
+   "hero": "ULDA_BOSS_21h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Illidara_Sunsdawn",
+   "sourceChecked": true,
+   "pool": [
+    "paladin-greed",
+    "paladin-silver-hand"
+   ],
+   "prefer": [
+    415
+   ],
+   "why": "Cada carta de Descubrir (de los dos) da +1/+1 a todos los esbirros. Mazo curado: Mano bendecida, Agranda los bichos en la mano y los baja más grandes de lo que cuestan.",
+   "deck": [
+    {
+     "id": "BOT_909",
+     "count": 2
+    },
+    {
+     "id": "CFM_305",
+     "count": 2
+    },
+    {
+     "id": "CFM_321",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "DMF_189",
+     "count": 2
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "CFM_905",
+     "count": 2
+    },
+    {
+     "id": "KAR_010",
+     "count": 2
+    },
+    {
+     "id": "OG_310",
+     "count": 2
+    },
+    {
+     "id": "SW_315",
+     "count": 1
+    },
+    {
+     "id": "BAR_881",
+     "count": 1
+    },
+    {
+     "id": "CFM_639",
+     "count": 2
+    },
+    {
+     "id": "TRL_517",
+     "count": 2
+    },
+    {
+     "id": "BOT_910",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-mano",
+   "core": [
+    {
+     "id": "CFM_305",
+     "count": 2
+    },
+    {
+     "id": "BOT_910",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "TRL_517",
+     "count": 2
+    },
+    {
+     "id": "CFM_639",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "CFM_321",
+     "count": 2
+    },
+    {
+     "id": "BOT_909",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "runaway-ruby",
+   "hero": "ULDA_BOSS_33h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Runaway_Ruby",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "warrior-armor"
+   ],
+   "why": "1 de daño al centro de cada mesa por 1: un primer jefe. Mazo curado: Heridos y furiosos, Su poder lastima a todos, y sus bichos crecen cuando los lastiman.",
+   "deck": [
+    {
+     "id": "BAR_843",
+     "count": 2
+    },
+    {
+     "id": "BOT_059",
+     "count": 1
+    },
+    {
+     "id": "EX1_400",
+     "count": 2
+    },
+    {
+     "id": "BT_715",
+     "count": 2
+    },
+    {
+     "id": "DED_518",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "EX1_402",
+     "count": 2
+    },
+    {
+     "id": "REV_930",
+     "count": 2
+    },
+    {
+     "id": "RLK_605",
+     "count": 2
+    },
+    {
+     "id": "BAR_840",
+     "count": 2
+    },
+    {
+     "id": "BAR_845",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "AV_129",
+     "count": 1
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "ICC_450",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-heridos",
+   "core": [
+    {
+     "id": "ICC_450",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "EX1_400",
+     "count": 2
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "EX1_402",
+     "count": 2
+    },
+    {
+     "id": "BAR_843",
+     "count": 2
+    },
+    {
+     "id": "REV_930",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "earthrager-ptah",
+   "hero": "ULDA_BOSS_35h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Earthrager_Ptah",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-overload",
+    "shaman-totems"
+   ],
+   "why": "Destruye un esbirro de 2 o menos de vida y sus vecinos por 3. Mazo curado: Círculo de tótems, Tótems que se juntan y se vuelven un ejército.",
+   "deck": [
+    {
+     "id": "ULD_171",
+     "count": 1
+    },
+    {
+     "id": "TRL_012",
+     "count": 2
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    },
+    {
+     "id": "EX1_565",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "LOOT_062",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "DMF_709",
+     "count": 1
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "KAR_021",
+     "count": 1
+    },
+    {
+     "id": "LOOT_344",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_583",
+     "count": 2
+    },
+    {
+     "id": "EX1_567",
+     "count": 2
+    },
+    {
+     "id": "SCH_615",
+     "count": 2
+    },
+    {
+     "id": "OG_028",
+     "count": 2
+    },
+    {
+     "id": "REV_838",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-totems",
+   "core": [
+    {
+     "id": "GIL_583",
+     "count": 2
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    },
+    {
+     "id": "LOOT_344",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "EX1_565",
+     "count": 2
+    },
+    {
+     "id": "LOOT_062",
+     "count": 2
+    },
+    {
+     "id": "TRL_012",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "kasa-softspeaker",
+   "hero": "ULDA_BOSS_36h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Kasa_Softspeaker",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-armor",
+    "warrior-weapons"
+   ],
+   "why": "+1 de ataque y ataca a tres esbirros por 1: mazo de armadura y armas. Mazo curado: Filo y saqueo, Un arma tras otra, con piratas que las mejoran.",
+   "deck": [
+    {
+     "id": "CFM_637",
+     "count": 1
+    },
+    {
+     "id": "OG_312",
+     "count": 2
+    },
+    {
+     "id": "SW_027",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "GVG_075",
+     "count": 2
+    },
+    {
+     "id": "ICC_281",
+     "count": 2
+    },
+    {
+     "id": "WC_024",
+     "count": 1
+    },
+    {
+     "id": "CS2_106",
+     "count": 2
+    },
+    {
+     "id": "DRG_023",
+     "count": 1
+    },
+    {
+     "id": "LOOT_364",
+     "count": 2
+    },
+    {
+     "id": "OG_315",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "DMF_521",
+     "count": 1
+    },
+    {
+     "id": "ICC_018",
+     "count": 2
+    },
+    {
+     "id": "BAR_896",
+     "count": 1
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "OG_033",
+     "count": 2
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-filo",
+   "core": [
+    {
+     "id": "OG_312",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 2
+    },
+    {
+     "id": "GVG_075",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "CS2_106",
+     "count": 2
+    },
+    {
+     "id": "OG_033",
+     "count": 2
+    },
+    {
+     "id": "OG_315",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_281",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "sandshaper-rhogi",
+   "hero": "ULDA_BOSS_42h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sandshaper_Rhogi",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-mutations",
+    "shaman-battlecrier"
+   ],
+   "why": "Copia un esbirro rival en su mazo; al robarlo, lo invoca. Mazo curado: Evolución, Sus bichos cambian cada turno por otros más caros.",
+   "deck": [
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "DAL_432",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "YOD_020",
+     "count": 2
+    },
+    {
+     "id": "BT_106",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "REV_924",
+     "count": 2
+    },
+    {
+     "id": "GVG_096",
+     "count": 1
+    },
+    {
+     "id": "OG_328",
+     "count": 2
+    },
+    {
+     "id": "YOG_523",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "DAL_052",
+     "count": 2
+    },
+    {
+     "id": "OG_028",
+     "count": 2
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-evolucion",
+   "core": [
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "GVG_096",
+     "count": 1
+    },
+    {
+     "id": "OG_028",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    },
+    {
+     "id": "OG_328",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "DAL_432",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "trap-room",
+   "hero": "ULDA_BOSS_44h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Trap_Room",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-secrets",
+    "hunter-chaos"
+   ],
+   "why": "Pone un secreto de la mano o el mazo por 2: mazo de secretos. Mazo curado: Trampas, Siempre tiene secretos puestos, y sus cartas crecen con cada uno.",
+   "deck": [
+    {
+     "id": "DS1_175",
+     "count": 1
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "AV_147",
+     "count": 2
+    },
+    {
+     "id": "BT_203",
+     "count": 2
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "ICC_200",
+     "count": 2
+    },
+    {
+     "id": "LOE_021",
+     "count": 1
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "AV_335",
+     "count": 1
+    },
+    {
+     "id": "DMF_086",
+     "count": 2
+    },
+    {
+     "id": "EX1_536",
+     "count": 2
+    },
+    {
+     "id": "KAR_006",
+     "count": 2
+    },
+    {
+     "id": "TRL_530",
+     "count": 2
+    },
+    {
+     "id": "ICC_204",
+     "count": 1
+    },
+    {
+     "id": "ULD_154",
+     "count": 2
+    },
+    {
+     "id": "LOOT_080",
+     "count": 2
+    },
+    {
+     "id": "MIS_914",
+     "count": 1
+    },
+    {
+     "id": "DAL_538",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-trampas",
+   "core": [
+    {
+     "id": "EX1_536",
+     "count": 2
+    },
+    {
+     "id": "TRL_530",
+     "count": 2
+    },
+    {
+     "id": "KAR_006",
+     "count": 2
+    },
+    {
+     "id": "LOOT_080",
+     "count": 2
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "ICC_200",
+     "count": 2
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "BT_203",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "ilza-grimdrum",
+   "hero": "ULDA_BOSS_48h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ilza_Grimdrum",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "warrior-charge"
+   ],
+   "why": "Invoca un esbirro de cada mazo y los hace pelear, por 0. Mazo curado (8.45, aprobado por el usuario 13/12): esbirros de 3 a 5 sin grito de batalla, con cuerpo, Provocar, Escudo divino o último aliento, y pocos hechizos, para que su poder saque algo que valga de su mazo.",
+   "deck": [
+    {
+     "id": "CORE_EX1_606",
+     "count": 1
+    },
+    {
+     "id": "CS2_108",
+     "count": 1
+    },
+    {
+     "id": "AV_321",
+     "count": 2
+    },
+    {
+     "id": "BOT_021",
+     "count": 1
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "TLC_101",
+     "count": 2
+    },
+    {
+     "id": "ULD_250",
+     "count": 2
+    },
+    {
+     "id": "BT_728",
+     "count": 1
+    },
+    {
+     "id": "GVG_078",
+     "count": 1
+    },
+    {
+     "id": "GVG_096",
+     "count": 1
+    },
+    {
+     "id": "OG_249",
+     "count": 2
+    },
+    {
+     "id": "SCH_143",
+     "count": 2
+    },
+    {
+     "id": "TOY_893",
+     "count": 2
+    },
+    {
+     "id": "TTN_715",
+     "count": 1
+    },
+    {
+     "id": "WORK_023",
+     "count": 2
+    },
+    {
+     "id": "BOT_548",
+     "count": 1
+    },
+    {
+     "id": "BT_249",
+     "count": 1
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 1
+    },
+    {
+     "id": "EX1_407",
+     "count": 1
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-arena",
+   "core": [
+    {
+     "id": "ULD_250",
+     "count": 2
+    },
+    {
+     "id": "OG_249",
+     "count": 2
+    },
+    {
+     "id": "SCH_143",
+     "count": 2
+    },
+    {
+     "id": "TOY_893",
+     "count": 2
+    },
+    {
+     "id": "WORK_023",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 1
+    },
+    {
+     "id": "BT_249",
+     "count": 1
+    },
+    {
+     "id": "BOT_548",
+     "count": 1
+    },
+    {
+     "id": "AV_321",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "lich-bazhial",
+   "hero": "ULDA_BOSS_52h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Lich_Baz'hial",
+   "sourceChecked": true,
+   "pool": [
+    "mage-frost",
+    "mage-arcane"
+   ],
+   "spells": 12,
+   "why": "Se cura 20 por 0, uno menos por cada esbirro propio muerto: un jefe de aguante. Mazo curado: Invierno eterno, Te congela la mesa mientras sus bichos grandes pegan.",
+   "deck": [
+    {
+     "id": "BAR_305",
+     "count": 2
+    },
+    {
+     "id": "AV_114",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "GVG_002",
+     "count": 2
+    },
+    {
+     "id": "OG_303",
+     "count": 1
+    },
+    {
+     "id": "BAR_888",
+     "count": 1
+    },
+    {
+     "id": "CS2_026",
+     "count": 2
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "WC_805",
+     "count": 2
+    },
+    {
+     "id": "CS2_022",
+     "count": 2
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "OG_085",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "GIL_640",
+     "count": 2
+    },
+    {
+     "id": "BOT_601",
+     "count": 2
+    },
+    {
+     "id": "WC_806",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-hielo",
+   "core": [
+    {
+     "id": "CS2_022",
+     "count": 2
+    },
+    {
+     "id": "CS2_026",
+     "count": 2
+    },
+    {
+     "id": "BOT_601",
+     "count": 2
+    },
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "OG_085",
+     "count": 2
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "GVG_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_640",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "kyriss",
+   "hero": "ULDA_BOSS_61h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Kyriss",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-everybody-hurts",
+    "warrior-destruction"
+   ],
+   "why": "Rayo que salta entre vecinos hasta matar uno, por 4. Mazo curado: Heridos y furiosos, Su poder lastima a todos, y sus bichos crecen cuando los lastiman.",
+   "deck": [
+    {
+     "id": "BAR_843",
+     "count": 2
+    },
+    {
+     "id": "BOT_059",
+     "count": 1
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "EX1_402",
+     "count": 2
+    },
+    {
+     "id": "REV_930",
+     "count": 2
+    },
+    {
+     "id": "BT_140",
+     "count": 2
+    },
+    {
+     "id": "ICC_408",
+     "count": 1
+    },
+    {
+     "id": "LOOT_364",
+     "count": 1
+    },
+    {
+     "id": "OG_276",
+     "count": 2
+    },
+    {
+     "id": "BAR_840",
+     "count": 2
+    },
+    {
+     "id": "BAR_845",
+     "count": 2
+    },
+    {
+     "id": "RLK_603",
+     "count": 1
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "REV_934",
+     "count": 1
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-heridos",
+   "core": [
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    },
+    {
+     "id": "EX1_402",
+     "count": 2
+    },
+    {
+     "id": "BT_140",
+     "count": 2
+    },
+    {
+     "id": "BAR_843",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "OG_276",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "LOOT_364",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "vessina",
+   "hero": "ULDA_BOSS_63h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Vessina_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-overload",
+    "shaman-destruction"
+   ],
+   "spells": 12,
+   "why": "Sus hechizos cuestan 2 menos y sobrecargan 1: mazo de hechizos. Mazo curado: Sobrecarga, Cartas demasiado buenas por su coste; cada cristal bloqueado le da algo.",
+   "deck": [
+    {
+     "id": "DRG_216",
+     "count": 2
+    },
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "BOT_093",
+     "count": 2
+    },
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "ULD_158",
+     "count": 2
+    },
+    {
+     "id": "EX1_241",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "BAR_750",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "OG_024",
+     "count": 2
+    },
+    {
+     "id": "SW_026",
+     "count": 1
+    },
+    {
+     "id": "SW_033",
+     "count": 2
+    },
+    {
+     "id": "TID_005",
+     "count": 2
+    },
+    {
+     "id": "ICC_090",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-sobrecarga",
+   "core": [
+    {
+     "id": "OG_024",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "ICC_090",
+     "count": 2
+    },
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "EX1_241",
+     "count": 2
+    },
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "BOT_093",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "siamat",
+   "hero": "ULDA_BOSS_66h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Siamat_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-totems",
+    "shaman-battlecrier"
+   ],
+   "why": "Un sirviente 1/4 con provocar, embestida, viento furioso o escudo divino por 2. Mazo curado: Círculo de tótems, Tótems que se juntan y se vuelven un ejército.",
+   "deck": [
+    {
+     "id": "TRL_012",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "REV_917",
+     "count": 1
+    },
+    {
+     "id": "TSC_922",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "WORK_011",
+     "count": 2
+    },
+    {
+     "id": "BOT_411",
+     "count": 1
+    },
+    {
+     "id": "LOOT_344",
+     "count": 2
+    },
+    {
+     "id": "UNG_938",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_583",
+     "count": 2
+    },
+    {
+     "id": "ULD_413",
+     "count": 2
+    },
+    {
+     "id": "CS2_046",
+     "count": 2
+    },
+    {
+     "id": "LOOT_518",
+     "count": 2
+    },
+    {
+     "id": "TRL_060",
+     "count": 2
+    },
+    {
+     "id": "OG_028",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-totems",
+   "core": [
+    {
+     "id": "LOOT_344",
+     "count": 2
+    },
+    {
+     "id": "TRL_012",
+     "count": 2
+    },
+    {
+     "id": "CS2_046",
+     "count": 2
+    },
+    {
+     "id": "UNG_938",
+     "count": 2
+    },
+    {
+     "id": "LOOT_518",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "GIL_583",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "TRL_060",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "isiset",
+   "hero": "ULDA_BOSS_69h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Isiset_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "mage-arcane"
+   ],
+   "spells": 12,
+   "why": "El primer hechizo de cada turno vuelve a la mano (también el del jugador): mazo de hechizos. Mazo curado: Espejos y secretos, Secretos que copian sus bichos y arruinan tu turno.",
+   "deck": [
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "JAM_001",
+     "count": 1
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "ULD_240",
+     "count": 2
+    },
+    {
+     "id": "ULD_726",
+     "count": 2
+    },
+    {
+     "id": "AT_002",
+     "count": 2
+    },
+    {
+     "id": "ICC_082",
+     "count": 2
+    },
+    {
+     "id": "TRL_400",
+     "count": 2
+    },
+    {
+     "id": "TRL_530",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 1
+    },
+    {
+     "id": "EX1_274",
+     "count": 2
+    },
+    {
+     "id": "GIL_116",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "CFM_760",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 1
+    },
+    {
+     "id": "MAW_101",
+     "count": 2
+    },
+    {
+     "id": "EX1_279",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-secretos",
+   "core": [
+    {
+     "id": "TRL_400",
+     "count": 2
+    },
+    {
+     "id": "CFM_760",
+     "count": 2
+    },
+    {
+     "id": "TRL_530",
+     "count": 2
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "ICC_082",
+     "count": 2
+    },
+    {
+     "id": "AT_002",
+     "count": 2
+    },
+    {
+     "id": "EX1_274",
+     "count": 2
+    },
+    {
+     "id": "GIL_116",
+     "count": 2
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "setesh",
+   "hero": "ULDA_BOSS_72h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Setesh_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "priest-discipline",
+    "priest-holy"
+   ],
+   "why": "Maldice un esbirro rival por 0: 2 de daño a su dueño al final de cada turno suyo. Mazo curado: Dominio mental, Te roba cartas y bichos, y te gana con tus propias amenazas.",
+   "deck": [
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "NX2_019",
+     "count": 2
+    },
+    {
+     "id": "BAR_312",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "REV_246",
+     "count": 1
+    },
+    {
+     "id": "CFM_626",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "EX1_591",
+     "count": 2
+    },
+    {
+     "id": "GDB_129",
+     "count": 2
+    },
+    {
+     "id": "MAW_022",
+     "count": 1
+    },
+    {
+     "id": "TID_920",
+     "count": 1
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "EX1_091",
+     "count": 1
+    },
+    {
+     "id": "LOOT_008",
+     "count": 1
+    },
+    {
+     "id": "TRL_259",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-dominio",
+   "core": [
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "TRL_259",
+     "count": 1
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "LOOT_008",
+     "count": 1
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "EX1_091",
+     "count": 1
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "avozu",
+   "hero": "ULDA_BOSS_75h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Avozu",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "hunter-destruction"
+   ],
+   "race": 20,
+   "why": "Daño que sube 1 cada vez que no mata; vuelve a 1 cuando mata. Mazo curado: Tiro a quemarropa, Le dispara a todo lo que bajás y remata con daño directo.",
+   "deck": [
+    {
+     "id": "LOOT_222",
+     "count": 2
+    },
+    {
+     "id": "TSC_023",
+     "count": 1
+    },
+    {
+     "id": "ETC_833",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "YOP_027",
+     "count": 2
+    },
+    {
+     "id": "EX1_539",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "TID_075",
+     "count": 1
+    },
+    {
+     "id": "WORK_018",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "LOOT_077",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-quemarropa",
+   "core": [
+    {
+     "id": "EX1_539",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "LOOT_077",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "LOOT_222",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "gorebite",
+   "hero": "ULDA_BOSS_77h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gorebite",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-weapons",
+    "druid-jungle-king"
+   ],
+   "race": 20,
+   "why": "Dobla el ataque del héroe un turno: el druida no tiene ataque de héroe en los paquetes, así que el mazo suma armas de guerrero. Mazo curado: Rampa y gigantes, Junta maná rápido y baja un bicho gordo por turno hasta el final.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 1
+    },
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "GIL_143",
+     "count": 1
+    },
+    {
+     "id": "LOE_029",
+     "count": 1
+    },
+    {
+     "id": "BT_134",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 2
+    },
+    {
+     "id": "BT_130",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "SCH_613",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 1
+    },
+    {
+     "id": "BOT_544",
+     "count": 2
+    },
+    {
+     "id": "ICC_096",
+     "count": 1
+    },
+    {
+     "id": "BT_133",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-gigantes",
+   "core": [
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "armadillobot",
+   "hero": "ULDA_BOSS_79h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Armadillobot",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-unique",
+    "warrior-everybody-hurts"
+   ],
+   "race": 17,
+   "why": "+2 de ataque a un meca propio y lo hace atacar: mazo de mecas. Mazo curado: Heridos y furiosos, Su poder lastima a todos, y sus bichos crecen cuando los lastiman.",
+   "deck": [
+    {
+     "id": "BAR_843",
+     "count": 2
+    },
+    {
+     "id": "EX1_400",
+     "count": 2
+    },
+    {
+     "id": "GVG_051",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_606",
+     "count": 1
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "REV_930",
+     "count": 2
+    },
+    {
+     "id": "BT_140",
+     "count": 1
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "ICC_408",
+     "count": 2
+    },
+    {
+     "id": "BAR_840",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "RLK_603",
+     "count": 2
+    },
+    {
+     "id": "AV_129",
+     "count": 1
+    },
+    {
+     "id": "BAR_073",
+     "count": 2
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-heridos",
+   "core": [
+    {
+     "id": "EX1_400",
+     "count": 2
+    },
+    {
+     "id": "REV_930",
+     "count": 2
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "BRM_019",
+     "count": 2
+    },
+    {
+     "id": "ICC_408",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "hero": "ULDA_BOSS_02h",
+   "name": "Dark Ritualist Zafarr",
+   "why": "Implementado en el motor (con prueba), fuera de la run: los paquetes de botín casi no tienen esbirros con Reencarnar."
+  },
+  {
+   "hero": "ULDA_BOSS_03h",
+   "name": "Vera Ridley",
+   "why": "Implementado en el motor (con prueba), fuera de la run: los paquetes de guerrero no tienen cartas que den lacayos."
+  },
+  {
+   "hero": "ULDA_BOSS_12h",
+   "name": "Pyramad",
+   "why": "Descubrir: el motor no tiene la elección para jefes."
+  },
+  {
+   "hero": "ULDA_BOSS_14h",
+   "name": "Sword Dancer Sirinell",
+   "why": "Baraja de nuevo el arma destruida con sus encantamientos."
+  },
+  {
+   "hero": "ULDA_BOSS_28h",
+   "name": "Sazin",
+   "why": "Cambia esbirros de mano y mesa en los dos lados."
+  },
+  {
+   "hero": "ULDA_BOSS_51h",
+   "name": "Kasmut",
+   "why": "Implementado en el motor (con prueba), fuera de la run: los paquetes de botín casi no tienen esbirros con Reencarnar."
+  },
+  {
+   "hero": "ULDA_BOSS_58h",
+   "name": "Jythiros of Questions",
+   "why": "Adivinanza: elección del cliente."
+  },
+  {
+   "hero": "ULDA_BOSS_62h",
+   "name": "A Beautiful Oasis",
+   "why": "Ilusión que descarta: la carta no tiene id en los datos (la wiki solo describe cómo se comporta)."
+  },
+  {
+   "hero": "ULDA_BOSS_37h",
+   "name": "Xatma",
+   "why": "Lord de la plaga: jefe final con varias fases y 300 de vida."
+  },
+  {
+   "hero": "ULDA_BOSS_38h",
+   "name": "K'zrath",
+   "why": "Lord de la plaga: jefe final con varias fases y 300 de vida."
+  },
+  {
+   "hero": "ULDA_BOSS_39h",
+   "name": "Vesh",
+   "why": "Lord de la plaga: jefe final con varias fases y 300 de vida."
+  },
+  {
+   "hero": "ULDA_BOSS_40h",
+   "name": "Icarax",
+   "why": "Lord de la plaga: jefe final con varias fases y 300 de vida."
+  },
+  {
+   "hero": "ULDA_BOSS_67h",
+   "name": "Tekahn",
+   "why": "Lord de la plaga: jefe final con varias fases y 300 de vida."
+  },
+  {
+   "hero": "ULDA_BOSS_99h",
+   "name": "Bazaar Bob",
+   "why": "Tabernero, sin poder."
+  },
+  {
+   "hero": "ULDA_BOSS_*h2/h3, *px",
+   "name": "variantes",
+   "why": "Fases y versiones heroicas: solo entra el poder normal de cada héroe."
+  }
+ ]
+}

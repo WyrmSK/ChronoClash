@@ -13,6 +13,10 @@ A Dungeon Run remix for SoloStone that you play offline on your own PC. Pick a c
 
 ChronoClash and SoloStone can be installed at the same time. Each one keeps its own saves.
 
+## Source code
+
+The source of version 0.1.0 is in this repository, under the GNU AGPL v3 or later (see `LICENSE`, `LICENSE-ADDITIONAL-PERMISSION.md` and `NOTICE`). ChronoClash is built on [SoloStone](https://github.com/KeyStarr/SoloStone); its own readme is in `docs/SOLOSTONE-README.md` and the build steps are in `docs/BUILDING.md`.
+
 ## Found a bug?
 
 Press the bug button beside the gear in the game, or open an issue here.

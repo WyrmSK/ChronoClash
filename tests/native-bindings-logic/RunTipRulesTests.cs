@@ -1,0 +1,33 @@
+using System;
+using System.IO;
+using System.Linq;
+
+// remix 9.16: the innkeeper's tips (RunTipRules): each once ever, one at a time.
+internal static class RunTipRulesTests
+{
+    internal static void Run(string root)
+    {
+        void Check(bool ok, string what) { if (!ok) throw new Exception("run tips: " + what); }
+        Check(RunTipRules.Due("", _ => false) == null, "nothing happened, nothing is told");
+        Check(RunTipRules.Due(null, _ => true) == RunTipRules.ChronoMine, "the first of several");
+        string seen = "";
+        int told = 0;
+        while (RunTipRules.Due(seen, _ => true) is { } id) { seen = RunTipRules.WithSeen(seen, id); Check(++told <= RunTipRules.All.Count, "a tip is told again"); }
+        Check(told == RunTipRules.All.Count - 1, "each is told once, the Chrono Event's from one side only: " + seen);
+        Check(RunTipRules.Due(RunTipRules.WithSeen("", RunTipRules.ChronoBoss), id => id == RunTipRules.ChronoMine) == null, "the boss's Chrono Event counts for yours");
+        Check(RunTipRules.WithSeen("lab", RunTipRules.Lab) == "lab" && RunTipRules.WithSeen("lab", RunTipRules.Defeat) == "lab,defeat", "what was told is kept once");
+        Check(RunTipRules.Due("elite-won", id => id == RunTipRules.EliteAhead) == RunTipRules.EliteAhead, "one id is not part of another");
+        Check(RunTipRules.Due("lab", id => id == RunTipRules.Lab ? throw new Exception("asked about a told one") : false) == null, "a told one is not asked about");
+        Check(RunTipRules.All.All(t => t.Value.Length <= 120 && !t.Value.Contains("Chrono Action")) && RunTipRules.Text(RunTipRules.EliteWon).Contains("Legendary relic and an active relic"), "short texts");
+        // remix 9.21 (the user: the companion's balloon did not show on the map; at 3440x1440 the corner is behind the box's frame):
+        // the companions' and reinforcements' balloon and the innkeeper's tips go inside what is seen of the map, and only on it.
+        string tips = File.ReadAllText(Path.Combine(root, "plugin", "NativeRunTips.cs"));
+        string companions = File.ReadAllText(Path.Combine(root, "plugin", "NativeCompanions.cs"));
+        string map = File.ReadAllText(Path.Combine(root, "plugin", "NativeCurrencyCounter.cs"));
+        Check(tips.Contains("NativeRunMapCounters.Place(tip,") && companions.Contains("NativeRunMapCounters.Place(told,")
+            && companions.Contains("NativeRunMapCounters.Seen(shown)") && map.Contains("seen = visible;")
+            && map.Contains("onMap && !seen.Empty ? seen") && companions.Contains("CreateBigCharacterQuoteWithText(RingQuote") && map.Contains("partyBox = default; seen = default;"),
+            "balloons on the map are moved inside what is seen of it, and measured in the log");
+        Console.WriteLine("PASS run tips");
+    }
+}

@@ -1,0 +1,136 @@
+{
+ "about": "Jefes que escalan (remix/bosses/README.md). Lo aplica remix/tools/make_bosses.py sobre la variante del remix.",
+ "healthCurve": {
+  "about": "Vida del jefe = vida de su héroe en retail x multiplicador de la ronda, redondeada a 5. Un jefe de dos rondas ([2,3], [4,5], [6,7]) se separa en una copia por ronda (misma familia), así cada ronda tiene su propio número.",
+  "multiplier": {"1": 0.8, "2": 1.0, "3": 1.2, "4": 1.25, "5": 1.35, "6": 1.5, "7": 1.6, "8": 1.75},
+  "medium": {"1": 1.0, "2": 1.0, "3": 1.1, "4": 1.1, "5": 1.2, "6": 1.25, "7": 1.3, "8": 1.4},
+  "aboutMedium": "Curva media de remix.7 (--boss-curve medium): a mitad de camino entre retail y 'multiplier' (la curva completa de remix.8, --boss-curve full). Con los finales de Kobolds en 70 de vida, la ronda 8 queda en 100. Se ajusta acá después de jugar.",
+  "roundTo": 5,
+  "keep": [],
+  "aboutKeep": "Quedan como en retail y sin separar por ronda. Era Treasure Vault, que desde el 13/12 está en drop."
+ },
+ "drop": {
+  "about": "Jefes que la variante del remix no tiene (make_bosses.py drop_bosses, desde make_remix.py, antes de todo lo demás). loot-v1.json no cambia. La suite remix-variant falla si un jefe de la variante tiene el mazo vacío o un poder que solo termina la partida.",
+  "treasure-vault": "13/12, el usuario: 'hay que rajarlo'. Bonus de Kobolds sin pelea: mazo vacío, 7 Treasure Coffer (LOOTA_BOSS_52t) en la mesa y Doors Are Closing (LOOTA_BOSS_52p, 'End the game') como poder, que termina la partida a los 5 de maná. En el remix no hace nada: ocupa una pelea de las rondas 6 y 7."
+ },
+ "answersFromRound": 3,
+ "decks": {
+  "battlecrier-jinzo": {
+   "why": "Battle Totem dispara los Battlecries dos veces: Big Game Hunter mata dos bichos de 7+, Spellbreaker silencia dos, Faceless se copia dos veces al monstruo del jugador.",
+   "swap": [["EX1_050", "EX1_005", 2], ["CFM_853", "EX1_048", 2], ["EX1_392", "EX1_564", 1]]
+  },
+  "blackseed": {
+   "why": "Druida que transforma: Naturalize y Keeper of the Grove (Silence) en vez de Moonfire y Worgen Infiltrator.",
+   "swap": [["CS2_008", "EX1_161", 2], ["EX1_010", "EX1_166", 2]]
+  },
+  "blackseed-rank2": {
+   "why": "Igual que su forma de las rondas 4-5.",
+   "swap": [["CS2_008", "EX1_161", 2], ["EX1_010", "EX1_166", 2]]
+  },
+  "brimstone-warden": {
+   "why": "Su poder es Silence: Ironbeak Owl silencia al bicho del jugador; Freezing Trap lo devuelve a la mano (pierde buffs).",
+   "swap": [["EX1_405", "CS2_203", 2], ["AT_060", "EX1_611", 2]]
+  },
+  "elder-jari": {
+   "why": "Druida de armadura: Keeper of the Grove (Silence) y un Naturalize en vez de Greedy Sprite y Tree of Life (que también curaba al jugador).",
+   "swap": [["LOOT_351", "EX1_166", 2], ["GVG_033", "EX1_161", 1]]
+  },
+  "fungalmancer-flurgl": {
+   "why": "Chamán de murlocs: Hex (transforma, borra afijos y Deathrattles) y Earth Shock en vez de Totemic Might y Primal Talismans.",
+   "swap": [["EX1_244", "EX1_246", 1], ["LOOT_344", "EX1_246", 1], ["LOOT_344", "EX1_245", 1]]
+  },
+  "gutmook": {
+   "why": "Chamán que castiga hechizos: Hex en vez de Stormforged Axe.",
+   "swap": [["EX1_247", "EX1_246", 2]]
+  },
+  "gutmook-rank2": {
+   "why": "Igual que su forma de las rondas 4-5.",
+   "swap": [["EX1_247", "EX1_246", 2]]
+  },
+  "kraxx": {
+   "why": "Toda su remoción es dirigida (Execute, Shield Slam, Crush): un Brawl contra el bicho con Stealth.",
+   "swap": [["LOOT_365", "EX1_407", 1]]
+  },
+  "lyris-the-wild-mage": {
+   "why": "Cada hechizo dispara sus Flamewakers: Polymorph en vez de dos Arcane Intellect.",
+   "swap": [["CS2_023", "CS2_022", 2]]
+  },
+  "mushhuckster-max": {
+   "why": "Pociones: Potion of Polymorph (Secret) en vez de Mistress of Mixtures, que también curaba al jugador.",
+   "swap": [["CFM_120", "CFM_620", 2]]
+  },
+  "russell-the-bard": {
+   "why": "Ladrón de bichos: Sap devuelve al monstruo a la mano (sin buffs) y Kidnapper lo hace con Combo.",
+   "swap": [["CFM_630", "EX1_581", 2], ["GVG_069", "NEW1_005", 1]]
+  },
+  "spiritspeaker-azun": {
+   "why": "Deathrattles dobles: Sylvanas roba dos bichos al morir; Mass Dispel silencia la mesa del jugador.",
+   "swap": [["CFM_120", "EX1_626", 2], ["ICC_854", "EX1_016", 1]]
+  },
+  "thaddock-the-thief": {
+   "why": "Mazo de rebotes: Sap y Kidnapper rebotan al bicho del jugador en vez de solo los propios.",
+   "swap": [["UNG_205", "EX1_581", 2], ["UNG_060", "NEW1_005", 1]]
+  },
+  "waxmancer-sturmi": {
+   "why": "Escultor de copias: Faceless Manipulator copia al monstruo del jugador; Hunter's Mark lo deja en 1 de vida.",
+   "swap": [["OG_179", "CS2_084", 2], ["LOE_029", "EX1_564", 1]]
+  },
+  "waxmancer-sturmi-rank2": {
+   "why": "Igual que su forma de las rondas 4-5 (y su poder hace copias enteras).",
+   "swap": [["OG_179", "CS2_084", 2], ["LOE_029", "EX1_564", 1]]
+  },
+  "candlebeard-rank2": {
+   "why": "Pirata pícaro: Sap y Assassinate en vez de Magma Rager y Xaril.",
+   "swap": [["CS2_118", "EX1_581", 2], ["OG_080", "CS2_076", 1]]
+  },
+  "overseer-mogark-rank2": {
+   "why": "Siempre tiene bichos dañados: Crush le cuesta 3. En vez de Runic Egg.",
+   "swap": [["KAR_029", "GVG_052", 2]]
+  },
+  "bristlesnarl": {
+   "why": "Bestias con Charge: Hunter's Mark deja al monstruo en 1 y una bestia lo termina. En vez de King's Elekk.",
+   "swap": [["AT_058", "CS2_084", 2]]
+  },
+  "chronomancer-inara": {
+   "why": "Maga de turnos extra: Polymorph en vez de Frozen Clone.",
+   "swap": [["ICC_082", "CS2_022", 2]]
+  },
+  "jeeru": {
+   "why": "Le da cartas a los dos: Naturalize (el jugador roba 2) en vez de Arcane Golem.",
+   "swap": [["EX1_089", "EX1_161", 2]]
+  },
+  "lava-filled-chamber": {
+   "why": "Todo es fuego, pero el fuego no mataba a un 30/30: Meteor (15 de daño) en vez de Volcanic Potion.",
+   "swap": [["CFM_065", "UNG_955", 2]]
+  },
+  "voodoomaster-vex": {
+   "why": "Battlecries y Deathrattles dobles: Spellbreaker silencia dos, Big Game Hunter mata dos. En vez de Mistress of Mixtures y Xaril.",
+   "swap": [["CFM_120", "EX1_048", 2], ["OG_080", "EX1_005", 1]]
+  },
+  "azari-the-devourer": {
+   "why": "Brujo de demonios: Siphon Soul en vez de Dreadsteed.",
+   "swap": [["AT_019", "EX1_309", 2]]
+  },
+  "king-togwaggle": {
+   "why": "Rey ladrón: Sap y Assassinate en vez de Kobold Hermit.",
+   "swap": [["LOOT_062", "EX1_581", 1], ["LOOT_062", "CS2_076", 1]]
+  },
+  "vustrasz-the-ancient": {
+   "why": "Sacerdote dragón: Mind Control y Shadow Word: Death en vez de Unidentified Elixir.",
+   "swap": [["LOOT_278", "CS1_113", 1], ["LOOT_278", "EX1_622", 1]]
+  }
+ },
+ "unchanged": {
+  "a-f-kay": "Su gracia es estar AFK con 30 bichos de 8/8: ya pelea mano a mano con un monstruo.",
+  "whompwhisker": "Ya tiene Execute, Brawl y Crush.",
+  "pathmaker-hamm-rank2": "Brawl, Bomb Squad y Bomb Lobber: ya es el mazo con más remoción.",
+  "george-and-karl": "Equality + Consecration y Aldor Peacekeeper ya responden.",
+  "gnosh-the-greatworm": "Su poder destruye al bicho de más Ataque cada turno.",
+  "ixlid": "Poison Seeds y esporas mortales.",
+  "tad": "Mazo de 10 de pesca: es un chiste a propósito.",
+  "the-mothergloop": "Shroomsayer limpia la mesa; los Oozes son la amenaza.",
+  "trapped-room": "Vaporize, Potion of Polymorph, Sacred Trial y Freezing Trap.",
+  "the-darkness": "Mind Control, Entomb, Psychic Scream y Twisting Nether.",
+  "xol-the-unscathed": "Dark Bargain, Cataclysm, Corrupting Mist y Deathwing."
+ }
+}

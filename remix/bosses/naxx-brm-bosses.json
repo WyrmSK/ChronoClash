@@ -1,0 +1,3558 @@
+{
+ "about": "Jefes de Curse of Naxxramas y Blackrock Mountain para la run del remix (remix.9, tanda 2; remix/bosses/naxx-brm.md). Mismo formato que dalaran-bosses.json. 'core' son las cartas propias de la aventura (ya están en 'deck'); el resto del mazo lo arma remix/tools/naxx_brm_decks.py con la curva de 'deckRules' desde 'pool'. make_bosses.py --adventure-decks no regenera estas filas porque traen 'core'.",
+ "baseHealth": {
+  "1": 10,
+  "2": 20,
+  "3": 20,
+  "4": 35,
+  "5": 35,
+  "6": 50,
+  "7": 50
+ },
+ "deckRules": {
+  "size": 30,
+  "maxCopies": 2,
+  "maxLegendaryCopies": 1,
+  "curve": {
+   "1": 2,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "preferShare": 0.5,
+  "aboutCurve": "Cada mazo sigue esta curva (cartas por coste; 10 incluye lo que cuesta más). Cada hueco se llena con una carta del pool de ese coste, después de ±1 y ±2. Hasta 'preferShare' del mazo sale de cartas que tienen un tag de 'prefer' o la raza 'race'; el resto, de cualquier carta del pool. Sembrado por id del jefe: el mismo mazo cada vez que se genera."
+ },
+ "bosses": [
+  {
+   "id": "anub-rekhan",
+   "hero": "NAX1_01",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Anub%27Rekhan_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-deathrattle",
+    "hunter-summoner"
+   ],
+   "prefer": [
+    "217"
+   ],
+   "why": "Arácnido que invoca Nerubians 3/1 cada turno; Locust Swarm limpia el tablero.",
+   "core": [
+    {
+     "id": "NAX1_05",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_031",
+     "count": 1
+    },
+    {
+     "id": "BOT_445",
+     "count": 1
+    },
+    {
+     "id": "BOT_038",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 1
+    },
+    {
+     "id": "CS2_237",
+     "count": 1
+    },
+    {
+     "id": "EX1_554",
+     "count": 1
+    },
+    {
+     "id": "OG_256",
+     "count": 1
+    },
+    {
+     "id": "OG_292",
+     "count": 1
+    },
+    {
+     "id": "UNG_076",
+     "count": 1
+    },
+    {
+     "id": "UNG_083",
+     "count": 1
+    },
+    {
+     "id": "BOT_312",
+     "count": 1
+    },
+    {
+     "id": "GIL_607",
+     "count": 1
+    },
+    {
+     "id": "ICC_812",
+     "count": 1
+    },
+    {
+     "id": "OG_249",
+     "count": 1
+    },
+    {
+     "id": "EX1_097",
+     "count": 1
+    },
+    {
+     "id": "FP1_014",
+     "count": 1
+    },
+    {
+     "id": "FP1_015",
+     "count": 1
+    },
+    {
+     "id": "ICC_019",
+     "count": 1
+    },
+    {
+     "id": "AT_128",
+     "count": 1
+    },
+    {
+     "id": "BOT_066",
+     "count": 1
+    },
+    {
+     "id": "BOT_102",
+     "count": 1
+    },
+    {
+     "id": "DAL_751",
+     "count": 1
+    },
+    {
+     "id": "ICC_825",
+     "count": 2
+    },
+    {
+     "id": "NAX1_05",
+     "count": 1
+    },
+    {
+     "id": "DAL_560",
+     "count": 2
+    },
+    {
+     "id": "GIL_616",
+     "count": 2
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "grand-widow-faerlina",
+   "hero": "NAX2_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Grand_Widow_Faerlina",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "warlock-destruction"
+   ],
+   "why": "Castiga la mano llena: un misil por carta. Mazo de quemar.",
+   "core": [],
+   "deck": [
+    {
+     "id": "EX1_277",
+     "count": 1
+    },
+    {
+     "id": "EX1_308",
+     "count": 1
+    },
+    {
+     "id": "AT_003",
+     "count": 1
+    },
+    {
+     "id": "DAL_748",
+     "count": 1
+    },
+    {
+     "id": "ICC_068",
+     "count": 1
+    },
+    {
+     "id": "TRL_312",
+     "count": 1
+    },
+    {
+     "id": "CS2_057",
+     "count": 1
+    },
+    {
+     "id": "TRL_315",
+     "count": 2
+    },
+    {
+     "id": "AT_085",
+     "count": 1
+    },
+    {
+     "id": "AT_091",
+     "count": 1
+    },
+    {
+     "id": "BOT_604",
+     "count": 1
+    },
+    {
+     "id": "EX1_303",
+     "count": 1
+    },
+    {
+     "id": "AT_119",
+     "count": 1
+    },
+    {
+     "id": "DAL_539",
+     "count": 1
+    },
+    {
+     "id": "EX1_284",
+     "count": 1
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 1
+    },
+    {
+     "id": "GIL_124",
+     "count": 1
+    },
+    {
+     "id": "KAR_033",
+     "count": 1
+    },
+    {
+     "id": "UNG_847",
+     "count": 1
+    },
+    {
+     "id": "BOT_552",
+     "count": 2
+    },
+    {
+     "id": "CFM_751",
+     "count": 1
+    },
+    {
+     "id": "TRL_555",
+     "count": 2
+    },
+    {
+     "id": "AT_103",
+     "count": 2
+    },
+    {
+     "id": "OG_239",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "maexxna",
+   "hero": "NAX3_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Maexxna_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "rogue-death-dealer"
+   ],
+   "race": 20,
+   "why": "Araña: devuelve bichos a la mano y los envenena.",
+   "core": [
+    {
+     "id": "NAX3_03",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "CFM_315",
+     "count": 1
+    },
+    {
+     "id": "DAL_587",
+     "count": 1
+    },
+    {
+     "id": "FP1_002",
+     "count": 1
+    },
+    {
+     "id": "GVG_017",
+     "count": 1
+    },
+    {
+     "id": "NAX3_03",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "EX1_538",
+     "count": 1
+    },
+    {
+     "id": "UNG_075",
+     "count": 1
+    },
+    {
+     "id": "AT_108",
+     "count": 1
+    },
+    {
+     "id": "CFM_335",
+     "count": 1
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "CFM_333",
+     "count": 1
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 1
+    },
+    {
+     "id": "BOT_102",
+     "count": 1
+    },
+    {
+     "id": "LOE_089",
+     "count": 1
+    },
+    {
+     "id": "OG_122",
+     "count": 1
+    },
+    {
+     "id": "UNG_919",
+     "count": 1
+    },
+    {
+     "id": "DAL_775",
+     "count": 1
+    },
+    {
+     "id": "ICC_825",
+     "count": 1
+    },
+    {
+     "id": "LOOT_149",
+     "count": 1
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    },
+    {
+     "id": "OG_308",
+     "count": 1
+    },
+    {
+     "id": "AT_103",
+     "count": 1
+    },
+    {
+     "id": "TRL_542",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "noth-the-plaguebringer",
+   "hero": "NAX4_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Noth_the_Plaguebringer",
+   "sourceChecked": true,
+   "pool": [
+    "priest-resurrection",
+    "warlock-sacrifice"
+   ],
+   "prefer": [
+    "217"
+   ],
+   "why": "Cada bicho del jugador que muere le da un Skeleton; Plague barre todo menos sus esqueletos.",
+   "core": [
+    {
+     "id": "NAX4_05",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "GIL_608",
+     "count": 1
+    },
+    {
+     "id": "OG_241",
+     "count": 1
+    },
+    {
+     "id": "BOT_443",
+     "count": 1
+    },
+    {
+     "id": "FP1_007",
+     "count": 1
+    },
+    {
+     "id": "OG_109",
+     "count": 1
+    },
+    {
+     "id": "TRL_503",
+     "count": 1
+    },
+    {
+     "id": "GIL_614",
+     "count": 1
+    },
+    {
+     "id": "UNG_037",
+     "count": 1
+    },
+    {
+     "id": "UNG_076",
+     "count": 1
+    },
+    {
+     "id": "UNG_083",
+     "count": 1
+    },
+    {
+     "id": "BOT_312",
+     "count": 1
+    },
+    {
+     "id": "FP1_022",
+     "count": 1
+    },
+    {
+     "id": "ICC_025",
+     "count": 1
+    },
+    {
+     "id": "OG_272",
+     "count": 1
+    },
+    {
+     "id": "EX1_097",
+     "count": 1
+    },
+    {
+     "id": "ICC_019",
+     "count": 2
+    },
+    {
+     "id": "UNG_830",
+     "count": 1
+    },
+    {
+     "id": "BOT_433",
+     "count": 1
+    },
+    {
+     "id": "CFM_902",
+     "count": 1
+    },
+    {
+     "id": "DAL_088",
+     "count": 1
+    },
+    {
+     "id": "NAX4_05",
+     "count": 1
+    },
+    {
+     "id": "DAL_775",
+     "count": 1
+    },
+    {
+     "id": "LOOT_184",
+     "count": 2
+    },
+    {
+     "id": "LOOT_507",
+     "count": 1
+    },
+    {
+     "id": "LOOT_153",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "heigan-the-unclean",
+   "hero": "NAX5_01",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Heigan_the_Unclean",
+   "sourceChecked": true,
+   "pool": [
+    "priest-domination",
+    "shaman-overload"
+   ],
+   "why": "Erupción sobre el bicho de la izquierda; Mindpocalypse le da cartas a los dos.",
+   "core": [
+    {
+     "id": "NAX5_03",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "CFM_313",
+     "count": 1
+    },
+    {
+     "id": "EX1_251",
+     "count": 1
+    },
+    {
+     "id": "NAX5_03",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 1
+    },
+    {
+     "id": "TRL_097",
+     "count": 1
+    },
+    {
+     "id": "EX1_241",
+     "count": 1
+    },
+    {
+     "id": "EX1_339",
+     "count": 1
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "EX1_345",
+     "count": 2
+    },
+    {
+     "id": "OG_024",
+     "count": 2
+    },
+    {
+     "id": "BOT_280",
+     "count": 2
+    },
+    {
+     "id": "EX1_567",
+     "count": 2
+    },
+    {
+     "id": "EX1_091",
+     "count": 1
+    },
+    {
+     "id": "LOE_104",
+     "count": 2
+    },
+    {
+     "id": "ICC_215",
+     "count": 1
+    },
+    {
+     "id": "LOOT_064",
+     "count": 2
+    },
+    {
+     "id": "LOOT_541",
+     "count": 1
+    },
+    {
+     "id": "TRL_259",
+     "count": 1
+    },
+    {
+     "id": "CS1_113",
+     "count": 2
+    },
+    {
+     "id": "ICC_090",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "loatheb",
+   "hero": "NAX6_01",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Loatheb_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "druid-greed",
+    "druid-swarm"
+   ],
+   "why": "Hongo gigante: 3 de daño a la cara por turno y esporas que le dan +8 de ataque a tus bichos si las matás.",
+   "core": [
+    {
+     "id": "NAX6_03",
+     "count": 2
+    },
+    {
+     "id": "NAX6_04",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "NAX6_04",
+     "count": 2
+    },
+    {
+     "id": "BOT_419",
+     "count": 2
+    },
+    {
+     "id": "DAL_089",
+     "count": 1
+    },
+    {
+     "id": "OG_048",
+     "count": 1
+    },
+    {
+     "id": "BOT_420",
+     "count": 1
+    },
+    {
+     "id": "EX1_158",
+     "count": 1
+    },
+    {
+     "id": "EX1_556",
+     "count": 1
+    },
+    {
+     "id": "KAR_044",
+     "count": 1
+    },
+    {
+     "id": "BOT_401",
+     "count": 1
+    },
+    {
+     "id": "NAX6_03",
+     "count": 2
+    },
+    {
+     "id": "TRL_254",
+     "count": 1
+    },
+    {
+     "id": "AT_113",
+     "count": 1
+    },
+    {
+     "id": "BRM_019",
+     "count": 1
+    },
+    {
+     "id": "EX1_164",
+     "count": 1
+    },
+    {
+     "id": "LOOT_131",
+     "count": 1
+    },
+    {
+     "id": "DAL_565",
+     "count": 2
+    },
+    {
+     "id": "LOE_089",
+     "count": 1
+    },
+    {
+     "id": "NEW1_040",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_222",
+     "count": 1
+    },
+    {
+     "id": "DAL_554",
+     "count": 1
+    },
+    {
+     "id": "DAL_774",
+     "count": 1
+    },
+    {
+     "id": "DAL_256",
+     "count": 1
+    },
+    {
+     "id": "EX1_573",
+     "count": 1
+    },
+    {
+     "id": "EX1_562",
+     "count": 1
+    },
+    {
+     "id": "GVG_116",
+     "count": 1
+    },
+    {
+     "id": "ICC_085",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "instructor-razuvious",
+   "hero": "NAX7_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Instructor_Razuvious",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-weapons",
+    "warrior-taunt"
+   ],
+   "why": "Instructor con armas y Understudies 0/7 con Taunt; Unbalancing Strike pega 3.",
+   "core": [
+    {
+     "id": "NAX7_02",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "EX1_409",
+     "count": 2
+    },
+    {
+     "id": "AT_068",
+     "count": 1
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 1
+    },
+    {
+     "id": "NAX7_02",
+     "count": 2
+    },
+    {
+     "id": "CFM_755",
+     "count": 1
+    },
+    {
+     "id": "LOOT_389",
+     "count": 1
+    },
+    {
+     "id": "OG_315",
+     "count": 1
+    },
+    {
+     "id": "TLC_101",
+     "count": 1
+    },
+    {
+     "id": "BOT_296",
+     "count": 1
+    },
+    {
+     "id": "CFM_651",
+     "count": 1
+    },
+    {
+     "id": "FP1_021",
+     "count": 1
+    },
+    {
+     "id": "UNG_070",
+     "count": 1
+    },
+    {
+     "id": "BOT_406",
+     "count": 1
+    },
+    {
+     "id": "GVG_119",
+     "count": 1
+    },
+    {
+     "id": "KAR_028",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "ICC_096",
+     "count": 2
+    },
+    {
+     "id": "EX1_411",
+     "count": 2
+    },
+    {
+     "id": "LOOT_203",
+     "count": 1
+    },
+    {
+     "id": "OG_220",
+     "count": 1
+    },
+    {
+     "id": "KAR_097",
+     "count": 1
+    },
+    {
+     "id": "LOOT_380",
+     "count": 1
+    },
+    {
+     "id": "TRL_513",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "gothik-the-harvester",
+   "hero": "NAX8_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gothik_the_Harvester",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-sacrifice",
+    "priest-resurrection"
+   ],
+   "why": "Sus Unrelenting, al morir, le dan al jugador espectros que le pegan a su propio héroe.",
+   "core": [
+    {
+     "id": "NAX8_03",
+     "count": 2
+    },
+    {
+     "id": "NAX8_04",
+     "count": 2
+    },
+    {
+     "id": "NAX8_05",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "NAX8_03",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 1
+    },
+    {
+     "id": "DAL_413",
+     "count": 1
+    },
+    {
+     "id": "GIL_513",
+     "count": 2
+    },
+    {
+     "id": "NAX8_04",
+     "count": 2
+    },
+    {
+     "id": "tt_004",
+     "count": 2
+    },
+    {
+     "id": "CFM_658",
+     "count": 1
+    },
+    {
+     "id": "EX1_303",
+     "count": 2
+    },
+    {
+     "id": "OG_249",
+     "count": 1
+    },
+    {
+     "id": "DAL_039",
+     "count": 1
+    },
+    {
+     "id": "EX1_097",
+     "count": 1
+    },
+    {
+     "id": "ICC_019",
+     "count": 1
+    },
+    {
+     "id": "LOOT_161",
+     "count": 1
+    },
+    {
+     "id": "CFM_902",
+     "count": 1
+    },
+    {
+     "id": "DAL_088",
+     "count": 1
+    },
+    {
+     "id": "LOE_089",
+     "count": 1
+    },
+    {
+     "id": "NAX8_05",
+     "count": 1
+    },
+    {
+     "id": "DAL_775",
+     "count": 1
+    },
+    {
+     "id": "LOOT_507",
+     "count": 2
+    },
+    {
+     "id": "TRL_257",
+     "count": 1
+    },
+    {
+     "id": "LOOT_153",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "baron-rivendare",
+   "hero": "NAX9_01",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/The_Four_Horsemen",
+   "sourceChecked": true,
+   "pool": [
+    "paladin-silver-hand",
+    "warrior-armor"
+   ],
+   "board": [
+    "NAX9_02",
+    "NAX9_03",
+    "NAX9_04"
+   ],
+   "why": "Los Cuatro Jinetes: arranca con tres jinetes 1/7 que lo hacen Immune. Primero hay que tirarlos.",
+   "core": [
+    {
+     "id": "NAX9_07",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_059",
+     "count": 1
+    },
+    {
+     "id": "EX1_410",
+     "count": 1
+    },
+    {
+     "id": "AT_080",
+     "count": 1
+    },
+    {
+     "id": "DAL_759",
+     "count": 1
+    },
+    {
+     "id": "LOOT_363",
+     "count": 1
+    },
+    {
+     "id": "TRL_507",
+     "count": 1
+    },
+    {
+     "id": "CFM_807",
+     "count": 1
+    },
+    {
+     "id": "GIL_561",
+     "count": 1
+    },
+    {
+     "id": "KAR_010",
+     "count": 1
+    },
+    {
+     "id": "UNG_962",
+     "count": 1
+    },
+    {
+     "id": "AT_085",
+     "count": 2
+    },
+    {
+     "id": "TRL_533",
+     "count": 2
+    },
+    {
+     "id": "AT_113",
+     "count": 1
+    },
+    {
+     "id": "NAX9_07",
+     "count": 2
+    },
+    {
+     "id": "TRL_323",
+     "count": 1
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    },
+    {
+     "id": "LOOT_285",
+     "count": 2
+    },
+    {
+     "id": "LOOT_313",
+     "count": 1
+    },
+    {
+     "id": "TRL_324",
+     "count": 1
+    },
+    {
+     "id": "OG_318",
+     "count": 1
+    },
+    {
+     "id": "DAL_560",
+     "count": 1
+    },
+    {
+     "id": "LOOT_519",
+     "count": 1
+    },
+    {
+     "id": "AT_120",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "patchwerk",
+   "hero": "NAX10_01",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Patchwerk_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-everybody-hurts",
+    "warrior-charge"
+   ],
+   "why": "Hateful Strike destruye un bicho cada turno; Hook vuelve a la mano.",
+   "core": [
+    {
+     "id": "NAX10_02",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_059",
+     "count": 1
+    },
+    {
+     "id": "EX1_009",
+     "count": 1
+    },
+    {
+     "id": "AT_071",
+     "count": 1
+    },
+    {
+     "id": "BRM_015",
+     "count": 1
+    },
+    {
+     "id": "EX1_402",
+     "count": 1
+    },
+    {
+     "id": "NEW1_036",
+     "count": 1
+    },
+    {
+     "id": "EX1_597",
+     "count": 2
+    },
+    {
+     "id": "NAX10_02",
+     "count": 1
+    },
+    {
+     "id": "TRL_326",
+     "count": 1
+    },
+    {
+     "id": "FP1_021",
+     "count": 1
+    },
+    {
+     "id": "GIL_803",
+     "count": 1
+    },
+    {
+     "id": "LOE_110",
+     "count": 2
+    },
+    {
+     "id": "BOT_544",
+     "count": 1
+    },
+    {
+     "id": "EX1_399",
+     "count": 1
+    },
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "BOT_448",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "DAL_550",
+     "count": 2
+    },
+    {
+     "id": "OG_318",
+     "count": 1
+    },
+    {
+     "id": "DAL_592",
+     "count": 2
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    },
+    {
+     "id": "BOT_069",
+     "count": 1
+    },
+    {
+     "id": "TRL_541",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "grobbulus",
+   "hero": "NAX11_01",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Grobbulus",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-death-dealer",
+    "hunter-deathrattle"
+   ],
+   "why": "Nube venenosa que pega 1 a todos los bichos y deja un slime; Mutating Injection arma un taunt grande.",
+   "core": [
+    {
+     "id": "NAX11_04",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "CFM_691",
+     "count": 1
+    },
+    {
+     "id": "OG_072",
+     "count": 1
+    },
+    {
+     "id": "FP1_024",
+     "count": 1
+    },
+    {
+     "id": "GIL_513",
+     "count": 2
+    },
+    {
+     "id": "UNG_800",
+     "count": 1
+    },
+    {
+     "id": "DAL_604",
+     "count": 1
+    },
+    {
+     "id": "ICC_702",
+     "count": 1
+    },
+    {
+     "id": "NAX11_04",
+     "count": 2
+    },
+    {
+     "id": "OG_256",
+     "count": 1
+    },
+    {
+     "id": "BOT_039",
+     "count": 1
+    },
+    {
+     "id": "ICC_021",
+     "count": 1
+    },
+    {
+     "id": "ICC_025",
+     "count": 1
+    },
+    {
+     "id": "OG_080",
+     "count": 1
+    },
+    {
+     "id": "BOT_243",
+     "count": 1
+    },
+    {
+     "id": "BOT_508",
+     "count": 1
+    },
+    {
+     "id": "FP1_014",
+     "count": 1
+    },
+    {
+     "id": "UNG_900",
+     "count": 1
+    },
+    {
+     "id": "BOT_066",
+     "count": 1
+    },
+    {
+     "id": "CFM_902",
+     "count": 1
+    },
+    {
+     "id": "DAL_376",
+     "count": 1
+    },
+    {
+     "id": "LOE_089",
+     "count": 1
+    },
+    {
+     "id": "DAL_775",
+     "count": 1
+    },
+    {
+     "id": "ICC_825",
+     "count": 2
+    },
+    {
+     "id": "LOOT_184",
+     "count": 2
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "gluth",
+   "hero": "NAX12_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gluth_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-deathrattle",
+    "warrior-everybody-hurts"
+   ],
+   "prefer": [
+    "217"
+   ],
+   "why": "Decimate deja todos los bichos con 1 de vida; Jaws crece con cada Deathrattle.",
+   "core": [
+    {
+     "id": "NAX12_03",
+     "count": 1
+    },
+    {
+     "id": "NAX12_04",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_031",
+     "count": 1
+    },
+    {
+     "id": "NAX12_03",
+     "count": 1
+    },
+    {
+     "id": "EX1_603",
+     "count": 1
+    },
+    {
+     "id": "FP1_004",
+     "count": 1
+    },
+    {
+     "id": "FP1_024",
+     "count": 1
+    },
+    {
+     "id": "KAR_005",
+     "count": 1
+    },
+    {
+     "id": "BOT_251",
+     "count": 1
+    },
+    {
+     "id": "GIL_614",
+     "count": 1
+    },
+    {
+     "id": "NAX12_04",
+     "count": 2
+    },
+    {
+     "id": "ICC_064",
+     "count": 1
+    },
+    {
+     "id": "OG_216",
+     "count": 1
+    },
+    {
+     "id": "OG_249",
+     "count": 1
+    },
+    {
+     "id": "OG_272",
+     "count": 2
+    },
+    {
+     "id": "BOT_544",
+     "count": 1
+    },
+    {
+     "id": "EX1_097",
+     "count": 1
+    },
+    {
+     "id": "FP1_015",
+     "count": 1
+    },
+    {
+     "id": "UNG_900",
+     "count": 1
+    },
+    {
+     "id": "AT_128",
+     "count": 1
+    },
+    {
+     "id": "BOT_218",
+     "count": 1
+    },
+    {
+     "id": "BOT_448",
+     "count": 1
+    },
+    {
+     "id": "DAL_376",
+     "count": 1
+    },
+    {
+     "id": "LOOT_184",
+     "count": 2
+    },
+    {
+     "id": "OG_318",
+     "count": 1
+    },
+    {
+     "id": "UNG_933",
+     "count": 1
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    },
+    {
+     "id": "TRL_541",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "thaddius",
+   "hero": "NAX13_01",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Thaddius_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-overload",
+    "mage-arcane"
+   ],
+   "why": "Polarity Shift da vuelta ataque y vida de todos los bichos, gratis, cada turno.",
+   "core": [
+    {
+     "id": "NAX13_03",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "CFM_313",
+     "count": 1
+    },
+    {
+     "id": "DAL_608",
+     "count": 1
+    },
+    {
+     "id": "DAL_182",
+     "count": 1
+    },
+    {
+     "id": "NAX13_03",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 1
+    },
+    {
+     "id": "AT_005",
+     "count": 2
+    },
+    {
+     "id": "CFM_807",
+     "count": 1
+    },
+    {
+     "id": "EX1_044",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "DAL_177",
+     "count": 1
+    },
+    {
+     "id": "DAL_558",
+     "count": 1
+    },
+    {
+     "id": "EX1_567",
+     "count": 1
+    },
+    {
+     "id": "LOE_053",
+     "count": 1
+    },
+    {
+     "id": "LOOT_106",
+     "count": 2
+    },
+    {
+     "id": "BOT_539",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 1
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    },
+    {
+     "id": "CFM_687",
+     "count": 1
+    },
+    {
+     "id": "DAL_774",
+     "count": 1
+    },
+    {
+     "id": "LOOT_064",
+     "count": 1
+    },
+    {
+     "id": "EX1_187",
+     "count": 1
+    },
+    {
+     "id": "KAR_097",
+     "count": 1
+    },
+    {
+     "id": "UNG_088",
+     "count": 1
+    },
+    {
+     "id": "EX1_563",
+     "count": 1
+    },
+    {
+     "id": "ICC_090",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "kel-thuzad",
+   "hero": "NAX15_01",
+   "rounds": [
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Kel%27Thuzad_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-frost",
+    "priest-domination"
+   ],
+   "why": "Solo la primera fase: Frost Blast congela al héroe y le pega 2 cada turno.",
+   "core": [
+    {
+     "id": "NAX15_03t",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_435",
+     "count": 1
+    },
+    {
+     "id": "UNG_032",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 1
+    },
+    {
+     "id": "GVG_002",
+     "count": 2
+    },
+    {
+     "id": "ICC_068",
+     "count": 1
+    },
+    {
+     "id": "TRL_097",
+     "count": 1
+    },
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "TRL_527",
+     "count": 2
+    },
+    {
+     "id": "EX1_345",
+     "count": 2
+    },
+    {
+     "id": "NAX15_03t",
+     "count": 2
+    },
+    {
+     "id": "BOT_280",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "EX1_091",
+     "count": 2
+    },
+    {
+     "id": "LOE_104",
+     "count": 2
+    },
+    {
+     "id": "GIL_198",
+     "count": 1
+    },
+    {
+     "id": "ICC_215",
+     "count": 1
+    },
+    {
+     "id": "LOOT_541",
+     "count": 1
+    },
+    {
+     "id": "TRL_259",
+     "count": 1
+    },
+    {
+     "id": "CS1_113",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "coren-direbrew",
+   "hero": "BRMA01_1",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Coren_Direbrew",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "warrior-greed"
+   ],
+   "why": "Pelea de taberna: Pile On! saca un bicho de cada mazo al tablero.",
+   "core": [
+    {
+     "id": "BRMA01_4",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "CORE_EX1_391",
+     "count": 1
+    },
+    {
+     "id": "GIL_580",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_606",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 1
+    },
+    {
+     "id": "LOE_029",
+     "count": 1
+    },
+    {
+     "id": "BOT_021",
+     "count": 1
+    },
+    {
+     "id": "BRMA01_4",
+     "count": 2
+    },
+    {
+     "id": "TRL_509",
+     "count": 1
+    },
+    {
+     "id": "BOT_296",
+     "count": 1
+    },
+    {
+     "id": "LOE_079",
+     "count": 1
+    },
+    {
+     "id": "UNG_070",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 1
+    },
+    {
+     "id": "KAR_037",
+     "count": 1
+    },
+    {
+     "id": "UNG_816",
+     "count": 2
+    },
+    {
+     "id": "BOT_539",
+     "count": 1
+    },
+    {
+     "id": "EX1_112",
+     "count": 1
+    },
+    {
+     "id": "TRL_324",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "OG_220",
+     "count": 1
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    },
+    {
+     "id": "LOOT_519",
+     "count": 1
+    },
+    {
+     "id": "TRL_329",
+     "count": 1
+    },
+    {
+     "id": "TRL_513",
+     "count": 1
+    },
+    {
+     "id": "AT_072",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "high-justice-grimstone",
+   "hero": "BRMA02_1",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Justice_Grimstone",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "paladin-silver-hand"
+   ],
+   "why": "La arena: un espectador 1/1 con Taunt por turno.",
+   "core": [],
+   "deck": [
+    {
+     "id": "EX1_076",
+     "count": 1
+    },
+    {
+     "id": "GIL_155",
+     "count": 1
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "BOT_700",
+     "count": 1
+    },
+    {
+     "id": "UNG_076",
+     "count": 2
+    },
+    {
+     "id": "UNG_962",
+     "count": 1
+    },
+    {
+     "id": "AT_091",
+     "count": 1
+    },
+    {
+     "id": "BOT_532",
+     "count": 1
+    },
+    {
+     "id": "GIL_803",
+     "count": 1
+    },
+    {
+     "id": "TRL_309",
+     "count": 1
+    },
+    {
+     "id": "AT_119",
+     "count": 1
+    },
+    {
+     "id": "BRM_019",
+     "count": 1
+    },
+    {
+     "id": "CFM_668",
+     "count": 1
+    },
+    {
+     "id": "GVG_060",
+     "count": 1
+    },
+    {
+     "id": "AT_099",
+     "count": 1
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 1
+    },
+    {
+     "id": "LOOT_313",
+     "count": 1
+    },
+    {
+     "id": "OG_318",
+     "count": 1
+    },
+    {
+     "id": "DAL_560",
+     "count": 1
+    },
+    {
+     "id": "GIL_616",
+     "count": 2
+    },
+    {
+     "id": "TRL_329",
+     "count": 1
+    },
+    {
+     "id": "BOT_069",
+     "count": 1
+    },
+    {
+     "id": "DAL_070",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "garr",
+   "hero": "BRMA04_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Garr",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-overload",
+    "warlock-destruction"
+   ],
+   "race": 18,
+   "why": "Magma Pulse a todos los bichos; los Firesworn explotan juntos.",
+   "core": [
+    {
+     "id": "BRMA04_4",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "CS2_063",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 1
+    },
+    {
+     "id": "LOOT_060",
+     "count": 1
+    },
+    {
+     "id": "BRMA04_4",
+     "count": 2
+    },
+    {
+     "id": "EX1_241",
+     "count": 1
+    },
+    {
+     "id": "AT_025",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "GIL_693",
+     "count": 2
+    },
+    {
+     "id": "DAL_539",
+     "count": 1
+    },
+    {
+     "id": "EX1_567",
+     "count": 1
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    },
+    {
+     "id": "TRL_526",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 1
+    },
+    {
+     "id": "GIL_124",
+     "count": 2
+    },
+    {
+     "id": "UNG_847",
+     "count": 2
+    },
+    {
+     "id": "GIL_117",
+     "count": 1
+    },
+    {
+     "id": "LOOT_064",
+     "count": 1
+    },
+    {
+     "id": "TRL_257",
+     "count": 1
+    },
+    {
+     "id": "TRL_555",
+     "count": 1
+    },
+    {
+     "id": "AT_103",
+     "count": 2
+    },
+    {
+     "id": "ICC_090",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "baron-geddon",
+   "hero": "BRMA05_1",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Baron_Geddon_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "shaman-overload"
+   ],
+   "race": 18,
+   "why": "Castiga el maná sin gastar con 5 de daño; Living Bomb obliga a matar tu propio bicho.",
+   "core": [
+    {
+     "id": "BRMA05_3",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_531",
+     "count": 2
+    },
+    {
+     "id": "DAL_748",
+     "count": 2
+    },
+    {
+     "id": "GVG_038",
+     "count": 1
+    },
+    {
+     "id": "ICC_068",
+     "count": 2
+    },
+    {
+     "id": "TRL_312",
+     "count": 2
+    },
+    {
+     "id": "LOOT_347",
+     "count": 1
+    },
+    {
+     "id": "TRL_315",
+     "count": 1
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "BRMA05_3",
+     "count": 2
+    },
+    {
+     "id": "AT_119",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 1
+    },
+    {
+     "id": "ICC_856",
+     "count": 2
+    },
+    {
+     "id": "CFM_623",
+     "count": 2
+    },
+    {
+     "id": "LOOT_064",
+     "count": 2
+    },
+    {
+     "id": "TRL_316",
+     "count": 1
+    },
+    {
+     "id": "ICC_090",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "majordomo-executus",
+   "hero": "BRMA06_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ragnaros_the_Firelord_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "priest-holy"
+   ],
+   "race": 18,
+   "why": "Solo la primera fase: acólitos 1/3 cada turno.",
+   "core": [
+    {
+     "id": "BRMA_01",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_531",
+     "count": 2
+    },
+    {
+     "id": "DAL_748",
+     "count": 2
+    },
+    {
+     "id": "GIL_661",
+     "count": 1
+    },
+    {
+     "id": "GVG_072",
+     "count": 1
+    },
+    {
+     "id": "ICC_068",
+     "count": 2
+    },
+    {
+     "id": "TRL_570",
+     "count": 2
+    },
+    {
+     "id": "BRMA_01",
+     "count": 1
+    },
+    {
+     "id": "LOOT_388",
+     "count": 1
+    },
+    {
+     "id": "AT_085",
+     "count": 1
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "EX1_584",
+     "count": 2
+    },
+    {
+     "id": "EX1_591",
+     "count": 1
+    },
+    {
+     "id": "AT_113",
+     "count": 1
+    },
+    {
+     "id": "GIL_646",
+     "count": 1
+    },
+    {
+     "id": "GVG_069",
+     "count": 1
+    },
+    {
+     "id": "EX1_624",
+     "count": 1
+    },
+    {
+     "id": "ICC_856",
+     "count": 1
+    },
+    {
+     "id": "CFM_623",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_032",
+     "count": 2
+    },
+    {
+     "id": "EX1_350",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "ragnaros-the-firelord",
+   "hero": "BRMA06_3",
+   "rounds": [
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ragnaros_the_Firelord_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-fire",
+    "warlock-destruction"
+   ],
+   "race": 18,
+   "why": "La segunda fase de Majordomo como jefe propio: DIE, INSECT! pega 8 a un enemigo al azar.",
+   "core": [],
+   "deck": [
+    {
+     "id": "DAL_077",
+     "count": 1
+    },
+    {
+     "id": "BOT_531",
+     "count": 2
+    },
+    {
+     "id": "DAL_748",
+     "count": 2
+    },
+    {
+     "id": "ICC_068",
+     "count": 2
+    },
+    {
+     "id": "ICC_913",
+     "count": 1
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "GIL_561",
+     "count": 1
+    },
+    {
+     "id": "AT_091",
+     "count": 1
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "GVG_045",
+     "count": 1
+    },
+    {
+     "id": "LOOT_043",
+     "count": 1
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    },
+    {
+     "id": "KAR_041",
+     "count": 1
+    },
+    {
+     "id": "UNG_847",
+     "count": 2
+    },
+    {
+     "id": "CFM_751",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_032",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 1
+    },
+    {
+     "id": "TRL_555",
+     "count": 2
+    },
+    {
+     "id": "AT_103",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "highlord-omokk",
+   "hero": "BRMA07_1",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Highlord_Omokk",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-armor",
+    "warrior-everybody-hurts"
+   ],
+   "why": "ME SMASH destruye un bicho dañado al azar.",
+   "core": [
+    {
+     "id": "BRMA07_3",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "EX1_400",
+     "count": 1
+    },
+    {
+     "id": "AT_080",
+     "count": 1
+    },
+    {
+     "id": "EX1_393",
+     "count": 1
+    },
+    {
+     "id": "EX1_603",
+     "count": 1
+    },
+    {
+     "id": "GIL_155",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_604",
+     "count": 2
+    },
+    {
+     "id": "TRL_326",
+     "count": 1
+    },
+    {
+     "id": "AT_085",
+     "count": 1
+    },
+    {
+     "id": "BRMA07_3",
+     "count": 2
+    },
+    {
+     "id": "UNG_927",
+     "count": 1
+    },
+    {
+     "id": "BOT_544",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 1
+    },
+    {
+     "id": "AT_130",
+     "count": 1
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "DAL_550",
+     "count": 1
+    },
+    {
+     "id": "OG_318",
+     "count": 1
+    },
+    {
+     "id": "UNG_933",
+     "count": 1
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    },
+    {
+     "id": "LOOT_519",
+     "count": 1
+    },
+    {
+     "id": "AT_120",
+     "count": 1
+    },
+    {
+     "id": "TRL_541",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "general-drakkisath",
+   "hero": "BRMA08_1",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/General_Drakkisath",
+   "sourceChecked": true,
+   "pool": [
+    "druid-giant-army",
+    "warrior-taunt"
+   ],
+   "why": "Intense Gaze: todo cuesta 1 y los dos tienen un solo cristal. Una carta por turno, y las suyas son gigantes.",
+   "core": [
+    {
+     "id": "BRMA08_3",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BRMA08_3",
+     "count": 2
+    },
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "EX1_006",
+     "count": 2
+    },
+    {
+     "id": "TLC_101",
+     "count": 2
+    },
+    {
+     "id": "BOT_296",
+     "count": 1
+    },
+    {
+     "id": "LOE_079",
+     "count": 1
+    },
+    {
+     "id": "UNG_070",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 1
+    },
+    {
+     "id": "ICC_047",
+     "count": 2
+    },
+    {
+     "id": "UNG_100",
+     "count": 1
+    },
+    {
+     "id": "GVG_034",
+     "count": 1
+    },
+    {
+     "id": "TRL_255",
+     "count": 2
+    },
+    {
+     "id": "UNG_002",
+     "count": 1
+    },
+    {
+     "id": "BOT_423",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 1
+    },
+    {
+     "id": "LOOT_414",
+     "count": 2
+    },
+    {
+     "id": "AT_045",
+     "count": 1
+    },
+    {
+     "id": "TRL_542",
+     "count": 1
+    },
+    {
+     "id": "KAR_711",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "rend-blackhand",
+   "hero": "BRMA09_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Rend_Blackhand_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "priest-dragon-priest",
+    "warrior-charge"
+   ],
+   "race": 24,
+   "why": "Cada poder invoca y pasa al siguiente: Whelps, Orcos, Dragonkin, Gyth.",
+   "core": [
+    {
+     "id": "BRMA09_6",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_020",
+     "count": 1
+    },
+    {
+     "id": "BRMA09_6",
+     "count": 1
+    },
+    {
+     "id": "AT_071",
+     "count": 2
+    },
+    {
+     "id": "LOOT_528",
+     "count": 1
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "GIL_803",
+     "count": 1
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "EX1_116",
+     "count": 1
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 1
+    },
+    {
+     "id": "TRL_526",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "OG_271",
+     "count": 2
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "TRL_329",
+     "count": 1
+    },
+    {
+     "id": "DAL_070",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "razorgore-the-untamed",
+   "hero": "BRMA10_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Razorgore_the_Untamed",
+   "sourceChecked": true,
+   "pool": [
+    "priest-dragon-priest",
+    "druid-giant-army"
+   ],
+   "race": 24,
+   "why": "Huevos que crecen cada turno y nacen Chromatic Drakes 7/3.",
+   "core": [
+    {
+     "id": "BRMA10_6",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BRMA10_6",
+     "count": 2
+    },
+    {
+     "id": "UNG_078",
+     "count": 2
+    },
+    {
+     "id": "LOOT_209",
+     "count": 1
+    },
+    {
+     "id": "LOOT_528",
+     "count": 1
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "BOT_434",
+     "count": 1
+    },
+    {
+     "id": "LOE_079",
+     "count": 1
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "CFM_662",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "LOOT_329",
+     "count": 1
+    },
+    {
+     "id": "TRL_526",
+     "count": 1
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "OG_271",
+     "count": 1
+    },
+    {
+     "id": "OG_290",
+     "count": 1
+    },
+    {
+     "id": "TRL_255",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "FP1_013",
+     "count": 1
+    },
+    {
+     "id": "NEW1_038",
+     "count": 1
+    },
+    {
+     "id": "OG_317",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "vaelastrasz-the-corrupt",
+   "hero": "BRMA11_1",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Vaelastrasz_the_Corrupt",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-adrenaline-rush",
+    "priest-dragon-priest"
+   ],
+   "race": 24,
+   "why": "Los dos roban 2 cada turno; Burning Adrenaline gratis a la cara.",
+   "core": [
+    {
+     "id": "BRMA11_3",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BRMA11_3",
+     "count": 2
+    },
+    {
+     "id": "CFM_693",
+     "count": 1
+    },
+    {
+     "id": "EX1_124",
+     "count": 1
+    },
+    {
+     "id": "BOT_559",
+     "count": 1
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "FP1_015",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "TRL_526",
+     "count": 2
+    },
+    {
+     "id": "BRM_028",
+     "count": 1
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "NEW1_005",
+     "count": 1
+    },
+    {
+     "id": "OG_271",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "GIL_198",
+     "count": 1
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "FP1_013",
+     "count": 1
+    },
+    {
+     "id": "LOOT_540",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "chromaggus",
+   "hero": "BRMA12_1",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Chromaggus_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "priest-dragon-priest",
+    "druid-jungle-king"
+   ],
+   "race": 24,
+   "why": "Te llena la mano de Brood Afflictions que te pegan, lo curan o le abaratan las cartas.",
+   "core": [],
+   "deck": [
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "LOE_050",
+     "count": 1
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "UNG_075",
+     "count": 1
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 2
+    },
+    {
+     "id": "AT_090",
+     "count": 1
+    },
+    {
+     "id": "BOT_544",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 1
+    },
+    {
+     "id": "TRL_526",
+     "count": 2
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "OG_122",
+     "count": 1
+    },
+    {
+     "id": "TRL_255",
+     "count": 1
+    },
+    {
+     "id": "EX1_188",
+     "count": 2
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "LOOT_314",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "victor-nefarius",
+   "hero": "BRMA13_3",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Lord_Victor_Nefarius_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-arcane",
+    "priest-dragon-priest"
+   ],
+   "race": 24,
+   "why": "Nefarian ya transformado: Wild Magic le da hechizos de tu clase.",
+   "core": [],
+   "deck": [
+    {
+     "id": "UNG_018",
+     "count": 1
+    },
+    {
+     "id": "NEW1_012",
+     "count": 1
+    },
+    {
+     "id": "OG_303",
+     "count": 1
+    },
+    {
+     "id": "UNG_941",
+     "count": 1
+    },
+    {
+     "id": "CFM_065",
+     "count": 1
+    },
+    {
+     "id": "EX1_044",
+     "count": 1
+    },
+    {
+     "id": "ICC_823",
+     "count": 1
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "TRL_526",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 1
+    },
+    {
+     "id": "EX1_095",
+     "count": 1
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "OG_271",
+     "count": 2
+    },
+    {
+     "id": "DAL_774",
+     "count": 1
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 1
+    },
+    {
+     "id": "DAL_609",
+     "count": 1
+    },
+    {
+     "id": "KAR_097",
+     "count": 1
+    },
+    {
+     "id": "UNG_088",
+     "count": 1
+    },
+    {
+     "id": "EX1_563",
+     "count": 1
+    },
+    {
+     "id": "EX1_279",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "omnotron-defense-system",
+   "hero": "BRMA14_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Omnotron_Defense_System",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-mechanized",
+    "paladin-mechanized"
+   ],
+   "race": 17,
+   "why": "Activa un Tron por turno: Arcanotron, Toxitron, Electron, Magmatron.",
+   "core": [
+    {
+     "id": "BRMA14_12",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_031",
+     "count": 1
+    },
+    {
+     "id": "BOT_079",
+     "count": 1
+    },
+    {
+     "id": "BOT_438",
+     "count": 1
+    },
+    {
+     "id": "BOT_907",
+     "count": 1
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "BOT_021",
+     "count": 1
+    },
+    {
+     "id": "DAL_604",
+     "count": 1
+    },
+    {
+     "id": "GVG_048",
+     "count": 2
+    },
+    {
+     "id": "BOT_267",
+     "count": 2
+    },
+    {
+     "id": "GVG_078",
+     "count": 2
+    },
+    {
+     "id": "BOT_537",
+     "count": 1
+    },
+    {
+     "id": "BOT_563",
+     "count": 1
+    },
+    {
+     "id": "BRMA14_12",
+     "count": 1
+    },
+    {
+     "id": "GVG_111",
+     "count": 1
+    },
+    {
+     "id": "BOT_102",
+     "count": 2
+    },
+    {
+     "id": "BOT_107",
+     "count": 2
+    },
+    {
+     "id": "BOT_448",
+     "count": 2
+    },
+    {
+     "id": "DAL_376",
+     "count": 1
+    },
+    {
+     "id": "BOT_034",
+     "count": 1
+    },
+    {
+     "id": "BOT_912",
+     "count": 1
+    },
+    {
+     "id": "GVG_116",
+     "count": 1
+    },
+    {
+     "id": "GVG_121",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "maloriak",
+   "hero": "BRMA15_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Maloriak_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "priest-holy"
+   ],
+   "why": "The Alchemist da vuelta ataque y vida de todo bicho que entra; Taunts de mucha vida pegan fuerte.",
+   "core": [
+    {
+     "id": "BRMA15_3",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "EX1_001",
+     "count": 2
+    },
+    {
+     "id": "BRMA15_3",
+     "count": 2
+    },
+    {
+     "id": "GIL_661",
+     "count": 1
+    },
+    {
+     "id": "GVG_072",
+     "count": 1
+    },
+    {
+     "id": "ICC_802",
+     "count": 1
+    },
+    {
+     "id": "BOT_021",
+     "count": 1
+    },
+    {
+     "id": "ICC_700",
+     "count": 2
+    },
+    {
+     "id": "KAR_026",
+     "count": 1
+    },
+    {
+     "id": "BOT_296",
+     "count": 2
+    },
+    {
+     "id": "EX1_591",
+     "count": 1
+    },
+    {
+     "id": "UNG_070",
+     "count": 1
+    },
+    {
+     "id": "BOT_050",
+     "count": 2
+    },
+    {
+     "id": "BOT_548",
+     "count": 1
+    },
+    {
+     "id": "KAR_037",
+     "count": 1
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "EX1_624",
+     "count": 2
+    },
+    {
+     "id": "EX1_350",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "TRL_513",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "atramedes",
+   "hero": "BRMA16_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Atramedes",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-weapons",
+    "rogue-death-dealer"
+   ],
+   "race": 24,
+   "why": "Dragonteeth crece con cada carta que jugás; Gong rompe tu arma.",
+   "core": [
+    {
+     "id": "BRMA16_3",
+     "count": 2
+    },
+    {
+     "id": "BRMA16_4",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "BRMA16_4",
+     "count": 1
+    },
+    {
+     "id": "TRL_074",
+     "count": 1
+    },
+    {
+     "id": "FP1_024",
+     "count": 2
+    },
+    {
+     "id": "ICC_201",
+     "count": 1
+    },
+    {
+     "id": "BOT_286",
+     "count": 1
+    },
+    {
+     "id": "CFM_755",
+     "count": 1
+    },
+    {
+     "id": "LOE_019",
+     "count": 1
+    },
+    {
+     "id": "LOOT_165",
+     "count": 1
+    },
+    {
+     "id": "BRMA16_3",
+     "count": 2
+    },
+    {
+     "id": "ICC_018",
+     "count": 1
+    },
+    {
+     "id": "LOOT_118",
+     "count": 2
+    },
+    {
+     "id": "OG_267",
+     "count": 1
+    },
+    {
+     "id": "BOT_243",
+     "count": 1
+    },
+    {
+     "id": "GVG_119",
+     "count": 1
+    },
+    {
+     "id": "LOOT_503",
+     "count": 1
+    },
+    {
+     "id": "OG_033",
+     "count": 1
+    },
+    {
+     "id": "BOT_066",
+     "count": 1
+    },
+    {
+     "id": "BOT_102",
+     "count": 1
+    },
+    {
+     "id": "CFM_902",
+     "count": 1
+    },
+    {
+     "id": "ICC_096",
+     "count": 1
+    },
+    {
+     "id": "DAL_775",
+     "count": 2
+    },
+    {
+     "id": "LOOT_203",
+     "count": 1
+    },
+    {
+     "id": "OG_220",
+     "count": 1
+    },
+    {
+     "id": "KAR_097",
+     "count": 1
+    },
+    {
+     "id": "LOOT_380",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "nefarian",
+   "hero": "BRMA17_2",
+   "rounds": [
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Nefarian_(Hidden_Laboratory)",
+   "sourceChecked": true,
+   "pool": [
+    "priest-dragon-priest",
+    "warlock-dire-demons"
+   ],
+   "race": 24,
+   "why": "El jefe final de Blackrock, sin la fase de Onyxia: Bone Minions y LAVA!.",
+   "core": [
+    {
+     "id": "BRMA17_4",
+     "count": 2
+    },
+    {
+     "id": "BRMA17_7",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "EX1_181",
+     "count": 1
+    },
+    {
+     "id": "BRMA17_4",
+     "count": 2
+    },
+    {
+     "id": "BRMA17_7",
+     "count": 2
+    },
+    {
+     "id": "EX1_597",
+     "count": 1
+    },
+    {
+     "id": "ICC_218",
+     "count": 1
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 1
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "CFM_662",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "TRL_526",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 1
+    },
+    {
+     "id": "KAR_033",
+     "count": 1
+    },
+    {
+     "id": "OG_271",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 1
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "DAL_607",
+     "count": 1
+    },
+    {
+     "id": "CFM_750",
+     "count": 1
+    },
+    {
+     "id": "LOOT_540",
+     "count": 1
+    },
+    {
+     "id": "DAL_561",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "skipped": "Los que no están, con el motivo, en naxx-brm.md."
+}

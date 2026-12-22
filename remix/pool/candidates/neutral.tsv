@@ -1,0 +1,1619 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+CORE_CS2_188	std	CORE_MODERN	MINION	COMMON	1	1	1		Abusive Sergeant	Battlecry: Give a minion +2_Attack this turn.
+CORE_ULD_191	std	CORE_MODERN	MINION	COMMON	1	1	2		Beaming Sidekick	Battlecry: Give a friendly minion +2 Health.
+BE_193	std	1994	MINION	COMMON	1	1	2	Beast	Bloatray	Poisonous
+CATA_556	std	1980	MINION	COMMON	1	1	2	Dragon	Carrier Whelp	Battlecry:& Get a random Dragon that costs (3) or less.
+YOG_514	std	1858	MINION	COMMON	1	1	1		Chaotic Tendril	Battlecry: Cast a random @-Cost spell. Improve your future Chaotic Tendrils.
+JAIL_460	std	1988	MINION	COMMON	1	1	2	Mech	Concealing Confection	Deathrattle: Get a random weapon.
+EDR_971	std	1946	MINION	COMMON	1	2	2		Critter Caretaker	At the end of your turn,& restore 3 Health to both_heroes.
+EDR_849	std	1946	MINION	COMMON	1	2	1	Beast	Dreambound Raptor	After you play a minion, give it a random Bonus Effect.
+CORE_CS2_189	std	CORE_MODERN	MINION	COMMON	1	1	1		Elven Archer	Battlecry: Deal 1 damage.
+CORE_UNG_809	std	CORE_MODERN	MINION	COMMON	1	1	2	Elemental	Fire Fly	Battlecry: Add a 1/2 Elemental to your hand.
+CORE_UNG_205	std	CORE_MODERN	MINION	COMMON	1	2	1	Elemental	Glacial Shard	Battlecry: Freeze an_enemy.
+EDR_999	std	1946	MINION	COMMON	1	1	1	Murloc	Gnawing Greenfin	Battlecry: Get a random Murloc.
+JAIL_703	std	1988	MINION	COMMON	1	1	3		Gullible Guard	Deathrattle: You can say Sorry this game.
+CORE_EX1_509	std	CORE_MODERN	MINION	RARE	1	1	2	Murloc	Murloc Tidecaller	Whenever you summon a Murloc, gain +1 Attack.
+CORE_ULD_723	std	CORE_MODERN	MINION	COMMON	1	1	1	Murloc	Murmy	Reborn
+TIME_058	std	TIME_TRAVEL	MINION	RARE	1	1	1	Beast	Paltry Flutterwing	Deathrattle: Summon a random 2-Cost minion that is Dormant for 2 turns.
+TLC_603	std	THE_LOST_CITY	MINION	COMMON	1	1	2	Beast	Platysaur	Battlecry: Draw a card. Deathrattle: Discard it.
+BE_255	std	1994	MINION	COMMON	1	2	1	Beast	Primordial Wyrm	After you play a minion,& gain +1 Health.
+TIME_EVENT_999	std	1941	SPELL	EPIC	1				Sands of Time	Rewind Discover a spell from ANY class. (Or just your class after you Rewind!)
+TLC_249	std	THE_LOST_CITY	MINION	COMMON	1	2	1	Elemental	Sizzling Cinder	Deathrattle:& Deal 2 damage randomly split among all enemies.
+EDR_469	std	1946	MINION	EPIC	1	3	3		Slumbering Sprite	Starts Dormant. After you use your Hero Power, this awakens.
+CORE_WON_351	std	CORE_MODERN	MINION	RARE	1	1	2	Pirate	Small-Time Buccaneer	Has +2 Attack while you have a weapon equipped.
+TLC_EVENT_400	std	1941	SPELL	EPIC	1				Storm the Gates	Sidequest: Play 3 Beasts or Undead. Reward: Craft a custom Zombeast. It costs (3) less.
+CORE_GIL_558	std	CORE_MODERN	MINION	COMMON	1	2	1	Beast	Swamp Leech	Lifesteal
+CATA_210	std	1980	MINION	COMMON	1	0	2		Twilight Egg	Deathrattle: Summon a {0}/{1} Whelp. (Gains +1/+1 __at the start of your turns!)__
+BE_207	std	1994	MINION	RARE	1	0	1	Mech	Unstable Prototype	Reborn Deathrattle:& Give all minions in your hand +1/+1.
+CORE_EX1_011	std	CORE_MODERN	MINION	COMMON	1	2	1		Voodoo Doctor	Battlecry: Restore 2_Health.
+CORE_EX1_010	std	CORE_MODERN	MINION	COMMON	1	2	1		Worgen Infiltrator	Stealth
+TLC_245	std	THE_LOST_CITY	MINION	EPIC	2	2	1	Beast	Ancient Raptor	Battlecry: Choose to gain +3 Attack, Divine Shield, or "Deathrattle: Summon two 1/1 Plants."
+CORE_GVG_085	std	CORE_MODERN	MINION	COMMON	2	1	2	Mech	Annoy-o-Tron	Taunt Divine Shield
+EDR_470	std	1946	MINION	COMMON	2	2	2		Barkshield Sentinel	Taunt After you use your Hero Power,& gain +2 Health.
+EDR_852	std	1946	MINION	COMMON	2	2	3		Bitterbloom Knight	Battlecry: Imbue your Hero Power.
+CORE_EX1_012	std	CORE_MODERN	MINION	LEGENDARY	2	1	1	Undead	Bloodmage Thalnos	Spell Damage +1 Deathrattle: Draw a card.
+CORE_NEW1_018	std	CORE_MODERN	MINION	COMMON	2	2	3	Pirate	Bloodsail Raider	Battlecry: Gain Attack equal to the Attack of your weapon.
+CORE_EX1_189	std	CORE_MODERN	MINION	LEGENDARY	2	3	2	Dragon	Brightwing	Battlecry: Add a random Legendary minion to your_hand.
+JAIL_974	std	1988	MINION	EPIC	2	3	2		Captured Archmage	Deathrattle: If you had 4 other Captured Archmages die this game, cast 'Fireball' at _a random enemy.@ (@/4)
+CORE_EX1_059	std	CORE_MODERN	MINION	RARE	2	2	2	Undead	Crazed Alchemist	Battlecry: Swap the Attack and Health of a minion.
+EDR_105	std	1946	MINION	COMMON	2	1	1		Creature of Madness	Battlecry: Discover a 3-Cost minion with a Dark_Gift.
+TLC_255	std	THE_LOST_CITY	MINION	EPIC	2	2	2		Crystal Tender	Tradeable Battlecry: Gain empty Mana Crystals until both players have the same Mana.
+CORE_SCH_713	std	CORE_MODERN	MINION	RARE	2	3	2		Cult Neophyte	Battlecry:& Your opponent's spells cost (1) more next_turn.
+TLC_244	std	THE_LOST_CITY	MINION	COMMON	2	3	5		Curious Explorer	Deathrattle: Reduce the Cost of a minion in your _opponent's hand by (2).
+TIME_049	std	TIME_TRAVEL	MINION	COMMON	2	1	1		Dangerous Variant	At the start of your turn,& transform into a random 5-Cost minion.
+EDR_530	std	1946	MINION	COMMON	2	0	4		Daydreaming Pixie	At the end of your turn,& get a random Nature spell.
+CORE_EX1_162	std	CORE_MODERN	MINION	COMMON	2	2	2	Beast	Dire Wolf Alpha	Adjacent minions have +1_Attack.
+CORE_CFM_790	std	CORE_MODERN	MINION	EPIC	2	2	6		Dirty Rat	Taunt Battlecry:& Your opponent summons a random minion from their hand.
+CORE_NEW1_021	std	CORE_MODERN	MINION	EPIC	2	0	7		Doomsayer	At the start of your turn,& destroy ALL minions.
+JAIL_030	std	1988	MINION	RARE	2	4	4		Escape Artist	After this attacks and survives, draw a card and escape the game!
+CORE_NEW1_023	std	CORE_MODERN	MINION	COMMON	2	3	2	Dragon	Faerie Dragon	Elusive
+CS3_022	std	CORE_MODERN	MINION	RARE	2	2	2	Pirate	Fogsail Freebooter	Battlecry: If you have a weapon equipped, deal_2_damage.
+JAIL_986	std	1988	MINION	RARE	2	2	2		Frantic Forger	Battlecry: Get a random playable spell. It is Temporary.
+CATA_612	std	1980	MINION	COMMON	2	5	3	Demon	Frostbitten Imp	Battlecry: Freeze this.
+DINO_411	std	THE_LOST_CITY	MINION	RARE	2	1	2		Holy Eggbearer	Battlecry: Draw a 0-Attack minion.
+CORE_BT_156	std	CORE_MODERN	MINION	COMMON	2	3	5	Demon	Imprisoned Vilefiend	Dormant for 2 turns. Rush
+CORE_ULD_271	std	CORE_MODERN	MINION	COMMON	2	2	6		Injured Tol'vir	Taunt Battlecry: Deal 3 damage to this minion.
+FIR_929	std	1946	MINION	COMMON	2	3	2	Elemental	Living Flame	Deathrattle: Draw a Fire spell.
+CORE_EX1_096	std	CORE_MODERN	MINION	COMMON	2	2	1		Loot Hoarder	Deathrattle: Draw a card.
+CORE_EX1_100	std	CORE_MODERN	MINION	LEGENDARY	2	0	4		Lorewalker Cho	Whenever a player casts a spell, put a copy into the other player’s hand.
+CORE_EX1_082	std	CORE_MODERN	MINION	COMMON	2	3	2		Mad Bomber	Battlecry: Deal 3 damage randomly split between all other characters.
+CORE_REV_308	std	CORE_MODERN	MINION	COMMON	2	1	1		Maze Guide	Battlecry:& Summon a random 2-Cost minion.
+CORE_GVG_103	std	CORE_MODERN	MINION	COMMON	2	1	2	Mech	Micro Machine	At the start of each turn, gain +1 Attack.
+CORE_EX1_506	std	CORE_MODERN	MINION	COMMON	2	2	1	Murloc	Murloc Tidehunter	Battlecry: Summon a 1/1_Murloc Scout.
+CORE_KAR_062	std	CORE_MODERN	MINION	COMMON	2	2	3		Netherspite Historian	Battlecry: If you're holding a Dragon, Discover a Dragon.
+JAIL_456	std	1988	MINION	COMMON	2	2	3	Mech	P1CK-P0K3T	Battlecry: If your deck has 25 or more cards, draw a card.
+EDR_889	std	1946	MINION	COMMON	2	1	4	Dragon	Petal Peddler	At the end of your turn, give another random _friendly Dragon +1/+1.
+CORE_DMF_067	std	CORE_MODERN	MINION	COMMON	2	2	3	Murloc	Prize Vendor	Battlecry and Deathrattle:& Each player draws a card.
+BE_997	std	1994	MINION	EPIC	2	3	2		Proto-Pandaren	After a card enters your hand except from this,& give both players a random spell.~GAMEPLAY_ASPROXY_BE_997
+TLC_987	std	THE_LOST_CITY	MINION	COMMON	2	3	2		Questing Assistant	Battlecry: If you played a Quest this game, deal 3 damage to an enemy minion.
+CS3_038	std	CORE_MODERN	MINION	COMMON	2	3	1	Murloc	Redgill Razorjaw	Rush
+TLC_427	std	THE_LOST_CITY	MINION	COMMON	2	1	3	Murloc	Rockskipper	Battlecry:& Get a 1-Cost Rock that deals 3 damage.
+CATA_208	std	1980	MINION	RARE	2	2	6		Selfless Protector	Taunt Takes one extra damage from all sources.
+BE_993	std	1994	MINION	RARE	2	2	2	Beast	Shadewing	Deathrattle: Reduce the Cost of a random Shadow __spell in your hand by (2).
+CATA_614	std	1980	MINION	RARE	2	2	2	Dragon	Shadowed Informant	Battlecry: Discover a spell from your class. (Swaps class each turn!)@Battlecry: Discover a {0} spell. ____(Swaps class each turn!)__
+CATA_721	std	1980	MINION	COMMON	2	2	3		Sheltered Survivor	Battlecry: Choose a card in your hand to shuffle into your deck. Draw a card.
+CORE_EX1_058	std	CORE_MODERN	MINION	RARE	2	2	3		Sunfury Protector	Battlecry: Give adjacent minions Taunt.
+TIME_061	std	TIME_TRAVEL	MINION	EPIC	2	3	2	Elemental	Timeless Causality	Battlecry: Reverse the order of your deck.
+TLC_254	std	THE_LOST_CITY	MINION	EPIC	2	1	2		Tortollan Storyteller	At the end of your turn,& give +1/+1 to each friendly minion of a different type.
+EDR_861	std	1946	MINION	COMMON	2	2	2		Tranquil Treant	Deathrattle:& Both players gain an empty Mana Crystal.
+EDR_495	std	1946	MINION	COMMON	2	2	2		Twisted Treant	Deathrattle: Give a random minion in each player's hand -2 Attack.
+CAP_407	std	1988	SPELL	EPIC	2				Wanted Poster	Discover a minion _that costs (5) or more. Give it Prepare.
+CATA_180	std	1980	MINION	EPIC	2	1	1	Murloc	War'loc	Battlecry: Your next Murloc that costs (3) or less costs _Health instead of Mana.
+JAIL_850	std	1988	MINION	LEGENDARY	2	1	3		Warden Maiev	After you play a minion, give it +3/+3 and make it _go Dormant for 1 turn.
+JAIL_EVENT_100	std	1941	MINION	LEGENDARY	2	3	2	Beast	Watfin	Battlecry: Discover a minion. Pick the suspicious one to gain +1/+1.
+CORE_NEW1_020	std	CORE_MODERN	MINION	RARE	2	3	2	Undead	Wild Pyromancer	After you cast a spell,& deal 1 damage to ALL minions.
+TIME_428	std	TIME_TRAVEL	MINION	COMMON	2	3	1	Murloc	Yesterloc	At the end of your turn,& give your other minions +1_Health.
+JAIL_502	std	1988	MINION	RARE	3	0	3	Mech	Alarm-o-Matic	At the start of your turn, swap this minion with a random one in your opponent's hand.
+TLC_242	std	THE_LOST_CITY	MINION	COMMON	3	1	5	Beast	Ancient Stegodon	Battlecry: Choose to gain Taunt, Poisonous, or +1/+1.
+EDR_254	std	1946	MINION	COMMON	3	1	4	Elemental	Animated Moonwell	After you cast a spell, gain Attack equal to its Cost.
+CATA_209	std	1980	MINION	COMMON	3	3	4		Battlefield Blaster	Battlecry: Choose a spell in your hand to give Spell Damage +1.
+EDR_780	std	1946	MINION	EPIC	3	2	4	Demon	Bloodthistle Illusionist	Battlecry:& Summon a copy of this. One secretly dies when it takes damage.
+CORE_DRG_403	std	CORE_MODERN	MINION	EPIC	3	3	3		Blowtorch Saboteur	Battlecry: Your opponent's next Hero Power costs (2)_more.
+TIME_102	std	TIME_TRAVEL	MINION	EPIC	3	2	2		Circadiamancer	Battlecry: Add a random 8-Cost minion to your hand. At the start of your turns, reduce its Cost by (1).
+TLC_888	std	THE_LOST_CITY	MINION	RARE	3	3	3	Elemental	Cloud Serpent	Battlecry: Get a copy of another Elemental or Dragon in your hand.
+CORE_EX1_103	std	CORE_MODERN	MINION	RARE	3	2	3	Murloc	Coldlight Seer	Battlecry: Give your other Murlocs +2 Health.
+MEND_100	std	1980	MINION	EPIC	3	3	3		Cultivating Sprite	Battlecry: Get a 3-Cost Bulb that casts three _random 1-Cost spells. _It upgrades each turn.
+TIME_046	std	TIME_TRAVEL	MINION	COMMON	3	3	12	Beast	Cyborg Patriarch	Dormant for 3 turns. Taunt
+CATA_111	std	1980	MINION	RARE	3	4	3	Dragon	Darkscale Broodmother	Battlecry: If you're holding a Dragon, refresh 2 Mana Crystals.
+JAIL_998	std	1988	MINION	COMMON	3	2	3		Defias Smuggler	Prepare. Battlecry: Give a friendly minion +2 Attack and Rush.
+CORE_REV_023	std	CORE_MODERN	MINION	EPIC	3	3	3		Demolition Renovator	Tradeable Battlecry: Destroy  an enemy location.
+JAIL_461	std	1988	MINION	RARE	3	5	4		Disguised Executioner	Can be played on either side. Battlecry: Destroy a _random adjacent minion.
+TLC_252	std	THE_LOST_CITY	MINION	RARE	3	3	3		Dissolving Ooze	Battlecry: Destroy a friendly minion. Spit out the Bones of its Attack and Health into your hand.
+EDR_598	std	1946	MINION	COMMON	3	5	1		Dream Rager	Elusive
+BE_044	std	1994	MINION	COMMON	3	3	3	Beast	F3TCH3R	Battlecry: Assemble a 4-Cost minion.
+CATA_185	std	1980	MINION	EPIC	3	3	3		Faceless Replicator	Elusive Deathrattle: Transform the minion that killed this into _a Faceless Replicator.
+EDR_571	std	1946	MINION	COMMON	3	2	4	Dragon	Fae Trickster	Deathrattle: Draw a spell that costs (5) or more.
+CATA_897	std	1980	MINION	COMMON	3	3	4		Gemstone Hoarder	Battlecry: Choose a card in your hand to discard. Deathrattle: Get it back. It costs (1) less.
+CORE_LOE_039	std	CORE_MODERN	MINION	COMMON	3	3	4	Mech	Gorillabot A-3	Battlecry: If you control another Mech,& Discover a Mech.
+CORE_GIL_534	std	CORE_MODERN	MINION	COMMON	3	3	3	Quilboar	Hench-Clan Thug	After your hero attacks, give this minion +1/+1.
+DINO_419	std	THE_LOST_CITY	MINION	COMMON	3	3	2		Herbivore Assistant	Battlecry: Give a friendly Beast +2/+2 and Rush.
+EDR_001	std	1946	MINION	RARE	3	3	3		Hopeful Dryad	Battlecry: Get a random Dream card.
+CORE_EX1_014	std	CORE_MODERN	MINION	LEGENDARY	3	5	6	Beast	King Mukla	Battlecry: Give your opponent 2 Bananas.
+TIME_059	std	TIME_TRAVEL	MINION	COMMON	3	2	1		Living Paradox	Elusive Battlecry:& Summon two 2/1 Living Paradoxes with Elusive.
+BE_169	std	1994	MINION	COMMON	3	3	3		Mantid Precursor	Battlecry: If you have a weapon equipped, gain +1/+1 and Rush.
+TLC_256	std	THE_LOST_CITY	MINION	COMMON	3	3	3	Beast	Marshland Thresher	After you cast a spell,& gain Divine Shield.
+CORE_WON_141	std	CORE_MODERN	MINION	COMMON	3	3	3		Menagerie Mug	Battlecry: Give 3 random friendly minions of different minion types +1/+1.
+TIME_101	std	TIME_TRAVEL	MINION	COMMON	3	4	3		Misplaced Pyromancer	Whenever you Shatter a card, deal 2 damage to all enemy minions.
+BE_008	std	1994	MINION	EPIC	3	2	5		Mogu Warmaster	After you play a neutral card,& your next spell costs (1) less this turn.
+CORE_EX1_507	std	CORE_MODERN	MINION	EPIC	3	3	3	Murloc	Murloc Warleader	Your other Murlocs have +2 Attack.
+FIR_921	std	1946	MINION	RARE	3	2	3		Petal Picker	Battlecry: If you've Imbued your Hero Power twice, draw 2 cards.
+TLC_253	std	THE_LOST_CITY	MINION	COMMON	3	5	5		Petrified Ogre	Starts Dormant. While Dormant, gain +2/+2 at the start of your turn. (50% chance to awaken instead.)
+TIME_003	std	TIME_TRAVEL	MINION	RARE	3	2	2	Dragon	Portal Vanguard	Rewind Battlecry: Draw a random minion. Give it +2/+2.
+TLC_251	std	THE_LOST_CITY	MINION	RARE	3	3	2	Murloc	Primalfin Challenger	Battlecry: Your next Kindred triggers twice.
+TLC_831	std	THE_LOST_CITY	MINION	COMMON	3	0	3		Pterrordax Egg	Deathrattle: Summon a 3/3 Pterrordax that steals 1 Health from all other minions.
+TIME_060	std	TIME_TRAVEL	MINION	COMMON	3	4	9	Mech	Quantum Destabilizer	This minion takes double damage from all sources.
+CORE_CS2_122	std	CORE_MODERN	MINION	COMMON	3	2	3		Raid Leader	Your other minions have +1 Attack.
+CORE_EDR_004	std	LEGACY	MINION	EPIC	3	4	2	Beast	Raptor Herald	Rewind Battlecry: Discover a Beast with a Dark Gift. Kindred: It costs (1) less.
+CORE_EDR_004_2026	std	CORE_MODERN	MINION	EPIC	3	4	2	Beast	Raptor Herald	Rewind Battlecry: Discover a Beast with a Dark Gift. Kindred: It costs (1) less.
+TLC_109	std	THE_LOST_CITY	MINION	COMMON	3	3	3		Relic Miner	Battlecry: Destroy the top card of your deck. Discover a card of the same Rarity.
+CORE_SW_072	std	CORE_MODERN	MINION	COMMON	3	3	4	Beast	Rustrot Viper	Tradeable Battlecry:& Destroy your opponent's weapon.
+TIME_053	std	TIME_TRAVEL	MINION	COMMON	3	7	2	Beast	Sandmaw	
+EDR_950	std	1941	MINION	EPIC	3	2	3		Sharp-Eyed Lookout	Battlecry: Draw a card. It costs (1) less this turn. (I know its name!)@Battlecry: Draw a card. It costs (1) less this turn. (It's {5}!)
+CORE_NEW1_027	std	CORE_MODERN	MINION	EPIC	3	3	3	Pirate	Southsea Captain	Your other Pirates have +1/+1.
+Core_UNG_072	std	CORE_MODERN	MINION	RARE	3	1	5		Stonehill Defender	Taunt Battlecry: Discover a Taunt_minion.
+TLC_465	std	THE_LOST_CITY	MINION	RARE	3	3	2		Stranglevine	Deathrattle: Give a random friendly minion a random Bonus Effect and this Deathrattle.
+CORE_UNG_928	std	CORE_MODERN	MINION	COMMON	3	1	5	Elemental	Tar Creeper	Taunt Has +2 Attack during your opponent's turn.
+TIME_434	std	TIME_TRAVEL	MINION	COMMON	3	4	1		Temporal Traveler	Deathrattle: Summon a 4/1 Shadow that attacks a random enemy minion.
+DINO_410	std	THE_LOST_CITY	MINION	LEGENDARY	3	0	3		The Egg of Khelos	Deathrattle: Summon a slightly cracked Egg. (Break 5 times to hatch a 20/20 Beast with Taunt!)
+TIME_063	std	TIME_TRAVEL	MINION	LEGENDARY	3	8	8	Dragon	Timelord Nozdormu	Dormant for 5 turns. Rush. After you play a card from the newest expansion, _awaken 1 turn sooner.
+CATA_EVENT_401	std	1941	MINION	EPIC	3	2	3		Tunneling Geomancer	Prepare Spell Damage +1
+TLC_101	std	THE_LOST_CITY	MINION	COMMON	3	2	3		Undercover Cultist	Taunt, Reborn Has +3 Attack while damaged.
+JAIL_101	std	1988	MINION	COMMON	3	4	3		Violet Punisher	Battlecry: Choose an enemy minion. Steal its Bonus Effects and gain _+1/+1 for each stolen.
+TIME_EVENT_997	std	1941	SPELL	EPIC	3				Welcome Home!	Reopen a location. Give it "Deathrattle: Summon a random 3-Cost minion."
+TIME_056	std	TIME_TRAVEL	MINION	COMMON	3	4	1	Dragon	Whelp of the Bronze	Lifesteal Divine Shield
+TIME_045	std	TIME_TRAVEL	MINION	COMMON	3	1	4	Dragon	Whelp of the Infinite	Poisonous Reborn
+JAIL_883	std	1988	MINION	COMMON	4	4	5		Activated Golem	At the end of each turn,& gain Reborn.
+TLC_246	std	THE_LOST_CITY	MINION	RARE	4	4	4	Beast	Ancient Pterrordax	Battlecry: Choose to gain Stealth until your next turn, Elusive, or Windfury.
+BE_734	std	1994	MINION	RARE	4	3	2	All	Assimilating Ooze	Battlecry:& Summon a copy of this at the end of this turn.
+CORE_EX1_005	std	CORE_MODERN	MINION	EPIC	4	4	2		Big Game Hunter	Tradeable Battlecry: Destroy a minion with 7 or more Attack.
+TIME_062	std	TIME_TRAVEL	MINION	COMMON	4	3	6		Chronicle Keeper	Battlecry: If you're holding a Dragon,& gain Taunt and Divine Shield.
+TLC_250	std	THE_LOST_CITY	MINION	COMMON	4	5	4	Beast	Crater Gator	Battlecry: Until the start of your next turn, the enemy hero can't be healed.
+BE_861	std	1994	MINION	COMMON	4	2	5	Elemental	Crystalline Golem	Taunt, Reborn Deathrattle:& Restore 3 Health to your hero.
+EDR_942	std	1946	MINION	COMMON	4	3	5	Elemental	Curious Cumulus	At the end of your turn,& give your hero Divine Shield.
+TIME_EVENT_300	std	1941	MINION	EPIC	4	7	4		Dark Iron Harbinger	Deathrattle: Summon a 0/7 Doomsayer that destroys ALL minions at the start of your turn.
+CORE_NEW1_022	std	CORE_MODERN	MINION	COMMON	4	3	3	Pirate	Dread Corsair	Taunt Costs (1) less per Attack of_your weapon.
+TLC_100	std	THE_LOST_CITY	MINION	LEGENDARY	4	3	5		Elise the Navigator	Battlecry: If your deck started with 10 cards of different Costs, craft a custom location.
+EDR_873	std	1946	MINION	RARE	4	3	6		Envoy of the Glade	Battlecry: Transform all Neutral cards in your deck _into random Druid ones.
+TIME_040	std	TIME_TRAVEL	MINION	COMMON	4	6	3	Undead	Fading Memory	Deathrattle:& Get a random 5-Cost minion from the past.
+CORE_UNG_084	std	CORE_MODERN	MINION	COMMON	4	3	4	Elemental	Fire Plume Phoenix	Battlecry: Deal 3 damage.
+EDR_800	std	1946	MINION	COMMON	4	4	4		Flutterwing Guardian	Taunt, Divine Shield Battlecry: Imbue your Hero_Power.
+TIME_041	std	TIME_TRAVEL	MINION	EPIC	4	4	4		Futuristic Forefather	Taunt. Battlecry: Look at 3 cards. Guess which one is in your opponent's hand to gain +4 Health.
+CATA_615	std	1980	MINION	LEGENDARY	4	5	4		Genn, Cursed King	While holding this, if the rest of your hand is all even or all odd, transform into the 6/5 Worgen King.
+TIME_100	std	TIME_TRAVEL	MINION	COMMON	4	2	4		Hourglass Attendant	Divine Shield At the end of your turn,& give all minions in your hand +1/+1.
+EDR_260	std	1946	MINION	RARE	4	4	5	Dragon	Illusory Greenwing	Taunt. Deathrattle: Shuffle two 4/5 Dragons with Taunt into your deck. They're ___Summoned When Drawn.
+JAIL_851	std	1988	MINION	LEGENDARY	4	4	5	Murloc	Inspector Murloc Holmes	Battlecry: Investigate a card in the enemy hand. If they play a card with that name _next turn, get 3 Coins.
+CORE_GIL_622	std	CORE_MODERN	MINION	RARE	4	3	3	Beast	Lifedrinker	Battlecry: Deal 3 damage to the enemy hero. Restore 3 Health to your hero.
+CORE_ETC_111	std	CORE_MODERN	MINION	COMMON	4	3	5	Naga	Merch Seller	At the end of your turn, put a random spell on the top _of your opponent's deck.
+END_036	std	TIME_TRAVEL	MINION	LEGENDARY	4	3	6		Morchie	Your Rewinds keep BOTH potential outcomes. Battlecry: Discover a Rewind card from any class.
+EDR_492	std	1946	MINION	COMMON	4	2	3	Beast	Mother Duck	Battlecry:& Summon three 1/1 Ducklings with Rush.
+EDR_856	std	1946	MINION	LEGENDARY	4	4	4	Demon	Nightmare Lord Xavius	Battlecry: Discover a minion from your deck. Give it a Dark Gift.
+TLC_247	std	THE_LOST_CITY	MINION	COMMON	4	5	3	Beast	Primal Sabretooth	Stealth After this attacks and kills a minion, get a copy of it.
+JAIL_205	std	1988	MINION	EPIC	4	2	6		Rat Burglar	At the end of your turn, steal all cards that entered your opponent's hand during your turn.
+JAIL_447	std	1988	MINION	COMMON	4	4	4		Reckless Detective	Rush. Deathrattle: Get Detective's Clothes that give +4/+4 and Rush.
+EDR_860	std	1946	MINION	EPIC	4	4	4		Resplendent Dreamweaver	Lifesteal Battlecry: If you've Imbued your Hero Power twice, deal 4 damage to a minion.
+CORE_SW_066	std	CORE_MODERN	MINION	COMMON	4	4	4		Royal Librarian	Tradeable Battlecry: Silence a minion.
+CATA_898	std	1980	MINION	COMMON	4	6	6	Dragon	Scaled Lancer	All enemy minions have Taunt.
+CORE_CS2_179	std	CORE_MODERN	MINION	COMMON	4	3	5		Sen'jin Shieldmasta	Taunt
+BE_014	std	1994	MINION	RARE	4	2	2		Spawn of C'Thun	Battlecry: If C'Thun started in your deck, choose one of its abilities to trigger.
+TLC_429	std	THE_LOST_CITY	MINION	COMMON	4	4	3	Murloc	Steamfin Thief	Kindred:& Summon two 1/1 Murlocs with Rush.
+CATA_186	std	1980	MINION	EPIC	4	4	4		Stickybomb Saboteur	Battlecry: Give your opponent a 2-Cost Sabotage. Cards next to it cost (1) more.
+CORE_EX1_002	std	CORE_MODERN	MINION	LEGENDARY	4	4	4	Undead	The Black Knight	Tradeable  Battlecry: Destroy an  enemy minion with Taunt.
+TIME_054	std	TIME_TRAVEL	MINION	COMMON	4	3	4	Pirate	Time Skipper	At the end of each player's turn, give them a Coin.
+FIR_958	std	1946	MINION	LEGENDARY	4	4	3		Tindral Sageswift	Deathrattle: Deal 1 damage to all enemies. If it's your opponent's turn, deal 4 damage instead.
+BE_327	std	1994	MINION	EPIC	4	5	4		Tome Translator	Battlecry: ??? (Deciphers in @ |4(turn, turns).)
+TLC_102	std	THE_LOST_CITY	MINION	LEGENDARY	4	2	7	Beast	Torga	Battlecry: Draw a Kindred card and another card that activates it.
+EDR_102	std	1946	MINION	EPIC	4	5	4	Demon	Treacherous Tormentor	Battlecry:& Discover a Legendary minion with a Dark Gift.
+CORE_EX1_043	std	CORE_MODERN	MINION	RARE	4	4	1	Dragon	Twilight Drake	Battlecry: Gain +1 Health for each card in your hand.
+TLC_621	std	THE_LOST_CITY	MINION	COMMON	4	4	7		Willful Watcher	Taunt Deathrattle: Destroy the _top 3 cards of your deck.
+TIME_057	std	TIME_TRAVEL	MINION	COMMON	4	4	5		Wizened Truthseeker	Battlecry: Set the Cost of every card in both player's hands back to their original Costs.
+TIME_002	std	TIME_TRAVEL	MINION	COMMON	5	3	5		Aeon Wizard	Rewind Battlecry: Get 2 random spells from your class.
+EDR_979	std	1946	MINION	EPIC	5	5	5		Ancient of Yore	Dormant for 2 turns. While Dormant, gain 3 Armor and draw a card at the end of your turn.
+TLC_468	std	THE_LOST_CITY	MINION	COMMON	5	4	4	Elemental	Blob of Tar	Poisonous, Taunt Deathrattle: Summon a 2/2 Blob with Poisonous and a 2/2 Blob with Taunt.
+TIME_048	std	TIME_TRAVEL	MINION	COMMON	5	5	1	Mech	Clockwork Rager	Battlecry: Gain +1 Health for each turn you've taken this game.@ (@ |4(turn, turns))
+DINO_435	std	THE_LOST_CITY	MINION	EPIC	5	3	4	All	Crater Experiment	Kindred: Summon a copy of this.
+TIME_047	std	TIME_TRAVEL	MINION	COMMON	5	5	3	Beast	Devious Coyote	Stealth. Costs (1) less for each time the enemy hero took damage this turn.
+CATA_999	std	1980	MINION	RARE	5	4	4	Dragon	Earthen Drake	At the end of your turn,& deal 4 damage to the enemy hero.
+CORE_CFM_344	std	CORE_MODERN	MINION	LEGENDARY	5	3	5	Murloc	Finja, the Flying Star	Stealth    Whenever this attacks and    kills a minion, summon 2 _Murlocs from your deck.
+BE_996	std	1994	MINION	EPIC	5	3	5		Frontline Ironborn	After an enemy minion dies on your turn,& gain +2/+2 and a random Bonus Effect.
+JAIL_462	std	1988	MINION	EPIC	5	5	2	Quilboar	Getaway Hogdriver	Battlecry: Draw 2 cards. If they're both minions,& gain Charge.
+JAIL_453	std	1988	MINION	RARE	5	3	4	Beast	Jailbird	Taunt. When you _Prepare while holding this, reduce this card's Cost by _the same amount.
+CORE_SCH_605	std	CORE_MODERN	MINION	COMMON	5	4	6	Beast	Lake Thresher	Also damages the minions next to whomever this attacks.
+BE_701	std	1994	MINION	COMMON	5	5	5	Mech	OC91 Chariot	After you play a minion,& draw a card.
+END_035	std	TIME_TRAVEL	MINION	RARE	5	5	5	Dragon	Omen of the End	Battlecry: If your deck is empty, destroy the top 5 _cards of the enemy deck.
+CS3_025	std	CORE_MODERN	MINION	LEGENDARY	5	3	6		Overlord Runthak	Rush. Whenever this attacks,& give +1/+1 to all minions in your hand.
+TIME_720	std	TIME_TRAVEL	MINION	RARE	5	5	3	Dragon	Soldier of the Bronze	Taunt Battlecry:& Double this minion's Health.
+TIME_051	std	TIME_TRAVEL	MINION	RARE	5	3	5	Dragon	Soldier of the Infinite	Rush Battlecry:& Double this minion's Attack.
+JAIL_204	std	1988	MINION	COMMON	5	5	3	Undead	Solitary Prisoner	Costs (2) if there are no minions on the battlefield.
+EDR_110	std	1946	MINION	RARE	5	1	5		Sporegnasher	Poisonous Deathrattle: Deal 1 damage to a random enemy minion.
+CORE_REV_946	std	CORE_MODERN	MINION	RARE	5	5	5	Mech	Steamcleaner	Battlecry: Destroy ALL cards in both players' decks that didn't start there.
+TLC_107	std	THE_LOST_CITY	MINION	EPIC	5	3	6	Elemental	Stormbrewer	Whenever this attacks, deal 3 damage to the target first. Kindred: Gain Rush.
+CORE_EX1_028	std	CORE_MODERN	MINION	COMMON	5	5	5	Beast	Stranglethorn Tiger	Stealth
+CS3_024	std	CORE_MODERN	MINION	LEGENDARY	5	3	3		Taelan Fordring	Taunt, Divine Shield Deathrattle:& Draw your highest Cost minion.
+CORE_KAR_061	std	CORE_MODERN	MINION	LEGENDARY	5	4	6	Mech	The Curator	Taunt Battlecry:& Draw a Beast, Dragon, and Murloc.
+EDR_572	std	1946	MINION	COMMON	5	5	5	Dragon	Tormented Dreadwing	Deathrattle: Draw 2 Dragons. Reduce their Costs by (1).
+CATA_206	std	1980	MINION	RARE	5	6	5	Beast	Twisted Monstrosity	{0}, {1} Each turn this is in your hand, swap between two _random Bonus Effects.
+TIME_055	std	TIME_TRAVEL	MINION	RARE	5	4	5		Unknown Voyager	After this survives damage, transform into a random 7-Cost minion.
+BE_151	std	1994	MINION	COMMON	5	3	3	Mech	Vaultkeeper	Battlecry and Deathrattle:& Give adjacent minions +2/+2.
+CORE_GIL_623	std	CORE_MODERN	MINION	RARE	5	3	12	Beast	Witchwood Grizzly	Taunt Battlecry: Lose 1 Health for each card in your opponent's hand.
+JAIL_887	std	1988	LOCATION	LEGENDARY	5	0	3		Zuramat's Prison	Choose a card to discard to summon a 5/5 Taunt. Deathrattle: Free Zuramat who plays one each turn!__
+Core_CS2_200	std	CORE_MODERN	MINION	COMMON	6	6	7		Boulderfist Ogre	
+CORE_EX1_110	std	CORE_MODERN	MINION	LEGENDARY	6	5	5		Cairne Bloodhoof	Taunt Deathrattle:& Summon a 5/5 Baine Bloodhoof.
+TIME_103	std	TIME_TRAVEL	MINION	LEGENDARY	6	4	6		Chromie	Deathrattle: Draw another copy of cards you've played this game.@ (@ |4(card,cards))
+TLC_110	std	THE_LOST_CITY	MINION	LEGENDARY	6	5	7		City Chief Esho	Battlecry: If every minion in your deck shares a minion type, give your other minions +2/+2 (wherever they are).
+CATA_EVENT_110	std	1941	SPELL	LEGENDARY	6				Dragon Soul, Shattered	Start of Game: Break into 6 Essences. Adjoining Essences are cast together.
+CORE_DRG_079	std	CORE_MODERN	MINION	COMMON	6	5	4	Dragon	Evasive Wyrm	Rush Divine Shield Elusive
+BE_204	std	1994	MINION	COMMON	6	6	7		Gargantuan Slitherer	Taunt Battlecry:& Choose a C'Thun ability to trigger.
+JAIL_398	std	1988	MINION	EPIC	6	6	6	Demon	IMPFERNAL!	Deathrattle: Deal 3 damage to all other characters. (Also triggers in hand or deck.)
+BE_999	std	1994	MINION	COMMON	6	6	6	Mech	Power Tiger	At the start of EVERY player's turn,& attack a random enemy.
+CATA_EVENT_000	std	1941	MINION	EPIC	6	7	6	Elemental	Primordial Lord	Battlecry:& Get a random Colossal minion from the past.
+TLC_454	std	THE_LOST_CITY	MINION	COMMON	6	3	6	Beast	Scalehide Kodo	Battlecry: Destroy the lowest Attack enemy minion. Kindred: The highest Attack instead.
+TIME_050	std	TIME_TRAVEL	MINION	COMMON	6	4	9	Elemental	Sentient Hourglass	Rush After this minion survives damage,& swap its stats.
+JAIL_007	std	1988	MINION	COMMON	6	4	6	Demon	Sewer Imp	Taunt Deathrattle:& Deal 2 _damage to all enemies.
+TIME_035	std	TIME_TRAVEL	MINION	COMMON	6	6	6	Mech	Time Machine	Taunt Deathrattle:& Get a random Rewind card.
+CATA_213	std	1980	MINION	LEGENDARY	6	6	6	Elemental	Vyranoth	Battlecry: If the total Cost of your starting minions was 100, split 100 stats among minions in your deck.
+FIR_940	std	1946	MINION	EPIC	6	4	4		Zaqali Flamemancer	Battlecry: If every card in your hand is of a different Cost, reduce their Costs by (2).
+JAIL_459	std	1988	MINION	COMMON	7	1	7	Beast	Arachnathid	Rush All friendly minions are Poisonous.
+DINO_430	std	THE_LOST_CITY	MINION	LEGENDARY	7	2	2		Beast Speaker Taka	Battlecry: Discover a ___Legendary Beast from any___ _class to gain its stats. __Deathrattle: Summon it.
+CORE_AT_123	std	CORE_MODERN	MINION	LEGENDARY	7	6	6	Dragon	Chillmaw	Taunt Deathrattle: If you're holding a Dragon, deal 3 damage to all minions.
+TIME_064	std	TIME_TRAVEL	MINION	LEGENDARY	7	4	8		Chrono-Lord Deios	Your Battlecries, Deathrattles, Hero Power, and end of turn effects trigger twice.
+TIME_004	std	TIME_TRAVEL	MINION	EPIC	7	7	7	Dragon	Conflux Crasher	Rewind Battlecry: Deal 7 damage to a random enemy.
+CATA_723	std	1980	MINION	COMMON	7	8	6	Dragon	Drakeadon Mongrel	Deathrattle:& Summon two random 4-Cost minions.
+TLC_106	std	THE_LOST_CITY	MINION	LEGENDARY	7	6	6		Endbringer Umbra	Battlecry: Trigger the Deathrattles of 5 friendly minions that died this game.
+CORE_SCH_717	std	CORE_MODERN	MINION	LEGENDARY	7	6	8		Keymaster Alabaster	Whenever your opponent _draws a card, add a copy to_ _your hand that costs (1).
+EDR_844	std	1946	MINION	LEGENDARY	7	7	7		Naralex, Herald of the Flights	Your first Dragon each turn costs (1).
+CS3_035	std	CORE_MODERN	MINION	LEGENDARY	7	8	8	Dragon	Nozdormu the Eternal	Start of Game: If this is in BOTH players' decks, turns _are only 15 seconds long.
+END_033	std	TIME_TRAVEL	MINION	COMMON	7	5	8	Dragon	Prescient Slitherdrake	Elusive Costs (3) less if you're _holding another Dragon.
+TLC_829	std	THE_LOST_CITY	MINION	EPIC	7	3	3	Beast	Ravenous Devilsaur	Battlecry: Destroy a minion. Kindred: Gain its stats.
+EDR_484	std	1946	MINION	RARE	7	2	7		Scavenging Flytrap	After a minion dies, gain its Attack.
+BE_998	std	1994	MINION	RARE	7	4	8	Beast	Seeker of Prey	Elusive After this takes damage,& destroy a random enemy minion.
+CORE_ULD_178	std	CORE_MODERN	MINION	LEGENDARY	7	7	7	Elemental	Siamat	Battlecry: Gain 2 of Rush, Taunt, Divine Shield, or Windfury (your choice).
+CORE_GVG_114	std	CORE_MODERN	MINION	LEGENDARY	7	5	7	Mech	Sneed's Old Shredder	Deathrattle:& Summon a random Legendary minion.
+CORE_CS2_222	std	CORE_MODERN	MINION	COMMON	7	7	7		Stormwind Champion	Your other minions have +1/+1.
+JAIL_407	std	1988	MINION	LEGENDARY	7	4	3		Vanessa the Ringleader	Prepare After you play a card, get a random Battlecry minion. It costs (2) less.
+CATA_720	std	1980	MINION	LEGENDARY	7	6	6		Warmaster Blackhorn	Battlecry: Destroy all cards that cost (2) or less in both players' decks.
+TIME_052	std	TIME_TRAVEL	MINION	EPIC	8	4	12	Dragon	Amber Warden	Taunt Deathrattle:& Summon a random minion from the past.
+CATA_476	std	1980	MINION	COMMON	8	3	7	Dragon	Bronze Keeper	At the end of your turn,& summon a 6/6 Elemental Dragon with Divine Shield.
+END_034	std	TIME_TRAVEL	MINION	EPIC	8	8	6	Dragon	Crumblecrusher	Battlecry: Destroy a random enemy minion, location, and weapon.
+TIME_EVENT_301	std	1941	MINION	EPIC	8	8	8	Dragon	Disciple of Demise	Battlecry: Randomly destroy another minion. Repeat for each Dragon you're holding.
+EDR_888	std	1946	MINION	LEGENDARY	8	8	6	Beast	Malorne the Waywatcher	Battlecry: Discover a Legendary Wild God. If you've Imbued your Hero Power 4 times, set its Cost to (1).
+EDR_978	std	1946	MINION	COMMON	8	6	11	Beast	Meadowstrider	Taunt. Deathrattle: Put a Meadowstrider on the bottom of your deck. It costs (1).
+TIME_038	std	TIME_TRAVEL	MINION	LEGENDARY	8	3	3	Mech	Mister Clocksworth	Rewind, Rewind, Rewind Battlecry: Summon 2 random Legendary minions.
+CORE_SW_068	std	CORE_MODERN	MINION	COMMON	8	8	8	Demon	Mo'arg Forgefiend	Taunt Deathrattle: Gain 8 Armor.
+TID_711	std	1658	MINION	LEGENDARY	8	6	5	Beast	Ozumat	Colossal +6  Deathrattle: For each of Ozumat's Tentacles, destroy    a random enemy minion.
+CORE_UNG_848	std	CORE_MODERN	MINION	EPIC	8	4	8	Dragon	Primordial Drake	Taunt Battlecry:& Deal 2 damage to all other minions.
+EDR_846	std	1946	SPELL	LEGENDARY	8				Shaladrassil	Get all 5 Dream cards. If you've played a higher Cost card while holding this, corrupt them!
+BE_994	std	1994	MINION	EPIC	8	8	8		Stone Trogg	Battlecry: Deal 6 damage to a minion. If it survives,& __gain +6 Health and Taunt.__~GAMEPLAY_ASPROXY_BE_994
+TLC_605	std	THE_LOST_CITY	MINION	COMMON	8	1	12	Elemental	Tar Tyrant	Taunt, Lifesteal Has +6 Attack during your opponent's turn.
+BE_733	std	1994	MINION	COMMON	8	6	6		Titanic Thrasher	Rush, Windfury Costs (1) less for each enemy minion.
+JAIL_852	std	1988	MINION	LEGENDARY	8	5	5		Togwaggle, Smuggler King	Battlecry: Shuffle both _players' hands together.
+CORE_WON_145	std	CORE_MODERN	MINION	LEGENDARY	9	5	5		Avatar of Hearthstone	Battlecry: Open a Standard Pack. Play all cards from it.
+JAIL_718	std	1988	MINION	EPIC	9	4	4		Black Market Auctioneer	Prepare Whenever you cast a spell,& draw a card.
+END_037	std	TIME_TRAVEL	MINION	LEGENDARY	9	4	6		Endtime Murozond	Battlecry: Fill your board with random Dragons. Fully heal your hero. Skip your next turn.
+CATA_616	std	1980	MINION	EPIC	9	8	8		Gronn Giant	This minion's Cost is reduced by the Cost of the last card you played.
+TLC_480	std	THE_LOST_CITY	MINION	LEGENDARY	9	8	7	Beast	Krog, Crater King	At the end of your turn,& set the Attack and Health of all enemy minions to 1.
+BE_036	std	1994	MINION	LEGENDARY	9	9	7		M.O.T.H.E.R.	Battlecry: Reduce the Cost of a card in your hand by (5). This continues to the left and right with (1) less reduction.
+BE_009	std	1994	MINION	LEGENDARY	9	7	5		Mastermind Yogg-Saron	Old God. Battlecry: End your turn. Yogg-saron takes an extra turn for you. (Once per game)
+CORE_CFM_670	std	CORE_MODERN	MINION	LEGENDARY	9	5	4		Mayor Noggenfogger	All targets are chosen randomly.
+TIME_024	std	TIME_TRAVEL	MINION	LEGENDARY	9	8	8	Dragon	Murozond, Unbounded	Battlecry: At the start of your next turn, set this minion's Attack to INFINITY!
+EDR_486	std	1946	MINION	COMMON	9	7	9	Demon	Scorching Observer	Rush Lifesteal
+CORE_LOOT_137	std	CORE_MODERN	MINION	COMMON	9	6	12	Dragon	Sleepy Dragon	Taunt
+CATA_613	std	1980	MINION	EPIC	9	6	6		Survivalist	Has Immune while you control no other minions.
+TLC_243	std	THE_LOST_CITY	MINION	COMMON	9	8	8	Elemental	Whirling Stormdrake	Rush, Windfury Kindred: Gain Immune this turn.
+EDR_000	std	1946	MINION	LEGENDARY	9	4	12	Dragon	Ysera, Emerald Aspect	Start of Game: Increase both players'maximum Mana by 5. Battlecry: Gain 3 Mana Crystals.
+EDR_453	std	1946	MINION	COMMON	10	12	7	Dragon	Briarspawn Drake	At the end of your turn, attack a random enemy minion (excess damage hits the enemy hero).
+BE_013	std	1994	MINION	LEGENDARY	10	12	12		C'Thun, Eye of the Empire	Old God. If you've triggered all 4 C'Thun abilities this game, this minion's abilities are tripled.
+FIR_959	std	1946	MINION	LEGENDARY	10	7	7	Dragon	Fyrakk the Blazing	Immune to Fire spells. Battlecry: Cast 15 Mana worth of Fire spells at random enemies.
+TID_712	std	1658	MINION	LEGENDARY	10	7	7	Elemental	Neptulon the Tidehunter	Colossal +2, Rush, Windfury Whenever Neptulon attacks, if you control any Hands, they attack instead.
+CORE_YOP_034	std	CORE_MODERN	MINION	RARE	10	10	10	Dragon	Runaway Blackwing	At the end of your turn,& deal 10 damage to a random enemy minion.
+BE_784	std	1994	MINION	LEGENDARY	10	10	10		Y'Shaarj, Titan Bane	Old God. Battlecry: If you've spent 30 Mana on minions this game, gain Immune for 1 turn. ({0} left!)@Old God. Battlecry: If you've spent 30 mana on minions this game, gain Immune for 1 turn. (Ready!)@Old God. Battlecry: If you've spent 30 mana on minions this game, gain Immune for 1 turn.
+TLC_248	std	THE_LOST_CITY	MINION	COMMON	11	14	28	Beast	Ultragigasaur	
+BE_017	std	1994	MINION	LEGENDARY	15	5	7		N'Zoth, Dream's End	Old God Cost (1) less for each Deathrattle minion you've ___summoned this game.
+TTN_710	wild	1858	MINION	COMMON	0	0	3	Totem	Ancient Totem	
+SCH_145	wild	1443	MINION	COMMON	0	1	1	Demon	Desk Imp	
+LOEA10_3	wild	LOE	MINION	COMMON	0	1	1	Murloc	Murloc Tinyfin	
+ICC_023	wild	ICECROWN	MINION	COMMON	0	1	1	Beast	Snowflipper Penguin	
+GVG_093	wild	GVG	MINION	RARE	0	0	2	Mech	Target Dummy	Taunt
+CS2_231	wild	EXPERT1	MINION	COMMON	0	1	1		Wisp	
+TOY_330	wild	1897	MINION	LEGENDARY	0	0	0	Mech	Zilliax Deluxe 3000	While building your deck, customize your very own Zilliax Deluxe 3000!
+ICC_092	wild	ICECROWN	MINION	COMMON	1	2	1	Undead	Acherus Veteran	Battlecry: Give a friendly minion +1 Attack.
+VAC_958	wild	1905	MINION	EPIC	1	1	2	All	Adaptive Amalgam	This has all minion types. Deathrattle: Shuffle this into your deck. It keeps any enchantments.
+ETC_102	wild	1809	MINION	COMMON	1	1	1		Air Guitarist	Battlecry: Give your weapon +1 Durability.
+EX1_009	wild	EXPERT1	MINION	RARE	1	1	1	Beast	Angry Chicken	Has +5 Attack while damaged.
+SCH_311	wild	1443	MINION	COMMON	1	1	1		Animated Broomstick	Rush Battlecry: Give your other minions Rush.
+ETC_109	wild	1809	MINION	COMMON	1	1	2	Mech	Annoying Fan	Battlecry: Choose a minion. It can't attack while this is alive.
+EX1_008	wild	EXPERT1	MINION	COMMON	1	1	1		Argent Squire	Divine Shield
+YOP_032	wild	1466	MINION	RARE	1	1	3		Armor Vendor	Battlecry: Give 4 Armor to_each hero.
+RLK_824	wild	1776	MINION	COMMON	1	1	2	Undead	Arms Dealer	After you summon an Undead, give it +1 Attack.
+GDB_461	wild	1935	MINION	COMMON	1	1	2		Astral Vigilant	Battlecry: Get a copy of the last Draenei you played.
+DRG_239	wild	DRAGONS	MINION	COMMON	1	2	2		Blazing Battlemage	
+NEW1_025	wild	EXPERT1	MINION	RARE	1	1	2	Pirate	Bloodsail Corsair	Battlecry: Remove 1 Durability from your opponent's weapon.
+SCH_509	wild	1443	SPELL	RARE	1				Brain Freeze	Freeze a minion. Combo: Also deal 3 damage to it.
+TID_713	wild	1658	MINION	COMMON	1	2	4	Elemental	Bubbler	After this minion takes  exactly one damage, destroy it. (Pop!)
+TSC_632	wild	1658	MINION	COMMON	1	1	1	Mech	Click-Clocker	Divine Shield. Battlecry: Give a random Mech in your hand +1/+1.
+GVG_082	wild	GVG	MINION	COMMON	1	2	1	Mech	Clockwork Gnome	Deathrattle: Add a Spare Part card to your hand.
+GVG_013	wild	GVG	MINION	COMMON	1	1	2		Cogmaster	Has +2 Attack while you have a Mech.
+TOY_866	wild	1897	MINION	EPIC	1	3	5	Beast	Corridor Sleeper	Starts Dormant. After 7 minions die, awaken.
+ETC_104	wild	1809	MINION	EPIC	1	1	1	Murloc	Crowd Surfer	Deathrattle: Give ANY other minion +1/+1 and this Deathrattle.
+BOT_447	wild	BOOMSDAY	MINION	EPIC	1	1	3		Crystallizer	Battlecry: Deal 5 damage to your hero. Gain 5 Armor.
+ICC_220	wild	ICECROWN	MINION	COMMON	1	1	1	Murloc	Deadscale Knight	Lifesteal
+DRG_078	wild	DRAGONS	MINION	RARE	1	0	5		Depth Charge	At the start of your turn, deal 5 damage to ALL_minions.
+SCH_235	wild	1443	SPELL	EPIC	1				Devolving Missiles	Shoot three missiles at random enemy minions that transform them into ones that cost (1) less.
+LOOT_258	wild	LOOTAPALOOZA	MINION	COMMON	1	1	3	Beast	Dire Mole	
+BRM_022	wild	BRM	MINION	RARE	1	0	2		Dragon Egg	Whenever this minion takes damage, summon a 2/1 Whelp.
+REV_338	wild	1691	MINION	COMMON	1	1	2		Dredger Staff	Battlecry: Give minions  in your hand +1 Health.
+TTN_860	wild	1858	MINION	COMMON	1	1	2	Mech	Drone Deconstructor	Battlecry: Get a 1/1 Magnetic Sparkbot with a random Bonus Effect.
+SW_075	wild	1578	MINION	EPIC	1	1	1	Beast	Elwynn Boar	Deathrattle: If you had 10 Elwynn Boars die this game, equip a 15/3 Sword of a _____Thousand Truths.@ (@/10)____
+UNG_085	wild	UNGORO	MINION	EPIC	1	3	3	Beast	Emerald Hive Queen	Your minions cost (2) more.
+UNG_803	wild	UNGORO	MINION	COMMON	1	2	1	Beast	Emerald Reaver	Battlecry: Deal 1 damage to each hero.
+BT_724	wild	1414	MINION	COMMON	1	2	1		Ethereal Augmerchant	Battlecry: Deal 1 damage to a minion and give it Spell Damage +1.
+BOT_079	wild	BOOMSDAY	MINION	COMMON	1	1	1	Mech	Faithful Lumi	Battlecry: Give a friendly Mech +1/+1.
+LOOT_218	wild	LOOTAPALOOZA	MINION	RARE	1	1	1		Feral Gibberer	After this minion attacks a hero, add a copy of it to_your hand.
+RLK_833	wild	1776	MINION	COMMON	1	0	2	Undead	Foul Egg	Deathrattle: Summon a 3/3 Undead Chicken.
+ETC_106	wild	1809	MINION	COMMON	1	2	1	Mech	Frequency Oscillator	Battlecry: The next Mech you play costs (1) less.
+AT_133	wild	TGT	MINION	COMMON	1	1	2		Gadgetzan Jouster	Battlecry: Reveal a minion in each deck. If yours costs more, gain +1/+1.
+TOY_386	wild	1897	MINION	COMMON	1	2	1	Dragon	Giftwrapped Whelp	Battlecry: If you're holding a Dragon, give it and this minion +1/+1.
+AV_121	wild	1626	MINION	COMMON	1	1	3		Gnome Private	Honorable Kill: Gain +2 Attack.
+BOT_031	wild	BOOMSDAY	MINION	COMMON	1	0	2	Mech	Goblin Bomb	Deathrattle: Deal 2 damage to the enemy hero.
+CS1_042	wild	CORE	MINION	FREE	1	1	2		Goldshire Footman	Taunt
+LOOT_154	wild	LOOTAPALOOZA	MINION	RARE	1	2	3		Gravelsnout Knight	Battlecry: Summon a random 1-Cost minion for_your opponent.
+EX1_508	wild	CORE	MINION	FREE	1	1	1	Murloc	Grimscale Oracle	Your other Murlocs have +1 Attack.
+BT_722	wild	1414	MINION	COMMON	1	2	1		Guardian Augmerchant	Battlecry: Deal 1 damage to a minion and give it Divine Shield.
+YOP_024	wild	1466	SPELL	RARE	1				Guidance	Look at two spells. Add one to your hand or Overload: (1) to get both.
+TRL_506	wild	TROLL	MINION	COMMON	1	1	1	Beast	Gurubashi Chicken	Overkill: Gain +5 Attack.
+TRL_516	wild	TROLL	MINION	EPIC	1	0	2		Gurubashi Offering	At the start of your turn, destroy this and gain 8_Armor.
+TSC_065	wild	1658	MINION	RARE	1	4	3	Beast	Helmet Hermit	Can't attack.
+TRL_505	wild	TROLL	MINION	COMMON	1	1	1	Beast	Helpless Hatchling	Deathrattle: Reduce the Cost of a Beast in your hand by (1).
+DRG_057	wild	DRAGONS	MINION	COMMON	1	1	2	Mech	Hot Air Balloon	At the start of your turn, gain +1 Health.
+NEW1_017	wild	EXPERT1	MINION	EPIC	1	1	2	Beast	Hungry Crab	Battlecry: Destroy a Murloc and gain +2/+2.
+BT_731	wild	1414	MINION	RARE	1	1	2		Infectious Sporeling	After this damages a minion, turn it into an Infectious_Sporeling.
+AT_105	wild	TGT	MINION	RARE	1	2	4	Undead	Injured Kvaldir	Battlecry: Deal 3 damage to this minion.
+SCH_231	wild	1443	MINION	COMMON	1	1	2		Intrepid Initiate	Spellburst: Gain +2_Attack.
+AV_137	wild	1626	MINION	RARE	1	1	2		Irondeep Trogg	After your opponent casts a spell, summon _another Irondeep Trogg.
+AV_142t	wild	1626	MINION	LEGENDARY	1	1	1		Ivus, the Forest Lord	Battlecry: Spend the rest of your Mana and gain +2/+2, Rush, Divine Shield, or Taunt at random for each.
+ULD_282	wild	ULDUM	MINION	COMMON	1	1	1		Jar Dealer	Deathrattle: Add a random 1-Cost minion to your hand.
+BAR_854	wild	1525	MINION	COMMON	1	1	2	Elemental	Kindling Elemental	Battlecry: The next  Elemental you play costs (1) less.
+EX1_029	wild	EXPERT1	MINION	COMMON	1	2	1		Leper Gnome	Deathrattle: Deal 2 damage to the enemy_hero.
+EX1_001	wild	EXPERT1	MINION	RARE	1	1	2		Lightwarden	Whenever a character is healed, gain +2 Attack.
+AT_082	wild	TGT	MINION	COMMON	1	1	2		Lowly Squire	Inspire: Gain +1 Attack.
+BOT_445	wild	BOOMSDAY	MINION	COMMON	1	1	1	Mech	Mecharoo	Deathrattle: Summon a 1/1 Jo-E Bot.
+WC_028	wild	1525	MINION	COMMON	1	0	2		Meeting Stone	At the end of your turn, add a 2/2 Adventurer with a random bonus effect to your hand.
+WW_331	wild	1892	MINION	COMMON	1	2	2		Miracle Salesman	Deathrattle: Get a Tradeable Snake Oil.
+NX2_050	wild	1776	MINION	EPIC	1	1	3	All	Mistake	This has all minion types.
+CFM_120	wild	GANGS	MINION	COMMON	1	2	2	Undead	Mistress of Mixtures	Deathrattle: Restore 4 Health to each hero.
+ULD_705	wild	ULDUM	MINION	EPIC	1	1	1		Mogu Cultist	Battlecry: If your board is full of Mogu Cultists, sacrifice them all and summon Highkeeper Ra.
+CS2_168	wild	CORE	MINION	FREE	1	2	1	Murloc	Murloc Raider	
+CFM_637	wild	GANGS	MINION	LEGENDARY	1	1	1	Pirate	Patches the Pirate	After you play a Pirate, summon this minion from your deck.
+SW_319	wild	1578	MINION	COMMON	1	2	1		Peasant	At the start of your turn, draw a card.
+TSC_647	wild	1658	MINION	COMMON	1	4	1	Beast	Pelican Diver	Dormant for 1 turn. Rush
+SCH_248	wild	1443	MINION	COMMON	1	1	1		Pen Flinger	Battlecry: Deal 1 damage to a minion.  Spellburst: Return this to_your hand.
+TSC_638	wild	1658	MINION	COMMON	1	1	1	Beast	Piranha Swarmer	Rush After you summon a Piranha Swarmer, gain +1 Attack.
+DAL_544	wild	DALARAN	MINION	COMMON	1	1	1		Potion Vendor	Battlecry: Restore 2 Health to all friendly characters.
+SCH_270	wild	1443	SPELL	COMMON	1				Primordial Studies	Discover a Spell Damage minion. Your next one costs (1) less.
+YOP_029	wild	1466	SPELL	COMMON	1				Resizing Pouch	Discover a card with Cost equal to your remaining Mana Crystals.
+BT_723	wild	1414	MINION	COMMON	1	2	1		Rocket Augmerchant	Battlecry: Deal 1 damage to a minion and give it Rush.
+KAR_029	wild	KARA	MINION	COMMON	1	0	2		Runic Egg	Deathrattle: Draw a card.
+DMF_125	wild	1466	MINION	RARE	1	1	3		Safety Inspector	Battlecry: Shuffle the _lowest-Cost card from  your hand into your  deck. Draw a card.
+TRL_363	wild	TROLL	MINION	COMMON	1	2	3		Saronite Taskmaster	Deathrattle: Summon a 0/3 Free Agent with Taunt for_your opponent.
+TOY_006	wild	1897	MINION	COMMON	1	1	1	Beast	Scarab Keychain	Battlecry: Discover a 2-Cost card.
+EX1_080	wild	EXPERT1	MINION	RARE	1	1	2		Secretkeeper	Whenever a Secret is played, gain +1/+1.
+EX1_405	wild	EXPERT1	MINION	COMMON	1	0	4		Shieldbearer	Taunt
+OG_123	wild	OG	MINION	LEGENDARY	1	1	1		Shifter Zerus	Each turn this is in your hand, transform it into a random minion.
+REV_839	wild	1691	MINION	COMMON	1	0	3	Totem	Sinstone Totem	At the end of your turn, gain +1 Health.
+LOE_076	wild	LOE	MINION	LEGENDARY	1	1	3	Murloc	Sir Finley Mrrgglton	Battlecry: Discover a new basic Hero Power.
+TSC_908	wild	1658	MINION	LEGENDARY	1	1	3	Murloc	Sir Finley, Sea Guide	Battlecry: Swap your hand with the bottom of your deck.
+BOT_020	wild	BOOMSDAY	MINION	COMMON	1	1	1	Mech	Skaterbot	Magnetic Rush
+BT_727	wild	1414	MINION	COMMON	1	1	4		Soulbound Ashtongue	Whenever this minion takes damage, also deal that amount to your hero.
+CS2_146	wild	EXPERT1	MINION	COMMON	1	2	1	Pirate	Southsea Deckhand	Has Charge while you have a weapon equipped.
+GDB_333	wild	1935	MINION	COMMON	1	2	1	Pirate	Space Pirate	Deathrattle: Your next weapon costs (1) less.
+SCH_259	wild	1443	WEAPON	LEGENDARY	1	0	4		Sphere of Sapience	At the start of your turn, look at your top card. You can put it on the bottom _and lose 1 Durability.
+GDB_720	wild	1935	MINION	COMMON	1	2	1		Starlight Wanderer	Battlecry: The next Draenei you play gains +2/+1.
+SW_067	wild	1578	MINION	COMMON	1	1	3		Stockades Guard	Battlecry: Give a friendly minion Taunt.
+CS2_171	wild	CORE	MINION	FREE	1	1	1	Beast	Stonetusk Boar	Charge
+GIL_816	wild	GILNEAS	MINION	COMMON	1	0	3		Swamp Dragon Egg	Deathrattle: Add a random Dragon to your hand.
+TOY_000	wild	1897	MINION	COMMON	1	0	3	Elemental	Tar Slime	Taunt Has +2 Attack during your opponent's turn.
+OG_151	wild	OG	MINION	COMMON	1	1	1		Tentacle of N'Zoth	Deathrattle: Deal 1 damage to all minions.
+SCH_312	wild	1443	MINION	COMMON	1	1	1		Tour Guide	Battlecry: Your next Hero Power costs (0).
+AT_097	wild	TGT	MINION	COMMON	1	2	1		Tournament Attendee	Taunt
+DAL_077	wild	DALARAN	MINION	COMMON	1	1	2	Murloc	Toxfin	Battlecry: Give a friendly Murloc Poisonous.
+WW_044	wild	1892	MINION	COMMON	1	2	1		Tram Mechanic	Deathrattle: Get a Barrel of Sludge. TOXIC WASTE: Handle with care.
+TOY_518	wild	1897	MINION	COMMON	1	1	2	Pirate	Treasure Distributor	After you summon a Pirate, give it +1 Attack.
+TSC_827	wild	1658	MINION	RARE	1	1	3	Naga	Vicious Slitherspear	After you cast a spell, gain +1 Attack until your next turn.
+TTN_812	wild	1858	MINION	COMMON	1	1	2		Victorious Vrykul	After this attacks, get a 2/3 Val'kyr that costs (1).
+RLK_957	wild	1776	MINION	RARE	1	2	1	Undead	Wailing Banshee	Deathrattle: Give a random friendly Undead +2/+1.
+SCH_350	wild	1443	MINION	COMMON	1	1	2		Wand Thief	Combo: Discover a Mage_spell.
+LOOT_117	wild	LOOTAPALOOZA	MINION	COMMON	1	0	2	Elemental	Wax Elemental	Taunt Divine Shield
+CFM_095	wild	GANGS	MINION	EPIC	1	1	1	Beast	Weasel Tunneler	Deathrattle: Shuffle this minion into your opponent's deck.
+ICC_468	wild	ICECROWN	MINION	COMMON	1	1	1	Undead	Wretched Tiller	Whenever this minion attacks, deal 2 damage to_the enemy hero.
+CS2_169	wild	EXPERT1	MINION	COMMON	1	1	1	Beast	Young Dragonhawk	Windfury
+EX1_004	wild	EXPERT1	MINION	RARE	1	2	1		Young Priestess	At the end of your turn, give another random friendly minion +1 Health.
+OG_158	wild	OG	MINION	COMMON	1	1	1		Zealous Initiate	Deathrattle: Give a random friendly minion +1/+1.
+FP1_001	wild	NAXX	MINION	COMMON	1	2	3	Undead	Zombie Chow	Deathrattle: Restore 5 Health to the enemy hero.
+EX1_066	wild	CORE	MINION	FREE	2	3	2		Acidic Swamp Ooze	Battlecry: Destroy your opponent's weapon.
+TSC_069	wild	1658	MINION	EPIC	2	2	3	All	Amalgam of the Deep	Battlecry: Choose a friendly minion. Discover a minion of the same minion type.
+EX1_393	wild	EXPERT1	MINION	COMMON	2	2	3		Amani Berserker	Has +3 Attack while damaged.
+EX1_045	wild	EXPERT1	MINION	RARE	2	4	5		Ancient Watcher	Can't attack.
+REV_841	wild	1691	MINION	COMMON	2	2	3		Anonymous Informant	Battlecry: The next Secret you play costs (0).
+DAL_092	wild	DALARAN	MINION	COMMON	2	2	3	Elemental	Arcane Servant	
+AT_109	wild	TGT	MINION	RARE	2	2	4		Argent Watchman	Can't attack. Inspire: Can attack as normal this turn.
+RLK_222	wild	1776	MINION	LEGENDARY	2	2	2		Astalor Bloodsworn	Battlecry: Add Astalor, the Protector to your hand. Manathirst (@): Deal 2 damage.
+GDB_874	wild	1935	MINION	COMMON	2	2	2		Astrobiologist	Battlecry: At the start of your next turn, Discover a spell.
+SW_045	wild	1578	MINION	LEGENDARY	2	2	3		Auctioneer Jaxon	Whenever you Trade, Discover a card from your _deck to draw instead.
+ETC_087	wild	1809	MINION	EPIC	2	2	3	Mech	Audio Amplifier	Battlecry: Set your maximum Mana and hand size to 11.
+ETC_325	wild	1809	MINION	COMMON	2	2	3		Audio Medic	Rush Finale: Gain Lifesteal.
+GIL_815	wild	GILNEAS	MINION	EPIC	2	2	2	Undead	Baleful Banker	Battlecry: Choose a friendly minion. Shuffle a copy into your deck.
+OG_281	wild	OG	MINION	COMMON	2	2	3		Beckoner of Evil	Battlecry: Give your C'Thun +2/+2 (wherever it is).
+TRL_514	wild	TROLL	MINION	RARE	2	1	4		Belligerent Gnome	Taunt Battlecry: If your opponent has 2 or more minions, gain +1 Attack.
+OG_156	wild	OG	MINION	COMMON	2	2	1	Murloc	Bilefin Tidehunter	Battlecry: Summon a 1/1 Ooze with Taunt.
+CS2_172	wild	CORE	MINION	FREE	2	3	2	Beast	Bloodfen Raptor	
+VAC_430	wild	1905	MINION	COMMON	2	4	1	Pirate	Bloodsail Recruiter	Battlecry: Discover a Pirate.
+CFM_647	wild	GANGS	MINION	COMMON	2	2	1	Murloc	Blowgill Sniper	Battlecry: Deal 1 damage.
+CS2_173	wild	CORE	MINION	FREE	2	2	1	Murloc	Bluegill Warrior	Charge
+RLK_123	wild	1776	MINION	COMMON	2	2	3	Undead	Bone Flinger	Battlecry: If a friendly Undead died after your last turn, deal 2 damage.
+BT_715	wild	1414	MINION	COMMON	2	2	3		Bonechewer Brawler	Taunt Whenever this minion takes _damage, gain +2 Attack.
+AT_089	wild	TGT	MINION	COMMON	2	3	2	Undead	Boneguard Lieutenant	Inspire: Gain +1 Health.
+TRL_504	wild	TROLL	MINION	RARE	2	3	3		Booty Bay Bookie	Battlecry: Give your opponent a Coin.
+GDB_878	wild	1935	MINION	COMMON	2	2	1	Murloc	Braingill	Battlecry: Give your other Murlocs "Deathrattle: Draw a card."
+ULD_712	wild	ULDUM	MINION	COMMON	2	2	1		Bug Collector	Battlecry: Summon a 1/1 Locust with Rush.
+WW_435	wild	1892	MINION	COMMON	2	1	3	Beast	Bunny Stomper	Your Beasts have Rush.
+WORK_041	wild	1905	MINION	COMMON	2	2	3		Busy Peon	Deathrattle: Your next location costs (2) less.
+WW_376	wild	1892	MINION	COMMON	2	5	1		Cactus Rager	Poisonous
+NEW1_016	wild	HOF	MINION	EPIC	2	1	1	Beast	Captain's Parrot	Battlecry: Draw a Pirate from your deck.
+TTN_742	wild	1858	MINION	RARE	2	3	2		Celestial Projectionist	Battlecry: Choose a friendly minion. Add a Temporary copy of it to your hand.
+TRL_512	wild	TROLL	MINION	COMMON	2	2	1		Cheaty Anklebiter	Lifesteal Battlecry: Deal 1 damage.
+BOT_414	wild	BOOMSDAY	MINION	COMMON	2	1	2		Cloakscale Chemist	Stealth Divine Shield
+VAC_532	wild	1905	MINION	COMMON	2	1	4	Pirate	Coconut Cannoneer	After an adjacent minion attacks, deal 1 damage to a random enemy.
+RLK_951	wild	1776	MINION	RARE	2	2	2		Coroner	Battlecry: Freeze an enemy minion. Manathirst (6): Silence it first.
+AV_122	wild	1626	MINION	COMMON	2	2	3		Corporal	Honorable Kill: Give your other minions Divine Shield.
+DMF_189	wild	1466	MINION	COMMON	2	1	2		Costumed Entertainer	Battlecry: Give a random minion in your hand +2/+2.
+YOP_031	wild	1466	MINION	COMMON	2	1	4	Murloc	Crabrider	Rush Windfury
+REV_016	wild	1691	MINION	RARE	2	1	4		Crooked Cook	At the end of your turn,  if you dealt 3 or more  damage to the enemy  hero, draw a card.
+GDB_130	wild	1935	MINION	COMMON	2	2	3		Crystal Welder	Taunt Battlecry: If you're building a Starship, gain +2/+2.
+DAL_735	wild	DALARAN	MINION	COMMON	2	2	3		Dalaran Librarian	Battlecry: Silence adjacent minions.
+SW_059	wild	1578	MINION	COMMON	2	1	2		Deeprun Engineer	Battlecry: Discover a Mech. It costs (1) less.
+GDB_101	wild	1935	MINION	COMMON	2	2	2		Dimensional Core	Divine Shield Starship Piece
+TRL_406	wild	TROLL	MINION	COMMON	2	0	4		Dozing Marksman	Has +4 Attack while damaged.
+DRG_070	wild	DRAGONS	MINION	RARE	2	2	3		Dragon Breeder	Battlecry: Choose a friendly Dragon. Add a copy of it to_your hand.
+VAC_461	wild	1905	MINION	COMMON	2	2	2	Pirate	Drink Server	Deathrattle: Get a random Drink spell. (It has 3 uses!)
+WW_383	wild	1892	MINION	COMMON	2	2	2	Naga	Dryscale Deputy	Battlecry: The next time you draw a spell, get a copy of it.
+OG_326	wild	OG	MINION	COMMON	2	4	1	Beast	Duskboar	
+ULD_309	wild	ULDUM	MINION	EPIC	2	2	3		Dwarven Archaeologist	After you Discover a card, reduce its cost by (1).
+DAL_400	wild	DALARAN	MINION	COMMON	2	1	1	Beast	EVIL Cable Rat	Battlecry: Add a Lackey to_your hand.
+FP1_003	wild	NAXX	MINION	EPIC	2	1	2		Echoing Ooze	Battlecry: Summon an exact copy of this minion at the end of the turn.
+SW_306	wild	1578	MINION	RARE	2	2	3	Beast	Encumbered Pack Mule	Taunt When you draw this, add a _copy of it to your hand.
+DRG_066	wild	DRAGONS	MINION	COMMON	2	2	1	Beast	Evasive Chimaera	Poisonous Can't be targeted by spells or Hero Powers.
+GVG_076	wild	GVG	MINION	COMMON	2	1	1	Mech	Explosive Sheep	Deathrattle: Deal 2 damage to all minions.
+ICC_094	wild	ICECROWN	MINION	COMMON	2	2	1	Undead	Fallen Sun Cleric	Battlecry: Give a friendly minion +1/+1.
+BAR_074	wild	1525	MINION	COMMON	2	2	3		Far Watch Post	Can't attack. After your opponent draws a card, it ___costs (1) more (up to 10).__
+YOP_030	wild	1466	MINION	COMMON	2	2	3		Felfire Deadeye	Your Hero Power costs (1) less.
+TRL_523	wild	TROLL	MINION	RARE	2	2	2		Firetree Witchdoctor	Battlecry: If you're holding a Dragon, Discover a spell.
+ULD_289	wild	ULDUM	MINION	COMMON	2	3	2	Murloc	Fishflinger	Battlecry: Add a random Murloc to each player's_hand.
+AT_094	wild	TGT	MINION	COMMON	2	2	3		Flame Juggler	Battlecry: Deal 1 damage to a random enemy.
+TTN_479	wild	1858	MINION	COMMON	2	2	3	Elemental	Flame Revenant	After you summon an  Elemental, give it +1/+1.
+WW_379	wild	1892	MINION	LEGENDARY	2	2	3		Flint Firearm	Battlecry: Get a random Quickdraw card. If you play it this turn, repeat this.
+SW_060	wild	1578	MINION	COMMON	2	2	3		Florist	At the end of your turn, reduce the Cost of a Nature _spell in your hand by (1).
+CFM_654	wild	GANGS	MINION	COMMON	2	2	3		Friendly Bartender	At the end of your turn, restore 1 Health to your_hero.
+CS2_121	wild	CORE	MINION	FREE	2	2	2		Frostwolf Grunt	Taunt
+CFM_659	wild	GANGS	MINION	COMMON	2	2	2		Gadgetzan Socialite	Battlecry: Restore 2_Health.
+BOT_907	wild	BOOMSDAY	MINION	RARE	2	1	2	Mech	Galvanizer	Battlecry: Reduce the Cost of Mechs in your hand by (1).
+AV_238	wild	1626	MINION	COMMON	2	4	2		Gankster	Stealth After your opponent plays a minion, attack it.
+AT_080	wild	TGT	MINION	EPIC	2	2	3		Garrison Commander	You can use your Hero Power twice a turn.
+GVG_081	wild	GVG	MINION	COMMON	2	2	3		Gilblin Stalker	Stealth
+UNG_807	wild	UNGORO	MINION	RARE	2	2	3	Beast	Golakka Crawler	Battlecry: Destroy a Pirate and gain +1/+1.
+WW_391	wild	1892	MINION	COMMON	2	1	2		Gold Panner	At the end of your turn, draw a card.
+WW_901	wild	1892	MINION	COMMON	2	2	3		Greedy Partner	Battlecry: If you're holding another 2-Cost card, get a Coin.
+CFM_321	wild	GANGS	MINION	RARE	2	1	1		Grimestreet Informant	Battlecry: Discover a Hunter, Paladin, or Warrior card.
+DRG_401	wild	DRAGONS	MINION	EPIC	2	3	2		Grizzled Wizard	Battlecry: Swap Hero Powers with your opponent until your next turn.
+FP1_002	wild	NAXX	MINION	COMMON	2	1	2	Beast	Haunted Creeper	Deathrattle: Summon two 1/1 Spectral Spiders.
+BAR_745	wild	1525	MINION	RARE	2	2	4	Beast	Hecklefang Hyena	Battlecry: Deal 3 damage to your hero.
+DAL_743	wild	DALARAN	MINION	COMMON	2	2	1	Beast	Hench-Clan Hogsteed	Rush Deathrattle: Summon a 1/1 Murloc.
+ETC_103	wild	1809	MINION	COMMON	2	1	3		Hipster	Battlecry: Discover a spell from your opponent's class that isn't in their deck.
+GDB_723	wild	1935	MINION	COMMON	2	3	2		Hologram Operator	Battlecry: Get 3 random Temporary Draenei.
+DMF_124	wild	1466	MINION	EPIC	2	2	2		Horrendous Growth	Corrupt: Gain +1/+1. Can be Corrupted endlessly.
+WW_900	wild	1892	MINION	COMMON	2	1	1	Mech	Horseshoe Slinger	Battlecry: Deal 2 damage to a random enemy minion. Quickdraw: And one of its neighbors.
+WW_333	wild	1892	MINION	EPIC	2	2	3	Murloc	Howdyfin	Whenever your hand has less than 3 cards in it, get a random Murloc.
+LOE_046	wild	LOE	MINION	COMMON	2	3	2	Beast	Huge Toad	Deathrattle: Deal 1 damage to a random enemy.
+YOP_021	wild	1466	MINION	COMMON	2	2	3	Elemental	Imprisoned Phoenix	Dormant for 2 turns. Spell Damage +2
+RLK_117	wild	1776	MINION	COMMON	2	5	5	Undead	Incorporeal Corporal	After this minion attacks, destroy it.
+RLK_070	wild	1776	MINION	COMMON	2	2	1		Infected Peasant	Deathrattle: Summon a 2/2 Undead Peasant.
+ETC_418	wild	1809	MINION	COMMON	2	1	2		Instrument Tech	Battlecry: Draw a weapon.
+TTN_732	wild	1858	MINION	COMMON	2	2	3	Mech	Invent-o-matic	Whenever you Magnetize a minion, give it +1/+1.
+LOE_029	wild	LOE	MINION	COMMON	2	1	1	Beast	Jeweled Scarab	Battlecry: Discover a 3-Cost card.
+NEW1_019	wild	EXPERT1	MINION	RARE	2	2	2		Knife Juggler	After you summon a minion, deal 1 damage to a random enemy.
+CS2_142	wild	CORE	MINION	FREE	2	2	2		Kobold Geomancer	Spell Damage +1
+WW_001	wild	1892	MINION	COMMON	2	1	1		Kobold Miner	Battlecry: Excavate a treasure.
+ULD_184	wild	ULDUM	MINION	COMMON	2	2	1		Kobold Sandtrooper	Deathrattle: Deal 3 damage to the enemy_hero.
+AT_084	wild	TGT	MINION	COMMON	2	1	2		Lance Carrier	Battlecry: Give a friendly minion +2 Attack.
+YOD_030	wild	1403	MINION	RARE	2	3	2		Licensed Adventurer	Battlecry: If you control a Quest, add a Coin to your hand.
+GIL_513	wild	GILNEAS	MINION	COMMON	2	1	1	Undead	Lost Spirit	Deathrattle: Give your minions +1 Attack.
+BAR_062	wild	1525	MINION	COMMON	2	3	2	Murloc	Lushwater Murcenary	Battlecry: If you control a Murloc, gain +1/+1.
+BAR_063	wild	1525	MINION	COMMON	2	1	3	Murloc	Lushwater Scout	After you summon a Murloc, give it +1 Attack and Rush.
+FP1_004	wild	NAXX	MINION	COMMON	2	2	2	Undead	Mad Scientist	Deathrattle: Put a Secret from your deck into the battlefield.
+SW_070	wild	1578	MINION	RARE	2	3	2		Mailbox Dancer	Battlecry: Add a Coin to your hand. Deathrattle: Give your opponent one.
+EX1_055	wild	EXPERT1	MINION	RARE	2	1	3		Mana Addict	Whenever you cast a spell, gain +2 Attack this turn.
+DAL_748	wild	DALARAN	MINION	COMMON	2	0	6	Elemental	Mana Reservoir	Spell Damage +1
+EX1_616	wild	EXPERT1	MINION	RARE	2	2	2		Mana Wraith	ALL minions cost (1) more.
+SCH_283	wild	1443	MINION	COMMON	2	2	3	Beast	Manafeeder Panthara	Battlecry: If you've used your Hero Power this turn, draw a card.
+NEW1_037	wild	EXPERT1	MINION	RARE	2	1	3		Master Swordsmith	At the end of your turn, give another random friendly minion +1 Attack.
+NEW1_029	wild	EXPERT1	MINION	LEGENDARY	2	4	4		Millhouse Manastorm	Battlecry: Enemy spells cost (0) next turn.
+BT_733	wild	1414	MINION	EPIC	2	2	4	Demon	Mo'arg Artificer	All minions take double damage from spells.
+GDB_435	wild	1935	MINION	COMMON	2	2	2	Elemental	Moonstone Mauler	Battlecry: Shuffle 3 Asteroids into your deck that deal @ damage to a random enemy when drawn.
+TSC_823	wild	1658	MINION	COMMON	2	3	2	Naga	Murkwater Scribe	Battlecry: The next spell you play costs (1) less.
+EX1_557	wild	EXPERT1	MINION	LEGENDARY	2	0	4		Nat Pagle	At the start of your turn, you have a 50% chance to draw an extra card.
+OG_338	wild	OG	MINION	LEGENDARY	2	2	4		Nat, the Darkfisher	At the start of your opponent's turn, they have a 50% chance to draw an extra card.
+TSC_001	wild	1658	MINION	COMMON	2	0	2	Mech	Naval Mine	Deathrattle: Deal 4 damage to the enemy hero.
+ULD_196	wild	ULDUM	MINION	RARE	2	2	3		Neferset Ritualist	Battlecry: Restore adjacent minions to full_Health.
+FP1_017	wild	NAXX	MINION	COMMON	2	1	4	Undead	Nerub'ar Weblord	Minions with Battlecry cost (2) more.
+FP1_007	wild	NAXX	MINION	RARE	2	0	2		Nerubian Egg	Deathrattle: Summon a 4/4 Nerubian.
+YOP_015	wild	1466	SPELL	COMMON	2				Nitroboost Poison	Give a minion +2 Attack. Corrupt: And your weapon.
+EX1_015	wild	CORE	MINION	FREE	2	1	1		Novice Engineer	Battlecry: Draw a card.
+BAR_024	wild	1525	MINION	COMMON	2	2	3	Beast	Oasis Thrasher	Frenzy: Deal 3 damage to the enemy hero.
+SW_065	wild	1578	MINION	COMMON	2	1	3		Pandaren Importer	Battlecry: Discover a spell that didn't start in your deck.
+DRG_056	wild	DRAGONS	MINION	COMMON	2	2	2	Pirate	Parachute Brigand	After you play a Pirate, summon this minion from your hand.
+DMF_520	wild	1466	MINION	COMMON	2	2	3	Undead	Parade Leader	After you summon a Rush minion, give it +2 Attack.
+ETC_350	wild	1809	MINION	COMMON	2	2	3	Beast	Party Animal	Battlecry: Give +1/+1 to each minion of a different type in your hand.
+BAR_022	wild	1525	MINION	COMMON	2	2	3		Peon	Frenzy: Add a random spell from your class to your hand.
+EX1_076	wild	EXPERT1	MINION	RARE	2	2	2		Pint-Sized Summoner	The first minion you play each turn costs (1) less.
+KAR_011	wild	KARA	MINION	COMMON	2	3	2		Pompous Thespian	Taunt
+REV_956	wild	1691	MINION	COMMON	2	2	3		Priest of the Deceased	Taunt Infuse (@): Gain +2/+2.
+UNG_937	wild	UNGORO	MINION	COMMON	2	3	2	Murloc	Primalfin Lookout	Battlecry: If you control another Murloc, Discover a_Murloc.
+ICC_851	wild	ICECROWN	MINION	LEGENDARY	2	2	2	Undead	Prince Keleseth	Battlecry: If your deck has_no 2-Cost cards, give_all minions in your deck +1/+1.
+MIS_916	wild	1897	MINION	EPIC	2	2	3		Pro Gamer	Battlecry: Challenge your opponent to a game of Rock-Paper-Scissors! The winner draws 2 cards.
+GVG_064	wild	GVG	MINION	COMMON	2	3	2	Murloc	Puddlestomper	
+ULD_157	wild	ULDUM	MINION	RARE	2	2	3		Questing Explorer	Battlecry: If you control a Quest, draw a card.
+ULD_197	wild	ULDUM	MINION	RARE	2	3	2	Elemental	Quicksand Elemental	Battlecry: Give all enemy minions -2 Attack this_turn.
+TSC_053	wild	1658	MINION	COMMON	2	2	3	Naga	Rainbow Glowscale	Spell Damage +1
+AV_219	wild	1626	MINION	COMMON	2	2	2		Ram Commander	Battlecry: Add two 1/1 Rams with Rush to your hand.
+UNG_009	wild	UNGORO	MINION	COMMON	2	2	2	Beast	Ravasaur Runt	Battlecry: If you control at_least 2 other minions, Adapt.
+GVG_108	wild	GVG	MINION	EPIC	2	3	2		Recombobulator	Battlecry: Transform a friendly minion into a random minion with the same Cost.
+CS2_120	wild	CORE	MINION	FREE	2	2	3	Beast	River Crocolisk	
+DMF_044	wild	1466	MINION	COMMON	2	5	1	Elemental	Rock Rager	Taunt
+UNG_073	wild	UNGORO	MINION	COMMON	2	2	3	Murloc	Rockpool Hunter	Battlecry: Give a friendly Murloc +1/+1.
+ETC_742	wild	1809	MINION	COMMON	2	2	2	Elemental	Rolling Stone	Rush Battlecry: If the last card you played costs (1), gain +1/+1.
+REV_351	wild	1691	MINION	COMMON	2	2	3		Roosting Gargoyle	Battlecry: Give a friendly Beast +2 Attack.
+BT_008	wild	1414	MINION	COMMON	2	2	2		Rustsworn Initiate	Deathrattle: Summon a 1/1 Impcaster with Spell Damage +1.
+SW_418	wild	1578	MINION	COMMON	2	2	2		SI:7 Skulker	Stealth Battlecry: The next card __you draw costs (1) less.
+WW_423	wild	1892	MINION	COMMON	2	2	2		Saloon Brewmaster	Battlecry: Return a friendly minion to your hand. Give it +2/+2.
+TRL_503	wild	TROLL	MINION	COMMON	2	0	2		Scarab Egg	Deathrattle: Summon three 1/1 Scarabs.
+LOOT_111	wild	LOOTAPALOOZA	MINION	RARE	2	1	2	Mech	Scorp-o-matic	Battlecry: Destroy a minion with 1 or less Attack.
+TSC_928	wild	1658	MINION	COMMON	2	1	3	Mech	Security Automaton	After you summon a Mech, gain +1/+1.
+ULD_174	wild	ULDUM	MINION	COMMON	2	0	3		Serpent Egg	Deathrattle: Summon a 3/4 Sea Serpent.
+TRL_057	wild	TROLL	MINION	RARE	2	0	2	Totem	Serpent Ward	At the end of your turn, deal 2 damage to the enemy hero.
+DEEP_034	wild	1892	MINION	RARE	2	3	2	Elemental	Shale Spider	Battlecry: If you played an_Elemental last turn, draw a card.
+TRL_507	wild	TROLL	MINION	COMMON	2	2	2	Pirate	Sharkfin Fan	After your hero attacks, summon a 1/1 Pirate.
+TRL_524	wild	TROLL	MINION	RARE	2	2	1		Shieldbreaker	Battlecry: Silence an enemy minion with Taunt.
+GVG_075	wild	GVG	MINION	COMMON	2	2	3		Ship's Cannon	After you summon a Pirate, deal 2 damage to a random enemy.
+DMF_191	wild	1466	MINION	COMMON	2	3	2		Showstopper	Deathrattle: Silence all_minions.
+REV_945	wild	1691	MINION	COMMON	2	2	2		Sketchy Stranger	Battlecry: Discover a Secret from another class.
+SCH_708	wild	1443	MINION	COMMON	2	3	1		Sneaky Delinquent	Stealth. Deathrattle: Add a 3/1 Ghost with Stealth to your hand.
+AV_123	wild	1626	MINION	COMMON	2	3	2		Sneaky Scout	Stealth Honorable Kill: Your next Hero Power costs (0).
+TRL_570	wild	TROLL	MINION	RARE	2	1	4		Soup Vendor	Whenever you restore 3 or more Health to your hero, draw a card.
+BOT_538	wild	BOOMSDAY	MINION	RARE	2	2	1	Mech	Spark Engine	Battlecry: Add a  1/1 Spark with Rush to_your hand.
+DAL_089	wild	DALARAN	MINION	COMMON	2	3	2		Spellbook Binder	Battlecry: If you have Spell Damage, draw a card.
+GIL_529	wild	GILNEAS	MINION	COMMON	2	1	4		Spellshifter	Spell Damage +1 Each turn this is in your hand, swap its Attack and Health.
+TRL_312	wild	TROLL	MINION	COMMON	2	2	3		Spellzerker	Has Spell Damage +2 while damaged.
+ULD_182	wild	ULDUM	MINION	COMMON	2	2	4	Beast	Spitting Camel	At the end of your turn, __deal 1 damage to another__ random friendly minion.
+ETC_105	wild	1809	MINION	COMMON	2	0	3	Totem	Stereo Totem	At the end of your turn, give a random minion in your hand +2/+2.
+SW_077	wild	1578	MINION	EPIC	2	5	4		Stockades Prisoner	Starts Dormant. After you play 3 cards, this awakens.
+GVG_067	wild	GVG	MINION	COMMON	2	2	3		Stonesplinter Trogg	Whenever your opponent casts a spell, gain +1 Attack.
+AV_401	wild	1626	MINION	COMMON	2	2	2		Stormpike Quartermaster	After you cast a spell, give a random minion in your hand +1/+1.
+GDB_861	wild	1935	MINION	COMMON	2	2	3		Stranded Spaceman	Battlecry: The next Draenei you play gains +2_Health and Rush.
+UNG_808	wild	UNGORO	MINION	COMMON	2	1	3	Beast	Stubborn Gastropod	Taunt   Poisonous
+DAL_086	wild	DALARAN	MINION	COMMON	2	2	3		Sunreaver Spy	Battlecry: If you control a Secret, gain +1/+1.
+ICC_913	wild	ICECROWN	MINION	COMMON	2	1	1	Undead	Tainted Zealot	Divine Shield Spell Damage +1
+BAR_064	wild	1525	MINION	COMMON	2	1	3		Talented Arcanist	Battlecry: Your next spell_this turn has Spell_Damage +2.
+DRG_049	wild	DRAGONS	MINION	COMMON	2	2	2	Murloc	Tasty Flyfish	Deathrattle: Give a Dragon in your hand +2/+2.
+ULD_185	wild	ULDUM	MINION	COMMON	2	1	2	Undead	Temple Berserker	Reborn Has +2 Attack while damaged.
+VAC_304	wild	1905	MINION	COMMON	2	2	2	Naga	Tidepool Pupil	Battlecry: If you've cast 3 spells while holding this, Discover one of them.@ ({0} left!)@ (Ready!)
+BAR_743	wild	1525	MINION	COMMON	2	2	2	Beast	Toad of the Wilds	Taunt Battlecry: If you're holding a Nature spell, gain +2 Health.
+BOT_083	wild	BOOMSDAY	MINION	COMMON	2	2	2		Toxicologist	Battlecry: Give your weapon +1 Attack.
+SCH_199	wild	1443	MINION	EPIC	2	2	2		Transfer Student	This has different effects based on which game board you're on.
+DRG_092	wild	DRAGONS	MINION	EPIC	2	2	3		Transmogrifier	Whenever you draw a card, transform it into a random Legendary minion.
+WW_300	wild	1892	MINION	COMMON	2	1	2	Beast	Trapdoor Spider	Stealth, Poisonous After your opponent plays a minion, attack it.
+VAC_438	wild	1905	MINION	RARE	2	2	2	Pirate	Travel Agent	Battlecry: Discover a location from any class.
+SCH_537	wild	1443	MINION	RARE	2	0	3	Totem	Trick Totem	At the end of your turn, cast a random spell that costs (3) or less.
+GDB_463	wild	1935	MINION	COMMON	2	2	1		Troubled Mechanic	Divine Shield Spellburst: Draw a Draenei.
+ICC_093	wild	ICECROWN	MINION	COMMON	2	2	3	Undead	Tuskarr Fisherman	Battlecry: Give a friendly minion Spell Damage +1.
+TSC_909	wild	1658	MINION	COMMON	2	2	3	Pirate	Tuskarrrr Trawler	Battlecry: Dredge.
+OG_247	wild	OG	MINION	COMMON	2	3	1		Twisted Worgen	Stealth
+RLK_914	wild	1776	MINION	COMMON	2	3	1	Undead	Umbral Geist	Deathrattle: Add a random Shadow spell to your hand.
+BOT_098	wild	BOOMSDAY	MINION	RARE	2	2	4	Mech	Unpowered Mauler	Can only attack if you cast a spell this turn.
+FP1_024	wild	NAXX	MINION	COMMON	2	1	3	Undead	Unstable Ghoul	Taunt. Deathrattle: Deal 1 damage to all minions.
+BOT_309	wild	BOOMSDAY	MINION	COMMON	2	1	5	Mech	Upgradeable Framebot	
+GIL_143	wild	GILNEAS	MINION	COMMON	2	1	3	Beast	Vicious Scalehide	Lifesteal Rush
+ULD_450	wild	ULDUM	MINION	COMMON	2	2	2	Demon	Vilefiend	Lifesteal
+UNG_818	wild	UNGORO	MINION	COMMON	2	3	1	Elemental	Volatile Elemental	Deathrattle: Deal 3 damage to a random enemy minion.
+REV_845	wild	1691	MINION	COMMON	2	2	2	Undead	Volatile Skeleton	Deathrattle: Deal 2 damage to a random enemy.
+RLK_867	wild	1776	MINION	COMMON	2	2	2	Undead	Vrykul Necrolyte	Battlecry: Give a friendly minion "Deathrattle:  Summon a 2/2 Zombie with Rush."
+SCH_160	wild	1443	MINION	COMMON	2	2	2		Wandmaker	Battlecry: Add a 1-Cost spell from your class to_your hand.
+TTN_039	wild	1858	MINION	COMMON	2	2	3		Watcher of the Sun	Battlecry: Get a random Holy spell. Forge: Also restore 6 Health to your hero.
+TRL_407	wild	TROLL	MINION	RARE	2	2	1		Waterboy	Battlecry: Your next Hero Power this turn costs (0).
+WW_827	wild	1892	MINION	COMMON	2	2	3		Whelp Wrangler	At the end of your turn, get a 1/2 Whelp with Taunt.
+BOT_431	wild	BOOMSDAY	MINION	COMMON	2	2	1		Whirliglider	Battlecry: Summon a 0/2_Goblin Bomb.
+DMF_091	wild	1466	MINION	COMMON	2	2	1		Wriggling Horror	Battlecry: Give adjacent minions +1/+1.
+DRG_062	wild	DRAGONS	MINION	EPIC	2	3	2		Wyrmrest Purifier	Battlecry: Transform all Neutral cards in your deck into random cards from your class.
+VAC_956	wild	1905	MINION	COMMON	2	2	3	Mech	XB-931 Housekeeper	After you use a location, gain 3 Armor.
+EX1_049	wild	EXPERT1	MINION	COMMON	2	3	2		Youthful Brewmaster	Battlecry: Return a friendly minion from the battlefield to your hand.
+ULD_003	wild	ULDUM	MINION	LEGENDARY	2	3	2	Elemental	Zephrys the Great	Battlecry: If your deck has no duplicates, wish for the perfect card.
+MAW_031	wild	1691	MINION	RARE	3	3	4		Afterlife Attendant	Your Infuse cards also Infuse while in your deck.
+EX1_006	wild	EXPERT1	MINION	RARE	3	0	3	Mech	Alarm-o-Bot	At the start of your turn, swap this minion with a    random one in your hand.
+OG_248	wild	OG	MINION	COMMON	3	1	5	Undead	Am'gam Rager	
+RLK_915	wild	1776	MINION	COMMON	3	3	3	Dragon	Amber Whelp	Battlecry: If you're holding a Dragon, deal 3 damage.
+DAL_434	wild	DALARAN	MINION	RARE	3	5	6		Arcane Watcher	Can't attack unless you have Spell Damage.
+WC_035	wild	1525	MINION	LEGENDARY	3	3	3		Archdruid Naralex	Dormant for 2 turns. While Dormant, add a Dream card to your hand __at the end of your turn.
+AT_087	wild	TGT	MINION	COMMON	3	2	1		Argent Horserider	Charge Divine Shield
+REV_960	wild	1691	MINION	EPIC	3	2	4	Elemental	Ashen Elemental	Battlecry: Whenever your opponent draws a card next turn, they take 2 damage.
+CFM_807	wild	GANGS	MINION	LEGENDARY	3	3	4		Auctionmaster Beardo	After you cast a spell, refresh your Hero Power.
+BOT_559	wild	BOOMSDAY	MINION	EPIC	3	3	4	Beast	Augmented Elekk	Whenever you shuffle a card into a deck, shuffle in_an extra copy.
+CFM_646	wild	GANGS	MINION	COMMON	3	3	1		Backstreet Leper	Deathrattle: Deal 2 damage to the enemy hero.
+DRG_071	wild	DRAGONS	MINION	RARE	3	4	3	Beast	Bad Luck Albatross	Deathrattle: Shuffle two 1/1 Albatross into your opponent's deck.
+TRL_509	wild	TROLL	MINION	COMMON	3	2	2		Banana Buffoon	Battlecry: Add 2 Bananas to your hand.
+DMF_065	wild	1466	MINION	COMMON	3	2	4		Banana Vendor	Battlecry: Add 2 Bananas to each player's hand.
+BAR_082	wild	1525	MINION	COMMON	3	2	4		Barrens Trapper	Your Deathrattle cards cost (1) less.
+GIL_561	wild	GILNEAS	MINION	COMMON	3	3	4		Blackwald Pixie	Battlecry: Refresh your Hero Power.
+BRM_033	wild	BRM	MINION	COMMON	3	2	4		Blackwing Technician	Battlecry: If you're holding a Dragon, gain +1/+1.
+BT_721	wild	1414	MINION	RARE	3	1	2		Blistering Rot	At the end of your turn, summon a Rot with stats equal to this minion's.
+EX1_590	wild	EXPERT1	MINION	EPIC	3	3	3		Blood Knight	Battlecry: All minions lose Divine Shield. Gain +3/+3 for each Shield lost.
+RLK_926	wild	1776	MINION	COMMON	3	4	5		Bloodied Knight	At the end of your turn, deal 2 damage to your hero.
+CFM_064	wild	GANGS	MINION	EPIC	3	1	1		Blubber Baron	Whenever you summon a Battlecry minion while this_is in your hand, gain_+1/+1.
+LOOT_152	wild	LOOTAPALOOZA	MINION	COMMON	3	3	2		Boisterous Bard	Battlecry: Give your other minions +1 Health.
+WW_003	wild	1892	MINION	RARE	3	0	5		Bounty Board	Your Excavate, Quickdraw, Tradeable, and Legendary cards cost (1) less.
+BOT_413	wild	BOOMSDAY	MINION	COMMON	3	3	1		Brainstormer	Battlecry: Gain +1 Health for each spell in your hand.
+LOE_077	wild	LOE	MINION	LEGENDARY	3	2	4		Brann Bronzebeard	Your Battlecries trigger twice.
+UNG_113	wild	UNGORO	MINION	EPIC	3	3	4		Bright-Eyed Scout	Battlecry: Draw a card. Change its Cost to (5).
+RLK_113	wild	1776	MINION	COMMON	3	4	3	Undead	Brittleskin Zombie	Deathrattle: If it's your opponent's turn, deal 3 damage to them.
+BOT_021	wild	BOOMSDAY	MINION	COMMON	3	2	5	Mech	Bronze Gatekeeper	Magnetic Taunt
+TOY_814	wild	1897	MINION	COMMON	3	0	2		Bucket of Soldiers	Deathrattle: Summon five 1/1 Soldiers with random Bonus Effects.
+VAC_521	wild	1905	MINION	RARE	3	3	3	Undead	Bumbling Bellhop	Taunt Battlecry: If you're holding a spell that costs (5) or more, __summon a copy of this.
+AV_126	wild	1626	MINION	COMMON	3	2	4		Bunker Sergeant	Battlecry: If your opponent has 2 or more minions, deal 1 damage to all enemy minions.
+ULD_205	wild	ULDUM	MINION	COMMON	3	3	2	Undead	Candletaker	Reborn
+TOY_054	wild	1897	MINION	COMMON	3	2	4	Naga	Card Grader	Battlecry: If you've cast a spell while holding this, Discover a card from your deck.
+TTN_731	wild	1858	MINION	COMMON	3	4	5		Careless Mechanist	After you draw your second card in a turn, destroy this.
+TOY_390	wild	1897	MINION	COMMON	3	3	2		Clearance Promoter	Deathrattle: Reduce the Cost of two spells in your hand by (1).
+WORK_040	wild	1905	MINION	RARE	3	2	4		Clumsy Steward	After ANY card is drawn, make it Temporary.
+SCH_521	wild	1443	SPELL	RARE	3				Coerce	Destroy a damaged minion. Combo: Destroy any minion.
+EX1_050	wild	HOF	MINION	RARE	3	2	2	Murloc	Coldlight Oracle	Battlecry: Each player draws 2 cards.
+AT_110	wild	TGT	MINION	RARE	3	2	5		Coliseum Manager	Inspire: Return this minion to your hand.
+VAC_463	wild	1905	MINION	COMMON	3	3	4	Pirate	Concierge	Your cards from another class cost (1) less.
+TOY_878	wild	1897	MINION	COMMON	3	3	4		Cosplay Contestant	After your opponent plays a minion, transform into a 3/4 copy of it.
+ETC_101	wild	1809	MINION	COMMON	3	4	2		Cowbell Soloist	Battlecry: If you control no other minions, deal 2 damage.
+REV_916	wild	1691	MINION	COMMON	3	0	6		Creepy Painting	After another minion dies, become a copy of it.
+GDB_722	wild	1935	MINION	COMMON	3	4	3		Crimson Commander	Battlecry and Deathrattle: Give all Draenei in your hand +2/+1.
+BAR_890	wild	1525	MINION	COMMON	3	4	3		Crossroads Gossiper	After a friendly Secret is revealed, gain +2/+2.
+TSC_826	wild	1658	MINION	RARE	3	3	4	Naga	Crushclaw Enforcer	Battlecry: If you've cast  a spell while holding this, draw a Naga.
+VAC_327	wild	1905	MINION	COMMON	3	3	3		Cryopractor	Battlecry: Give a minion +3/+3 and Freeze it.
+RLK_221	wild	1776	MINION	EPIC	3	3	2		Crystal Broker	Manathirst (5): Summon a random 3-Cost minion. Manathirst (10): Summon an 8-Cost minion instead.
+VAC_440	wild	1905	MINION	RARE	3	2	5	Pirate	Customs Enforcer	Enemy cards that didn't start in their deck cost (2) more.
+TTN_042	wild	1858	MINION	COMMON	3	3	3		Cyclopian Crusher	Rush Forge: Gain +3/+2.
+EX1_582	wild	CORE	MINION	FREE	3	1	4		Dalaran Mage	Spell Damage +1
+FP1_029	wild	NAXX	MINION	COMMON	3	4	4		Dancing Swords	Deathrattle: Your opponent draws a card.
+NX2_051	wild	1776	MINION	COMMON	3	3	3	Undead	Darkfallen Shadow	Rush Manathirst (@): Gain Reborn.
+DMF_073	wild	1466	MINION	COMMON	3	3	2	Mech	Darkmoon Dirigible	Divine Shield Corrupt: Gain Rush.
+DMF_082	wild	1466	MINION	COMMON	3	0	5		Darkmoon Statue	Your other minions have +1 Attack. Corrupt: This gains +4 Attack.
+BAR_026	wild	1525	MINION	COMMON	3	2	4	Quilboar	Death's Head Cultist	Taunt Deathrattle: Restore 4 Health to your hero.
+FP1_009	wild	NAXX	MINION	RARE	3	2	8	Undead	Deathlord	Taunt. Deathrattle: Your opponent puts a minion from their deck into the battlefield.
+ICC_467	wild	ICECROWN	MINION	COMMON	3	2	4	Undead	Deathspeaker	Battlecry: Give a friendly minion Immune this turn.
+YOP_012	wild	1466	MINION	EPIC	3	2	5	Undead	Deathwarden	Deathrattles can't trigger.
+GDB_311	wild	1935	MINION	COMMON	3	2	4		Deep Space Curator	Spellburst: Get a random minion of the spell's Cost. Set its Cost to (0).
+EX1_102	wild	EXPERT1	MINION	RARE	3	1	4	Mech	Demolisher	At the start of your turn, deal 2 damage to a random enemy.
+ULD_719	wild	ULDUM	MINION	COMMON	3	1	1	Beast	Desert Hare	Battlecry: Summon two 1/1 Desert Hares.
+UNG_083	wild	UNGORO	MINION	RARE	3	0	3		Devilsaur Egg	Deathrattle: Summon a 5/5 Devilsaur.
+WC_027	wild	1525	MINION	COMMON	3	3	2		Devouring Ectoplasm	Deathrattle: Summon a 2/2 Adventurer with _a random bonus effect.
+REV_020	wild	1691	MINION	COMMON	3	2	3		Dinner Performer	Battlecry: Summon a random minion from your deck that you can afford to play.
+AV_124	wild	1626	MINION	COMMON	3	2	5		Direwolf Commander	Honorable Kill: Summon a 2/2 Wolf with Stealth.
+OG_162	wild	OG	MINION	RARE	3	2	2		Disciple of C'Thun	Battlecry: Deal 2 damage. Give your C'Thun +2/+2 (wherever it is).
+AT_083	wild	TGT	MINION	COMMON	3	3	3		Dragonhawk Rider	Inspire: Gain Windfury this turn.
+LOOT_132	wild	LOOTAPALOOZA	MINION	COMMON	3	4	3		Dragonslayer	Battlecry: Deal 6 damage to a Dragon.
+RLK_119	wild	1776	MINION	COMMON	3	3	4	Undead	Drakkari Embalmer	Battlecry: Give a friendly Undead Reborn.
+ICC_901	wild	ICECROWN	MINION	EPIC	3	1	5		Drakkari Enchanter	Your end of turn effects trigger twice.
+TRL_527	wild	TROLL	MINION	EPIC	3	3	4		Drakkari Trickster	Battlecry: Give each player a copy of a random card from their opponent's deck.
+DRG_088	wild	DRAGONS	MINION	EPIC	3	3	4	Beast	Dread Raven	Has +3 Attack for each other Dread Raven you_control.
+WORK_027	wild	1905	MINION	LEGENDARY	3	3	2	Elemental	Dreamplanner Zephrys	Battlecry: Choose a Travel Tour to get two potentially perfect cards from it.
+CS2_117	wild	EXPERT1	MINION	COMMON	3	3	3		Earthen Ring Farseer	Battlecry: Restore 3_Health.
+SCH_714	wild	1443	MINION	EPIC	3	3	4	Beast	Educated Elekk	Whenever a spell is played, this minion remembers it. Deathrattle: Shuffle the spells into your deck.
+UNG_076	wild	UNGORO	MINION	COMMON	3	3	1		Eggnapper	Deathrattle: Summon two 1/1 Raptors.
+BOT_550	wild	BOOMSDAY	MINION	COMMON	3	3	3		Electrowright	Battlecry: If you're holding a spell that costs (5) or more, gain +1/+1.
+EX1_170	wild	EXPERT1	MINION	RARE	3	2	3	Beast	Emperor Cobra	Poisonous
+SCH_157	wild	1443	MINION	EPIC	3	1	6		Enchanted Cauldron	Spellburst: Cast a random spell of the same Cost.
+RLK_952	wild	1776	MINION	EPIC	3	3	3		Enchanter	Enemy minions take double damage during your turn.
+SW_069	wild	1578	MINION	EPIC	3	2	3		Enthusiastic Banker	At the end of your turn, store a card from your deck. Deathrattle: Add the stored cards to your hand.
+SW_400	wild	1578	MINION	RARE	3	3	4		Entrapped Sorceress	Battlecry: If you control a _Quest, Discover a spell.
+WW_428	wild	1892	MINION	COMMON	3	4	3	Elemental	Eroded Sediment	Battlecry: If you played an Elemental last turn, Discover any Elemental from the past.
+GDB_877	wild	1935	MINION	COMMON	3	2	1		Escape Pod	Rush _Deathrattle: Give adjacent_ minions +1/+1 and Rush.
+GDB_310	wild	1935	MINION	COMMON	3	2	3		Ethereal Oracle	Spell Damage +1 Spellburst: Draw 2 spells.
+MIS_308	wild	1897	MINION	COMMON	3	2	4		Explodineer	At the end of your turn, shuffle a Bomb into your opponent's deck. When drawn, it explodes for 5 damage.
+AT_131	wild	TGT	MINION	LEGENDARY	3	3	4	Undead	Eydis Darkbane	Whenever you target this minion with a spell, deal 3 damage to a random enemy.
+DAL_744	wild	DALARAN	MINION	COMMON	3	5	1		Faceless Rager	Battlecry: Copy a friendly minion's Health.
+TTN_859	wild	1858	MINION	EPIC	3	3	3		Fate Splitter	Deathrattle: Get a copy of the last card your opponent played.
+CFM_609	wild	GANGS	MINION	EPIC	3	3	7		Fel Orc Soulfiend	At the start of your turn, deal 2 damage to this_minion.
+AT_115	wild	TGT	MINION	RARE	3	2	2		Fencing Coach	Battlecry: The next time you use your Hero Power, it costs (2) less.
+ETC_542	wild	1809	MINION	RARE	3	2	5		Festival Security	Taunt Finale: Force all enemy minions to attack this.
+DRG_060	wild	DRAGONS	MINION	COMMON	3	1	3	Elemental	Fire Hawk	Battlecry: Gain +1 Attack for each card in your opponent's hand.
+AT_129	wild	TGT	MINION	LEGENDARY	3	3	4	Undead	Fjola Lightbane	Whenever you target this minion with a spell, gain Divine Shield.
+tt_004	wild	EXPERT1	MINION	COMMON	3	2	3		Flesheating Ghoul	Whenever a minion dies, gain +1 Attack.
+DAL_747	wild	DALARAN	MINION	COMMON	3	3	4		Flight Master	Battlecry: Summon a 2/2 Gryphon for each player.
+SW_079	wild	1578	MINION	LEGENDARY	3	3	3		Flightmaster Dungar	Battlecry: Choose a flightpath and go Dormant.  Awaken with a bonus __when you complete it!
+TOY_897	wild	1897	MINION	RARE	3	2	4	Beast	Floppy Hydra	Deathrattle: Shuffle a copy of this into your deck with permanently doubled Attack and Health.
+GVG_084	wild	GVG	MINION	COMMON	3	1	4	Mech	Flying Machine	Windfury
+REV_378	wild	1691	MINION	COMMON	3	3	4		Forensic Duster	Battlecry: Your  opponent's minions  cost (1) more next turn.
+BT_714	wild	1414	MINION	COMMON	3	4	3		Frozen Shadoweaver	Battlecry: Freeze an_enemy.
+LOOT_388	wild	LOOTAPALOOZA	MINION	COMMON	3	3	3		Fungal Enchanter	Battlecry: Restore 2 Health to all friendly characters.
+WW_431	wild	1892	MINION	EPIC	3	1	5	Beast	Gattlesnake	At the end of your turn, __load two bullets that deal 1__ damage each. Deathrattle: _Fire at random enemies!
+ULD_214	wild	ULDUM	MINION	RARE	3	5	4	Undead	Generous Mummy	Reborn Your opponent's cards cost (1) less.
+UNG_814	wild	UNGORO	MINION	COMMON	3	2	2	Beast	Giant Wasp	Stealth  Poisonous
+UNG_946	wild	UNGORO	MINION	EPIC	3	3	3		Gluttonous Ooze	Battlecry: Destroy your opponent's weapon and gain Armor equal to its Attack.
+GVG_098	wild	GVG	MINION	COMMON	3	1	4		Gnomeregan Infantry	Charge Taunt
+GVG_092	wild	GVG	MINION	RARE	3	3	2		Gnomish Experimenter	Battlecry: Draw a card. If it's a minion, transform it into a Chicken.
+GVG_095	wild	GVG	MINION	RARE	3	2	4		Goblin Sapper	Has +4 Attack while your opponent has 6 or more cards in hand.
+DRG_059	wild	DRAGONS	MINION	COMMON	3	3	3		Goboglide Tech	Battlecry: If you control a_Mech, gain +1/+1 and_Rush.
+DED_523	wild	1578	MINION	COMMON	3	2	3	Pirate	Golakka Glutton	Battlecry: Destroy a Beast and gain +1/+1.
+ULD_188	wild	ULDUM	MINION	COMMON	3	2	2	Beast	Golden Scarab	Battlecry: Discover a 4-Cost card.
+VAC_955	wild	1905	MINION	LEGENDARY	3	3	3	Dragon	Gorgonzormu	Battlecry: Get a 2-Cost Cheese that summons three 1-Cost minions. It upgrades each turn.
+CFM_853	wild	GANGS	MINION	COMMON	3	2	4		Grimestreet Smuggler	Battlecry: Give a random minion in your hand +1/+1.
+AV_138	wild	1626	MINION	EPIC	3	4	2		Grimtotem Bounty Hunter	Battlecry: Destroy an enemy Legendary minion.
+DMF_062	wild	1466	MINION	COMMON	3	3	2	Elemental	Gyreworm	Battlecry: If you played an Elemental last turn, deal 3_damage.
+ICC_700	wild	ICECROWN	MINION	RARE	3	3	3	Undead	Happy Ghoul	Costs (0) if your hero was healed this turn.
+EX1_556	wild	EXPERT1	MINION	COMMON	3	2	3	Mech	Harvest Golem	Deathrattle: Summon a 2/1 Damaged Golem.
+RLK_970	wild	1776	MINION	EPIC	3	2	5		Hawkstrider Rancher	Whenever you play a  minion, give it +1/+1 and "Deathrattle: Summon a_ 1/1 Hawkstrider."
+DAL_090	wild	DALARAN	MINION	COMMON	3	3	3	Quilboar	Hench-Clan Sneak	Stealth
+WW_399	wild	1892	MINION	COMMON	3	4	3		High Noon Duelist	Deathrattle: Both players DRAW! Destroy the card that costs less.
+CFM_653	wild	GANGS	MINION	COMMON	3	4	3		Hired Gun	Taunt
+ULD_290	wild	ULDUM	MINION	EPIC	3	3	4		History Buff	Whenever you play a minion, give a random minion in your hand +1/+1.
+GVG_104	wild	GVG	MINION	EPIC	3	2	3		Hobgoblin	Whenever you play a 1-Attack minion, give it +2/+2.
+BAR_060	wild	1525	MINION	COMMON	3	3	2		Hog Rancher	Battlecry: Summon a 2/1 Hog with Rush.
+BAR_430	wild	1525	MINION	RARE	3	3	4		Horde Operative	Battlecry: Copy your opponent's Secrets and put them into play.
+VAC_938	wild	1905	MINION	COMMON	3	2	4	Pirate	Hozen Roughhouser	Whenever another friendly Pirate attacks, give it +1/+1.
+UNG_844	wild	UNGORO	MINION	RARE	3	4	8		Humongous Razorleaf	Can't attack.
+ICC_855	wild	ICECROWN	MINION	COMMON	3	4	4		Hyldnir Frostrider	Battlecry: Freeze your other minions.
+AT_092	wild	TGT	MINION	COMMON	3	5	2	Elemental	Ice Rager	
+GVG_089	wild	GVG	MINION	RARE	3	2	4		Illuminator	If you control a Secret at the end of your turn, restore 4 Health to your hero.
+EX1_597	wild	EXPERT1	MINION	RARE	3	1	5		Imp Master	At the end of your turn, deal 1 damage to this minion  and summon a 1/1 Imp.
+SW_055	wild	1578	MINION	COMMON	3	3	3		Impatient Shopkeep	Tradeable Rush
+DMF_079	wild	1466	MINION	COMMON	3	2	2		Inconspicuous Rider	Battlecry: Cast a Secret from your deck.
+ULD_250	wild	ULDUM	MINION	RARE	3	2	3		Infested Goblin	Taunt Deathrattle: Add two 1/1 Scarabs with Taunt to your hand.
+CS2_181	wild	EXPERT1	MINION	RARE	3	4	7		Injured Blademaster	Battlecry: Deal 4 damage to HIMSELF.
+REV_377	wild	1691	MINION	RARE	3	3	4		Invitation Courier	After a card is added to your hand from another class, copy it.
+DEEP_035	wild	1892	MINION	EPIC	3	4	3	Elemental	Iridescent Gyreworm	Deathrattle: Give each of your minions a random Bonus Effect.
+CS2_203	wild	EXPERT1	MINION	COMMON	3	2	1	Beast	Ironbeak Owl	Battlecry: Silence a_minion.
+CS2_141	wild	CORE	MINION	FREE	3	2	2		Ironforge Rifleman	Battlecry: Deal 1 damage.
+CS2_125	wild	CORE	MINION	FREE	3	3	3	Beast	Ironfur Grizzly	Taunt
+EX1_017	wild	EXPERT1	MINION	COMMON	3	4	2	Beast	Jungle Panther	Stealth
+DMF_081	wild	1466	MINION	RARE	3	4	4		K'thir Ritualist	Taunt Battlecry: Add a random 4-Cost minion to your opponent's hand.
+CFM_649	wild	GANGS	MINION	RARE	3	2	2		Kabal Courier	Battlecry: Discover a Mage, Priest, or Warlock card.
+BOT_606	wild	BOOMSDAY	MINION	COMMON	3	2	2	Mech	Kaboom Bot	Deathrattle: Deal 4_damage to a random enemy minion.
+LOOT_347	wild	LOOTAPALOOZA	MINION	COMMON	3	2	1		Kobold Apprentice	Battlecry: Deal 3 damage randomly split among all_enemies.
+AV_136	wild	1626	MINION	RARE	3	2	4		Kobold Taskmaster	Battlecry: Add 2 Armor Scraps to your hand that give +2 Health to a minion.
+AT_106	wild	TGT	MINION	RARE	3	4	3		Light's Champion	Battlecry: Silence a Demon.
+GVG_097	wild	GVG	MINION	RARE	3	2	3		Lil' Exorcist	Taunt Battlecry: Gain +1/+1 for each enemy Deathrattle minion.
+WW_433	wild	1892	MINION	COMMON	3	3	2		Linedance Partner	Battlecry: If you're holding another 3-Cost card, summon a random 3-Cost minion.
+DRG_068	wild	DRAGONS	MINION	COMMON	3	3	4	Elemental	Living Dragonbreath	Your minions can't be_Frozen.
+LOOT_124	wild	LOOTAPALOOZA	MINION	RARE	3	2	4		Lone Champion	Battlecry: If you control no other minions, gain Taunt and Divine Shield.
+YOP_003	wild	1466	MINION	RARE	3	3	4		Luckysoul Hoarder	Battlecry: Shuffle 2 Soul Fragments into your deck. Corrupt: Draw a card.
+DAL_773	wild	DALARAN	MINION	EPIC	3	1	6		Magic Carpet	After you play a 1-Cost minion, give it +1 Attack and Rush.
+CS2_118	wild	CORE	MINION	FREE	3	5	1	Elemental	Magma Rager	
+BAR_721	wild	1525	MINION	LEGENDARY	3	3	4		Mankrik	Battlecry: Help Mankrik find his wife! She was last seen somewhere in your deck.
+GIL_683	wild	GILNEAS	MINION	COMMON	3	5	4	Dragon	Marsh Drake	Battlecry: Summon a 2/1 Poisonous Drakeslayer for your opponent.
+TRL_530	wild	TROLL	MINION	EPIC	3	2	4		Masked Contender	Battlecry: If you control a_Secret, cast a Secret from_your deck.
+AT_117	wild	TGT	MINION	EPIC	3	4	2		Master of Ceremonies	Battlecry: If you have a minion with Spell Damage, gain +2/+2.
+TTN_734	wild	1858	MINION	EPIC	3	2	2	Mech	Mecha-Leaper	Magnetic Deathrattle: Give a friendly Mech +2/+2 and this Deathrattle.
+TTN_729	wild	1858	MINION	COMMON	3	3	3	Elemental	Melted Maker	After you Forge a card, get a copy of it.
+TOY_646	wild	1897	MINION	COMMON	3	1	3		Messmaker	Lifesteal, Taunt Deathrattle: Deal 1 damage to all enemies.
+ETC_422	wild	1809	MINION	RARE	3	2	4	Mech	Metrognome	After you play a {0}-Cost card, draw a {1}-Cost card. (Then increase!)
+BOT_535	wild	BOOMSDAY	MINION	COMMON	3	2	1		Microtech Controller	Battlecry: Summon two 1/1 Microbots.
+ICC_902	wild	ICECROWN	MINION	RARE	3	2	5	Undead	Mindbreaker	Hero Powers are disabled.
+GVG_109	wild	GVG	MINION	EPIC	3	3	1		Mini-Mage	Stealth Spell Damage +1
+ULD_229	wild	ULDUM	MINION	EPIC	3	3	3		Mischief Maker	Battlecry: Swap the top card of your deck with your_opponent's.
+VAC_523	wild	1905	MINION	EPIC	3	2	3		Mixologist	Battlecry: Craft a custom 1-Cost Potion.
+BAR_076	wild	1525	MINION	RARE	3	3	5		Mor'shan Watch Post	Can't attack. After your opponent plays a minion, _summon a 2/2 Grunt.
+KAR_044	wild	KARA	MINION	LEGENDARY	3	1	1		Moroes	Stealth At the end of your turn, summon a 1/1 Steward.
+REV_022	wild	1691	MINION	LEGENDARY	3	3	4	Murloc	Murloc Holmes	Battlecry: Solve 3 Clues  about your opponent's cards  to get copies of them.
+RLK_834	wild	1776	MINION	COMMON	3	2	4	Undead	Nerubian Vizier	Battlecry: Discover a spell. If a friendly Undead died after your last turn, it costs (2) less.
+GDB_143	wild	1935	MINION	LEGENDARY	3	3	3		Nexus-Prince Shaffar	Spellburst: Give a minion in your hand +3/+3 and this Spellburst (unless it already has these effects).
+SW_074	wild	1578	MINION	EPIC	3	2	3		Nobleman	Battlecry: Create a Golden copy of a random card in your hand.
+SW_064	wild	1578	MINION	COMMON	3	3	3		Northshire Farmer	Battlecry: Choose a friendly Beast. Shuffle three 3/3 copies_into_your_deck.
+TOY_340	wild	1897	MINION	COMMON	3	2	3		Nostalgic Initiate	Miniaturize The first time you cast a spell, gain +2/+2.
+TOY_520	wild	1897	MINION	RARE	3	2	2	Demon	Observer of Mysteries	Battlecry: Cast 2 random Secrets. At the start of your turn, destroy them.
+GVG_065	wild	GVG	MINION	COMMON	3	4	4		Ogre Brute	50% chance to attack the wrong enemy.
+WW_418	wild	1892	MINION	COMMON	3	4	4		Ogre-Gang Outlaw	Rush 50% chance to attack the wrong enemy.
+TRL_546	wild	TROLL	MINION	COMMON	3	3	5	Beast	Ornery Tortoise	Battlecry: Deal 5 damage to your hero.
+ETC_420	wild	1809	MINION	COMMON	3	2	2		Outfit Tailor	Battlecry: Give a friendly minion Attack and Health equal to this minion's.
+BT_730	wild	1414	MINION	COMMON	3	1	6		Overconfident Orc	Taunt While at full Health, this has +2 Attack.
+VAC_444	wild	1905	MINION	COMMON	3	3	3		Overplanner	Battlecry: Choose three cards from your deck to put on top in that order.
+SW_057	wild	1578	MINION	COMMON	3	5	6		Package Runner	Can only attack if you have at least 8 cards in hand.
+KAR_030a	wild	KARA	MINION	COMMON	3	1	3	Beast	Pantry Spider	Battlecry: Summon a 1/3 Spider.
+ETC_326	wild	1809	MINION	COMMON	3	3	4		Paparazzi	Battlecry: Discover a Legendary minion.
+GDB_343	wild	1935	MINION	RARE	3	2	5	Elemental	Perplexing Anomaly	Rush, Taunt, ...Stealth?
+GIL_207	wild	GILNEAS	MINION	RARE	3	2	4	Undead	Phantom Militia	Echo Taunt
+ETC_113	wild	1809	MINION	LEGENDARY	3	3	3		Photographer Fizzle	Battlecry: Take a Snapshot of your current hand and shuffle it into your deck. (Once per game)
+AV_309	wild	1626	MINION	COMMON	3	4	1	Demon	Piggyback Imp	Deathrattle: Summon a 4/1 Imp.
+TOY_517	wild	1897	MINION	COMMON	3	2	3	Murloc	Plucky Paintfin	Poisonous Battlecry: Draw a Rush minion.
+AV_102	wild	1626	MINION	EPIC	3	3	3	Mech	Popsicooler	Deathrattle: Freeze two random enemy minions.
+REV_018	wild	1691	MINION	LEGENDARY	3	3	4		Prince Renathal	Your deck size and starting Health are 40.
+ICC_852	wild	ICECROWN	MINION	LEGENDARY	3	3	3	Undead	Prince Taldaram	Battlecry: If your deck has_no 3-Cost cards, transform into a 3/3 copy of a minion.
+UNG_001	wild	UNGORO	MINION	COMMON	3	2	2	Beast	Pterrordax Hatchling	Battlecry: Adapt.
+TSC_002	wild	1658	MINION	COMMON	3	3	4	Pirate	Pufferfist	After your hero attacks, deal 1 damage to all enemies.
+GIL_201	wild	GILNEAS	MINION	COMMON	3	2	4		Pumpkin Peasant	Lifesteal Each turn this is in your hand, swap its Attack and Health.
+EX1_044	wild	EXPERT1	MINION	RARE	3	2	2		Questing Adventurer	Whenever you play a card, gain +1/+1.
+EX1_412	wild	EXPERT1	MINION	COMMON	3	3	3		Raging Worgen	Has +1 Attack and Windfury while damaged.
+BAR_061	wild	1525	MINION	COMMON	3	4	3	Pirate	Ratchet Privateer	Battlecry: Give your weapon +1 Attack.
+GIL_212	wild	GILNEAS	MINION	COMMON	3	2	1		Ravencaller	Battlecry: Add two random 1-Cost minions to your hand.
+TTN_754	wild	1858	MINION	COMMON	3	2	5	Beast	Ravenous Kraken	Battlecry: Destroy a friendly minion. Deathrattle: Summon a copy of it.
+CS2_196	wild	CORE	MINION	FREE	3	2	3		Razorfen Hunter	Battlecry: Summon a 1/1_Boar.
+TTN_924	wild	1858	MINION	EPIC	3	2	4	Dragon	Razorscale	Cards can't cost less than (2).
+TSC_640	wild	1658	MINION	COMMON	3	3	2	Elemental	Reefwalker	Battlecry and Deathrattle: Summon a 1/1 Piranha Swarmer.
+AV_256	wild	1626	MINION	COMMON	3	2	4		Reflecto Engineer	Battlecry: Swap the Attack and Health of all minions in both players' hands.
+TTN_733	wild	1858	MINION	COMMON	3	2	4	Beast	Relentless Worg	Rush After this attacks and kills a minion, restore this to full Health.
+GDB_132	wild	1935	MINION	RARE	3	4	2	Demon	Relentless Wrathguard	Battlecry: Deal 2 damage to an enemy minion. If it dies, Discover a Demon.
+JAM_033	wild	1809	MINION	COMMON	3	3	3		Remixed Musician	Rush Gains an extra effect in your hand that changes each turn.
+SCH_146	wild	1443	MINION	RARE	3	2	4		Robes of Protection	Your minions have Elusive.
+ETC_107	wild	1809	MINION	COMMON	3	1	5	Quilboar	Rowdy Fan	Battlecry: Choose a minion. It has +4 Attack while this is alive.
+TOY_943	wild	1897	MINION	COMMON	3	2	5		Rumble Enthusiast	After you play the left- or right-most card in your hand, deal 1 damage to a random enemy.
+LOOT_389	wild	LOOTAPALOOZA	MINION	EPIC	3	1	3		Rummaging Kobold	Battlecry: Return one of your destroyed weapons to your hand.
+BOT_700	wild	BOOMSDAY	MINION	LEGENDARY	3	2	3	Mech	SN1P-SN4P	Magnetic, Echo Deathrattle: Summon two 1/1 Microbots.
+AT_086	wild	TGT	MINION	RARE	3	4	3		Saboteur	Battlecry: Your opponent's Hero Power costs (5) more next turn.
+VAC_937	wild	1905	MINION	COMMON	3	2	4	Pirate	Sailboat Captain	Battlecry: Give a friendly Pirate Windfury.
+DRG_081	wild	DRAGONS	MINION	COMMON	3	3	3		Scalerider	Battlecry: If you're holding a Dragon, deal 2 damage.
+EX1_020	wild	EXPERT1	MINION	COMMON	3	3	1		Scarlet Crusader	Divine Shield
+RLK_900	wild	1776	MINION	COMMON	3	5	4	Undead	Scourge Rager	Reborn Battlecry: Die.
+TSC_646	wild	1658	MINION	COMMON	3	2	4		Seascout Operator	Battlecry: If you control a Mech, summon two 2/1 Mechafish.
+CFM_341	wild	GANGS	MINION	LEGENDARY	3	1	1	Undead	Sergeant Sally	Deathrattle: Deal damage equal to this minion's Attack to all enemy minions.
+LOOT_069	wild	LOOTAPALOOZA	MINION	COMMON	3	1	1		Sewer Crawler	Battlecry: Summon a 2/3_Giant Rat.
+FP1_005	wild	NAXX	MINION	EPIC	3	2	2		Shade of Naxxramas	Stealth. At the start of your turn, gain +1/+1.
+ICC_702	wild	ICECROWN	MINION	RARE	3	3	1	Undead	Shallow Gravedigger	Deathrattle: Add a random Deathrattle minion to your_hand.
+TTN_712	wild	1858	MINION	COMMON	3	3	3	Beast	Sharp-Eyed Seeker	Battlecry: If there is a card in your deck that didn't start there, draw it.
+EX1_019	wild	CORE	MINION	FREE	3	3	2		Shattered Sun Cleric	Battlecry: Give a friendly minion +1/+1.
+LOOT_394	wild	LOOTAPALOOZA	MINION	RARE	3	1	2		Shrieking Shroom	At the end of your turn, summon a random 1-Cost minion.
+AT_095	wild	TGT	MINION	COMMON	3	2	2		Silent Knight	Stealth Divine Shield
+OG_034	wild	OG	MINION	RARE	3	3	5	Beast	Silithid Swarmer	Can only attack if your hero attacked this turn.
+CS2_127	wild	CORE	MINION	FREE	3	1	4	Beast	Silverback Patriarch	Taunt
+RLK_218	wild	1776	MINION	COMMON	3	2	2		Silvermoon Arcanist	Spell Damage +2 Battlecry: Your spells can’t target heroes this turn.
+RLK_518	wild	1776	MINION	COMMON	3	2	5		Silvermoon Sentinel	Taunt Manathirst (@): Gain +2/+2 and Divine Shield.
+TOY_528	wild	1897	MINION	COMMON	3	2	4	Mech	Sing-Along Buddy	Your Hero Power triggers twice.
+YOD_028	wild	1403	MINION	COMMON	3	2	2		Skydiving Instructor	Battlecry: Summon a 1-Cost minion from your deck.
+TSC_013	wild	1658	MINION	COMMON	3	2	4	Murloc	Slimescale Diver	Dormant for 1 turn. Rush, Poisonous
+TSC_926	wild	1658	MINION	EPIC	3	2	4	Beast	Smothering Starfish	Battlecry: Silence ALL other minions.
+TID_710	wild	1658	MINION	RARE	3	3	3	Beast	Snapdragon	Battlecry: Give all Battlecry minions in your deck +1/+1.
+AV_112	wild	1626	MINION	RARE	3	3	4		Snowblind Harpy	Battlecry: If you're holding a Frost spell, gain 5 Armor.
+OG_256	wild	OG	MINION	COMMON	3	2	2		Spawn of N'Zoth	Deathrattle: Give your minions +1/+1.
+SCH_182	wild	1443	MINION	LEGENDARY	3	1	4		Speaker Gidra	Rush, Windfury Spellburst: Gain Attack and Health equal to the spell's Cost.
+GVG_044	wild	GVG	MINION	COMMON	3	3	4	Mech	Spider Tank	
+BOT_308	wild	BOOMSDAY	MINION	COMMON	3	2	1	Mech	Spring Rocket	Battlecry: Deal 2 damage.
+OG_327	wild	OG	MINION	COMMON	3	2	4		Squirming Tentacle	Taunt
+TTN_718	wild	1858	MINION	RARE	3	4	3	Dragon	Starlight Whelp	Battlecry: Get a random card from your starting hand.
+ETC_089	wild	1809	MINION	RARE	3	5	6	Elemental	Static Waveform	At the start of EACH turn, lose 1 Attack or Health (chosen randomly).
+LOOT_125	wild	LOOTAPALOOZA	MINION	COMMON	3	1	1	Beast	Stoneskin Basilisk	Divine Shield  Poisonous
+FP1_027	wild	NAXX	MINION	COMMON	3	1	4	Undead	Stoneskin Gargoyle	At the start of your turn, restore this minion to full Health.
+RLK_219	wild	1776	MINION	COMMON	3	2	4		Sunfury Clergy	Battlecry: Restore 3 Health to all friendly characters. Manathirst (6): Restore 6 Health instead.
+BAR_025	wild	1525	MINION	COMMON	3	3	4		Sunwell Initiate	Frenzy: Gain Divine Shield.
+TOY_307	wild	1897	MINION	COMMON	3	3	3	Elemental	Sweetened Snowflurry	Miniaturize Battlecry: Get 2 random Temporary Frost spells.
+GIL_213	wild	GILNEAS	MINION	COMMON	3	3	4		Tanglefur Mystic	Battlecry: Add a random 2-Cost minion to each player's hand.
+EX1_390	wild	EXPERT1	MINION	COMMON	3	2	3		Tauren Warrior	Taunt Has +3 Attack while damaged.
+BT_126	wild	1414	MINION	LEGENDARY	3	3	4	Undead	Teron Gorefiend	Battlecry: Destroy all other friendly minions. Deathrattle: Resummon them with +1/+1.
+VAC_946	wild	1905	MINION	COMMON	3	2	1	Undead	Terrible Chef	Battlecry: Summon a 0/2 Nerubian Egg. Deathrattle: Destroy it.
+BT_159	wild	1414	MINION	COMMON	3	3	7	Demon	Terrorguard Escapee	Battlecry: Summon three 1/1 Huntresses for your_opponent.
+UNG_843	wild	UNGORO	MINION	LEGENDARY	3	3	4		The Voraxx	After you cast a spell on this minion, summon a 1/1 Plant and cast another copy on it.
+EX1_021	wild	EXPERT1	MINION	COMMON	3	2	3		Thrallmar Farseer	Windfury
+UNG_082	wild	UNGORO	MINION	COMMON	3	3	3	Beast	Thunder Lizard	Battlecry: If you played an_Elemental last turn, Adapt.
+MAW_032	wild	1691	MINION	EPIC	3	2	5	Undead	Tight-Lipped Witness	Secrets can't be revealed.
+GVG_102	wild	GVG	MINION	COMMON	3	3	3		Tinkertown Technician	Battlecry: If you have a Mech, gain +1/+1 and add a Spare Part to your hand.
+EX1_083	wild	EXPERT1	MINION	LEGENDARY	3	3	3		Tinkmaster Overspark	Battlecry: Transform another random minion into a 5/5 Devilsaur  or a 1/1 Squirrel.
+CFM_655	wild	GANGS	MINION	COMMON	3	4	3		Toxic Sewer Ooze	Battlecry: Remove 1 Durability from your opponent's weapon.
+SW_307	wild	1578	MINION	COMMON	3	2	3		Traveling Merchant	Tradeable Battlecry: Gain +1/+1 for each other friendly _minion you control.
+TSC_938	wild	1658	MINION	COMMON	3	1	5	Naga	Treasure Guard	Taunt Deathrattle: Draw a card.
+TTN_832	wild	1858	MINION	COMMON	3	4	4		Trogg Exile	Rush Battlecry: Deal 4 damage to your hero.
+OG_286	wild	OG	MINION	COMMON	3	3	4		Twilight Elder	At the end of your turn, give your C'Thun +1/+1 (wherever it is).
+TSC_960	wild	1658	MINION	RARE	3	2	1	Murloc	Twin-fin Fin Twin	Rush. Battlecry: Summon a copy of this.
+SW_036	wild	1578	MINION	RARE	3	2	4		Two-Faced Investor	At the end of your turn, reduce the Cost of a card in your hand by (1). (50% chance to increase.)
+GDB_330	wild	1935	MINION	COMMON	3	5	1	Demon	Ur'zul Rager	Lifesteal  Spellburst: Attack a random enemy minion.
+BAR_065	wild	1525	MINION	COMMON	3	1	3	Beast	Venomous Scorpid	Poisonous Battlecry: Discover a spell.
+UNG_075	wild	UNGORO	MINION	RARE	3	3	3	Beast	Vicious Fledgling	After this minion attacks a_hero, Adapt.
+KAR_712	wild	KARA	MINION	COMMON	3	4	3		Violet Illusionist	During your turn, your hero is Immune.
+LOOT_529	wild	LOOTAPALOOZA	MINION	EPIC	3	3	3	Demon	Void Ripper	Battlecry: Swap the Attack and Health of all_other_minions.
+GIL_614	wild	GILNEAS	MINION	EPIC	3	1	1		Voodoo Doll	Battlecry: Choose a minion. Deathrattle: Destroy the chosen minion.
+SCH_142	wild	1443	MINION	RARE	3	1	3		Voracious Reader	At the end of your turn, draw until you have 3 cards.
+ICC_067	wild	ICECROWN	MINION	COMMON	3	3	1	Undead	Vryghoul	Deathrattle: If it's your opponent's turn, summon a 2/2 Ghoul.
+ULD_209	wild	ULDUM	MINION	EPIC	3	2	3		Vulpera Scoundrel	Battlecry: Discover a spell or pick a mystery choice.
+GIL_680	wild	GILNEAS	MINION	COMMON	3	3	3		Walnut Sprite	Echo
+ONY_003	wild	1626	MINION	EPIC	3	1	5		Whelp Bonker	Frenzy and Honorable Kill: Draw a card.
+GIL_819	wild	GILNEAS	MINION	EPIC	3	0	4		Witch's Cauldron	After a friendly minion dies, add a random Shaman spell to your hand.
+CS2_124	wild	CORE	MINION	FREE	3	3	1		Wolfrider	Charge
+ETC_098	wild	1809	MINION	RARE	3	3	4		Worgen Roadie	Battlecry: Summon a 0/3 Instrument Case for your opponent. (Break it for a random weapon!)
+LOOT_516	wild	LOOTAPALOOZA	MINION	LEGENDARY	3	2	2	Naga	Zola the Gorgon	Battlecry: Choose a friendly minion. Add a Golden copy of it to your hand.
+KAR_095	wild	KARA	MINION	COMMON	3	3	3	Mech	Zoobot	Battlecry: Give a random friendly Beast, Dragon, and Murloc +1/+1.
+OG_150	wild	OG	MINION	COMMON	4	3	5		Aberrant Berserker	Has +2 Attack while damaged.
+GDB_450	wild	1935	MINION	EPIC	4	4	4		Ace Wayfinder	Battlecry: Gain two random Bonus Effects. The next Draenei you play gains them as well.
+TTN_717	wild	1858	MINION	LEGENDARY	4	4	4		Algalon the Observer	Battlecry: Replace your Hero Power with Algalon's Vision.
+TSC_067	wild	1658	MINION	LEGENDARY	4	4	5		Ambassador Faelin	Battlecry: Put 3 Colossal minions on the bottom of your deck.
+EX1_057	wild	EXPERT1	MINION	COMMON	4	5	4		Ancient Brewmaster	Battlecry: Return a friendly minion from the battlefield to your hand.
+EX1_584	wild	EXPERT1	MINION	RARE	4	2	5		Ancient Mage	Battlecry: Give adjacent_minions Spell_Damage +1.
+LOE_110	wild	LOE	MINION	RARE	4	7	4	Undead	Ancient Shade	Battlecry: Shuffle an 'Ancient Curse' into your deck that deals 7 damage to you when drawn.
+TTN_713	wild	1858	MINION	RARE	4	2	5	Beast	Angry Helhound	Rush Has +4 Attack on your turn.
+KAR_710	wild	KARA	MINION	COMMON	4	3	2		Arcanosmith	Battlecry: Summon a 0/5 minion with Taunt.
+DAL_558	wild	DALARAN	MINION	LEGENDARY	4	2	6		Archmage Vargoth	At the end of your turn, cast a spell you've cast this turn (targets are random).
+TRL_517	wild	TROLL	MINION	COMMON	4	2	3		Arena Fanatic	Battlecry: Give all minions in your hand +1/+1.
+TRL_525	wild	TROLL	MINION	COMMON	4	0	4		Arena Treasure Chest	Deathrattle: Draw 2 cards.
+GDB_100	wild	1935	MINION	RARE	4	3	4		Arkonite Defense Crystal	Taunt Deathrattle: Gain 4 Armor. Starship Piece
+AT_108	wild	TGT	MINION	RARE	4	5	3	Beast	Armored Warhorse	Battlecry: Reveal a minion in each deck. If yours costs more, gain Charge.
+WW_360	wild	1892	MINION	RARE	4	2	3		Azerite Chain Gang	Taunt Battlecry and Quickdraw: Summon a copy of this.
+TSC_017	wild	1658	MINION	COMMON	4	4	4	Naga	Baba Naga	Battlecry: If you've cast a spell while holding this, deal 3 damage.
+CFM_658	wild	GANGS	MINION	RARE	4	4	4		Backroom Bouncer	Whenever a friendly minion dies, gain +1 Attack.
+FP1_031	wild	NAXX	MINION	LEGENDARY	4	1	7	Undead	Baron Rivendare	Your minions trigger their Deathrattles twice.
+YOP_005	wild	1466	SPELL	COMMON	4				Barricade	Summon a 2/4 Guard with Taunt. If it's_your only minion, summon another.
+OG_322	wild	OG	MINION	RARE	4	2	5	Pirate	Blackwater Pirate	Your weapons cost (2) less.
+TSC_032	wild	1658	MINION	LEGENDARY	4	2	6		Blademaster Okani	Battlecry: Secretly choose to Counter the next minion or spell your opponent plays while this is alive.
+BAR_078	wild	1525	MINION	LEGENDARY	4	1	6		Blademaster Samuro	Rush Frenzy: Deal damage equal to this minion's Attack _to all enemy minions.
+ULD_727	wild	ULDUM	MINION	EPIC	4	4	4	Undead	Body Wrapper	Battlecry: Discover a friendly minion that died this game. Shuffle it into your deck.
+ULD_275	wild	ULDUM	MINION	COMMON	4	2	5	Undead	Bone Wraith	Taunt Reborn
+GVG_068	wild	GVG	MINION	COMMON	4	3	5		Burly Rockjaw Trogg	Whenever your opponent casts a spell, gain +2 Attack.
+BT_717	wild	1414	MINION	COMMON	4	5	2	Beast	Burrowing Scorpid	Battlecry: Deal 2 damage. If that kills the target, gain Stealth.
+ETC_543	wild	1809	MINION	COMMON	4	3	3		Candleraiser	Divine Shield Finale: Give adjacent minions Divine Shield.
+TOY_391	wild	1897	MINION	COMMON	4	3	4		Caricature Artist	Battlecry: Draw a minion that costs (5) or more. Give it a funny mustache!
+VAC_935	wild	1905	MINION	EPIC	4	5	4	Beast	Carry-On Grub	Battlecry: Get a 1-Cost Suitcase. Pack the top 2 _cards of your deck into it.
+SW_073	wild	1578	MINION	EPIC	4	3	6		Cheesemonger	Whenever your opponent casts a spell, add a random spell with the same Cost to your hand.
+CS2_182	wild	CORE	MINION	FREE	4	4	5		Chillwind Yeti	
+DMF_532	wild	1466	MINION	COMMON	4	4	5	All	Circus Amalgam	Taunt This has all minion types.
+DMF_174	wild	1466	MINION	COMMON	4	3	4		Circus Medic	Battlecry: Restore 4 Health. Corrupt: Deal 4 damage instead.
+TID_744	wild	1658	MINION	RARE	4	5	4	Beast	Coilfang Constrictor	Battlecry: Look at 3 cards in your opponent's hand  and choose one. It can't be played next turn.
+ULD_198	wild	ULDUM	MINION	RARE	4	3	10		Conjured Mirage	Taunt At the start of your turn, shuffle this minion into your deck.
+BOT_562	wild	BOOMSDAY	MINION	COMMON	4	4	4	Mech	Coppertail Imposter	Battlecry: Gain Stealth until your next turn.
+ICC_912	wild	ICECROWN	MINION	EPIC	4	3	3	Undead	Corpsetaker	Battlecry: Gain Taunt if your deck has a Taunt minion. Repeat for Divine Shield, Lifesteal, Windfury.
+ETC_110	wild	1809	MINION	EPIC	4	3	3		Cover Artist	Battlecry: Transform into a 3/3 copy of a minion.
+SCH_232	wild	1443	MINION	COMMON	4	3	6	Dragon	Crimson Hothead	Spellburst: Gain +1 Attack and Taunt.
+BAR_075	wild	1525	MINION	EPIC	4	4	6		Crossroads Watch Post	Can't attack. Whenever your opponent casts a spell, give your minions +1/+1.
+AT_121	wild	TGT	MINION	EPIC	4	4	4		Crowd Favorite	Whenever you play a card with Battlecry, gain +1/+1.
+OG_295	wild	OG	MINION	COMMON	4	4	4		Cult Apothecary	Battlecry: For each enemy minion, restore 2 Health to your hero.
+EX1_595	wild	EXPERT1	MINION	COMMON	4	4	2		Cult Master	After a friendly minion dies, draw a card.
+LOOT_233	wild	LOOTAPALOOZA	MINION	COMMON	4	5	1		Cursed Disciple	Deathrattle: Summon a 5/1 Revenant.
+OG_337	wild	OG	MINION	EPIC	4	3	3		Cyclopian Horror	Taunt. Battlecry: Gain      +1 Health for each enemy minion.
+WW_397	wild	1892	MINION	COMMON	4	3	3	Elemental	Dang-Blasted Elemental	Taunt Deathrattle: Deal 2 damage to all minions except friendly Elementals.
+CFM_851	wild	GANGS	MINION	COMMON	4	3	3		Daring Reporter	Whenever your opponent draws a card, gain +1/+1.
+EX1_046	wild	EXPERT1	MINION	COMMON	4	4	4		Dark Iron Dwarf	Battlecry: Give a minion +2_Attack this turn.
+BAR_027	wild	1525	MINION	COMMON	4	5	7		Darkspear Berserker	Deathrattle: Deal 5 damage to your hero.
+ICC_810	wild	ICECROWN	MINION	EPIC	4	3	3	Undead	Deathaxe Punisher	Battlecry: Give a random Lifesteal minion in your hand +2/+2.
+EX1_093	wild	EXPERT1	MINION	RARE	4	2	3		Defender of Argus	Battlecry: Give adjacent minions +1/+1 and Taunt.
+DRG_050	wild	DRAGONS	MINION	COMMON	4	2	2		Devoted Maniac	Rush Battlecry: Invoke Galakrond.
+BT_728	wild	1414	MINION	COMMON	4	3	3	Demon	Disguised Wanderer	Deathrattle: Summon a 9/1 Inquisitor.
+REV_901	wild	1691	MINION	RARE	4	4	5	Undead	Dispossessed Soul	Battlecry: If you control a location, Discover a copy of a card in your deck.
+SCH_143	wild	1443	MINION	COMMON	4	5	1	Elemental	Divine Rager	Divine Shield
+GDB_129	wild	1935	MINION	EPIC	4	4	4	Demon	Doommaiden	Battlecry: Draw a card from your opponent's deck. If you don't play it this turn, put it back.
+BRM_020	wild	BRM	MINION	COMMON	4	3	5	Dragon	Dragonkin Sorcerer	Whenever you target this minion with a spell, gain +1/+1.
+EX1_025	wild	CORE	MINION	FREE	4	2	4		Dragonling Mechanic	Battlecry: Summon a 2/1 Mechanical Dragonling.
+DRG_063	wild	DRAGONS	MINION	RARE	4	4	4		Dragonmaw Poacher	Battlecry: If your opponent controls a Dragon, gain +4/+4 and Rush.
+AV_100	wild	1626	MINION	LEGENDARY	4	4	4		Drek'Thar	Battlecry: If this costs more than every minion in your deck, summon one of those minions.
+ETC_080	wild	1809	MINION	LEGENDARY	4	4	4		E.T.C., Band Manager	While building your deck, assemble a band of 3 cards. _Battlecry: Discover one!
+OG_254	wild	OG	MINION	RARE	4	2	4		Eater of Secrets	Battlecry: Destroy all enemy Secrets. Gain +1/+1 for each.
+LOOT_118	wild	LOOTAPALOOZA	MINION	RARE	4	3	4	Dragon	Ebon Dragonsmith	Battlecry: Reduce the Cost of a random weapon in your hand by (2).
+LOE_107	wild	LOE	MINION	RARE	4	7	7		Eerie Statue	Can’t attack unless it’s the only minion on the battlefield.
+LOE_079	wild	LOE	MINION	LEGENDARY	4	3	5		Elise Starseeker	Battlecry: Shuffle the 'Map to the Golden Monkey'   into your deck.
+GVG_107	wild	GVG	MINION	EPIC	4	3	2	Mech	Enhance-o Mechano	Battlecry: Give your other minions Windfury, Taunt, or Divine Shield (at random).
+YOD_006	wild	1403	MINION	EPIC	4	3	5	Beast	Escaped Manasaber	Stealth Whenever this attacks, gain 1 Mana Crystal this turn only.
+DRG_073	wild	DRAGONS	MINION	COMMON	4	5	4	Dragon	Evasive Feywing	Can't be targeted by spells or Hero Powers.
+AT_114	wild	TGT	MINION	COMMON	4	5	4		Evil Heckler	Taunt
+OG_082	wild	OG	MINION	COMMON	4	2	2		Evolved Kobold	Spell Damage +2
+TSC_911	wild	1658	MINION	COMMON	4	3	6		Excavation Specialist	Battlecry: Dredge. Reduce its Cost by (1).
+BOT_532	wild	BOOMSDAY	MINION	COMMON	4	3	2	Mech	Explodinator	Battlecry: Summon two 0/2 Goblin Bombs.
+OG_174	wild	OG	MINION	EPIC	4	1	1		Faceless Shambler	Taunt Battlecry: Copy a friendly minion's Attack and Health.
+DMF_190	wild	1466	MINION	COMMON	4	3	5	Elemental	Fantastic Firebird	Windfury
+BT_010	wild	1414	MINION	COMMON	4	4	4	Murloc	Felfin Navigator	Battlecry: Give your other Murlocs +1/+1.
+GIL_527	wild	GILNEAS	MINION	COMMON	4	1	6	Demon	Felsoul Inquisitor	Lifesteal Taunt
+SCH_707	wild	1443	MINION	COMMON	4	4	3	Murloc	Fishy Flyer	Rush. Deathrattle: Add a_4/3 Ghost with Rush to_your hand.
+TOY_102	wild	LEGACY	MINION	RARE	4	2	5		Footman	Taunt Adjacent minions are Immune while attacking.
+ETC_336	wild	1809	MINION	EPIC	4	2	2	Beast	Freebird	Charge Battlecry: Gain +1/+1 for each other Freebird you've played this game.@ (@)
+YOD_032	wild	1403	MINION	RARE	4	3	3	Demon	Frenzied Felwing	Costs (1) less for each damage dealt to your opponent this turn.
+AT_093	wild	TGT	MINION	COMMON	4	2	6		Frigid Snobold	Spell Damage +1
+DRG_257	wild	DRAGONS	MINION	LEGENDARY	4	5	4		Frizz Kindleroost	Battlecry: Reduce the Cost of Dragons in your deck by_(2).
+AV_134	wild	1626	MINION	RARE	4	3	3		Frostwolf Warmaster	Costs (1) less for each card you've played this turn.
+AV_128	wild	1626	MINION	EPIC	4	6	7	Beast	Frozen Mammoth	This is Frozen until you cast a Fire spell.
+WW_398	wild	1892	MINION	COMMON	4	3	4	Undead	Gaslight Gatekeeper	Battlecry: Shuffle your hand into your deck, then draw that many cards.
+ONY_002	wild	1626	MINION	RARE	4	4	5		Gear Grubber	Taunt. If you end your turn with any unspent Mana, reduce this card's Cost by (1).
+UNG_089	wild	UNGORO	MINION	EPIC	4	5	4	Beast	Gentle Megasaur	Battlecry: Adapt your_Murlocs.
+CFM_808	wild	GANGS	MINION	LEGENDARY	4	5	4	Undead	Genzo, the Shark	Whenever this attacks, both players draw until they have 3 cards.
+TOY_670	wild	1897	MINION	COMMON	4	2	1		Giggling Toymaker	Deathrattle: Summon two 1/2 Mechs with Taunt and Divine Shield.
+CS2_147	wild	CORE	MINION	FREE	4	2	4		Gnomish Inventor	Battlecry: Draw a card.
+AT_122	wild	TGT	MINION	LEGENDARY	4	4	4		Gormok the Impaler	Battlecry: If you have at least 4 other minions, deal 4 damage.
+YOD_035	wild	1403	MINION	LEGENDARY	4	2	3		Grand Lackey Erkh	After you play a Lackey, add a Lackey to your hand.
+ICC_097	wild	ICECROWN	MINION	COMMON	4	4	4	Elemental	Grave Shambler	Whenever your weapon is destroyed, gain +1/+1.
+TRL_096	wild	TROLL	MINION	LEGENDARY	4	4	5		Griftah	Battlecry: Discover two cards. Give one to your opponent at random.
+VAC_959	wild	1905	MINION	LEGENDARY	4	4	5		Griftah, Trusted Vendor	Battlecry: Discover an amazing Amulet to give to both players. (The enemy's is a phony version!)
+ICC_026	wild	ICECROWN	MINION	COMMON	4	2	4	Undead	Grim Necromancer	Battlecry: Summon two 1/1 Skeletons.
+JAM_035	wild	1809	MINION	EPIC	4	5	4		Grimtotem Buzzkill	Battlecry: Discard a weapon to draw 3 cards.
+BAR_070	wild	1525	MINION	COMMON	4	3	3		Gruntled Patron	Frenzy: Summon another Gruntled Patron.
+SW_061	wild	1578	MINION	COMMON	4	3	4		Guild Trader	Tradeable Spell Damage +2
+TRL_010	wild	TROLL	MINION	COMMON	4	3	5		Half-Time Scavenger	Stealth Overkill: Gain 3 Armor.
+BOT_555	wild	BOOMSDAY	MINION	LEGENDARY	4	5	6		Harbinger Celestia	Stealth After your opponent plays a minion, become a copy of it.
+DAL_058	wild	DALARAN	MINION	RARE	4	3	8	Mech	Hecklebot	Taunt Battlecry: Your opponent summons a minion from their deck.
+DAL_087	wild	DALARAN	MINION	EPIC	4	3	3		Hench-Clan Hag	Battlecry: Summon two 1/1 Amalgams with all minion types.
+AV_101	wild	1626	MINION	COMMON	4	3	5		Herald of Lokholar	Battlecry: Draw a Frost spell.
+DRG_065	wild	DRAGONS	MINION	COMMON	4	2	6	Beast	Hippogryph	Rush Taunt
+DRG_055	wild	DRAGONS	MINION	RARE	4	4	2	Pirate	Hoard Pillager	Battlecry: Equip one of your destroyed weapons.
+LOOT_144	wild	LOOTAPALOOZA	MINION	COMMON	4	5	6	Dragon	Hoarding Dragon	Deathrattle: Give your opponent two Coins.
+CFM_067	wild	GANGS	MINION	COMMON	4	2	6		Hozen Healer	Battlecry: Restore a minion to full Health.
+BRM_026	wild	BRM	MINION	COMMON	4	5	6	Dragon	Hungry Dragon	Battlecry: Summon a random 1-Cost minion for_your opponent.
+YOP_006	wild	1466	SPELL	RARE	4				Hysteria	Choose an enemy minion. It attacks random minions until it dies.
+TRL_533	wild	TROLL	MINION	EPIC	4	3	5		Ice Cream Peddler	Battlecry: If you control a_Frozen minion, gain 8_Armor.
+AV_127	wild	1626	MINION	COMMON	4	4	5	Elemental	Ice Revenant	Whenever you cast a Frost spell, gain +2/+2.
+TTN_751	wild	1858	MINION	LEGENDARY	4	2	4		Ignis, the Eternal Flame	Battlecry: If you've Forged a card this game, craft a custom weapon.
+TTN_931	wild	1858	MINION	COMMON	4	7	7		Imposing Anubisath	Taunt Can't attack.
+OG_249	wild	OG	MINION	COMMON	4	2	3		Infested Tauren	Taunt Deathrattle: Summon a 2/2 Slime.
+BAR_069	wild	1525	MINION	COMMON	4	5	10		Injured Marauder	Taunt Battlecry: Deal 6 damage to this minion.
+CFM_715	wild	GANGS	MINION	COMMON	4	2	3	Elemental	Jade Spirit	Battlecry: Summon a{1} {0} Jade_Golem.@Battlecry: Summon a Jade_Golem.
+GVG_094	wild	GVG	MINION	RARE	4	1	4	Mech	Jeeves	At the end of each player's turn, that player draws until they have 3 cards.
+CFM_619	wild	GANGS	MINION	COMMON	4	3	3		Kabal Chemist	Battlecry: Add a random Potion to your hand.
+BAR_079	wild	1525	MINION	LEGENDARY	4	3	3		Kazakus, Golem Shaper	Battlecry: If your deck has no 4-Cost cards, build a custom Golem.
+ICC_911	wild	ICECROWN	MINION	RARE	4	5	5	Undead	Keening Banshee	Whenever you play a card, remove the top 3 cards of_your deck.
+GVG_074	wild	GVG	MINION	RARE	4	4	3		Kezan Mystic	Battlecry: Take control of a random enemy Secret.
+DMF_066	wild	1466	MINION	COMMON	4	3	4		Knife Vendor	Battlecry: Deal 4 damage to each hero.
+CFM_063	wild	GANGS	MINION	COMMON	4	4	4	Undead	Kooky Chemist	Battlecry: Swap the Attack and Health of a minion.
+AV_143	wild	1626	MINION	LEGENDARY	4	3	5		Korrak the Bloodrager	Deathrattle: If this wasn't Honorably Killed, resummon Korrak.
+VAC_442	wild	1905	MINION	COMMON	4	4	3	Elemental	Lamplighter	Battlecry: Deal @ damage (Improved by each turn in a row you've played an Elemental).
+SCH_428	wild	1443	MINION	LEGENDARY	4	4	5		Lorekeeper Polkelt	Battlecry: Reorder your deck from the highest Cost card to the lowest Cost card.
+NX2_032	wild	1776	MINION	RARE	4	5	4	Undead	Lost Exarch	Deathrattle: Spend all your Mana. Summon that many _2/2 Zombies with Rush.
+GVG_071	wild	GVG	MINION	COMMON	4	5	4	Beast	Lost Tallstrider	
+GIL_125	wild	GILNEAS	MINION	RARE	4	3	2		Mad Hatter	Battlecry: Randomly toss 3 hats to other minions. Each hat gives +1/+1.
+BT_850	wild	1414	MINION	LEGENDARY	4	12	12	Demon	Magtheridon	Dormant. Battlecry: Summon three 1/3 enemy Warders. When they die, destroy all minions and awaken.
+AT_085	wild	TGT	MINION	COMMON	4	2	6		Maiden of the Lake	Your Hero Power costs (1).
+BT_737	wild	1414	MINION	LEGENDARY	4	4	3		Maiev Shadowsong	Battlecry: Choose a minion. It goes Dormant for 2 turns.
+ICC_812	wild	ICECROWN	MINION	EPIC	4	1	4	Mech	Meat Wagon	Deathrattle: Summon a minion from your deck with less Attack than this minion.
+TTN_076	wild	1858	MINION	COMMON	4	3	4	Mech	Mechagnome Guide	Battlecry: Discover a spell. Forge: It costs (3) less.
+GVG_078	wild	GVG	MINION	COMMON	4	4	5	Mech	Mechanical Yeti	Deathrattle: Give each player a Spare Part.
+GVG_006	wild	GVG	MINION	COMMON	4	4	4	Mech	Mechwarper	Your Mechs cost (1) less.
+OG_320	wild	OG	MINION	RARE	4	1	4	Dragon	Midnight Drake	Battlecry: Gain +1 Attack for each other card in your hand.
+EX1_396	wild	EXPERT1	MINION	COMMON	4	1	7		Mogu'shan Warden	Taunt
+DED_524	wild	1578	MINION	RARE	4	3	4	Pirate	Multicaster	Battlecry: Draw a card for _each different spell school_ _you've cast this game.@ (@)
+TRL_520	wild	TROLL	MINION	RARE	4	3	2	Murloc	Murloc Tastyfin	Deathrattle: Draw 2 Murlocs from your deck.
+REV_957	wild	1691	MINION	COMMON	4	3	4	Murloc	Murlocula	Lifesteal Infuse (@): This costs (0).
+CFM_651	wild	GANGS	MINION	COMMON	4	5	4	Pirate	Naga Corsair	Battlecry: Give your weapon +1 Attack.
+TOY_893	wild	1897	MINION	COMMON	4	4	3	Undead	Nesting Golem	Deathrattle: Resummon this with -1/-1.
+ICC_031	wild	ICECROWN	MINION	COMMON	4	3	4		Night Howler	Whenever this minion takes damage, gain +2 Attack.
+GIL_624	wild	GILNEAS	MINION	RARE	4	3	3	Beast	Night Prowler	Battlecry: If this is the only minion on the battlefield, gain +3/+3.
+TOY_312	wild	1897	MINION	RARE	4	4	4		Nostalgic Gnome	Miniaturize Rush. After this minion deals exact lethal damage on your turn, draw a card.
+CS2_119	wild	CORE	MINION	FREE	4	2	7	Beast	Oasis Snapjaw	
+ETC_108	wild	1809	MINION	COMMON	4	2	6		Obsessive Fan	Battlecry: Choose a minion. It has Stealth while this is alive.
+VAC_936	wild	1905	MINION	RARE	4	1	8	Beast	Octo-masseuse	Deals octuple damage to minions.
+CS2_197	wild	CORE	MINION	FREE	4	4	4		Ogre Magi	Spell Damage +1
+WW_419	wild	1892	MINION	RARE	4	3	6		Ogre-Gang Rider	Rush 50% chance to give your hero +3 Attack this turn instead of attacking.
+EX1_062	wild	HOF	MINION	LEGENDARY	4	2	4	Murloc	Old Murk-Eye	Charge. Has +1 Attack for each other Murloc on the battlefield.
+BOT_296	wild	BOOMSDAY	MINION	EPIC	4	2	6		Omega Defender	Taunt Battlecry: If you have 10 Mana Crystals, gain +10 Attack.
+TOY_895	wild	1897	MINION	RARE	4	4	1	Beast	Origami Crane	Taunt Battlecry: Swap Health with another minion.
+ICC_018	wild	ICECROWN	MINION	RARE	4	3	3	Pirate	Phantom Freebooter	Battlecry: Gain stats equal to your weapon's.
+BOT_267	wild	BOOMSDAY	MINION	COMMON	4	4	3	Mech	Piloted Reaper	Deathrattle: Summon a random minion from your hand that costs (2) or less.
+GVG_096	wild	GVG	MINION	COMMON	4	4	3	Mech	Piloted Shredder	Deathrattle: Summon a random 2-Cost minion.
+RLK_831	wild	1776	MINION	EPIC	4	4	4	Undead	Plaguespreader	Deathrattle: Transform a random minion in your opponent's hand into a Plaguespreader.
+OG_323	wild	OG	MINION	COMMON	4	4	2		Polluted Hoarder	Deathrattle: Draw a card.
+DAL_582	wild	DALARAN	MINION	RARE	4	5	2	Demon	Portal Keeper	Battlecry: Shuffle 3 Portals into your deck. When drawn, summon a 2/2 Demon with Rush.
+SCH_352	wild	1443	SPELL	EPIC	4				Potion of Illusion	Add 1/1 copies of your minions to your hand. They cost (1).
+ETC_425	wild	1809	MINION	LEGENDARY	4	5	4		Pozzik, Audio Engineer	Battlecry: Add two 3/3 Bots to your opponent's hand. Deathrattle: Summon them for yourself.
+ICC_853	wild	ICECROWN	MINION	LEGENDARY	4	4	4	Undead	Prince Valanar	Battlecry: If your deck has no 4-Cost cards, gain Lifesteal and Taunt.
+YOG_411	wild	1858	MINION	RARE	4	4	4		Prison Breaker	Battlecry: If you've cast 5 or more spells this game, deal 2 damage to all enemies. @ ({0} left!)@ (Ready!)
+DAL_551	wild	DALARAN	MINION	COMMON	4	2	6		Proud Defender	Taunt Has +2 Attack while you have no other minions.
+ETC_540	wild	1809	MINION	COMMON	4	2	5		Pyrotechnician	After you cast a spell, add a random Fire spell to your hand.
+YOP_009	wild	1466	SPELL	RARE	4				Rally!	Resurrect a friendly 1-Cost, 2-Cost, and 3-Cost minion.
+ICC_025	wild	ICECROWN	MINION	EPIC	4	2	2	Undead	Rattling Rascal	Battlecry: Summon a 5/5 Skeleton. Deathrattle: Summon one for your opponent.
+AT_111	wild	TGT	MINION	COMMON	4	3	5		Refreshment Vendor	Battlecry: Restore 4 Health to each hero.
+TRL_508	wild	TROLL	MINION	COMMON	4	3	5		Regeneratin' Thug	At the start of your turn, restore 2 Health to this_minion.
+BT_190	wild	1414	MINION	EPIC	4	3	3	Mech	Replicat-o-tron	At the end of your turn, transform a neighbor into a copy of this.
+BOT_312	wild	BOOMSDAY	MINION	RARE	4	3	2	Mech	Replicating Menace	Magnetic Deathrattle: Summon three 1/1 Microbots.
+VAC_432	wild	1905	MINION	COMMON	4	3	5	Pirate	Resort Valet	Battlecry: Discover a card from the newest expansion.
+WW_906	wild	1892	MINION	COMMON	4	4	3		Rowdy Partner	Battlecry: If you're holding another 4-Cost card, deal 4 damage.
+TRL_531	wild	TROLL	MINION	COMMON	4	3	2		Rumbletusk Shaker	Deathrattle: Summon a 3/2 Rumbletusk Breaker.
+TTN_714	wild	1858	MINION	RARE	4	4	4		Runefueled Golem	Battlecry: Discover a weapon from any class.
+BT_160	wild	1414	MINION	COMMON	4	3	3		Rustsworn Cultist	Battlecry: Give your other minions "Deathrattle: Summon a 1/1 Demon."
+EX1_186	wild	EXPERT1	MINION	RARE	4	5	4		SI:7 Infiltrator	Battlecry: Destroy a random enemy Secret.
+RLK_677	wild	1776	MINION	EPIC	4	3	6		Sanctum Spellbender	Whenever your opponent targets another minion with a spell, redirect it to this.
+GIL_581	wild	GILNEAS	MINION	EPIC	4	2	4		Sandbinder	Battlecry: Draw an Elemental from your deck.
+TTN_711	wild	1858	MINION	COMMON	4	3	5		Saronite Tol'vir	Taunt Whenever this is attacked, draw a card.
+GIL_601	wild	GILNEAS	MINION	RARE	4	4	4	Beast	Scaleworm	Battlecry: If you're holding a Dragon, gain +1 Attack and Rush.
+TSC_052	wild	1658	MINION	EPIC	4	5	4	Naga	School Teacher	Battlecry: Add a 1/1 Nagaling to your hand. Discover a spell that costs (3) or less to teach it.
+REV_900	wild	1691	MINION	COMMON	4	2	5		Scuttlebutt Ghoul	Taunt Battlecry: If you control a Secret, summon a copy of this.
+TSC_935	wild	1658	MINION	COMMON	4	7	7	Beast	Selfish Shellfish	Deathrattle: Your opponent draws 2 cards.
+WW_359	wild	1892	MINION	LEGENDARY	4	4	4		Sheriff Barrelbrim	Battlecry: If you have 20 or less Health, open the Badlands Jail.
+LOOT_291	wild	LOOTAPALOOZA	MINION	COMMON	4	4	4		Shroom Brewer	Battlecry: Restore 4_Health.
+RLK_955	wild	1776	MINION	COMMON	4	4	4		Silvermoon Armorer	Rush Manathirst (@): Gain +2/+2.
+EX1_023	wild	EXPERT1	MINION	COMMON	4	3	3		Silvermoon Guardian	Divine Shield
+YOD_038	wild	1403	MINION	LEGENDARY	4	2	3	Pirate	Sky Gen'ral Kragg	Taunt Battlecry: If you've played a Quest this game, summon a 4/2 Parrot with Rush.
+VAC_406	wild	1905	MINION	COMMON	4	3	5		Sleepy Resident	Taunt Deathrattle: ALL other minions fall asleep.
+WW_332	wild	1892	MINION	RARE	4	4	5	Naga	Snake Oil Seller	Deathrattle: Shuffle 2 Tradeable Snake Oils into your opponent's deck.
+LOOT_136	wild	LOOTAPALOOZA	MINION	COMMON	4	2	2	Demon	Sneaky Devil	Stealth Your other minions have +1 Attack.
+DAL_771	wild	DALARAN	MINION	COMMON	4	5	6	Elemental	Soldier of Fortune	Whenever this minion attacks, give your opponent a Coin.
+BAR_081	wild	1525	MINION	EPIC	4	5	5	Pirate	Southsea Scoundrel	Battlecry: Discover a card in your opponent's deck. They draw theirs as well.
+JAM_034	wild	1809	MINION	RARE	4	4	4		Speaker Stomper	Tradeable Battlecry: Enemy spells cost (2) more next turn.
+EX1_048	wild	EXPERT1	MINION	COMMON	4	4	3		Spellbreaker	Battlecry: Silence a_minion.
+SW_056	wild	1578	MINION	COMMON	4	3	2		Spice Bread Baker	Battlecry: Restore Health to your hero equal to your hand size.
+BAR_744	wild	1525	MINION	EPIC	4	3	6	Undead	Spirit Healer	After you cast a Holy spell, give a random friendly minion +2 Health.
+TOY_700	wild	1897	MINION	LEGENDARY	4	4	5		Splendiferous Whizbang	You start the game with one of Whizbang's Experimental Decks!
+BOT_603	wild	BOOMSDAY	MINION	COMMON	4	5	1	Mech	Steel Rager	Rush
+SCH_522	wild	1443	MINION	EPIC	4	4	4		Steeldancer	Battlecry: Summon a random minion with Cost equal to your weapon's Attack.
+UNG_810	wild	UNGORO	MINION	COMMON	4	2	6	Beast	Stegodon	Taunt
+AV_135	wild	1626	MINION	RARE	4	2	6		Stormpike Marshal	Taunt If you took 5 or more damage on your opponent's turn, this costs (1).
+CS2_131	wild	CORE	MINION	FREE	4	2	5		Stormwind Knight	Charge
+RLK_104	wild	1776	MINION	COMMON	4	2	2		Street Sweeper	Battlecry: Deal 2 damage to all other minions.
+SW_006	wild	1578	MINION	COMMON	4	3	3		Stubborn Suspect	Deathrattle: Summon a random 3-Cost minion.
+ULD_180	wild	ULDUM	MINION	RARE	4	6	5		Sunstruck Henchman	At the start of your turn, this has a 50% chance to_fall asleep.
+GIL_528	wild	GILNEAS	MINION	COMMON	4	2	6		Swift Messenger	Rush Each turn this is in your hand, swap its Attack and Health.
+CFM_809	wild	GANGS	MINION	COMMON	4	4	4	Quilboar	Tanaris Hogchopper	Battlecry: If your opponent's hand is empty, gain Charge.
+TRL_015	wild	TROLL	MINION	COMMON	4	5	3	Pirate	Ticket Scalper	Overkill: Draw 2 cards.
+ICC_099	wild	ICECROWN	MINION	RARE	4	5	6	Undead	Ticking Abomination	Deathrattle: Deal 5 damage to your minions.
+TTN_715	wild	1858	MINION	COMMON	4	4	5	Dragon	Time-Lost Protodrake	Taunt When you draw this, add a random Dragon to your hand.
+UNG_070	wild	UNGORO	MINION	RARE	4	3	6		Tol'vir Stoneshaper	Battlecry: If you played an Elemental last turn, gain _Taunt and Divine_Shield.
+LOE_047	wild	LOE	MINION	COMMON	4	3	3	Beast	Tomb Spider	Battlecry: Discover a Beast.
+AT_091	wild	TGT	MINION	COMMON	4	1	8		Tournament Medic	Inspire: Restore 2 Health to your hero.
+AV_125	wild	1626	MINION	COMMON	4	4	4	Undead	Tower Sergeant	Battlecry: If you control at_least 2 other minions, gain +2/+2.
+DAL_078	wild	DALARAN	MINION	COMMON	4	3	2		Traveling Healer	Divine Shield Battlecry: Restore 3 Health.
+DRG_067	wild	DRAGONS	MINION	COMMON	4	3	3		Troll Batrider	Battlecry: Deal 3 damage to a random enemy minion.
+AT_017	wild	TGT	MINION	EPIC	4	2	6	Dragon	Twilight Guardian	Battlecry: If you're holding a Dragon, gain +1 Attack and Taunt.
+OG_272	wild	OG	MINION	EPIC	4	1	1		Twilight Summoner	Deathrattle: Summon a 5/5 Faceless Destroyer.
+GIL_809	wild	GILNEAS	MINION	COMMON	4	0	9	Mech	Unpowered Steambot	Taunt
+AV_223	wild	1626	MINION	LEGENDARY	4	4	4		Vanndar Stormpike	Battlecry: If this costs less than every minion in your deck, reduce their Cost by (3).
+DAL_095	wild	DALARAN	MINION	COMMON	4	1	6		Violet Spellsword	Battlecry: Gain +1 Attack for each spell in your hand.
+NEW1_026	wild	EXPERT1	MINION	RARE	4	3	5		Violet Teacher	Whenever you cast a spell, summon a 1/1 Violet Apprentice.
+FP1_016	wild	NAXX	MINION	RARE	4	3	5	Undead	Wailing Soul	Battlecry: Silence your other minions.
+VAC_947	wild	1905	MINION	COMMON	4	4	5	Elemental	Wave Pool Thrasher	Battlecry: Give all other minions -1/-1. Deathrattle: Give all other minions +1/+1.
+BOT_401	wild	BOOMSDAY	MINION	EPIC	4	4	3	Mech	Weaponized Piñata	Deathrattle: Add a random Legendary minion to your_hand.
+BOT_914	wild	BOOMSDAY	MINION	LEGENDARY	4	4	5		Whizbang the Wonderful	You start the game with one of Whizbang's Wonderful Decks!
+ICC_904	wild	ICECROWN	MINION	COMMON	4	1	1	Undead	Wicked Skeleton	Battlecry: Gain +1/+1 for_each minion that died_this turn.
+DRG_058	wild	DRAGONS	MINION	COMMON	4	2	5		Wing Commander	Has +2 Attack for each Dragon in your hand.
+GIL_584	wild	GILNEAS	MINION	RARE	4	3	3	Demon	Witchwood Piper	Battlecry: Draw the lowest Cost minion from your deck.
+CFM_665	wild	GANGS	MINION	COMMON	4	6	5		Worgen Greaser	
+SCH_313	wild	1443	MINION	COMMON	4	2	5		Wretched Tutor	Spellburst: Deal 2 damage to all other minions.
+DRG_064	wild	DRAGONS	MINION	RARE	4	3	9		Zul'Drak Ritualist	Taunt  Battlecry: Summon three random 1-Cost minions for your opponent.
+VAC_446	wild	1905	MINION	LEGENDARY	5	0	5		A. F. Kay	At the end of your turn, give all other friendly minions that didn't attack +2/+2.
+EX1_097	wild	EXPERT1	MINION	RARE	5	4	4		Abomination	Taunt. Deathrattle: Deal 2 damage to ALL characters.
+BT_735	wild	1414	MINION	LEGENDARY	5	7	3	Elemental	Al'ar	Deathrattle: Summon a  0/3 Ashes of Al'ar that resurrects this minion on your next turn.
+GVG_069	wild	GVG	MINION	COMMON	5	3	3	Mech	Antique Healbot	Battlecry: Restore 8 Health to your hero.
+LOE_061	wild	LOE	MINION	COMMON	5	4	4		Anubisath Sentinel	Deathrattle: Give a random friendly minion +3/+3.
+LOOT_130	wild	LOOTAPALOOZA	MINION	EPIC	5	4	4	Elemental	Arcane Tyrant	Costs (0) if you've cast a spell that costs (5) or more this turn.
+TRL_521	wild	TROLL	MINION	RARE	5	3	3		Arena Patron	Overkill: Summon another Arena Patron.
+KAR_037	wild	KARA	MINION	RARE	5	3	6		Avian Watcher	Battlecry: If you control a Secret, gain +1/+1 and Taunt.
+DAL_548	wild	DALARAN	MINION	EPIC	5	2	7	Elemental	Azerite Elemental	At the start of your turn, gain Spell Damage +2.
+TSC_919	wild	1658	MINION	COMMON	5	5	6		Azsharan Sentinel	Taunt. Deathrattle: Put a 'Sunken Sentinel' on the bottom of your deck.
+EX1_284	wild	HOF	MINION	RARE	5	4	4	Dragon	Azure Drake	Spell Damage +1 Battlecry: Draw a card.
+DAL_546	wild	DALARAN	MINION	LEGENDARY	5	4	5		Barista Lynchen	Battlecry: Add a copy of each of your other Battlecry minions_to_your_hand.
+KAR_114	wild	KARA	MINION	LEGENDARY	5	3	4		Barnes	Battlecry: Summon a 1/1 copy of a random minion in your deck.
+BAR_073	wild	1525	MINION	EPIC	5	3	5		Barrens Blacksmith	Frenzy: Give your other minions +2/+2.
+VAC_531	wild	1905	MINION	COMMON	5	4	7	Murloc	Bayfin Bodybuilder	After a minion is summoned for your opponent during your turn, Silence and destroy it.
+DRG_054	wild	DRAGONS	MINION	COMMON	5	5	5	Dragon	Big Ol' Whelp	Battlecry: Draw a card.
+UNG_087	wild	UNGORO	MINION	EPIC	5	8	8	Beast	Bittertide Hydra	Whenever this minion takes damage, deal 3 damage to_your hero.
+GVG_119	wild	GVG	MINION	LEGENDARY	5	3	4	Mech	Blingtron 3000	Battlecry: Equip a random weapon for each player.
+AV_129	wild	1626	MINION	COMMON	5	4	7		Blood Guard	Whenever this minion takes damage, give your minions +1 Attack.
+ICC_905	wild	ICECROWN	MINION	COMMON	5	4	4	Beast	Bloodworm	Lifesteal
+GVG_099	wild	GVG	MINION	RARE	5	3	3		Bomb Lobber	Battlecry: Deal 4 damage to a random enemy minion.
+CFM_667	wild	GANGS	MINION	RARE	5	2	2		Bomb Squad	Battlecry: Deal 5 damage to an enemy minion. Deathrattle: Deal 5 damage to your hero.
+YOD_033	wild	1403	MINION	EPIC	5	5	5		Boompistol Bully	Battlecry: Enemy Battlecry_cards cost (5)_more next turn.
+CS2_187	wild	CORE	MINION	FREE	5	5	4		Booty Bay Bodyguard	Taunt
+MIS_314	wild	1897	MINION	RARE	5	6	3		Building-Block Golem	Rush Deathrattle: Summon three random 1-Cost minions.
+CFM_669	wild	GANGS	MINION	EPIC	5	4	6		Burgly Bully	Whenever your opponent casts a spell, add a Coin to your hand.
+BAR_072	wild	1525	MINION	RARE	5	1	1		Burning Blade Acolyte	Deathrattle: Summon a 5/8 Demonspawn with Taunt.
+WW_002	wild	1892	MINION	RARE	5	6	5	Mech	Burrow Buster	Rush Battlecry: Excavate a treasure.
+NEW1_024	wild	EXPERT1	MINION	LEGENDARY	5	5	4	Pirate	Captain Greenskin	Battlecry: Give your weapon +1/+1.
+LOOT_161	wild	LOOTAPALOOZA	MINION	EPIC	5	4	6		Carnivorous Cube	Battlecry: Destroy a friendly minion. Deathrattle: Summon 2 copies of it.
+WORK_042	wild	1905	MINION	EPIC	5	4	6		Carnivorous Cubicle	Battlecry: Destroy a friendly minion. Summon a copy of it at  the end of your turns.
+WW_351	wild	1892	MINION	EPIC	5	3	4		Cattle Rustler	Battlecry: Draw a Beast. It costs (3) less.
+GIL_648	wild	GILNEAS	MINION	RARE	5	4	6		Chief Inspector	Battlecry: Destroy all enemy Secrets.
+DRG_086	wild	DRAGONS	MINION	EPIC	5	0	3		Chromatic Egg	Battlecry: Secretly Discover a Dragon to hatch into. Deathrattle: Hatch!
+GIL_646	wild	GILNEAS	MINION	COMMON	5	4	4	Mech	Clockwork Automaton	Double the damage and_healing of your Hero_Power.
+AT_096	wild	TGT	MINION	COMMON	5	5	5	Mech	Clockwork Knight	Battlecry: Give a friendly Mech +1/+1.
+ICC_029	wild	ICECROWN	MINION	COMMON	5	5	5	Dragon	Cobalt Scalebane	At the end of your turn, give another random friendly minion +3 Attack.
+DRG_075	wild	DRAGONS	MINION	RARE	5	3	5	Dragon	Cobalt Spellkin	Battlecry: Add two 1-Cost spells from your class to_your hand.
+ICC_257	wild	ICECROWN	MINION	RARE	5	3	3		Corpse Raiser	Battlecry: Give a friendly minion "Deathrattle:   Resummon this minion."
+LOOT_122	wild	LOOTAPALOOZA	MINION	COMMON	5	5	5		Corrosive Sludge	Battlecry: Destroy your opponent's weapon.
+OG_147	wild	OG	MINION	RARE	5	6	6	Mech	Corrupted Healbot	Deathrattle: Restore 8 Health to the enemy hero.
+SCH_623	wild	1443	SPELL	COMMON	5				Cutting Class	Draw 2 cards. Costs (1) less per Attack of your weapon.
+DAL_085	wild	DALARAN	MINION	COMMON	5	5	4		Dalaran Crusader	Divine Shield
+DS1_055	wild	CORE	MINION	FREE	5	4	5		Darkscale Healer	Battlecry: Restore 2 Health to all friendly characters.
+OG_102	wild	OG	MINION	EPIC	5	3	6		Darkspeaker	Battlecry: Swap stats with a friendly minion.
+DMF_202	wild	1466	MINION	RARE	5	3	2		Derailed Coaster	Battlecry: Summon a 1/1 Rider with Rush for each minion in your hand.
+ULD_703	wild	ULDUM	MINION	EPIC	5	0	5		Desert Obelisk	If you control 3 of these at the end of your turn, deal 5 damage to a random enemy.
+TTN_741	wild	1858	MINION	RARE	5	3	3		Disguised K'thir	Each turn this is in your hand, transform into a random card in your opponent's deck.
+LOE_053	wild	LOE	MINION	EPIC	5	4	6	Elemental	Djinni of Zephyrs	After you cast a spell on another friendly minion, cast a copy of it on this one.
+SCH_425	wild	1443	MINION	LEGENDARY	5	4	4		Doctor Krastinov	Rush Whenever this attacks, give your weapon +1/+1.
+GIL_620	wild	GILNEAS	MINION	LEGENDARY	5	2	6		Dollmaster Dorian	Whenever you draw a minion, summon a 1/1 copy of it.
+CFM_668	wild	GANGS	MINION	RARE	5	2	2		Doppelgangster	Battlecry: Summon 2 copies of this minion.
+TRL_526	wild	TROLL	MINION	COMMON	5	3	6	Dragon	Dragonmaw Scorcher	Battlecry: Deal 1 damage to all other minions.
+BOT_540	wild	BOOMSDAY	MINION	EPIC	5	3	3		E.M.P. Operative	Battlecry: Destroy a Mech.
+JAM_037	wild	1809	MINION	LEGENDARY	5	5	5		Elite Tauren Champion	Finale: Start a ROCK DUEL! ___Players must spend all their___ Mana each turn or else they take 8 (or more) damage!
+YOG_515	wild	1858	MINION	EPIC	5	5	4		Eye of Chaos	Battlecry: Get two 1/1 Chaotic Tendrils.
+DRG_076	wild	DRAGONS	MINION	RARE	5	5	4		Faceless Corruptor	Rush. Battlecry: Transform one of your minions into a copy of this.
+ULD_189	wild	ULDUM	MINION	COMMON	5	3	3		Faceless Lurker	Taunt Battlecry: Double this minion's Health.
+EX1_564	wild	EXPERT1	MINION	EPIC	5	3	3		Faceless Manipulator	Battlecry: Choose a minion and become a copy of it.
+REV_019	wild	1691	MINION	RARE	5	3	5		Famished Fool	Battlecry: Draw a card. Infuse (@): Draw 3 instead.
+GVG_016	wild	GVG	MINION	EPIC	5	8	8	Mech	Fel Reaver	Whenever your opponent plays a card, remove the top 3 cards of your deck.
+CS1_069	wild	EXPERT1	MINION	COMMON	5	3	6		Fen Creeper	Taunt
+FP1_015	wild	NAXX	MINION	LEGENDARY	5	4	7	Undead	Feugen	Deathrattle: If Stalagg also died this game, summon Thaddius.
+DMF_080	wild	1466	MINION	COMMON	5	4	4	Beast	Fleethoof Pearltusk	Rush Corrupt: Gain +4/+4.
+TOY_820	wild	1897	MINION	COMMON	5	4	6	Mech	Forgotten Animatronic	At the end of your turn, destroy a minion with less Attack than this.
+TRL_151	wild	TROLL	MINION	COMMON	5	1	1		Former Champ	Battlecry: Summon a 5/5_Hotshot.
+AV_215	wild	1626	MINION	COMMON	5	3	7	Beast	Frantic Hippogryph	Rush. Honorable Kill: _Gain Windfury._
+CS2_226	wild	CORE	MINION	FREE	5	4	4		Frostwolf Warlord	Battlecry: Gain +1/+1 for each other friendly minion on the battlefield.
+UNG_079	wild	UNGORO	MINION	RARE	5	8	8	Elemental	Frozen Crusher	After this minion attacks, Freeze it.
+LOOT_167	wild	LOOTAPALOOZA	MINION	COMMON	5	2	2		Fungalmancer	Battlecry: Give adjacent minions +2/+2.
+LOOT_150	wild	LOOTAPALOOZA	MINION	RARE	5	1	1		Furbolg Mossbinder	Battlecry: Transform a friendly minion into a 6/6_Elemental.
+TSC_007	wild	1658	MINION	COMMON	5	6	4	Pirate	Gangplank Diver	Dormant for 1 turn. Rush. Immune while attacking.
+ETC_088	wild	1809	MINION	COMMON	5	4	4	Undead	Ghost Writer	Battlecry: Discover a spell. Finale: Discover another.
+BOT_270	wild	BOOMSDAY	MINION	RARE	5	2	1		Giggling Inventor	Battlecry: Summon two 1/2 Mechs with Taunt and_Divine Shield.
+BAR_021	wild	1525	MINION	COMMON	5	3	7		Gold Road Grunt	Taunt Frenzy: Gain Armor equal to the damage taken.
+TSC_034	wild	1658	MINION	COMMON	5	4	3	Murloc	Gorloc Ravager	Battlecry: Draw 3 Murlocs.
+LOOT_131	wild	LOOTAPALOOZA	MINION	COMMON	5	3	3		Green Jelly	At the end of your turn, summon a 1/2 Ooze with_Taunt.
+BRM_019	wild	BRM	MINION	RARE	5	3	3		Grim Patron	After this minion survives damage, summon another Grim Patron.
+CFM_666	wild	GANGS	MINION	COMMON	5	3	5		Grook Fu Master	Windfury
+LOOT_375	wild	LOOTAPALOOZA	MINION	COMMON	5	2	4		Guild Recruiter	Battlecry: Recruit a minion that costs (4) or less.
+EX1_399	wild	CORE	MINION	FREE	5	2	7		Gurubashi Berserker	Whenever this minion takes damage, gain +3_Attack.
+YOD_029	wild	1403	MINION	COMMON	5	3	4	Elemental	Hailbringer	Battlecry: Summon two 1/1 Ice Shards that Freeze.
+EX1_558	wild	EXPERT1	MINION	LEGENDARY	5	5	4		Harrison Jones	Battlecry: Destroy your opponent's weapon and draw cards equal to its Durability.
+SCH_224	wild	1443	MINION	LEGENDARY	5	4	6		Headmaster Kel'Thuzad	Spellburst: If the spell destroys any minions, summon them.
+GVG_120	wild	GVG	MINION	LEGENDARY	5	6	3		Hemet Nesingwary	Battlecry: Destroy a Beast.
+BOT_280	wild	BOOMSDAY	MINION	EPIC	5	3	3		Holomancer	After your opponent plays a minion, summon a 1/1_copy of it.
+RLK_653	wild	1776	MINION	RARE	5	5	4	Undead	Infectious Ghoul	Deathrattle: Give a random friendly minion "Deathrattle: Summon an Infectious Ghoul."
+TSC_649	wild	1658	MINION	LEGENDARY	5	4	4		Ini Stormcoil	Battlecry: Choose a friendly Mech. Summon a copy of it with Rush, Windfury, and Divine Shield.
+SCH_351	wild	1443	MINION	LEGENDARY	5	2	1		Jandice Barov	Battlecry: Summon two random 5-Cost minions. Secretly pick one that dies _when it takes damage.
+GVG_106	wild	GVG	MINION	EPIC	5	1	5	Mech	Junkbot	Whenever a friendly Mech dies, gain +2/+2.
+AT_132	wild	TGT	MINION	LEGENDARY	5	6	4		Justicar Trueheart	Battlecry: Replace your starting Hero Power with a better one.
+YOP_018	wild	1466	MINION	LEGENDARY	5	4	5		Keywarden Ivory	Battlecry: Discover a Dual Class spell from any class. Spellburst: Get another copy.
+AV_131	wild	1626	MINION	COMMON	5	3	3		Knight-Captain	Battlecry: Deal 3 damage. Honorable Kill: Gain +3/+3.
+DRG_082	wild	DRAGONS	MINION	EPIC	5	4	4	Pirate	Kobold Stickyfinger	Battlecry: Steal your opponent's weapon.
+AT_119	wild	TGT	MINION	COMMON	5	4	4	Undead	Kvaldir Raider	Inspire: Gain +2/+2.
+EX1_116	wild	EXPERT1	MINION	LEGENDARY	5	6	2		Leeroy Jenkins	Charge. Battlecry: Summon two 1/1 Whelps for your opponent.
+SW_071	wild	1578	MINION	COMMON	5	4	6		Lion's Guard	Battlecry: If you have 15 or less Health, gain +2/+4 and Taunt.
+FP1_030	wild	NAXX	MINION	LEGENDARY	5	5	5	Undead	Loatheb	Battlecry: Enemy spells cost (5) more next turn.
+BOT_544	wild	BOOMSDAY	MINION	EPIC	5	6	6	Beast	Loose Specimen	Battlecry: Deal 6 damage randomly split among other friendly minions.
+CFM_852	wild	GANGS	MINION	RARE	5	5	3		Lotus Agents	Battlecry: Discover a Druid, Rogue, or Shaman card.
+GDB_863	wild	1935	MINION	COMMON	5	6	4		Lunar Trailblazer	Battlecry: Set the Cost of a random spell in your hand to this minion's Cost.
+GVG_090	wild	GVG	MINION	RARE	5	5	4		Madder Bomber	Battlecry: Deal 6 damage randomly split between all other characters.
+JAM_036	wild	1809	MINION	LEGENDARY	5	5	5		Magatha, Bane of Music	Battlecry: Draw 5 cards. Give any spells drawn to your opponent.
+KAR_702	wild	KARA	MINION	COMMON	5	4	4		Menagerie Magician	Battlecry: Give a random friendly Beast, Dragon, and Murloc +2/+2.
+GVG_111	wild	GVG	MINION	LEGENDARY	5	4	5	Mech	Mimiron's Head	At the start of your turn, if you have at least 3 Mechs, destroy them all and form V-07-TR-0N.
+YOP_035	wild	1466	MINION	LEGENDARY	5	6	3	Beast	Moonfang	Can only take 1 damage at_a time.
+ULD_702	wild	ULDUM	MINION	EPIC	5	8	8	Mech	Mortuary Machine	After your opponent plays a minion, give it Reborn.
+GIL_682	wild	GILNEAS	MINION	EPIC	5	5	8		Muck Hunter	Rush Battlecry: Summon two 2/1_Mucklings for your opponent.
+REV_837	wild	1691	MINION	COMMON	5	5	5		Muck Plumber	ALL minions cost (2) more.
+AT_090	wild	TGT	MINION	COMMON	5	5	3	Beast	Mukla's Champion	Inspire: Give your other minions +1/+1.
+GDB_321	wild	1935	MINION	EPIC	5	3	8	All	Mutating Lifeform	After this survives damage, gain a random Bonus_Effect.
+UNG_801	wild	UNGORO	MINION	COMMON	5	4	7	Beast	Nesting Roc	Battlecry: If you control at_least 2 other minions, gain Taunt.
+AT_127	wild	TGT	MINION	LEGENDARY	5	4	5		Nexus-Champion Saraad	Inspire: Add a random spell to your hand.
+TOY_101	wild	LEGACY	MINION	COMMON	5	3	3		Night Elf Huntress	Battlecry: Deal 3 damage to three different enemies. (You pick the targets!)
+EX1_593	wild	CORE	MINION	FREE	5	4	4		Nightblade	Battlecry: Deal 3 damage to the enemy hero.
+TOY_341	wild	1897	MINION	EPIC	5	6	5		Nostalgic Clown	Miniaturize Battlecry: If you've played a higher Cost card while holding this, deal 4 damage.
+WW_420	wild	1892	MINION	EPIC	5	5	4		Ogre-Gang Ace	Rush Whenever this attacks, gain Divine Shield. (50% chance to _gain Lifesteal instead.)
+SCH_710	wild	1443	MINION	COMMON	5	3	7		Ogremancer	Whenever your opponent casts a spell, summon a 2/2 Skeleton with Taunt.
+ONY_001	wild	1626	MINION	COMMON	5	3	6	Dragon	Onyxian Warder	Battlecry: If you're holding a Dragon, summon two 2/1 Whelps with Rush.
+DMF_068	wild	1466	MINION	COMMON	5	6	7		Optimistic Ogre	50% chance to attack the correct enemy.
+TOY_894	wild	1897	MINION	COMMON	5	1	4	Beast	Origami Frog	Rush Battlecry: Swap Attack with another minion.
+ULD_179	wild	ULDUM	MINION	COMMON	5	4	5		Phalanx Commander	Your Taunt minions have +2 Attack.
+AT_101	wild	TGT	MINION	COMMON	5	5	6		Pit Fighter	
+DRG_069	wild	DRAGONS	MINION	COMMON	5	5	5		Platebreaker	Battlecry: Destroy your opponent's Armor.
+KAR_096	wild	KARA	MINION	LEGENDARY	5	5	6	Demon	Prince Malchezaar	Start of Game: Add 5 extra Legendary minions to your deck.
+OG_145	wild	OG	MINION	COMMON	5	3	4	Mech	Psych-o-Tron	Taunt Divine Shield
+MIS_026	wild	1897	MINION	LEGENDARY	5	2	6		Puppetmaster Dorian	After you draw a minion, get a 1/1 copy of it that costs (1).
+TSC_641	wild	1658	MINION	LEGENDARY	5	5	5	Naga	Queen Azshara	Battlecry: If you've cast three spells while holding this, choose an Ancient Relic.@ ({0} left!)@ (Ready!)
+SCH_273	wild	1443	MINION	LEGENDARY	5	3	6		Ras Frostwhisper	At the end of your turn, deal 1 damage to all enemies (improved by Spell Damage).
+BAR_020	wild	1525	MINION	COMMON	5	5	6	Quilboar	Razormane Raider	Frenzy: Attack a random enemy.
+AT_113	wild	TGT	MINION	EPIC	5	5	4		Recruiter	Inspire: Add a 2/2 Squire to your hand.
+DAL_749	wild	DALARAN	MINION	RARE	5	3	6		Recurring Villain	Deathrattle: If this minion has 4 or more Attack, resummon it.
+CFM_060	wild	GANGS	MINION	COMMON	5	2	6		Red Mana Wyrm	Whenever you cast a spell, gain +2 Attack.
+BT_720	wild	1414	MINION	COMMON	5	1	8		Ruststeed Raider	Taunt, Rush Battlecry: Gain +4 Attack this turn.
+BOT_050	wild	BOOMSDAY	MINION	COMMON	5	2	6	Mech	Rusty Recycler	Taunt Lifesteal
+GVG_070	wild	GVG	MINION	COMMON	5	7	4	Pirate	Salty Dog	
+VAC_529	wild	1905	MINION	COMMON	5	5	5		Scrapbooking Student	Battlecry: Summon a copy of a friendly location.
+BOT_511	wild	BOOMSDAY	MINION	EPIC	5	5	5		Seaforium Bomber	Battlecry: Shuffle a Bomb into your opponent's deck. When drawn, it explodes for 5 damage.
+CFM_652	wild	GANGS	MINION	RARE	5	4	5		Second-Rate Bruiser	Taunt Costs (2) less if your opponent has at least three minions.
+UNG_816	wild	UNGORO	MINION	RARE	5	5	5	Elemental	Servant of Kalimos	Battlecry: If you played an Elemental last turn, _Discover an Elemental.
+BAR_080	wild	1525	MINION	LEGENDARY	5	3	6		Shadow Hunter Vol'jin	Battlecry: Choose a minion. Swap it with a random one in its owner's hand.
+DRG_242	wild	DRAGONS	MINION	COMMON	5	4	5		Shield of Galakrond	Taunt Battlecry: Invoke Galakrond.
+TRL_020	wild	TROLL	MINION	COMMON	5	3	4		Sightless Ranger	Rush Overkill: Summon two 1/1_Bats.
+CS2_151	wild	EXPERT1	MINION	COMMON	5	4	4		Silver Hand Knight	Battlecry: Summon a 2/2_Squire.
+REV_251	wild	1691	MINION	COMMON	5	6	5	Beast	Sinrunner	Deathrattle: Destroy a random enemy minion.
+ICC_019	wild	ICECROWN	MINION	COMMON	5	2	2	Undead	Skelemancer	Deathrattle: If it's your opponent's turn, summon an 8/8 Skeleton.
+DRG_072	wild	DRAGONS	MINION	EPIC	5	3	3	Murloc	Skyfin	Battlecry: If you're holding a Dragon, summon 2 random Murlocs.
+MAW_004	wild	1691	MINION	COMMON	5	3	3		Soul Seeker	Battlecry: Swap this with a random minion from your opponent's deck.
+AV_222	wild	1626	MINION	EPIC	5	3	4		Spammy Arcanist	Battlecry: Deal 1 damage to all other minions. If any die, repeat this.
+CFM_688	wild	GANGS	MINION	RARE	5	5	5	Quilboar	Spiked Hogrider	Battlecry: If an enemy minion has Taunt, gain_Charge.
+UNG_900	wild	UNGORO	MINION	LEGENDARY	5	3	4		Spiritsinger Umbra	After you summon a minion, trigger its Deathrattle effect.
+CS2_221	wild	EXPERT1	MINION	COMMON	5	4	6		Spiteful Smith	Your weapon has +2 Attack while this is damaged.
+FP1_014	wild	NAXX	MINION	LEGENDARY	5	7	4	Undead	Stalagg	Deathrattle: If Feugen also died this game, summon Thaddius.
+NEW1_041	wild	EXPERT1	MINION	RARE	5	3	5	Beast	Stampeding Kodo	Battlecry: Destroy a random enemy minion with 2 or less Attack.
+GDB_340	wild	1935	MINION	EPIC	5	4	5		Star Vulpera	Tradeable _Battlecry: Destroy an enemy_ Starship or Starship Piece.
+GDB_860	wild	1935	MINION	COMMON	5	4	7	Dragon	Starscale Constellar	Spellburst: Double this minion's Attack.
+SCH_245	wild	1443	MINION	COMMON	5	4	4	Elemental	Steward of Scrolls	Spell Damage +1 Battlecry: Discover a spell.
+REV_013	wild	1691	MINION	COMMON	5	5	5		Stoneborn Accuser	Infuse (@): Gain "Battlecry: Deal 5 damage."
+CS2_150	wild	CORE	MINION	FREE	5	4	2		Stormpike Commando	Battlecry: Deal 2 damage.
+SW_054	wild	1578	MINION	COMMON	5	4	5		Stormwind Guard	Taunt Battlecry: Give adjacent minions +1/+1.
+CFM_656	wild	GANGS	MINION	COMMON	5	4	6		Streetwise Investigator	Battlecry: Enemy minions lose Stealth.
+BOT_573	wild	BOOMSDAY	MINION	LEGENDARY	5	4	4	Beast	Subject 9	Battlecry: Draw 5 different Secrets from your deck.
+LOE_086	wild	LOE	MINION	RARE	5	0	6		Summoning Stone	Whenever you cast a spell, summon a random minion of the same Cost.
+ICC_028	wild	ICECROWN	MINION	COMMON	5	5	4	Undead	Sunborne Val'kyr	Battlecry: Give adjacent minions +2 Health.
+DAL_539	wild	DALARAN	MINION	RARE	5	4	4		Sunreaver Warmage	Battlecry: If you're holding a spell that costs (5) or more, deal 4 damage.
+RLK_220	wild	1776	MINION	RARE	5	4	6	Undead	Tenacious San'layn	Lifesteal Whenever this attacks, deal 2 damage to the enemy hero.
+DRG_084	wild	DRAGONS	MINION	EPIC	5	6	5		Tentacled Menace	Battlecry: Each player draws a card. Swap their_Costs.
+MIS_025	wild	1897	MINION	LEGENDARY	5	5	5	Mech	The Replicator-inator	Miniaturize, Gigantify After you play a minion with the same Attack as this, summon a copy of it.
+ICC_098	wild	ICECROWN	MINION	EPIC	5	5	3	Undead	Tomb Lurker	Battlecry: Add a random Deathrattle minion that died this game to your hand.
+TTN_723	wild	1858	MINION	COMMON	5	4	4	Mech	Tram Operator	Battlecry: Draw a Mech. The next Mech you play costs (2) less.
+RLK_950	wild	1776	MINION	RARE	5	4	4		Translocation Instructor	Battlecry: Choose an enemy minion. Swap it with a random one in their deck.
+LOOT_315	wild	LOOTAPALOOZA	MINION	COMMON	5	1	5		Trogg Gloomeater	Taunt Poisonous
+OG_200	wild	OG	MINION	EPIC	5	0	7		Validated Doomsayer	At the start of your turn, set this minion's Attack to 7.
+SCH_162	wild	1443	MINION	LEGENDARY	5	4	4		Vectus	Battlecry: Summon two 1/1 Whelps. Each gains a Deathrattle from your minions that died this game.
+ICC_032	wild	ICECROWN	MINION	COMMON	5	2	5	Undead	Venomancer	Poisonous
+CS2_227	wild	EXPERT1	MINION	COMMON	5	7	6		Venture Co. Mercenary	Your minions cost (3) more.
+BOT_563	wild	BOOMSDAY	MINION	COMMON	5	5	5	Mech	Wargear	Magnetic
+TOY_103	wild	LEGACY	MINION	COMMON	5	3	6		Warsong Grunt	Rush. After this attacks and kills a minion, it may attack again.
+BT_729	wild	1414	MINION	EPIC	5	3	3		Waste Warden	Battlecry: Deal 3 damage to a minion and all others of the same minion type.
+ULD_274	wild	ULDUM	MINION	COMMON	5	4	2	Undead	Wasteland Assassin	Stealth Reborn
+TOY_891	wild	1897	MINION	COMMON	5	5	5		Workshop Janitor	Battlecry: If you control a location, draw 2 cards.
+TTN_458	wild	1858	MINION	COMMON	5	3	2	Mech	XB-488 Disposalbot	Battlecry: Deal 5 damage randomly split among all enemy minions. Forge: Gain Lifesteal.
+BOT_548	wild	BOOMSDAY	MINION	LEGENDARY	5	3	2	Mech	Zilliax	Magnetic Divine Shield, Taunt, Lifesteal, Rush
+OG_290	wild	OG	MINION	EPIC	6	4	6		Ancient Harbinger	At the start of your turn, put a 10-Cost minion from your deck into your hand.
+CFM_854	wild	GANGS	MINION	COMMON	6	3	8		Ancient of Blossoms	Taunt
+BOT_539	wild	BOOMSDAY	MINION	RARE	6	3	4		Arcane Dynamo	Battlecry: Discover a spell that costs (5) or more.
+CS2_155	wild	CORE	MINION	FREE	6	4	7		Archmage	Spell Damage +1
+EX1_067	wild	EXPERT1	MINION	RARE	6	4	2		Argent Commander	Charge Divine Shield
+CFM_902	wild	GANGS	MINION	LEGENDARY	6	5	3		Aya Blackpaw	Battlecry and Deathrattle: Summon a{1} {0} Jade Golem. @ Battlecry and Deathrattle: Summon a Jade Golem.
+TSC_020	wild	1658	MINION	COMMON	6	3	7	Naga	Barbaric Sorceress	Taunt. Battlecry: Swap the Cost of a random spell in each player's hand.
+SW_063	wild	1578	MINION	COMMON	6	5	5		Battleground Battlemaster	Adjacent minions have Windfury.
+CFM_648	wild	GANGS	MINION	COMMON	6	1	1		Big-Time Racketeer	Battlecry: Summon a 6/6_Ogre.
+ULD_706	wild	ULDUM	MINION	EPIC	6	5	5		Blatant Decoy	Deathrattle: Each player summons the lowest Cost minion from their hand.
+UNG_847	wild	UNGORO	MINION	EPIC	6	6	6	Elemental	Blazecaller	Battlecry: If you played an_Elemental last turn, deal 5 damage.
+REV_012	wild	1691	MINION	COMMON	6	3	6		Bog Beast	Taunt  Deathrattle: Summon a 2/4  Muckmare with Taunt.
+AT_124	wild	TGT	MINION	LEGENDARY	6	3	9		Bolf Ramshield	Whenever your hero takes damage, this minion takes it instead.
+ICC_027	wild	ICECROWN	MINION	RARE	6	6	5	Dragon	Bone Drake	Deathrattle: Add a random Dragon to your hand.
+RLK_591	wild	1776	MINION	LEGENDARY	6	6	6	Undead	Bonelord Frostwhisper	Deathrattle: For the rest of the game, your first card each turn costs (0). You die in 3 turns.
+KAR_033	wild	KARA	MINION	RARE	6	3	6	Dragon	Book Wyrm	Battlecry: If you're holding a Dragon, destroy an enemy minion with 3 or less Attack.
+DRG_074	wild	DRAGONS	MINION	COMMON	6	6	6	Mech	Camouflaged Dirigible	Battlecry: Give your other Mechs Stealth until your_next turn.
+YOG_530	wild	1858	MINION	LEGENDARY	6	6	7		Cho'gall, Twilight Chieftain	Taunt, Lifesteal Start of Game: 50% chance to corrupt the game with a random anomaly.
+SW_076	wild	1578	MINION	COMMON	6	4	4		City Architect	Battlecry: Summon two 0/5 Castle Walls with Taunt.
+DMF_069	wild	1466	MINION	COMMON	6	6	3	Mech	Claw Machine	Rush. Deathrattle: Draw a minion and give it +3/+3.
+SW_080	wild	1578	MINION	LEGENDARY	6	4	5		Cornelius Roame	At the start and end _of each player's turn, draw a card.
+OG_161	wild	OG	MINION	RARE	6	2	3	Murloc	Corrupted Seer	Battlecry: Deal 2 damage to all non-Murloc minions.
+BOT_448	wild	BOOMSDAY	MINION	COMMON	6	5	12	Mech	Damaged Stegotron	Taunt Battlecry: Deal 6 damage to this minion.
+CFM_855	wild	GANGS	MINION	EPIC	6	5	7		Defias Cleaner	Battlecry: Silence a minion with Deathrattle.
+BT_726	wild	1414	MINION	COMMON	6	5	6	Dragon	Dragonmaw Sky Stalker	Deathrattle: Summon a 3/4 Dragonrider.
+BRM_024	wild	BRM	MINION	COMMON	6	6	6	Dragon	Drakonid Crusher	Battlecry: If your opponent has 15 or less Health, gain +3/+3.
+VAC_447	wild	1905	MINION	EPIC	6	6	6	Pirate	Dread Deserter	Has Charge if this didn't start in your deck.
+DAL_566	wild	DALARAN	MINION	COMMON	6	6	4		Eccentric Scribe	Deathrattle: Summon four 1/1 Vengeful Scrolls.
+BRM_028	wild	BRM	MINION	LEGENDARY	6	5	5		Emperor Thaurissan	At the end of your turn, reduce the Cost of cards in your hand by (1).
+CFM_328	wild	GANGS	MINION	EPIC	6	4	4		Fight Promoter	Battlecry: If you control a minion with 6 or more _Health, draw two cards.
+TTN_716	wild	1858	MINION	LEGENDARY	6	4	5	Mech	Flame Behemoth	Battlecry: Get two random Magnetic Mechs. They cost (2) less.
+EX1_283	wild	EXPERT1	MINION	COMMON	6	5	5	Elemental	Frost Elemental	Battlecry: Freeze a_character.
+ICC_096	wild	ICECROWN	MINION	EPIC	6	6	6	Undead	Furnacefire Colossus	Battlecry: Discard all weapons from your hand and gain their stats.
+EX1_095	wild	EXPERT1	MINION	RARE	6	4	4		Gadgetzan Auctioneer	Whenever you cast a spell, draw a card.
+GVG_117	wild	GVG	MINION	LEGENDARY	6	3	6		Gazlowe	Whenever you cast a 1-Cost spell, add a random Mech to your hand.
+EX1_112	wild	HOF	MINION	LEGENDARY	6	6	6		Gelbin Mekkatorque	Battlecry: Summon an AWESOME invention.
+GIL_692	wild	HOF	MINION	LEGENDARY	6	6	5		Genn Greymane	Start of Game: If your deck has only even- Cost cards, your starting Hero Power costs (1).
+TOY_100	wild	LEGACY	MINION	LEGENDARY	6	4	2		Gnomelia, S.A.F.E. Pilot	Rush. Also damages minions next to whomever this attacks. Deathrattle: Deal 2 damage to all enemies.
+AT_118	wild	TGT	MINION	EPIC	6	5	5		Grand Crusader	Battlecry: Add a random Paladin card to your hand.
+DRG_061	wild	DRAGONS	MINION	COMMON	6	4	5	Mech	Gyrocopter	Rush Windfury
+UNG_840	wild	UNGORO	MINION	LEGENDARY	6	6	6		Hemet, Jungle Hunter	Battlecry: Destroy all cards in your deck that cost (3)_or less.
+NEW1_040	wild	EXPERT1	MINION	LEGENDARY	6	4	4		Hogger	At the end of your turn, summon a 2/2 Gnoll with_Taunt.
+LOOT_383	wild	LOOTAPALOOZA	MINION	RARE	6	4	10		Hungry Ettin	Taunt Battlecry: Summon a random 2-Cost minion for your opponent.
+AV_133	wild	1626	MINION	COMMON	6	2	10		Icehoof Protector	Taunt Freeze any character damaged by this minion.
+BT_255	wild	1414	MINION	LEGENDARY	6	4	7		Kael'thas Sunstrider	Every third spell you cast each turn costs (1).
+ULD_208	wild	ULDUM	MINION	RARE	6	3	4	Undead	Khartut Defender	Taunt, Reborn Deathrattle: Restore 3 Health to your hero.
+WW_421	wild	1892	MINION	LEGENDARY	6	6	7		Kingpin Pud	Battlecry: Resurrect your Ogre-Gang. Give them Windfury.
+AT_099	wild	TGT	MINION	EPIC	6	3	5		Kodorider	Inspire: Summon a 3/5 War Kodo.
+DRG_099	wild	DRAGONS	MINION	LEGENDARY	6	6	6		Kronx Dragonhoof	Battlecry: Draw Galakrond. If you're already Galakrond, unleash a Devastation.
+SW_078	wild	1578	MINION	LEGENDARY	6	6	7		Lady Prestor	Battlecry: Transform minions in your deck into random Dragons. (They keep their __original stats and Cost.)
+CFM_810	wild	GANGS	MINION	EPIC	6	6	6	Quilboar	Leatherclad Hogleader	Battlecry: If your opponent has 6 or more cards in hand, gain Charge.
+AV_130	wild	1626	MINION	COMMON	6	9	3		Legionnaire	Deathrattle: Give all minions in your hand +2/+2.
+TOY_531	wild	1897	MINION	LEGENDARY	6	3	3		Li'Na, Shop Manager	Whenever you cast a spell, fill your board with random minions of that Cost.
+GDB_322	wild	1935	MINION	COMMON	6	6	6	Beast	Lightfused Manasaber	Rush Spellburst: Gain Divine Shield.
+CS2_162	wild	CORE	MINION	FREE	6	6	5		Lord of the Arena	Taunt
+DAL_751	wild	DALARAN	MINION	RARE	6	4	4	Demon	Mad Summoner	Battlecry: Fill each player's board with 1/1 Imps.
+FP1_010	wild	NAXX	MINION	LEGENDARY	6	2	8	Beast	Maexxna	Poisonous
+REV_015	wild	1691	MINION	COMMON	6	4	4		Masked Reveler	Rush Deathrattle: Summon a 2/2 copy of another minion in your deck.
+AT_112	wild	TGT	MINION	RARE	6	5	6		Master Jouster	Battlecry: Reveal a minion in each deck. If yours costs more, gain Taunt and Divine Shield.
+BOT_066	wild	BOOMSDAY	MINION	RARE	6	2	2	Mech	Mechanical Whelp	Deathrattle: Summon a 7/7 Mechanical Dragon.
+BOT_107	wild	BOOMSDAY	MINION	RARE	6	4	4	Mech	Missile Launcher	Magnetic At the end of your turn, deal 1 damage to all other characters.
+KAR_041	wild	KARA	MINION	RARE	6	3	3		Moat Lurker	Battlecry: Destroy a minion. Deathrattle: Resummon it.
+GVG_112	wild	GVG	MINION	LEGENDARY	6	7	6		Mogor the Ogre	All minions have a 50% chance to attack the wrong enemy.
+AT_088	wild	TGT	MINION	RARE	6	8	5		Mogor's Champion	50% chance to attack the wrong enemy.
+TRL_564	wild	TROLL	MINION	LEGENDARY	6	5	5		Mojomaster Zihi	Battlecry: Set each player to 5 Mana Crystals.
+GIL_124	wild	GILNEAS	MINION	EPIC	6	2	7		Mossy Horror	Battlecry: Destroy all other_minions with 2_or_less_Attack.
+OG_122	wild	OG	MINION	LEGENDARY	6	5	5	Beast	Mukla, Tyrant of the Vale	Battlecry: Add 2 Bananas to your hand.
+ICC_900	wild	ICECROWN	MINION	COMMON	6	5	3	Undead	Necrotic Geist	Whenever one of your other minions dies, summon a 2/2 Ghoul.
+OG_138	wild	OG	MINION	COMMON	6	4	4	Undead	Nerubian Prophet	At the start of your turn, reduce this card's Cost by (1).
+ICC_706	wild	ICECROWN	MINION	EPIC	6	5	5		Nerubian Unraveler	Spells cost (2) more.
+SCH_230	wild	1443	MINION	COMMON	6	4	9	Dragon	Onyx Magescribe	Spellburst: Add 2 random spells from your class to_your hand.
+TOY_896	wild	1897	MINION	EPIC	6	1	1	Dragon	Origami Dragon	Divine Shield, Lifesteal Battlecry: Swap stats with another minion.
+VAC_441	wild	1905	MINION	RARE	6	6	7		Package Dealer	After you draw a card, 50% chance to draw another.
+GVG_105	wild	GVG	MINION	EPIC	6	6	4	Mech	Piloted Sky Golem	Deathrattle: Summon a random 4-Cost minion.
+DAL_565	wild	DALARAN	MINION	EPIC	6	5	6	Demon	Portal Overfiend	Battlecry: Shuffle 3 Portals into your deck. When drawn, summon a 2/2 Demon with Rush.
+EX1_583	wild	EXPERT1	MINION	COMMON	6	5	4		Priestess of Elune	Battlecry: Restore 4 Health to your hero.
+CS2_213	wild	CORE	MINION	FREE	6	5	2		Reckless Rocketeer	Charge
+LOE_011	wild	LOE	MINION	LEGENDARY	6	4	6		Reno Jackson	Battlecry: If your deck has no duplicates, fully heal your hero.
+NX2_034	wild	1776	MINION	LEGENDARY	6	6	6	Undead	Rivendare, Warrider	Deathrattle: Shuffle the other 3 Horsemen into your deck.
+UNG_812	wild	UNGORO	MINION	COMMON	6	8	2	Beast	Sabretooth Stalker	Stealth
+DAL_088	wild	DALARAN	MINION	COMMON	6	4	5	Mech	Safeguard	Taunt Deathrattle: Summon a 0/5 Vault Safe with Taunt.
+OG_271	wild	OG	MINION	EPIC	6	2	8	Dragon	Scaled Nightmare	At the start of your turn, double this minion's Attack.
+BT_732	wild	1414	MINION	COMMON	6	6	3	Demon	Scavenging Shivarra	Battlecry: Deal 6 damage randomly split among all_other minions.
+RLK_029	wild	1776	MINION	COMMON	6	4	6	Undead	Shatterskin Gargoyle	Taunt Deathrattle: Deal 4 damage to a random enemy.
+AT_098	wild	TGT	MINION	EPIC	6	6	5		Sideshow Spelleater	Battlecry: Copy your opponent's Hero Power.
+ICC_701	wild	ICECROWN	MINION	EPIC	6	4	6	Undead	Skulking Geist	Battlecry: Destroy all 1-Cost spells in both hands and decks.
+SCH_709	wild	1443	MINION	COMMON	6	5	7		Smug Senior	Taunt. Deathrattle: Add a_5/7 Ghost with Taunt to_your hand.
+SCH_530	wild	1443	MINION	COMMON	6	6	6		Sorcerous Substitute	Battlecry: If you have Spell Damage, summon a copy of this.
+BOT_102	wild	BOOMSDAY	MINION	RARE	6	5	1	Mech	Spark Drill	Rush Deathrattle: Add two 1/1 Sparks with Rush to your hand.
+ICC_856	wild	ICECROWN	MINION	COMMON	6	4	4		Spellweaver	Spell Damage +2
+LOOT_539	wild	LOOTAPALOOZA	MINION	EPIC	6	4	4		Spiteful Summoner	Battlecry: Reveal a spell from your deck. Summon  a random minion with the same Cost.
+DEEP_006	wild	1892	MINION	COMMON	6	2	8	Dragon	Stone Drake	Divine Shield, Taunt, Lifesteal, Elusive
+TSC_645	wild	1658	MINION	RARE	6	5	4	Mech	Stormcoil Mothership	Rush Deathrattle: Summon two random Mechs that cost (3) or less.
+WW_434	wild	1892	MINION	COMMON	6	6	6	Dragon	Sunspot Dragon	Tradeable, Lifesteal Quickdraw: Deal 6 damage.
+EX1_032	wild	EXPERT1	MINION	RARE	6	4	5		Sunwalker	Taunt Divine Shield
+EX1_016	wild	HOF	MINION	LEGENDARY	6	5	5		Sylvanas Windrunner	Deathrattle: Take control of a random enemy minion.
+MAW_033	wild	1691	MINION	LEGENDARY	6	5	5	Undead	Sylvanas, the Accused	Battlecry: Destroy an enemy minion. Infuse (@): Take control of it instead.
+BAR_071	wild	1525	MINION	RARE	6	4	8		Taurajo Brave	Frenzy: Destroy a random enemy minion.
+AT_128	wild	TGT	MINION	LEGENDARY	6	7	4	Undead	The Skeleton Knight	Deathrattle: Reveal a minion in each deck. If yours costs more, return this to your hand.
+REV_238	wild	1691	MINION	LEGENDARY	6	4	4		Theotar, the Mad Duke	Battlecry: Discover a card in each player's hand and swap them.
+GVG_115	wild	GVG	MINION	LEGENDARY	6	5	7		Toshley	Battlecry and Deathrattle: Add a Spare Part card to your hand.
+ETC_349	wild	1809	MINION	EPIC	6	5	5	Undead	Unpopular Has-Been	Deathrattle: Summon a random 5-Cost minion from the past.
+DAL_538	wild	DALARAN	MINION	EPIC	6	5	6	Undead	Unseen Saboteur	Battlecry: Your opponent casts a random spell from their hand (targets chosen randomly).
+DRG_077	wild	DRAGONS	MINION	RARE	6	5	5		Utgarde Grapplesniper	Battlecry: Both players draw a card. If it's a Dragon, summon it.
+DAL_096	wild	DALARAN	MINION	COMMON	6	4	7		Violet Warden	Taunt Spell Damage +1
+BRM_025	wild	BRM	MINION	COMMON	6	6	4	Dragon	Volcanic Drake	Costs (1) less for each minion that died this turn.
+UNG_002	wild	UNGORO	MINION	RARE	6	5	6	Beast	Volcanosaur	Battlecry: Adapt, then_Adapt.
+VAC_924	wild	1905	MINION	COMMON	6	6	4	Pirate	Weapons Attendant	Battlecry: If you control another Pirate, equip a random weapon from your deck.
+TOY_509	wild	1897	MINION	RARE	6	5	5		Wind-Up Musician	Tradeable Battlecry: Deal @ damage to all enemy minions. (Trade to upgrade!)
+CFM_025	wild	GANGS	MINION	EPIC	6	5	5	Mech	Wind-up Burglebot	Whenever this attacks a minion and survives, draw_a card.
+EX1_033	wild	EXPERT1	MINION	COMMON	6	4	5		Windfury Harpy	Windfury
+LOE_089	wild	LOE	MINION	RARE	6	2	6		Wobbling Runts	Deathrattle: Summon three 2/2 Runts.
+CFM_806	wild	GANGS	MINION	LEGENDARY	6	4	5		Wrathion	Taunt. Battlecry: Draw cards until you draw one that isn't a Dragon.
+TRL_550	wild	TROLL	MINION	COMMON	7	5	7	Beast	Amani War Bear	Rush Taunt
+GIL_198	wild	GILNEAS	MINION	LEGENDARY	7	3	3	Undead	Azalina Soulthief	Battlecry: Replace your hand with a copy of your_opponent's.
+EX1_249	wild	EXPERT1	MINION	LEGENDARY	7	7	5	Elemental	Baron Geddon	At the end of your turn, deal 2 damage to ALL other characters.
+EX1_188	wild	EXPERT1	MINION	EPIC	7	5	5		Barrens Stablehand	Battlecry: Summon a random Beast.
+VAC_934	wild	1905	MINION	COMMON	7	4	20	Beast	Beached Whale	Taunt Battlecry: Deal 10 damage to this minion.
+OG_153	wild	OG	MINION	COMMON	7	6	8		Bog Creeper	Taunt
+BT_716	wild	1414	MINION	COMMON	7	4	10		Bonechewer Vanguard	Taunt Whenever this minion takes damage, gain +2 Attack.
+ICC_705	wild	ICECROWN	MINION	COMMON	7	5	5	Undead	Bonemare	Battlecry: Give a friendly minion +4/+4 and Taunt.
+AT_102	wild	TGT	MINION	COMMON	7	5	9	Beast	Captured Jormungar	
+DAL_554	wild	DALARAN	MINION	LEGENDARY	7	6	6		Chef Nomi	Battlecry: If your deck is empty, summon six 6/6 Greasefire_Elementals.
+TTN_700	wild	1858	MINION	COMMON	7	6	6	Mech	Containment Unit	Magnetic Deathrattle: Summon a random 8-Cost minion.
+CS2_201	wild	CORE	MINION	FREE	7	9	5	Beast	Core Hound	
+LOOT_149	wild	LOOTAPALOOZA	MINION	EPIC	7	2	5	Beast	Corridor Creeper	Costs (1) less whenever a minion dies while this is_in_your hand.
+GIL_578	wild	GILNEAS	MINION	LEGENDARY	7	6	6		Countess Ashmore	Battlecry: Draw a Rush, Lifesteal, and Deathrattle card from your deck.
+TRL_569	wild	TROLL	MINION	EPIC	7	7	4	Dragon	Crowd Roaster	Battlecry: If you're holding a Dragon, deal 7 damage to an enemy minion.
+GIL_121	wild	GILNEAS	MINION	COMMON	7	2	8		Darkmire Moonkin	Spell Damage +2
+CFM_685	wild	GANGS	MINION	LEGENDARY	7	5	6		Don Han'Cho	Battlecry: Give a random minion in your hand +5/+5.
+GVG_110	wild	GVG	MINION	LEGENDARY	7	7	7		Dr. Boom	Battlecry: Summon two 1/1 Boom Bots. WARNING: Bots may explode.
+GDB_320	wild	1935	MINION	COMMON	7	5	6	Demon	Eredar Brute	Taunt, Lifesteal Costs (1) less for each enemy minion.
+DRG_310	wild	DRAGONS	MINION	COMMON	7	7	7	Dragon	Evasive Drakonid	Taunt Can't be targeted by spells or Hero Powers.
+DAL_774	wild	DALARAN	MINION	RARE	7	5	8		Exotic Mountseller	Whenever you cast a spell, summon a random 3-Cost Beast.
+GIL_120	wild	GILNEAS	MINION	COMMON	7	5	9		Furious Ettin	Taunt
+GDB_862	wild	1935	MINION	RARE	7	3	9		Galactic Crusader	Taunt Deathrattle: Get two random Holy spells. They cost (3) less.
+OG_152	wild	OG	MINION	COMMON	7	5	5	Beast	Grotesque Dragonhawk	Windfury
+EX1_190	wild	EXPERT1	MINION	LEGENDARY	7	6	8		High Inquisitor Whitemane	Battlecry: Summon all friendly minions that died_this turn.
+OG_318	wild	OG	MINION	LEGENDARY	7	6	6		Hogger, Doom of Elwynn	Whenever this minion takes damage, summon a 2/2 Gnoll with Taunt.
+AV_704	wild	1626	MINION	COMMON	7	8	4	Beast	Humongous Owl	Deathrattle: Deal 8 damage to a random enemy.
+VAC_321	wild	1905	MINION	LEGENDARY	7	2	10	Elemental	Incindius	At the end of your turn, upgrade your Eruptions. Battlecry: Shuffle 5 of them into your deck.
+BAR_077	wild	1525	MINION	LEGENDARY	7	5	5		Kargal Battlescar	Battlecry: Summon a 5/5 Lookout for each Watch Post you've __summoned this game.
+GDB_145	wild	1935	MINION	LEGENDARY	7	7	7	Demon	Kil'jaeden	Battlecry: Replace your deck with an endless portal of Demons. Each turn, they gain an additional +2/+2.
+TRL_528	wild	TROLL	MINION	EPIC	7	5	10	Undead	Linecracker	Overkill: Double this minion's Attack.
+RLK_593	wild	1776	MINION	LEGENDARY	7	7	7		Lor'themar Theron	Battlecry: Double the stats of all minions in your deck.
+VAC_702	wild	1905	MINION	LEGENDARY	7	6	6	Pirate	Marin the Manager	Battlecry: Choose a fantastic treasure. Shuffle the other 3 into your deck.
+DEEP_037	wild	1892	MINION	LEGENDARY	7	5	6		Maruut Stonebinder	Battlecry: If your deck started with no duplicates, Discover an Elemental to summon. Add the others to your hand.
+DED_006	wild	1578	MINION	LEGENDARY	7	6	5	Pirate	Mr. Smite	Your Pirates have Charge.
+WC_030	wild	1525	MINION	LEGENDARY	7	4	4	Murloc	Mutanus the Devourer	Battlecry: Eat a minion in your opponent's hand. Gain its stats.
+TTN_090	wild	1858	LOCATION	LEGENDARY	7	0	3		Prison of Yogg-Saron	Choose a character. Cast 4 random spells (targeting it if possible).
+TRL_515	wild	TROLL	MINION	COMMON	7	2	7		Rabble Bouncer	Taunt Costs (1) less for each enemy minion.
+CS2_161	wild	EXPERT1	MINION	RARE	7	7	5		Ravenholdt Assassin	Stealth
+REV_014	wild	1691	MINION	COMMON	7	3	12	Beast	Red Herring	Taunt Your non-Red Herring minions have Stealth.
+BRM_029	wild	BRM	MINION	LEGENDARY	7	8	4		Rend Blackhand	Battlecry: If you're holding a Dragon, destroy a Legendary minion.
+WC_029	wild	1525	MINION	COMMON	7	6	6		Selfless Sidekick	Battlecry: Equip a random weapon from your deck.
+DRG_091	wild	DRAGONS	MINION	LEGENDARY	7	1	7		Shu'ma	At the end of your turn, fill your board with 1/1_Tentacles.
+DMF_074	wild	1466	MINION	LEGENDARY	7	4	4		Silas Darkmoon	Battlecry: Choose a direction to rotate all minions.
+LOOT_184	wild	LOOTAPALOOZA	MINION	COMMON	7	3	3		Silver Vanguard	Deathrattle: Recruit an 8-Cost minion.
+REV_843	wild	1691	MINION	EPIC	7	2	2		Sinfueled Golem	Infuse (@): Gain stats equal to the Attack of the minions that Infused this.
+AT_070	wild	TGT	MINION	LEGENDARY	7	4	6	Pirate	Skycap'n Kragg	Charrrrrge Costs (1) less for each friendly Pirate.
+TSC_064	wild	1658	MINION	EPIC	7	5	9	Naga	Slithering Deathscale	Battlecry: If you've cast three spells while holding this, deal 3 damage to all enemies.@ ({0} left!)@ (Ready!)
+VAC_421	wild	1905	MINION	COMMON	7	5	8		Snoozin' Zookeeper	Battlecry: Summon an 8/8 Beast for your opponent. It attacks all of their minions.
+BOT_552	wild	BOOMSDAY	MINION	EPIC	7	7	7		Star Aligner	Battlecry: If you control 3 minions with 7 Health, deal 7 damage to all enemies.
+UNG_813	wild	UNGORO	MINION	COMMON	7	4	8	Elemental	Stormwatcher	Windfury
+DMF_078	wild	1466	MINION	COMMON	7	6	6		Strongman	Taunt Corrupt: This costs (0).
+GDB_120	wild	1935	MINION	LEGENDARY	7	6	8		The Exodar	Battlecry: If you're building a Starship, launch it and choose a Protocol!
+ETC_409	wild	1809	MINION	LEGENDARY	7	6	6	All	The One-Amalgam Band	Battlecry: Gain a random Bonus Effect for each minion of a different type you've played this game.@ (@)
+DEEP_036	wild	1892	MINION	LEGENDARY	7	7	5	Elemental	Therazane	Taunt  Deathrattle: Double the stats of all Elementals in your hand and deck.
+ETC_541	wild	1809	MINION	LEGENDARY	7	4	6	Pirate	Tony, King of Piracy	Battlecry: Replace your deck with a copy of your opponent's. Finale: Draw a card.
+GVG_118	wild	GVG	MINION	LEGENDARY	7	6	6		Troggzor the Earthinator	Whenever your opponent casts a spell, summon a Burly Rockjaw Trogg.
+DAL_775	wild	DALARAN	MINION	RARE	7	3	7		Tunnel Blaster	Taunt Deathrattle: Deal 3 damage to all minions.
+OG_131	wild	OG	MINION	LEGENDARY	7	6	7		Twin Emperor Vek'lor	Taunt Battlecry: If your C'Thun has at least 10 Attack, summon another Emperor.
+DAL_550	wild	DALARAN	MINION	RARE	7	3	5		Underbelly Ooze	After this minion survives damage, summon a copy_of it.
+GDB_131	wild	1935	MINION	LEGENDARY	7	7	7		Velen, Leader of the Exiled	Taunt. Deathrattle: Trigger the Battlecries and Deathrattles of all other Draenei you played this game.
+CS2_186	wild	CORE	MINION	FREE	7	7	7		War Golem	
+ULD_194	wild	ULDUM	MINION	COMMON	7	3	9	Beast	Wasteland Scorpid	Poisonous
+GIL_117	wild	GILNEAS	MINION	EPIC	7	6	6	Undead	Worgen Abomination	At the end of your turn, deal 2 damage to all other damaged minions.
+ULD_215	wild	ULDUM	MINION	RARE	7	7	5	Undead	Wrapped Golem	Reborn At the end of your turn, summon a 1/1 Scarab with Taunt.
+GIL_526	wild	GILNEAS	MINION	COMMON	7	3	11	Undead	Wyrmguard	Battlecry: If you're holding a Dragon, gain +1 Attack and Taunt.
+AV_139	wild	1626	MINION	EPIC	8	3	5	Undead	Abominable Lieutenant	At the end of your turn, eat a random enemy minion and gain its stats.
+EX1_187	wild	EXPERT1	MINION	RARE	8	5	5	Elemental	Arcane Devourer	Whenever you cast a spell, gain +2/+2.
+DAL_736	wild	DALARAN	MINION	LEGENDARY	8	7	7		Archivist Elysiana	Battlecry: Discover 5 cards. Replace your deck with 2_copies of each.
+WW_025	wild	1892	MINION	EPIC	8	8	8	Elemental	Azerite Giant	Costs (1) less for each turn in a row you've played an Elemental.
+DAL_592	wild	DALARAN	MINION	EPIC	8	3	12		Batterhead	Rush. After this attacks and kills a minion, it may_attack again.
+GIL_119	wild	GILNEAS	MINION	COMMON	8	7	7	Elemental	Cauldron Elemental	Your other Elementals have +2 Attack.
+BRM_031	wild	BRM	MINION	LEGENDARY	8	6	8	Dragon	Chromaggus	Whenever you draw a card, put another copy into your hand.
+TOY_703	wild	1897	MINION	LEGENDARY	8	6	5	Elemental	Colifero the Artist	Battlecry: Draw a minion. Transform all other friendly minions into copies of it.
+ETC_099	wild	1809	MINION	COMMON	8	8	8	Dragon	Concert Promo-Drake	Tradeable Finale: Destroy an enemy minion.
+TRL_537	wild	TROLL	MINION	LEGENDARY	8	8	5	Undead	Da Undatakah	Battlecry: Gain the Deathrattle effects of 3 friendly minions that died this game.
+GIL_118	wild	GILNEAS	MINION	COMMON	8	8	8		Deranged Doctor	Deathrattle: Restore 8 Health to your hero.
+OG_255	wild	OG	MINION	RARE	8	7	9		Doomcaller	Battlecry: Give your C'Thun +2/+2 (wherever it is). If it's dead, shuffle it into your deck.
+OG_142	wild	OG	MINION	COMMON	8	6	10		Eldritch Horror	
+GVG_113	wild	GVG	MINION	LEGENDARY	8	6	9	Mech	Foe Reaper 4000	Also damages the minions next to whomever it attacks.
+GVG_079	wild	GVG	MINION	COMMON	8	7	7	Mech	Force-Tank MAX	Divine Shield
+GIL_202	wild	GILNEAS	MINION	RARE	8	3	8		Gilnean Royal Guard	Divine Shield, Rush Each turn this is in your hand, swap its Attack and Health.
+DED_525	wild	1578	MINION	LEGENDARY	8	8	8	Mech	Goliath, Sneed's Masterpiece	Battlecry: Fire five rockets at enemy minions that deal 2 damage each. (You pick the targets!)
+LOOT_414	wild	LOOTAPALOOZA	MINION	EPIC	8	4	7		Grand Archivist	At the end of your turn, cast a spell from your deck (targets chosen randomly).
+SC_013	wild	1935	MINION	LEGENDARY	8	3	4	Murloc	Grunty	Battlecry: Summon four random Murlocs, then shoot them at enemy minions. _(You pick the targets!)
+NEW1_038	wild	EXPERT1	MINION	LEGENDARY	8	7	7		Gruul	At the end of each turn, gain +1/+1 .
+DAL_560	wild	DALARAN	MINION	COMMON	8	4	4		Heroic Innkeeper	Taunt. Battlecry: Gain +2/+2 for each other friendly minion.
+RLK_592	wild	1776	MINION	LEGENDARY	8	5	5	Undead	Invincible	Reborn Battlecry and Deathrattle: Give another random friendly _____Undead +5/+5 and Taunt.____
+DAL_752	wild	DALARAN	MINION	LEGENDARY	8	6	6		Jepetto Joybuzz	Battlecry: Draw 2 minions from your deck. Set their Attack, Health, and Cost to 1.
+TOY_960	wild	1897	MINION	LEGENDARY	8	6	6		Joymancer Jepetto	Battlecry: Get copies of every 1-Attack or 1-Health minion you've played this game.
+REV_021	wild	1691	MINION	LEGENDARY	8	4	7		Kael'thas Sinstrider	Every third minion you play each turn costs (0).
+ONY_005	wild	1626	MINION	LEGENDARY	8	8	8	Dragon	Kazakusan	Battlecry: If you played 4 other Dragons this game, craft a custom deck of Treasures.@ ({0} left!)@ (Ready!)
+FP1_013	wild	NAXX	MINION	LEGENDARY	8	6	8	Undead	Kel'Thuzad	At the end of each turn, summon all friendly minions that died this turn.
+LOOT_541	wild	LOOTAPALOOZA	MINION	LEGENDARY	8	5	5		King Togwaggle	Battlecry: Swap decks with your opponent. Give them a Ransom spell to swap back.
+TTN_330	wild	1858	MINION	LEGENDARY	8	6	10		Kologarn	Rush. Whenever this attacks a minion, put it in your hand. Deathrattle: Move any in your __hand to your opponent's.
+DED_521	wild	1578	MINION	EPIC	8	9	8		Maddest Bomber	Battlecry: Deal 12 damage randomly split among all other characters.
+LOOT_357	wild	LOOTAPALOOZA	MINION	LEGENDARY	8	6	6		Marin the Fox	Battlecry: Summon a 0/8 Treasure Chest for your opponent. (Break it for awesome loot!)
+KAR_097	wild	KARA	MINION	LEGENDARY	8	7	7		Medivh, the Guardian	Battlecry: Equip Atiesh, Greatstaff of the Guardian.
+ETC_419	wild	1809	MINION	RARE	8	3	10	Undead	Mish-Mash Mosher	Rush After this attacks, gain +1 Attack and attack a _random enemy minion.
+TRL_513	wild	TROLL	MINION	COMMON	8	2	14		Mosh'Ogg Enforcer	Taunt Divine Shield
+LOE_038	wild	LOE	MINION	EPIC	8	5	5	Naga	Naga Sea Witch	Your cards cost (5).
+ULD_177	wild	ULDUM	MINION	LEGENDARY	8	8	8	Beast	Octosari	Deathrattle: Draw 8 cards.
+UNG_907	wild	UNGORO	MINION	LEGENDARY	8	8	8	Elemental	Ozruk	Taunt Battlecry: Gain +5 Health for each Elemental you played last turn.
+REV_370	wild	1691	MINION	EPIC	8	7	9		Party Crasher	Battlecry: Choose an enemy minion. Throw a random minion from your hand at it.
+ULD_190	wild	ULDUM	MINION	COMMON	8	5	6	Beast	Pit Crocolisk	Battlecry: Deal 5 damage.
+SCH_711	wild	1443	MINION	COMMON	8	8	8	Dragon	Plagued Protodrake	Deathrattle: Summon a random 7-Cost minion.
+BAR_042	wild	1525	MINION	EPIC	8	6	6	Elemental	Primordial Protector	Battlecry: Draw your highest Cost spell. Summon a random minion with the same Cost.
+EX1_298	wild	HOF	MINION	LEGENDARY	8	8	8	Elemental	Ragnaros the Firelord	Can't attack. At the end of your turn, deal 8 damage to a random enemy.
+GDB_341	wild	1935	MINION	EPIC	8	8	8	Elemental	Red Giant	Costs (1) less for each adjacent card played while in hand.
+WW_0700	wild	1892	HERO	LEGENDARY	8	0	30		Reno, Lone Ranger	Battlecry: If your deck started with no duplicates, remove all enemy minions from the game.
+TTN_083	wild	1858	MINION	EPIC	8	8	8		Son of Hodir	Battlecry: Shuffle four 8/8 Giants into your deck that are summoned when drawn.
+GIL_616	wild	GILNEAS	MINION	EPIC	8	4	4	Undead	Splitting Festeroot	Deathrattle: Summon two 2/2 Splitting Saplings.
+GDB_331	wild	1935	MINION	RARE	8	8	8	Elemental	Splitting Spacerock	Deathrattle: Summon two 4/4 Splitting Boulders.
+TTN_724	wild	1858	MINION	EPIC	8	8	8		Storm Giant	Taunt Forge: Costs (2) less. Can be Forged endlessly.
+BT_734	wild	1414	MINION	COMMON	8	12	12	Demon	Supreme Abyssal	Can't attack heroes.
+OG_300	wild	OG	MINION	LEGENDARY	8	6	7		The Boogeymonster	Whenever this attacks and kills a minion, gain +2/+2.
+WW_440	wild	1892	MINION	LEGENDARY	8	6	6	Elemental	Thunderbringer	Taunt Deathrattle: Summon an Elemental and Beast from your deck.
+UNG_088	wild	UNGORO	MINION	EPIC	8	5	5		Tortollan Primalist	Battlecry: Discover a spell_and cast it with random targets.
+AV_132	wild	1626	MINION	COMMON	8	8	8		Troll Centurion	Rush. Honorable Kill: Deal 8 damage to the enemy hero.
+DRG_213	wild	DRAGONS	MINION	COMMON	8	4	10	Dragon	Twin Tyrant	Battlecry: Deal 4 damage to two random enemy minions.
+SW_081	wild	1578	MINION	LEGENDARY	8	7	7		Varian, King of Stormwind	Battlecry: Draw a Rush minion to gain Rush. Repeat for Taunt and Divine Shield.
+LOOT_153	wild	LOOTAPALOOZA	MINION	COMMON	8	7	7	Beast	Violet Wurm	Deathrattle: Summon seven 1/1 Grubs.
+EX1_561	wild	EXPERT1	MINION	LEGENDARY	9	8	8	Dragon	Alexstrasza	Battlecry: Set a hero's remaining Health to 15.
+ULD_183	wild	ULDUM	MINION	COMMON	9	9	6		Anubisath Warbringer	Deathrattle: Give all minions in your hand +3/+3.
+LOE_092	wild	LOE	MINION	LEGENDARY	9	7	8		Arch-Thief Rafaam	Battlecry: Discover a powerful Artifact.
+GIL_826	wild	HOF	MINION	LEGENDARY	9	7	8	Beast	Baku the Mooneater	Start of Game: If your deck has only odd- Cost cards, upgrade your Hero Power.
+OG_173	wild	OG	MINION	EPIC	9	9	9		Blood of The Ancient One	If you control two of these at the end of your turn, merge them into 'The Ancient One'.
+BOT_534	wild	BOOMSDAY	MINION	COMMON	9	9	7	Mech	Bull Dozer	Divine Shield
+DAL_760	wild	DALARAN	MINION	COMMON	9	9	9		Burly Shovelfist	Rush
+DMF_163	wild	1466	MINION	EPIC	9	4	4		Carnival Clown	Taunt Battlecry: Summon 2 copies of this. Corrupt: Fill your board with copies.
+LOOT_540	wild	LOOTAPALOOZA	MINION	EPIC	9	2	4		Dragonhatcher	At the end of your turn, Recruit a Dragon.
+DRG_089	wild	DRAGONS	MINION	LEGENDARY	9	8	8	Dragon	Dragonqueen Alexstrasza	Battlecry: If your deck has no duplicates, add 2 random Dragons to your hand. They cost (0).
+RLK_830	wild	1776	MINION	RARE	9	4	8	Undead	Flesh Behemoth	Taunt Deathrattle: Draw another Undead and summon a copy of it.
+UNG_071	wild	UNGORO	MINION	COMMON	9	6	12	Beast	Giant Mastodon	Taunt
+AT_125	wild	TGT	MINION	LEGENDARY	9	10	10		Icehowl	Charge Can't attack heroes.
+REV_017	wild	1691	MINION	EPIC	9	4	4		Insatiable Devourer	Battlecry: Devour an enemy  minion and gain its stats.  _Infuse (@): And its neighbors.
+BRM_027	wild	BRM	MINION	LEGENDARY	9	9	7		Majordomo Executus	Deathrattle: Replace your hero with Ragnaros the Firelord.
+EX1_563	wild	EXPERT1	MINION	LEGENDARY	9	4	12	Dragon	Malygos	Spell Damage +5
+LOOT_521	wild	LOOTAPALOOZA	MINION	LEGENDARY	9	5	5		Master Oakheart	Battlecry: Recruit a 1, 2, and 3-Attack minion.
+GVG_116	wild	GVG	MINION	LEGENDARY	9	9	7	Mech	Mekgineer Thermaplugg	Whenever an enemy minion dies, summon a Leper Gnome.
+DMF_002	wild	1466	MINION	LEGENDARY	9	5	7		N'Zoth, God of the Deep	Battlecry: Resurrect a friendly minion of each minion type.
+BRM_030	wild	BRM	MINION	LEGENDARY	9	8	8	Dragon	Nefarian	Battlecry: Add 2 random spells to your hand (from your opponent's class).
+AT_103	wild	TGT	MINION	COMMON	9	9	7	Beast	North Sea Kraken	Battlecry: Deal 4 damage.
+EX1_560	wild	EXPERT1	MINION	LEGENDARY	9	8	8	Dragon	Nozdormu	Players only have 15 seconds to take their_turns.
+EX1_562	wild	EXPERT1	MINION	LEGENDARY	9	8	8	Dragon	Onyxia	Battlecry: Summon 1/1 Whelps until your side of the battlefield is full.
+TRL_542	wild	TROLL	MINION	LEGENDARY	9	7	7	Beast	Oondasta	Rush Overkill: Summon a Beast from your hand.
+DRG_402	wild	DRAGONS	MINION	LEGENDARY	9	5	5	Demon	Sathrovarr	Battlecry: Choose a friendly minion. Add a copy of it to_your hand, deck, and battlefield.
+RLK_590	wild	1776	SPELL	LEGENDARY	9				The Sunwell	Fill your hand with random spells. Costs (1) less for each other card in your hand.
+YOG_516	wild	1858	MINION	LEGENDARY	9	7	5		Yogg-Saron, Unleashed	Titan After this uses an ability, cast two random spells.
+ETC_086	wild	1809	MINION	COMMON	10	6	12	Beast	Amplified Elekk	Taunt Deathrattle: Deal 3 damage to all enemy minions.
+DAL_553	wild	DALARAN	MINION	EPIC	10	6	6		Big Bad Archmage	At the end of your turn, summon a random 6-Cost minion.
+OG_280	wild	OG	MINION	LEGENDARY	10	6	6		C'Thun	Battlecry: Deal damage equal to this minion's Attack randomly split among all enemies.
+DMF_254	wild	1466	MINION	LEGENDARY	10	6	6		C'Thun, the Shattered	Start of Game: Break into pieces. Battlecry: Deal 30 damage randomly split among all enemies.
+ULD_721	wild	ULDUM	MINION	LEGENDARY	10	10	10	Undead	Colossus of the Moon	Divine Shield Reborn
+DMF_070	wild	1466	MINION	EPIC	10	1	1	Beast	Darkmoon Rabbit	Rush, Poisonous Also damages the minions next to whomever this attacks.
+NEW1_030	wild	EXPERT1	MINION	LEGENDARY	10	12	12	Dragon	Deathwing	Battlecry: Destroy all other minions and discard your_hand.
+OG_317	wild	OG	MINION	LEGENDARY	10	12	12	Dragon	Deathwing, Dragonlord	Deathrattle: Put all Dragons from your hand into the battlefield.
+OG_141	wild	OG	MINION	COMMON	10	10	10		Faceless Behemoth	
+TOY_601	wild	1897	MINION	EPIC	10	6	7	Mech	Factory Assemblybot	Miniaturize At the end of your turn, summon a 6/7 Bot that attacks a random enemy.
+AT_120	wild	TGT	MINION	EPIC	10	8	8		Frost Giant	Costs (1) less for each time you used your Hero Power this game.
+SW_062	wild	1578	MINION	RARE	10	5	4		Goldshire Gnoll	Rush Costs (1) less for each __other card in your hand.
+TRL_541	wild	TROLL	MINION	LEGENDARY	10	9	6		Hakkar, the Soulflayer	Deathrattle: Shuffle a Corrupted Blood into each player's deck.
+ULD_304	wild	ULDUM	MINION	LEGENDARY	10	5	5		King Phaoris	Battlecry: For each spell in your hand, summon a random minion of the same Cost.
+ULD_193	wild	ULDUM	MINION	COMMON	10	10	10		Living Monument	Taunt
+AV_141t	wild	1626	MINION	LEGENDARY	10	8	8	Elemental	Lokholar the Ice Lord	Rush, Windfury  Costs (5) less if you have 15 Health or less.
+BOT_424	wild	BOOMSDAY	MINION	LEGENDARY	10	10	10	Mech	Mecha'thun	Deathrattle: If you have no cards in your deck, hand, and battlefield, destroy the enemy hero.
+OG_133	wild	OG	MINION	LEGENDARY	10	5	7		N'Zoth, the Corruptor	Battlecry: Summon your Deathrattle minions that died this game.
+ONY_004	wild	1626	MINION	LEGENDARY	10	8	8	Dragon	Raid Boss Onyxia	Rush. Immune while you control a Whelp. Battlecry: Summon six _2/1 Whelps with Rush.
+BT_155	wild	1414	MINION	RARE	10	7	7	Elemental	Scrapyard Colossus	Taunt Deathrattle: Summon a  7/7 Felcracked Colossus with Taunt.
+EX1_586	wild	EXPERT1	MINION	EPIC	10	8	8		Sea Giant	Costs (1) less for each other minion on the battlefield.
+VAC_439	wild	1905	MINION	EPIC	10	8	8		Seaside Giant	Costs (2) less for each time you've used a location this game.
+REV_906	wild	1691	MINION	LEGENDARY	10	10	10		Sire Denathrius	Lifesteal. Battlecry: Deal 5 damage amongst enemies. Endlessly Infuse (@): Deal 1 more.
+REV_375	wild	1691	MINION	COMMON	10	8	8		Stoneborn General	Rush  __Deathrattle: Summon an  ___8/8 Gravewing with Rush._
+NX2_033	wild	1776	MINION	LEGENDARY	10	11	11	Undead	Thaddius, Monstrosity	Taunt. Your odd-Cost cards cost (2) less. (Swaps polarity each turn!)@Taunt. Your even-Cost cards cost (2) less. (Swaps polarity each turn!)
+MAW_034	wild	1691	MINION	LEGENDARY	10	10	10		The Jailer	Battlecry: Destroy your deck. This minion gains Immune.
+WORK_043	wild	1905	MINION	LEGENDARY	10	3	3		Travelmaster Dungar	Battlecry: Summon three minions from your deck that are from different expansions.
+UNG_806	wild	UNGORO	MINION	COMMON	10	7	14	Beast	Ultrasaur	
+OG_042	wild	OG	MINION	LEGENDARY	10	10	10		Y'Shaarj, Rage Unbound	At the end of your turn, put a minion from your deck into the battlefield.
+DMF_188	wild	1466	MINION	LEGENDARY	10	10	10		Y'Shaarj, the Defiler	Battlecry: Add a copy of each Corrupted card you've played this game to your hand. They cost (0) this turn.
+DMF_004	wild	1466	MINION	LEGENDARY	10	7	5		Yogg-Saron, Master of Fate	Battlecry: If you've cast 10 spells this game, spin the Wheel of Yogg-Saron.@ ({0} left!)@ (Ready!)
+KAR_711	wild	KARA	MINION	EPIC	12	8	8		Arcane Giant	Costs (1) less for each spell you've cast this game.
+GVG_121	wild	GVG	MINION	EPIC	12	8	8	Mech	Clockwork Giant	Costs (1) less for each card in your opponent's hand.
+EX1_105	wild	EXPERT1	MINION	EPIC	12	8	8	Elemental	Mountain Giant	Costs (1) less for each other card in your hand.
+TSC_829	wild	1658	MINION	EPIC	20	8	8	Naga	Naga Giant	Costs (1) less for each Mana you've spent on spells this game.
+TOY_530	wild	1897	MINION	EPIC	25	8	8	Mech	Playhouse Giant	Costs (1) less for each card you've drawn this game.
+GDB_142	wild	1935	MINION	LEGENDARY	100	10	10		The Ceaseless Expanse	Costs (1) less for each time a card was drawn, played, or destroyed. Battlecry: Destroy all other minions.

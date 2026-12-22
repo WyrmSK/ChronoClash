@@ -1,0 +1,415 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+JAIL_376	std	1988	WEAPON	COMMON	1	1	2		Ball and Chain	Deathrattle:& Give your damaged minions +1/+2.
+CAP_107	std	1988	MINION	COMMON	1	3	1	Pirate	Cannonmaster	Battlecry: Get a 1/1 Cannoneer that deals 1 damage to a random enemy at end of turn.
+EDR_456	std	1946	MINION	RARE	1	1	1	Demon	Darkrider	Battlecry: If you're holding a Dragon, Discover a Dragon with a Dark Gift.
+TLC_602	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Enter the Lost City	Quest: Survive 10 turns. Reward: Latorvius, Gaze of the City.
+CORE_CS2_108	std	CORE_MODERN	SPELL	COMMON	1				Execute	Destroy a damaged enemy minion.
+CAP_101	std	1988	SPELL	EPIC	1				Follow the Fuse	Deal 2 damage to a random enemy. Give a playable Pirate in your hand this effect for a turn.
+CORE_WON_350	std	CORE_MODERN	SPELL	COMMON	1				I Know a Guy	Discover a Taunt minion. Give it +1/+2.
+EDR_570	std	1946	SPELL	COMMON	1				Ominous Nightmares	Choose One - Deal 1 damage to all minions; or Give a damaged minion +2/+2.
+CORE_REV_990	std	CORE_MODERN	LOCATION	RARE	1	0	3		Sanguine Depths	Deal 1 damage to a  minion and give it  +2 Attack.
+JAIL_386	std	1988	SPELL	EPIC	1				Scramble for Gear	Gain 2 Armor. Shuffle five Gear spells into your deck that give 2 Armor when drawn.
+EDR_531	std	1946	SPELL	RARE	1				Siphoning Growth	Destroy a friendly minion to gain 8 Armor.
+CORE_DRG_024	std	CORE_MODERN	MINION	COMMON	1	1	2	Pirate	Sky Raider	Battlecry:& Add a random Pirate to your hand.
+CORE_EX1_391	std	CORE_MODERN	SPELL	COMMON	1				Slam	Deal 2 damage to a minion. If it survives, draw a card.
+BE_558	std	1994	WEAPON	COMMON	1	2	2		Stone Gauntlet	After your hero attacks, convert 5 of your hero's Health to Armor.
+CATA_585	std	1980	SPELL	RARE	1				Torch	Deal @ damage to a damaged minion. Return this to hand with any excess damage.
+BE_042	std	1994	SPELL	EPIC	2				Anvil of Reshaping	Give your hero +4 Attack this turn. Costs Armor instead of Mana.
+CORE_AT_064	std	CORE_MODERN	SPELL	COMMON	2				Bash	Deal 3 damage. Gain 3 Armor.
+CORE_LOOT_044	std	CORE_MODERN	WEAPON	EPIC	2	0	2		Bladed Gauntlet	Has Attack equal to your Armor. Can't attack heroes.
+CAP_104	std	1988	MINION	EPIC	2	2	3	Pirate	Blastpowder Engineer	On your turn, friendly Pirates deal 1 more damage.
+EDR_457	std	1946	MINION	COMMON	2	2	3		Brood Keeper	Battlecry: If you're holding a Dragon,& equip a 2/2 Sword.
+BE_740	std	1994	SPELL	COMMON	2				Chisel	Assemble a Taunt minion. Give it +2/+3.
+EDR_454	std	1946	LOCATION	EPIC	2	0	2		Clutch of Corruption	Choose a friendly Dragon. Summon a 0/2 Egg that hatches into a copy of it.
+JAIL_455	std	1988	MINION	RARE	2	2	4		Disguised Watchman	Can be played on either side. Battlecry: Deal 1 damage to all other friendly minions, twice.
+CAP_105	std	1988	SPELL	COMMON	2				Hook n' Heave	Discover a Pirate. Summon two 1/1 Cannoneers.
+TIME_750	std	TIME_TRAVEL	SPELL	COMMON	2				Precursory Strike	Deal 3 damage. If you're holding a minion that costs (5) or more, draw a minion.
+JAIL_387	std	1988	SPELL	COMMON	2				Release the Beasts	Give minions in _your hand +1/+1. _Legendary minions _get an extra +2/+1.
+CATA_582	std	1980	SPELL	COMMON	2				Searing Fissure	Deal 1 damage to all minions. Give your hero +3 Attack this turn.
+FIR_939	std	1946	SPELL	COMMON	2				Shadowflame Suffusion	Deal 2 damage. Discover a Warrior minion with a Dark Gift.
+CORE_EX1_606	std	CORE_MODERN	SPELL	COMMON	2				Shield Block	Gain 5 Armor. Draw a card.
+BE_559	std	1994	SPELL	RARE	2				Show of Force	Deal 3 damage to a minion. If you've gained Armor this turn, destroy it instead.
+TIME_716	std	TIME_TRAVEL	SPELL	RARE	2				Slow Motion	Your opponent's cards cost (1) more next turn.
+TLC_623	std	THE_LOST_CITY	MINION	EPIC	2	1	4		Stonecarver	At the end of your turn,& give another friendly damaged minion +2/+2.
+BE_572	std	1994	MINION	COMMON	2	1	4		Tol'vir Vanguard	Taunt Battlecry and Deathrattle:&  Gain 3 Armor.
+TIME_873	std	TIME_TRAVEL	SPELL	COMMON	2				Unleash the Crocolisks	Gain 10 Armor. Summon two 2/3 Beasts for your opponent.
+BE_600	std	1994	MINION	EPIC	3	2	5		Animator of Iron	After you gain Armor, draw a card.
+TLC_478	std	THE_LOST_CITY	WEAPON	COMMON	3	2	2		Axe of the Forefathers	After your hero attacks,& deal 1 damage to all minions.
+CATA_EVENT_002	std	1941	MINION	EPIC	3	4	3	Elemental	Baleful Blazer	Battlecry: If you've played a Fire spell this turn, destroy a minion.
+DINO_400	std	THE_LOST_CITY	MINION	RARE	3	4	3	Beast	Barricade Basher	Whenever you gain Armor,  gain +2/+2 and attack a random enemy minion.
+CORE_BT_781	std	CORE_MODERN	WEAPON	LEGENDARY	3	1	4		Bulwark of Azzinoth	Whenever your hero would take damage, this loses _1 Durability instead.
+CATA_580	std	1980	WEAPON	COMMON	3	3	2		Cataclysmic War Axe	Battlecry: Herald {0}.
+END_021	std	TIME_TRAVEL	MINION	COMMON	3	2	5	Dragon	Dimensional Weaponsmith	Battlecry:& Give all minions and weapons in your hand +2 Attack.
+CATA_584	std	1980	LOCATION	RARE	3	0	3		Erupting Volcano	Deal 3 damage randomly split among enemies. If you've played a Fire spell this turn, deal 3 more.
+BE_561	std	1994	LOCATION	RARE	3	0	2		Forge of Origination	Summon a 3/3 Golem with Taunt. Spend 3 Armor to give it +3/+3.
+TLC_620	std	THE_LOST_CITY	SPELL	COMMON	3				Fortify	Gain 3 Armor. Deal damage equal to your Armor to an enemy minion.
+CORE_EX1_604	std	CORE_MODERN	MINION	RARE	3	2	4		Frothing Berserker	Whenever a minion takes damage, gain +1 Attack.
+CAP_103	std	1988	WEAPON	RARE	3	3	2		Hand Cannon	After your hero attacks, your Cannoneers FIRE!
+CORE_NX2_028	std	CORE_MODERN	MINION	COMMON	3	4	3	Pirate	Hookfist-3000	After your hero attacks,& gain 4 Armor and draw a card.
+TLC_606	std	THE_LOST_CITY	MINION	RARE	3	3	3		Latorvian Armorer	Battlecry: Deal 2 damage to an enemy minion. If it dies,& gain 5 Armor.
+CORE_OG_149	std	CORE_MODERN	MINION	COMMON	3	3	3	Undead	Ravaging Ghoul	Battlecry: Deal 1 damage to all other minions.
+JAIL_029	std	1988	MINION	RARE	3	1	6		Rioter	After a friendly minion survives damage, give it +1 Attack.
+EDR_455	std	1946	SPELL	RARE	3				Succumb to Madness	Discover a friendly Dragon that died this game. Resummon it.
+CORE_BT_120	std	CORE_MODERN	MINION	EPIC	3	1	10		Warmaul Challenger	Battlecry: Choose an enemy minion. Battle it to the death!
+EDR_459	std	1946	MINION	EPIC	4	6	6	Dragon	Afflicted Devastator	Battlecry: Deal 3 damage to all other friendly minions. Deathrattle: Deal 3 damage to all enemy minions.
+BE_055	std	1994	MINION	LEGENDARY	4	4	3		Archaedas	Battlecry: Discover a spell. Transform it into a 3/3 weapon of the same cost that casts it each attack.
+CORE_OG_218	std	CORE_MODERN	MINION	COMMON	4	2	6		Bloodhoof Brave	Taunt Has +3 Attack while damaged.
+TLC_622	std	THE_LOST_CITY	SPELL	EPIC	4				City Defenses	Summon two 0/6 Security with Taunt. They gain +1 Attack when damaged.
+CORE_WW_329	std	CORE_MODERN	MINION	COMMON	4	3	4	Mech	Detonation Juggernaut	Taunt. Battlecry:& Give Taunt minions in your hand +2/+2.
+FIR_956	std	1946	MINION	RARE	4	3	6	Beast	Dragon Turtle	Battlecry: If you're holding a minion with a Dark Gift,& give your hero +3 Attack this turn and 6 Armor.
+EDR_468	std	1946	MINION	COMMON	4	3	5		Eggbasher	Battlecry: Deal 1 damage to a minion and give it +4 Attack.
+CORE_WON_337	std	CORE_MODERN	SPELL	COMMON	4				Ironforge Portal	Gain 4 Armor. Summon a random 4-Cost minion.
+CAP_102	std	1988	SPELL	RARE	4				Land Ho!	Draw 2 cards. Summon two 1/1 Cannoneers.
+CATA_160	std	1980	MINION	RARE	4	4	3	Dragon	Scorching Ravager	Battlecry: Herald {0}. Give the Soldier Rush.
+JAIL_311	std	1988	MINION	COMMON	4	2	7		Scrappy Defender	Taunt Has +5 Attack if your deck has 25 or more cards.
+TLC_601	std	THE_LOST_CITY	SPELL	RARE	4				Shellnado	Spend up to 5 Armor. For each spent, deal 1 damage to all minions.
+TIME_034	std	TIME_TRAVEL	MINION	RARE	4	3	3	Dragon	Stadium Announcer	Rewind Battlecry: Both players equip a random weapon. Give yours +1/+1.
+JAIL_421	std	1988	MINION	LEGENDARY	4	3	3	Beast	Warptooth	Charge. If four friendly characters take damage on one of your turns, summon __this from hand or deck.
+CAP_106	std	1988	MINION	LEGENDARY	5	4	5	Pirate	Captain Crowley	Your Cannoneers fire an additional shot. Battlecry: Summon _two 1/1 Cannoneers.
+JAIL_307	std	1988	SPELL	RARE	5				Crowd Control	Deal 2 damage to all minions, twice. If your deck has 25 or more cards, this costs (2) less.
+CATA_586	std	1980	MINION	EPIC	5	3	3	Elemental	Destructive Blaze	After this survives damage, summon a Destructive Blaze. Deathrattle: Deal 2 damage to a random enemy.
+TIME_715	std	TIME_TRAVEL	SPELL	COMMON	5				For Glory!	Draw 2 cards. Costs (1) less for each minion your opponent controls.
+TIME_871	std	TIME_TRAVEL	MINION	EPIC	5	2	6	Dragon	Heir of Hereafter	Taunt Battlecry:& Gain +2/+2 for each damaged minion.
+FIR_928	std	1946	MINION	RARE	5	5	5		Keeper of Flame	Battlecry: Give all minions in your hand +3/+3. They are destroyed in 3 turns.
+CATA_610	std	1980	SPELL	COMMON	5				Lo'Gosh's Last Stand	Give a minion "Deathrattle: Summon a random minion from your hand."
+TLC_632	std	THE_LOST_CITY	SPELL	RARE	5				Story of Sulfuras	Swap your Hero Power to "Deal 8 damage to a random enemy." After 2 uses, swap back.
+TIME_714	std	TIME_TRAVEL	MINION	LEGENDARY	6	7	5	Dragon	Chrono-Lord Epoch	Battlecry: Destroy all minions that your opponent played last turn.
+CATA_581	std	1980	SPELL	EPIC	6				Decimation	Deal @ damage to all minions. (Improved for each minion on the battlefield.)
+TIME_870	std	TIME_TRAVEL	SPELL	EPIC	6				Gladiatorial Combat	Summon a random minion from your deck. Summon a 5/5 Tiger with Stealth for your opponent.
+TLC_624	std	THE_LOST_CITY	MINION	LEGENDARY	6	5	7		Nablya, the Watcher	Battlecry: Summon copies  of your damaged minions. Give the copies Rush.
+CATA_591	std	1980	MINION	LEGENDARY	7	7	7	Elemental	Commander Geddon	Battlecry: Instead of drawing each turn, Discover a card from your deck. It costs (3) __less. Destroy the others.
+DINO_433	std	THE_LOST_CITY	SPELL	COMMON	7				Guard Duty	Summon a random 6, 4, and 2-Cost Taunt minion.
+TIME_850	std	TIME_TRAVEL	MINION	LEGENDARY	7	7	7		Lo'Gosh, Blood Fighter	Fabled, Rush. Deathrattle: Summon a Blood Fighter from your hand. It gains +5/+5 and attacks a random enemy.
+TSC_660	std	1658	MINION	LEGENDARY	7	5	5	Beast	Nellie, the Great Thresher	Colossal +1 Battlecry: Discover 3 Pirates to crew Nellie's Ship!
+JAIL_435	std	1988	MINION	EPIC	7	4	12	Beast	Rampaging Hound	Prepare Battlecry:& Force all enemy minions to attack this.
+BE_557	std	1994	MINION	LEGENDARY	7	7	7		Setesh	Battlecry: Gain 20 Armor. In 2 turns, convert your Armor into a Golem with that many stats and Taunt.
+EDR_465	std	1946	MINION	LEGENDARY	7	8	5	Dragon	Ysondre	Taunt. Deathrattle: Summon a random Dragon for each time Ysondre has died this game.
+BE_560	std	1994	MINION	RARE	8	6	6		Brassknuckle Brawler	Charge  Battlecry: If you have 10 or more Armor, gain +4/+4.
+JAIL_384	std	1988	MINION	LEGENDARY	8	10	10		Chainbreaker Hogger	Taunt Start of Game: Duplicate all other Legendary cards in your deck.
+CORE_EX1_414	std	CORE_MODERN	MINION	LEGENDARY	8	4	9		Grommash Hellscream	Charge Has +6 Attack while damaged.
+CATA_150	std	1980	MINION	LEGENDARY	8	8	8	Elemental	Ragnaros, the Great Fire	Colossal +2 At the end of your turn, trigger ___your minions' Deathrattles.
+DINO_401	std	THE_LOST_CITY	MINION	LEGENDARY	8	5	12	Beast	The Great Dracorex	Rush After this attacks an enemy minion, it damages ALL other enemy minions.
+TIME_872	std	TIME_TRAVEL	MINION	RARE	8	13	13		Undefeated Champion	Rush. Battlecry:& Fill your opponent's board with __random 1-Cost minions.
+TLC_600	std	THE_LOST_CITY	MINION	COMMON	8	6	6	Dragon	Windpeak Wyrm	Battlecry: Deal 5 damage and gain 5 Armor. Kindred: Costs (2) less.
+EDR_471	std	1946	MINION	LEGENDARY	10	1	30	Beast	Tortolla	Taunt, Elusive After this takes damage,& gain 1 Armor and give this minion +1 Attack.
+HERO_01	wild	CORE	HERO	FREE	0	0	30		Garrosh Hellscream	
+EX1_607	wild	EXPERT1	SPELL	COMMON	0				Inner Rage	Deal 1 damage to a minion and give it +2_Attack. @spelldmg
+SW_023	wild	1578	SPELL	EPIC	0				Provoke	Tradeable Choose a friendly minion. Enemy minions attack it.
+JAM_017	wild	1809	SPELL	RARE	0				Through Fel and Flames	Give a minion Rush. Finale: And +1/+1.
+ICC_238	wild	ICECROWN	MINION	COMMON	1	1	3		Animated Berserker	After you play a minion, deal 1 damage to it.
+SCH_237	wild	1443	SPELL	COMMON	1				Athletic Studies	Discover a Rush minion. Your next one costs (1) less.
+OG_314	wild	OG	SPELL	RARE	1				Blood To Ichor	Deal 1 damage to a minion. If it survives, summon a 2/2 Slime. @spelldmg
+YOD_023	wild	1403	SPELL	COMMON	1				Boom Squad	Discover a Lackey, Mech, or Dragon.
+DEEP_011	wild	1892	SPELL	COMMON	1				Burning Heart	Deal 2 damage to a minion. If it survives, give your hero +3 Attack this turn.
+MAW_027	wild	1691	SPELL	COMMON	1				Call to the Stand	Your opponent summons a random minion from their hand.
+SC_411	wild	1935	SPELL	COMMON	1				Concussive Shells	Deal 2 damage and gain 2 Armor. Your next Starship launch costs (2) less.
+VAC_338	wild	1905	SPELL	COMMON	1				Cup o' Muscle	Give a minion in __your hand +2/+1.  (3 Drinks left!)
+TRL_321	wild	TROLL	SPELL	COMMON	1				Devastate	Deal 4 damage to a damaged minion. @spelldmg
+BOT_059	wild	BOOMSDAY	MINION	COMMON	1	1	3	Mech	Eternium Rover	Whenever this minion takes damage, gain 2_Armor.
+UNG_934	wild	UNGORO	SPELL	LEGENDARY	1				Fire Plume's Heart	Quest: Play 7 Taunt minions. Reward: Sulfuras.
+ULD_711	wild	ULDUM	SPELL	LEGENDARY	1				Hack the System	Quest: Attack 5 times with your hero. Reward: Anraphet's Core.
+ONY_023	wild	1626	SPELL	COMMON	1				Hit It Very Hard	Gain +10 Attack and "Can't attack heroes" this turn.
+BT_121	wild	1414	MINION	COMMON	1	2	2	Demon	Imprisoned Gan'arg	Dormant for 2 turns. When this awakens, equip a 3/2 Axe.
+DAL_769	wild	DALARAN	SPELL	COMMON	1				Improve Morale	Deal 1 damage to a minion. If it survives, add a Lackey to your hand. @spelldmg
+ULD_256	wild	ULDUM	SPELL	RARE	1				Into the Fray	Give all Taunt minions in your hand +2/+2.
+UNG_923	wild	UNGORO	SPELL	COMMON	1				Iron Hide	Gain 5 Armor.
+RLK_601	wild	1776	SPELL	RARE	1				Last Stand	Draw a Taunt minion. Manathirst (7): Double its stats.
+OG_312	wild	OG	MINION	COMMON	1	1	1	Pirate	N'Zoth's First Mate	Battlecry: Equip a 1/3 Rusty Hook.
+BOT_299	wild	BOOMSDAY	SPELL	RARE	1				Omega Assembly	Discover a Mech. If you have 10 Mana Crystals, keep all 3 cards.
+SW_028	wild	1578	SPELL	LEGENDARY	1				Raid the Docks	Questline: Play 3 Pirates. Reward: Draw a weapon.
+ETC_355	wild	1809	MINION	COMMON	1	1	3	Quilboar	Razorfen Rockstar	After you gain Armor, gain 2 more.
+YOD_022	wild	1403	MINION	RARE	1	1	3	Pirate	Risky Skipper	After you play a minion, deal 1 damage to all_minions.
+REV_990	wild	1691	LOCATION	RARE	1	0	3		Sanguine Depths 	Deal 1 damage to a  minion and give it  +2 Attack.
+EX1_410	wild	EXPERT1	SPELL	EPIC	1				Shield Slam	Deal 1 damage to a minion for each Armor you have. @spelldmg
+SW_027	wild	1578	SPELL	RARE	1				Shiver Their Timbers!	Deal 2 damage to a minion. If you control a Pirate, deal 5 instead.
+ONY_025	wild	1626	SPELL	RARE	1				Shoulder Check	Tradeable Give a minion +2/+1 and Rush.
+YOP_013	wild	1466	WEAPON	COMMON	1	0	2		Spiked Wheel	Has +3 Attack while your hero has Armor.
+TRL_327	wild	TROLL	MINION	RARE	1	0	3	Undead	Spirit of the Rhino	Stealth for 1 turn. Your Rush minions are Immune the turn they're summoned.
+DMF_526	wild	1466	SPELL	RARE	1				Stage Dive	Draw a Rush minion. Corrupt: Give it +2/+1.
+MIS_705	wild	1897	SPELL	RARE	1				Standardized Pack	Add 5 random Taunt minions to your hand. They are Temporary.
+RLK_609	wild	1776	MINION	EPIC	1	1	3		Sunfury Champion	After you cast a Fire spell, deal 1 damage to all minions.
+BT_233	wild	1414	SPELL	COMMON	1				Sword and Board	Deal 2 damage to a minion. Gain 2 Armor.
+GIL_580	wild	GILNEAS	MINION	EPIC	1	1	2		Town Crier	Battlecry: Draw a Rush minion from your deck.
+NX2_029	wild	1776	SPELL	RARE	1				Training Session	Discover a Taunt minion. If you play it this turn, repeat this.
+EX1_409	wild	EXPERT1	SPELL	RARE	1				Upgrade!	If you have a weapon, give it +1/+1. Otherwise equip a 1/3 weapon.
+ETC_363	wild	1809	SPELL	COMMON	1				Verse Riff	Give your hero +2 Attack this turn. Gain 2 Armor. Finale: Play your last Riff.
+GVG_051	wild	GVG	MINION	COMMON	1	1	3	Mech	Warbot	Has +1 Attack while damaged.
+BAR_843	wild	1525	MINION	RARE	1	1	3		Warsong Envoy	Frenzy: Gain +1 Attack for each damaged  character.
+WC_025	wild	1525	WEAPON	RARE	1	1	4		Whetstone Hatchet	After your hero attacks, give a minion in your hand +1 Attack.
+EX1_400	wild	CORE	SPELL	FREE	1				Whirlwind	Deal 1 damage to ALL_minions. @spelldmg
+AT_071	wild	TGT	MINION	RARE	2	2	3		Alexstrasza's Champion	Battlecry: If you're holding a Dragon, gain +1 Attack and Charge.
+REV_332	wild	1691	MINION	COMMON	2	1	4		Anima Extractor	Whenever a friendly minion takes damage, give a random minion in your hand +1/+1.
+EX1_402	wild	EXPERT1	MINION	RARE	2	1	4		Armorsmith	Whenever a friendly minion_takes damage, gain 1 Armor.
+EX1_392	wild	EXPERT1	SPELL	COMMON	2				Battle Rage	Draw a card for each damaged friendly character.
+YOG_501	wild	1858	MINION	RARE	2	2	2		Battleworn Faceless	Battlecry: Transform into a copy of a damaged minion.
+BT_117	wild	1414	SPELL	EPIC	2				Bladestorm	Deal 1 damage to all minions. Repeat until one dies.
+WW_380	wild	1892	SPELL	RARE	2				Blast Charge	Destroy a damaged enemy minion. Excavate a treasure.
+RLK_605	wild	1776	SPELL	COMMON	2				Blazing Power	Give a minion +1/+1. Repeat for each damaged friendly character.
+AT_068	wild	TGT	SPELL	COMMON	2				Bolster	Give your Taunt minions +2/+2.
+GVG_050	wild	GVG	SPELL	EPIC	2				Bouncing Blade	Deal 1 damage to a random minion. Repeat until a minion dies. @spelldmg
+ICC_837	wild	ICECROWN	SPELL	EPIC	2				Bring It On!	Gain 10 Armor. Reduce the Cost of minions in your opponent's hand by (2).
+BAR_841	wild	1525	SPELL	COMMON	2				Bulk Up	Give a random Taunt minion in your hand +1/+1 and copy it.
+DMF_523	wild	1466	MINION	RARE	2	1	3	Mech	Bumper Car	Rush Deathrattle: Add two 1/1 Riders with Rush to_your hand.
+CS2_114	wild	CORE	SPELL	FREE	2				Cleave	Deal 2 damage to two random enemy minions. @spelldmg
+NEW1_036	wild	EXPERT1	SPELL	RARE	2				Commanding Shout	Your minions can't be reduced below 1 Health this turn. Draw a card.
+BAR_842	wild	1525	SPELL	RARE	2				Conditioning (Rank 1)	Give minions in your hand +1/+1. (Upgrades when you have 5 Mana.)
+REV_931	wild	1691	SPELL	RARE	2				Conqueror's Banner	Reveal a card from each player's deck, three times. Draw any of yours that cost more.
+BT_124	wild	1414	SPELL	RARE	2				Corsair Cache	Draw a weapon. Give it +1/+1.
+REV_930	wild	1691	MINION	COMMON	2	1	4		Crazed Wretch	Has +2 Attack and Charge while damaged.
+EX1_603	wild	EXPERT1	MINION	COMMON	2	2	2		Cruel Taskmaster	Battlecry: Deal 1 damage to a minion and give it +2_Attack.
+GDB_231	wild	1935	WEAPON	RARE	2	2	2		Crystalline Greatmace	After your hero attacks, give all Draenei in your hand +2 Attack.
+ICC_091	wild	ICECROWN	SPELL	EPIC	2				Dead Man's Hand	Shuffle a copy of your hand into your deck.
+TRL_362	wild	TROLL	SPELL	COMMON	2				Dragon Roar	Add 2 random Dragons to your hand.
+LOOT_367	wild	LOOTAPALOOZA	MINION	COMMON	2	2	2		Drywhisker Armorer	Battlecry: For each enemy minion, gain 2 Armor.
+DMF_529	wild	1466	MINION	LEGENDARY	2	1	4		E.T.C., God of Metal	After a friendly Rush minion attacks, deal 2 damage to the enemy hero.
+RLK_960	wild	1776	SPELL	RARE	2				Embers of Strength	Summon two 1/2 Guards with Taunt. Manathirst (6): Give them +1/+2.
+UNG_922	wild	UNGORO	SPELL	EPIC	2				Explore Un'Goro	Replace your deck with_copies of "Discover a card."
+ICC_281	wild	ICECROWN	SPELL	COMMON	2				Forge of Souls	Draw 2 weapons from your deck.
+TSC_939	wild	1658	SPELL	COMMON	2				Forged in Flame	Destroy your weapon, then draw cards equal to its Attack.
+ULD_195	wild	ULDUM	MINION	COMMON	2	2	3		Frightened Flunky	Taunt Battlecry: Discover a Taunt_minion.
+AV_109	wild	1626	SPELL	EPIC	2				Frozen Buckler	Gain 10 Armor. At the start of your next turn, lose 5 Armor.
+TTN_471	wild	1858	MINION	EPIC	2	1	3	Mech	Furious Furnace	Magnetic Also damages minions next to whomever this attacks.
+TSC_941	wild	1658	SPELL	COMMON	2				Guard the City	Gain 3 Armor. Summon a 2/3 Naga with Taunt.
+SW_029	wild	1578	MINION	COMMON	2	2	2	Pirate	Harbor Scamp	Battlecry: Draw a Pirate.
+CS2_105	wild	CORE	SPELL	FREE	2				Heroic Strike	Give your hero +4_Attack this turn.
+AV_660	wild	1626	SPELL	RARE	2				Iceblood Garrison	At the end of your turn, deal 1 damage to all_ minions. Lasts 3 turns.
+SCH_525	wild	1443	SPELL	COMMON	2				In Formation!	Add 2 random Taunt minions to your hand.
+JAM_013	wild	1809	SPELL	COMMON	2				Jam Session	Give a friendly minion +3/+3. Deal 1 damage to all other minions. Overload: (1)
+GDB_227	wild	1935	SPELL	RARE	2				Jettison	Discover a spell. Spend 2 Armor to Discover another.
+DED_518	wild	1578	SPELL	COMMON	2				Man the Cannons	Deal 3 damage to a minion and 1 damage to all other minions.
+WC_024	wild	1525	MINION	COMMON	2	2	3		Man-at-Arms	Battlecry: If you have a weapon equipped, gain +1/+1.
+DMF_522	wild	1466	SPELL	COMMON	2				Minefield	Deal 5 damage randomly split among all minions.
+WW_348	wild	1892	SPELL	EPIC	2				Misfire	Deal 3, 2, and 1 damage to random minions. Quickdraw: Choose the targets.
+TSC_942	wild	1658	MINION	RARE	2	3	2	Pirate	Obsidiansmith	Battlecry: Dredge. If it's a minion or a weapon, give it +1/+1.
+MIS_902	wild	1897	SPELL	COMMON	2				Part Scrapper	Lose up to 5 Armor. Your next Mech costs that much less.
+CFM_300	wild	GANGS	MINION	COMMON	2	0	7		Public Defender	Taunt
+TOY_605	wild	1897	SPELL	COMMON	2				Quality Assurance	Draw 2 Taunt minions.
+CS2_104	wild	EXPERT1	SPELL	COMMON	2				Rampage	Give a damaged minion +3/+3.
+GIL_155	wild	GILNEAS	MINION	RARE	2	1	3	Beast	Redband Wasp	Rush Has +3 Attack while damaged.
+JAM_015	wild	1809	WEAPON	RARE	2	2	2		Remixed Tuning Fork	Gains an extra effect in your hand that changes each turn.
+BRM_015	wild	BRM	SPELL	RARE	2				Revenge	Deal 1 damage to all minions. If you have 12 or less Health, deal 3 damage instead. @spelldmg
+DMF_524	wild	1466	WEAPON	EPIC	2	1	3		Ringmaster's Baton	After your hero attacks, give a Mech, Dragon, and Pirate in your hand +1/+1.
+REV_337	wild	1691	SPELL	EPIC	2				Riot!	Your minions can't be  reduced below 1 Health  this turn. They each attack  a random enemy minion.
+DRG_021	wild	DRAGONS	WEAPON	RARE	2	1	0		Ritual Chopper	Battlecry: Invoke Galakrond.
+ETC_372	wild	1809	SPELL	EPIC	2				Roaring Applause	Draw a card. Repeat for each minion of a different type you control.
+BOT_067	wild	BOOMSDAY	SPELL	COMMON	2				Rocket Boots	Give a minion Rush. Draw a card.
+TOY_907	wild	1897	SPELL	COMMON	2				Safety Goggles	Gain 6 Armor. Costs (0) if you don't have any Armor.
+CFM_716	wild	GANGS	SPELL	EPIC	2				Sleep with the Fishes	Deal 3 damage to all damaged minions. @spelldmg
+TTN_803	wild	1858	SPELL	RARE	2				Smelt	Give a random minion in your hand +3/+3. Lose 3 Armor to do it again.
+AT_069	wild	TGT	MINION	RARE	2	3	2		Sparring Partner	Taunt Battlecry: Give a minion Taunt.
+DMF_531	wild	1466	MINION	COMMON	2	3	2	Mech	Stage Hand	Battlecry: Give a random minion in your hand +1/+1.
+TTN_469	wild	1858	MINION	RARE	2	2	2		Stoneskin Armorer	Battlecry: If your Armor changed this turn, draw 2 cards.
+DAL_062	wild	DALARAN	SPELL	RARE	2				Sweeping Strikes	Give a minion "Also damages minions next to whomever this attacks."
+TSC_944	wild	1658	SPELL	EPIC	2				The Fires of Zin-Azshari	Replace your deck with minions that cost (5) or more. They cost (5).
+AV_119	wild	1626	SPELL	RARE	2				To the Front!	Your minions cost (2) less this turn (but not less than 1).
+WW_367	wild	1892	MINION	RARE	2	2	2	Undead	Unlucky Powderman	Taunt Deathrattle: Give Taunt minions in your hand and deck +1/+1.
+DAL_759	wild	DALARAN	MINION	COMMON	2	2	2	Mech	Vicious Scraphound	Whenever this minion deals damage, gain that much Armor.
+GIL_654	wild	GILNEAS	SPELL	COMMON	2				Warpath	Echo Deal 1 damage to all_minions. @spelldmg
+BOT_042	wild	BOOMSDAY	SPELL	COMMON	2				Weapons Project	Each player equips a 2/3 Weapon and gains 6 Armor.
+VAC_528	wild	1905	SPELL	RARE	3				All You Can Eat	Draw three minions of different minion types.
+DRG_025	wild	DRAGONS	WEAPON	LEGENDARY	3	2	0		Ancharrr	After your hero attacks, draw a Pirate from your_deck.
+RLK_608	wild	1776	MINION	LEGENDARY	3	3	4		Asvedon, the Grandshield	Taunt Battlecry: Cast a copy of the last spell your opponent played.
+DRG_249	wild	DRAGONS	SPELL	COMMON	3				Awaken!	Invoke Galakrond. Deal_1 damage to all_minions. @spelldmg
+TSC_913	wild	1658	WEAPON	COMMON	3	3	2		Azsharan Trident	Deathrattle: Put a 'Sunken Trident' on the _bottom of your deck.
+WW_347	wild	1892	WEAPON	COMMON	3	4	1		Battlepickaxe	After you play a Taunt minion, gain +1_Durability.
+TTN_753	wild	1858	SPELL	COMMON	3				Bellowing Flames	Deal 5 damage to a minion. Forge: Then deal 5 damage split among all enemy minions.
+OG_276	wild	OG	SPELL	EPIC	3				Blood Warriors	Add a copy of each damaged friendly minion to your hand.
+OG_315	wild	OG	MINION	RARE	3	3	4	Pirate	Bloodsail Cultist	Battlecry: If you control another Pirate, give your weapon +1/+1.
+ULD_720	wild	ULDUM	MINION	EPIC	3	3	3		Bloodsworn Mercenary	Battlecry: Choose a damaged friendly minion. Summon a copy of it.
+YOD_024	wild	1403	MINION	RARE	3	2	3		Bomb Wrangler	Whenever this minion takes damage, summon a_1/1 Boom Bot.
+BT_140	wild	1414	MINION	COMMON	3	3	3		Bonechewer Raider	Battlecry: If there is a damaged minion, gain +1/+1 and Rush.
+TOY_604	wild	1897	WEAPON	RARE	3	3	2		Boom Wrench	Miniaturize Deathrattle: Trigger the Deathrattle of a random friendly Mech.
+CFM_631	wild	GANGS	WEAPON	EPIC	3	2	0		Brass Knuckles	After your hero attacks, give a random minion in your hand +1/+1.
+SW_030	wild	1578	MINION	RARE	3	2	4	Pirate	Cargo Guard	At the end of your turn, gain 3 Armor.
+ETC_364	wild	1809	SPELL	RARE	3				Chorus Riff	Draw a minion. Give it +3/+3. Finale: Play your last Riff.
+TID_715	wild	1658	SPELL	RARE	3				Clash of the Colossals	Add a random Colossal minion to both players' hands. Yours costs (2) less.
+DAL_060	wild	DALARAN	MINION	RARE	3	3	3	Mech	Clockwork Goblin	Battlecry: Shuffle a Bomb into your opponent's deck. When drawn, it explodes for 5 damage.
+DED_519	wild	1578	MINION	COMMON	3	3	3	Pirate	Defias Cannoneer	After your hero attacks, deal 2 damage to a random enemy twice.
+DRG_020	wild	DRAGONS	MINION	COMMON	3	2	3		EVIL Quartermaster	Battlecry: Add a Lackey to your hand. Gain 3 Armor.
+GDB_229	wild	1935	MINION	RARE	3	3	4		Expedition Sergeant	_Battlecry: The next Draenei_ you play immediately attacks a random enemy.
+DMF_530	wild	1466	SPELL	RARE	3				Feat of Strength	Give a random Taunt minion in your hand +5/+5.
+LOE_022	wild	LOE	MINION	COMMON	3	3	4	Beast	Fierce Monkey	Taunt
+CS2_106	wild	CORE	WEAPON	FREE	3	3	0		Fiery War Axe	
+VAC_533	wild	1905	SPELL	EPIC	3				Food Fight	Summon a 0/4 Entrée for your opponent. When it dies, summon a minion from your deck.
+TSC_940	wild	1658	SPELL	RARE	3				From the Depths	Reduce the Cost of the bottom five cards in your _deck by (3), then Dredge.
+AV_321	wild	1626	MINION	COMMON	3	4	3		Glory Chaser	After you play a Taunt minion, draw a card.
+CFM_755	wild	GANGS	MINION	RARE	3	3	3		Grimestreet Pawnbroker	Battlecry: Give a random weapon in your hand +1/+1.
+CFM_754	wild	GANGS	MINION	COMMON	3	4	3		Grimy Gadgeteer	At the end of your turn, give a random minion in your hand +2/+2.
+SW_094	wild	1578	SPELL	COMMON	3				Heavy Plate	Tradeable Gain 8 Armor.
+REV_933	wild	1691	WEAPON	COMMON	3	2	3		Imbued Axe	After your hero attacks, give your damaged minions +1/+2. Infuse (@): +2/+2 instead.
+YOP_014	wild	1466	MINION	COMMON	3	2	4	Mech	Ironclad	Battlecry: If your hero has Armor, gain +2/+2.
+AT_065	wild	TGT	WEAPON	RARE	3	3	0		King's Defender	Battlecry: If you have a minion with Taunt, gain +1 Durability.
+LOOT_041	wild	LOOTAPALOOZA	MINION	RARE	3	4	4		Kobold Barbarian	At the start of your turn, attack a random enemy.
+VAC_337	wild	1905	MINION	COMMON	3	2	4		Line Cook	Tradeable Taunt. When you draw this, get a copy of it.
+ULD_708	wild	ULDUM	WEAPON	EPIC	3	2	0		Livewire Lance	After your Hero attacks, add a Lackey to your_hand.
+ICC_062	wild	ICECROWN	MINION	RARE	3	4	3		Mountainfire Armor	Deathrattle: If it's your opponent's turn, gain 6 Armor.
+GVG_054	wild	GVG	WEAPON	COMMON	3	4	0		Ogre Warmaul	50% chance to attack the wrong enemy.
+AT_066	wild	TGT	MINION	COMMON	3	3	3		Orgrimmar Aspirant	Inspire: Give your weapon +1 Attack.
+TRL_360	wild	TROLL	WEAPON	COMMON	3	2	0		Overlord's Whip	After you play a minion, deal 1 damage to it.
+SCH_317	wild	1443	MINION	EPIC	3	4	3		Playmaker	After you play a Rush minion, summon a copy _with 1 Health remaining.
+ETC_408	wild	1809	MINION	RARE	3	2	3		Power Slider	Rush. Battlecry: Gain +1/+1 for each minion of a different type you've played this game.@ (@)
+KAR_026	wild	KARA	SPELL	RARE	3				Protect the King!	For each enemy minion, summon a 1/1 Pawn with Taunt.
+WORK_022	wild	1905	SPELL	RARE	3				Punch Card	Give your hero +3_Attack and "Also damages adjacent minions" this turn.
+GIL_113	wild	GILNEAS	MINION	COMMON	3	3	3		Rabid Worgen	Rush
+DRG_022	wild	DRAGONS	SPELL	EPIC	3				Ramming Speed	Force a minion to attack one of its neighbors.
+LOOT_364	wild	LOOTAPALOOZA	SPELL	EPIC	3				Reckless Flurry	Spend all your Armor. Deal that much damage to all minions.
+WW_334	wild	1892	SPELL	COMMON	3				Reinforced Plating	Gain 6 Armor. Excavate a treasure.
+WORK_021	wild	1905	SPELL	RARE	3				Reserved Spot	Give a random minion in your hand +4/+4. If it's the only one there, reduce its Cost by (2).
+ETC_121	wild	1809	MINION	LEGENDARY	3	4	3		Rock Master Voone	Battlecry: Copy each minion of a different type in your hand.
+BAR_847	wild	1525	MINION	LEGENDARY	3	2	3		Rokara	Rush After a friendly minion attacks and survives, give it +1/+1.
+DRG_019	wild	DRAGONS	MINION	EPIC	3	3	2	Dragon	Scion of Ruin	Rush. Battlecry: If you've Invoked twice, summon 2_copies of this.
+AV_323	wild	1626	MINION	COMMON	3	2	4		Scrapsmith	Taunt Battlecry: Add two 2/4 Grunts with Taunt to your hand.
+DRG_023	wild	DRAGONS	MINION	RARE	3	2	5	Mech	Skybarge	After you summon a Pirate, deal 2 damage to a random enemy.
+TRL_326	wild	TROLL	MINION	EPIC	3	3	2		Smolderthorn Lancer	Battlecry: If you're holding a Dragon, destroy a damaged enemy minion.
+AV_322	wild	1626	SPELL	EPIC	3				Snowed In	Destroy a damaged minion. Freeze all other minions.
+TTN_468	wild	1858	MINION	COMMON	3	3	3	Elemental	Steam Guardian	Battlecry: Draw a spell. Reduce the Cost of a random Fire spell in your hand by (1).
+SW_093	wild	1578	MINION	COMMON	3	3	4	Pirate	Stormwind Freebooter	Battlecry: Give your hero +2 Attack this turn.
+REV_006	wild	1691	MINION	RARE	3	3	4	Pirate	Suspicious Pirate	Battlecry: Discover a weapon. If your opponent guesses your choice, they get a copy.
+ICC_408	wild	ICECROWN	MINION	RARE	3	1	4	Undead	Val'kyr Soulclaimer	After this minion survives damage, summon a 2/2 Ghoul.
+MAW_029	wild	1691	MINION	RARE	3	3	2		Weapons Expert	Battlecry: If you have a weapon equipped, give it +1/+1. Otherwise, draw a weapon.
+TOY_603	wild	1897	SPELL	EPIC	3				Wreck'em and Deck'em	Choose a friendly Mech. Summon a copy of it that attacks a random enemy, then dies.
+DEEP_010	wild	1892	SPELL	RARE	4				Aftershocks	Deal 1 damage to all minions, three times. Costs (2) less if you cast a spell last turn.
+WORK_023	wild	1905	MINION	COMMON	4	2	6	Mech	Alloy Advisor	Taunt Whenever this takes damage, gain 3 Armor.
+EX1_398	wild	EXPERT1	MINION	COMMON	4	3	3		Arathi Weaponsmith	Battlecry: Equip a 2/2_weapon.
+AV_565	wild	1626	MINION	COMMON	4	3	5		Axe Berserker	Rush. Honorable Kill: Draw a weapon.
+BRM_016	wild	BRM	MINION	COMMON	4	2	6		Axe Flinger	Whenever this minion takes damage, deal 2 damage to the enemy hero.
+JAM_014	wild	1809	MINION	RARE	4	4	5	Beast	Backstage Bouncer	Taunt Battlecry: Transform a friendly minion into a copy of this.
+DED_527	wild	1578	WEAPON	RARE	4	5	1		Blacksmithing Hammer	Tradeable After you Trade this, _gain +2 Durability.
+ICC_064	wild	ICECROWN	WEAPON	COMMON	4	2	0		Blood Razor	Battlecry and Deathrattle: Deal 1 damage to all_minions.
+REV_334	wild	1691	SPELL	EPIC	4				Burden of Pride	Summon three 1/3 Jailers with Taunt. If you have 20 or less Health, give them +1/+1.
+GDB_228	wild	1935	SPELL	COMMON	4				Captain's Log	Draw 2 cards. Costs (1) less for each Draenei you control.
+VAC_526	wild	1905	SPELL	RARE	4				Char	Deal 7 damage to a minion. Give a random minion in your hand stats equal to the excess damage.
+TTN_467	wild	1858	WEAPON	COMMON	4	3	3		Craftsman's Hammer	Whenever your hero attacks, gain 4 Armor.
+DEEP_019	wild	1892	LOCATION	COMMON	4	0	2		Crimson Expanse	Choose a damaged minion. Summon a copy of it that goes Dormant for one turn.
+FP1_021	wild	NAXX	WEAPON	COMMON	4	4	0		Death's Bite	Deathrattle: Deal 1 damage to all minions.
+DAL_008	wild	DALARAN	SPELL	COMMON	4				Dr. Boom's Scheme	Gain @ Armor. (Upgrades each turn!)
+TID_714	wild	1658	MINION	COMMON	4	3	5	Elemental	Igneous Lavagorger	Taunt  Battlecry: Dredge. Gain _Armor equal to its Cost.
+BT_123	wild	1414	MINION	LEGENDARY	4	4	4		Kargath Bladefist	Rush Deathrattle: Shuffle 'Kargath Prime' into your deck.
+ETC_520	wild	1809	WEAPON	RARE	4	3	2		Kodohide Drumkit	Deathrattle: Deal @ damage to all minions. (Gain Armor while ____equipped to improve!)__
+NEW1_011	wild	CORE	MINION	FREE	4	4	3		Kor'kron Elite	Charge
+TOY_651	wild	1897	MINION	RARE	4	3	3		Lab Patron	Whenever you gain Armor,  summon another Lab Patron (once per turn).
+RLK_603	wild	1776	SPELL	COMMON	4				Light of the Phoenix	Draw 2 cards. Costs (1) less for each damaged friendly character.
+AT_067	wild	TGT	MINION	EPIC	4	5	3		Magnataur Alpha	Also damages the minions next to whomever he attacks.
+GIL_803	wild	GILNEAS	MINION	RARE	4	2	5		Militia Commander	Rush Battlecry: Gain +3_Attack this turn.
+DRG_500	wild	DRAGONS	SPELL	RARE	4				Molten Breath	Deal 5 damage to a minion. If you're holding a Dragon, gain 5 Armor. @spelldmg
+EX1_408	wild	EXPERT1	SPELL	RARE	4				Mortal Strike	Deal 4 damage. If you have 12 or less Health, deal 6 instead. @spelldmg
+DAL_770	wild	DALARAN	MINION	EPIC	4	4	5	Mech	Omega Devastator	Battlecry: If you have 10 Mana Crystals, deal 10 damage to a minion.
+ONY_024	wild	1626	MINION	COMMON	4	4	5	Dragon	Onyxian Drake	Taunt  Battlecry: Deal damage equal to your Armor to an enemy minion.
+BAR_844	wild	1525	WEAPON	RARE	4	3	3		Outrider's Axe	After your hero attacks and kills a minion, draw a card.
+BAR_845	wild	1525	SPELL	EPIC	4				Rancor	Deal 2 damage to all minions. Gain 2 Armor for each destroyed.
+SCH_238	wild	1443	WEAPON	RARE	4	4	2		Reaper's Scythe	Spellburst: Also damages adjacent minions this turn.
+SW_097	wild	1578	MINION	EPIC	4	3	6	Mech	Remote-Controlled Golem	After this takes damage, shuffle two Golem Parts into your deck. When drawn, __summon a 2/1 Mech.
+ULD_206	wild	ULDUM	MINION	COMMON	4	3	2	Undead	Restless Mummy	Rush Reborn
+YOG_502	wild	1858	SPELL	COMMON	4				Sanitize	Deal damage equal to your Armor to all minions. Forge: Gain 3 Armor first.
+GVG_055	wild	GVG	MINION	RARE	4	2	5	Mech	Screwjank Clunker	Battlecry: Give a friendly Mech +2/+2.
+WW_375	wild	1892	MINION	LEGENDARY	4	16	16	Beast	Slagmaw the Slumbering	Rush, Taunt Dormant for 6 turns. (Excavate to awaken 2 turns sooner!)
+GDB_230	wild	1935	MINION	EPIC	4	7	2		Stalwart Avenger	Immune while attacking. At the end of EACH turn, swap this minion's Attack and Health.
+UNG_927	wild	UNGORO	SPELL	EPIC	4				Sudden Genesis	Summon copies of your damaged minions.
+RLK_600	wild	1776	SPELL	RARE	4				Sunfire Smithing	Equip a 4/2 Sword. Give a random minion in your hand +4/+2.
+DMF_521	wild	1466	MINION	COMMON	4	2	5	Pirate	Sword Eater	Taunt Battlecry: Equip a 3/2_Sword.
+RLK_604	wild	1776	MINION	LEGENDARY	4	4	4	Elemental	Thori'belore	Rush. Deathrattle: Go Dormant. Cast a Fire spell to revive Thori'belore!
+VAC_341	wild	1905	MINION	RARE	4	3	4	Beast	Undercooked Calamari	Battlecry: Destroy an enemy minion with Attack less than or equal to this minion's.
+GDB_232	wild	1935	MINION	COMMON	4	5	4		Unyielding Vindicator	Battlecry: The next Draenei you play gives your hero its Attack for that turn.
+TRL_328	wild	TROLL	MINION	LEGENDARY	4	4	3		War Master Voone	Battlecry: Copy all Dragons in your hand.
+BAR_840	wild	1525	MINION	COMMON	4	3	6		Whirling Combatant	Battlecry and Frenzy: Deal 1 damage to all other minions.
+DAL_063	wild	DALARAN	WEAPON	EPIC	4	3	0		Wrenchcalibur	After your hero attacks, shuffle a Bomb into your opponent's deck.
+SC_406	wild	1935	MINION	RARE	4	3	3	Mech	Yamato Cannon	Starship Piece Battlecry: Destroy a random enemy minion. Also triggers on launch.
+CFM_756	wild	GANGS	MINION	RARE	5	3	7		Alley Armorsmith	Taunt Whenever this minion deals damage, gain that much Armor.
+CS2_112	wild	CORE	WEAPON	FREE	5	5	0		Arcanite Reaper	
+ETC_417	wild	1809	SPELL	LEGENDARY	5				Blackrock 'n' Roll	Give all minions in your deck Attack and Health equal to their Cost.
+EX1_407	wild	EXPERT1	SPELL	EPIC	5				Brawl	Destroy all minions except one. (chosen randomly)
+ETC_365	wild	1809	SPELL	EPIC	5				Bridge Riff	Summon a 3/4 Rocker with Taunt and a 4/3 with Rush. Finale: Play your last Riff.
+GIL_547	wild	GILNEAS	MINION	LEGENDARY	5	4	5		Darius Crowley	Rush After this attacks and kills a minion, gain +2/+2.
+ICC_450	wild	ICECROWN	MINION	RARE	5	3	3		Death Revenant	Battlecry: Gain +1/+1 for each damaged minion.
+RLK_607	wild	1776	MINION	EPIC	5	4	6		Disruptive Spellbreaker	At the end of your turn, your opponent discards a spell.
+ETC_035	wild	1809	MINION	COMMON	5	5	5	Dragon	Drum Soloist	Taunt Battlecry: If you control no other minions, gain +2/+2 and Rush.
+BOT_104	wild	BOOMSDAY	MINION	RARE	5	3	4	Mech	Dyn-o-matic	Battlecry: Deal 5 damage randomly split among all minions_except_Mechs.
+TRL_323	wild	TROLL	MINION	RARE	5	5	5	Dragon	Emberscale Drake	Battlecry: If you're holding a Dragon, gain 5 Armor.
+GDB_235	wild	1935	MINION	LEGENDARY	5	3	6		Exarch Akama	After this attacks, all other friendly minions can attack again (except Exarch Akama).
+GIL_655	wild	GILNEAS	MINION	RARE	5	2	7	Undead	Festeroot Hulk	After a friendly minion attacks, gain +1 Attack.
+TOY_908	wild	1897	MINION	RARE	5	5	5	Mech	Fireworker	Deathrattle: Summon two 1/1 Boom Bots. WARNING: Bots may explode.
+KAR_028	wild	KARA	WEAPON	COMMON	5	3	0		Fool's Bane	Unlimited attacks each turn. Can't attack heroes.
+GDB_226	wild	1935	MINION	COMMON	5	3	5	Demon	Hostile Invader	Battlecry, Spellburst, and Deathrattle: Deal 2 damage to all other minions.
+TSC_943	wild	1658	MINION	LEGENDARY	5	5	5		Lady Ashvane	Battlecry: Give all weapons in your hand, deck, and battlefield +1/+1.
+MAW_028	wild	1691	MINION	COMMON	5	4	4		Mawsworn Bailiff	Taunt. Battlecry: If you have 4 or more Armor, gain +4/+4.
+BAR_846	wild	1525	MINION	EPIC	5	4	4		Mor'shan Elite	Taunt. Battlecry: If your hero attacked this turn, summon a copy of this.
+ULD_707	wild	ULDUM	SPELL	RARE	5				Plague of Wrath	Destroy all damaged minions.
+DMF_525	wild	1466	MINION	LEGENDARY	5	3	5		Ringmaster Whatley	Battlecry: Draw a Mech, Dragon, and Pirate.
+BT_249	wild	1414	MINION	RARE	5	4	5	Mech	Scrap Golem	Taunt. Deathrattle: Gain Armor equal to this minion's Attack.
+GVG_053	wild	GVG	MINION	RARE	5	5	5		Shieldmaiden	Battlecry: Gain 5 Armor.
+GVG_086	wild	GVG	MINION	RARE	5	5	5	Mech	Siege Engine	Whenever you gain Armor, give this minion +1 Attack.
+BAR_896	wild	1525	MINION	COMMON	5	4	6	Pirate	Stonemaul Anchorman	Rush Frenzy: Draw a card.
+BOT_406	wild	BOOMSDAY	WEAPON	EPIC	5	1	0		Supercollider	After you attack a minion, force it to attack one of its neighbors.
+DMF_528	wild	1466	MINION	EPIC	5	5	5	Dragon	Tent Trasher	Rush. Costs (1) less for each friendly minion with a unique minion type.
+OG_033	wild	OG	WEAPON	EPIC	5	2	0		Tentacles for Arms	Deathrattle: Return this to your hand.
+VAC_525	wild	1905	WEAPON	LEGENDARY	5	4	2		The Ryecleaver	Battlecry and Deathrattle: Get a Slice of Bread. (Get 2 to Sandwich any minions in between!)
+OG_301	wild	OG	MINION	RARE	6	6	6		Ancient Shieldbearer	Battlecry: If your C'Thun has at least 10 Attack, gain 10 Armor.
+ULD_258	wild	ULDUM	MINION	LEGENDARY	6	4	8	Beast	Armagedillo	Taunt At the end of your turn, give all Taunt minions in your hand +2/+2.
+ULD_709	wild	ULDUM	MINION	COMMON	6	6	7		Armored Goon	Whenever your hero attacks, gain 5 Armor.
+WW_346	wild	1892	MINION	RARE	6	2	7	Beast	Blast Tortoise	Taunt Battlecry: Deal damage to all enemy minions equal to this minion's Attack.
+AV_145	wild	1626	MINION	LEGENDARY	6	6	6		Captain Galvangar	Battlecry: If you have gained 15 or more Armor this game, gain +3/+3 and Charge.@ ({0} left!)@ (Ready!)
+TOY_602	wild	1897	SPELL	EPIC	6				Chemical Spill	Summon the highest Cost minion from your hand, then deal 5 damage to it.
+SW_021	wild	1578	MINION	RARE	6	6	2		Cowardly Grunt	Deathrattle: Summon a minion from your deck.
+GIL_537	wild	GILNEAS	SPELL	EPIC	6				Deadly Arsenal	Reveal a weapon from your deck. Deal its Attack to all minions. @spelldmg
+REV_934	wild	1691	MINION	LEGENDARY	6	3	7		Decimator Olgra	Battlecry: Gain +1/+1 for each damaged minion, _then attack all enemies.
+DEEP_020	wild	1892	MINION	LEGENDARY	6	2	4		Deepminer Brann	Battlecry: If your deck started with no duplicates, your Battlecries trigger twice for the rest of the game.
+NX2_027	wild	1776	MINION	COMMON	6	3	8	Undead	Fleshshaper	Taunt. Battlecry: If you have 5 or more Armor, summon a copy of this.
+LOOT_370	wild	LOOTAPALOOZA	SPELL	RARE	6				Gather Your Party	Recruit a minion.
+LOOT_365	wild	LOOTAPALOOZA	MINION	COMMON	6	5	9		Gemstudded Golem	Taunt Can only attack if you have 5 or more Armor.
+VAC_340	wild	1905	MINION	LEGENDARY	6	3	3		Hamm, the Hungry	Druid Tourist Taunt. At the end of your turn, eat a minion in the enemy's deck to gain +2/+2.
+TRL_324	wild	TROLL	SPELL	RARE	6				Heavy Metal!	Summon a random minion with Cost equal to your Armor (up to 10).
+TTN_415	wild	1858	MINION	LEGENDARY	6	4	5		Khaz'goroth	Titan After this uses an ability, gain Immune this turn and attack a random enemy minion.
+WC_026	wild	1525	MINION	LEGENDARY	6	3	9	Beast	Kresh, Lord of Turtling	Frenzy: Gain 8 Armor. Deathrattle: Equip a 2/5 Turtle Spike.
+TTN_466	wild	1858	MINION	RARE	6	5	5		Minotauren	Rush Whenever this minion deals damage, gain that much Armor.
+UNG_925	wild	UNGORO	MINION	COMMON	6	6	6	Beast	Ornery Direhorn	Taunt Battlecry: Adapt.
+AT_130	wild	TGT	MINION	EPIC	6	6	7	Undead	Sea Reaver	When you draw this, deal 1 damage to your minions.
+BOT_218	wild	BOOMSDAY	MINION	RARE	6	2	6	Mech	Security Rover	Whenever this minion takes damage, summon a 2/3 Mech with Taunt.
+RLK_602	wild	1776	MINION	COMMON	6	4	8		Silverfury Stalwart	Rush Elusive Taunt
+GDB_234	wild	1935	MINION	LEGENDARY	6	6	7		Spore Empress Moldara	Start of Game: Shuffle 7 Replicating Spores into your deck. Battlecry: Cast one.
+TOY_606	wild	1897	MINION	COMMON	6	4	8	Mech	Testing Dummy	Taunt Deathrattle: Deal 8 damage randomly split among all enemy minions.
+LOOT_285	wild	LOOTAPALOOZA	SPELL	COMMON	6				Unidentified Shield	Gain 5 Armor. Gains a bonus effect in_your hand.
+WW_349	wild	1892	MINION	EPIC	7	4	4		Badlands Brawler	Battlecry: Start a Brawl! If you've Excavated twice, this always wins.
+BOT_237	wild	BOOMSDAY	MINION	EPIC	7	4	8	Mech	Beryllium Nullifier	Magnetic Can't be targeted by spells or Hero Powers.
+GIL_152	wild	GILNEAS	MINION	LEGENDARY	7	3	8		Blackhowl Gunspire	Can't attack. Whenever this minion takes damage, deal 3 damage to a random enemy.
+TSC_917	wild	1658	MINION	RARE	7	5	6	Naga	Blackscale Brute	Taunt. Battlecry: If you have a weapon equipped, summon a 5/6 Naga with Rush.
+DAL_064	wild	DALARAN	MINION	LEGENDARY	7	7	7		Blastmaster Boom	Battlecry: Summon two 1/1 Boom Bots for each Bomb in your opponent's deck.
+BT_138	wild	1414	MINION	RARE	7	6	8		Bloodboil Brute	Rush Costs (1) less for each damaged minion.
+TOY_906	wild	1897	MINION	LEGENDARY	7	4	12	Mech	Botface	Taunt After this takes damage, get two random Minis.
+GVG_052	wild	GVG	SPELL	EPIC	7				Crush	Destroy a minion. If you have a damaged minion, this costs (4) less.
+DRG_650	wild	DRAGONS	HERO	LEGENDARY	7	0	30		Galakrond, the Unbreakable	Battlecry: Draw 1 minion. Give it +4/+4. (@)
+YOG_500	wild	1858	MINION	LEGENDARY	7	7	6		General Vezax	Rush Battlecry: Gain 4 Armor. Deathrattle: Lose 4 Armor to resummon this.
+EX1_411	wild	EXPERT1	WEAPON	EPIC	7	7	0		Gorehowl	Attacking a minion costs 1 Attack instead of 1 Durability.
+UNG_933	wild	UNGORO	MINION	LEGENDARY	7	9	7	Beast	King Mosh	Battlecry: Destroy all damaged minions.
+LOOT_203	wild	LOOTAPALOOZA	SPELL	RARE	7				Lesser Mithril Spellstone	Summon one 5/5 Mithril Golem. (Equip a weapon to upgrade.)
+SW_024	wild	1578	MINION	LEGENDARY	7	7	7		Lothar	At the end of your turn, attack a random enemy minion. If it dies, gain +3/+3.
+OG_220	wild	OG	MINION	LEGENDARY	7	6	5		Malkorok	Battlecry: Equip a random weapon.
+LOE_009	wild	LOE	MINION	COMMON	7	7	7		Obsidian Destroyer	At the end of your turn, summon a 1/1 Scarab with Taunt.
+BAR_334	wild	1525	MINION	LEGENDARY	7	5	4		Overlord Saurfang	Battlecry: Resurrect 2 friendly Frenzy minions. Deal 1 damage to all other minions.
+REV_316	wild	1691	MINION	LEGENDARY	7	5	10		Remornia, Living Blade	Rush After this attacks, equip it.
+AV_202	wild	1626	HERO	LEGENDARY	7	0	30		Rokara, the Valorous	Battlecry: Equip a 5/2 Unstoppable Force.
+TTN_470	wild	1858	SPELL	EPIC	7				Trial by Fire	Summon five 1/1 Val'kyr with Rush. When one dies, give the others +1/+1.
+TRL_329	wild	TROLL	MINION	LEGENDARY	8	5	5	Beast	Akali, the Rhino	Rush Overkill: Draw a Rush minion from your deck. Give it +5/+5.
+WW_372	wild	1892	MINION	LEGENDARY	8	7	7		Boomboss Tho'grun	Battlecry: Shuffle 3 T.N.T. into your opponent's deck. When drawn, blow up a card in their hand, deck, and board.
+DRG_026	wild	DRAGONS	MINION	LEGENDARY	8	12	12	Dragon	Deathwing, Mad Aspect	Battlecry: Attack ALL other minions.
+VAC_527	wild	1905	MINION	EPIC	8	6	6	Dragon	Draconic Delicacy	Rush, Elusive Can only take 1 damage at a time.
+LOOT_519	wild	LOOTAPALOOZA	MINION	LEGENDARY	8	4	8		Geosculptor Yip	At the end of your turn, summon a random minion with_Cost_equal_to_your Armor (up to 10).
+TOY_607	wild	1897	MINION	LEGENDARY	8	7	7		Inventor Boom	Battlecry: Resurrect two different friendly Mechs that cost (5) or more. They attack random enemies.
+TTN_811	wild	1858	MINION	LEGENDARY	8	8	8		Odyn, Prime Designate	Battlecry: For the rest of the game, after your hero gains Armor, they gain that much Attack for that turn.
+ICC_405	wild	ICECROWN	MINION	LEGENDARY	8	4	6	Undead	Rotface	After this minion survives damage, summon a random Legendary minion.
+ICC_834	wild	ICECROWN	HERO	LEGENDARY	8	0	30		Scourgelord Garrosh	Battlecry: Equip a 4/3_Shadowmourne that also damages adjacent minions.
+SC_414	wild	1935	MINION	RARE	8	8	8	Mech	Thor	Battlecry: Deal 5 damage. (Transforms if you launched a Starship this game.)
+TID_716	wild	1658	MINION	COMMON	8	5	8	Elemental	Tidal Revenant	Battlecry: Deal 5 damage. Gain 8 Armor.
+ULD_253	wild	ULDUM	MINION	RARE	8	3	6	Mech	Tomb Warden	Taunt Battlecry: Summon a copy of this minion.
+SCH_337	wild	1443	MINION	RARE	8	6	8		Troublemaker	At the end of your turn, summon two 3/3 Ruffians that attack random enemies.
+LOOT_380	wild	LOOTAPALOOZA	WEAPON	LEGENDARY	8	3	0		Woecleaver	After your hero attacks, Recruit a minion.
+BOT_238	wild	BOOMSDAY	HERO	LEGENDARY	9	0	30		Dr. Boom, Mad Genius	Battlecry: For the rest of the game, your Mechs have Rush.
+VAC_339	wild	1905	MINION	COMMON	9	6	9	Elemental	Muensterosity	Taunt. At the end of your turn, summon an Elemental with stats __equal to this minion's.
+SCH_621	wild	1443	MINION	LEGENDARY	9	9	9	Undead	Rattlegore	Deathrattle: Resummon this with -1/-1.
+BOT_069	wild	BOOMSDAY	SPELL	LEGENDARY	9				The Boomship	Summon 3 random minions from your hand. Give them Rush.
+TSC_659	wild	1658	MINION	EPIC	9	8	9	Beast	Trenchstalker	Battlecry: Attack three different random enemies.
+DAL_059	wild	DALARAN	SPELL	RARE	10				Dimensional Ripper	Summon 2 copies of a minion in your deck.
+GDB_233	wild	1935	SPELL	EPIC	10				Dwarf Planet	Fill your board with random 2-Cost minions that attack random enemies.
+MIS_711	wild	1897	MINION	RARE	10	8	8	Mech	Safety Expert	Rush. Deathrattle: Shuffle three Bombs into your opponent's deck.
+AV_108	wild	1626	SPELL	RARE	10				Shield Shatter	Deal 5 damage to all minions. Costs (1) less for each Armor you have.
+DAL_070	wild	DALARAN	MINION	LEGENDARY	10	7	9	Mech	The Boom Reaver	Battlecry: Summon a copy of a minion in your deck. Give it Rush.
+AT_072	wild	TGT	MINION	LEGENDARY	10	7	7		Varian Wrynn	Battlecry: Draw 3 cards. Put any minions you drew directly into the battlefield.

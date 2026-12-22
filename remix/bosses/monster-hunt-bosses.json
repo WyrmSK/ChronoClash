@@ -1,0 +1,6170 @@
+{
+ "about": "Jefes de Monster Hunt (GILA) para la run del remix (remix.9, tanda 2; remix/bosses/monster-hunt.md). No entran en remix.7: make_remix.py --adventure-files elige los archivos. Las rondas siguen la vida de retail (10-15 ronda 1, 20-30 rondas 2-3, 35-50 rondas 4-5, 60-100 rondas 6-7). 'deck' lo genera make_bosses.py --adventure-decks a partir de 'pool', 'prefer', 'race' y 'spells'; es fijo (sin parte al azar).",
+ "baseHealth": {
+  "1": 10,
+  "2": 20,
+  "3": 20,
+  "4": 35,
+  "5": 35,
+  "6": 50,
+  "7": 50
+ },
+ "deckRules": {
+  "size": 30,
+  "maxCopies": 2,
+  "maxLegendaryCopies": 1,
+  "curve": {
+   "1": 2,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "preferShare": 0.5,
+  "aboutCurve": "Cada mazo sigue esta curva (cartas por coste; 10 incluye lo que cuesta más). Cada hueco se llena con una carta del pool de ese coste, después de ±1 y ±2. Hasta 'preferShare' del mazo sale de cartas que tienen un tag de 'prefer' o la raza 'race'; el resto, de cualquier carta del pool. Sembrado por id del jefe: el mismo mazo cada vez que se genera."
+ },
+ "tagNames": {
+  "189": "Windfury",
+  "190": "Taunt",
+  "191": "Stealth",
+  "194": "Divine Shield",
+  "217": "Deathrattle",
+  "218": "Battlecry",
+  "220": "Combo",
+  "443": "Choose One",
+  "685": "Lifesteal",
+  "1085": "Reborn"
+ },
+ "raceNames": {
+  "14": "Murloc",
+  "15": "Demon",
+  "17": "Mech",
+  "18": "Elemental",
+  "20": "Beast",
+  "21": "Totem",
+  "23": "Pirate",
+  "24": "Dragon"
+ },
+ "bosses": [
+  {
+   "id": "a-mangy-wolf",
+   "hero": "GILA_BOSS_20h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/A_Mangy_Wolf",
+   "sourceChecked": true,
+   "pool": [
+    "druid-swarm",
+    "druid-jungle-king"
+   ],
+   "race": 20,
+   "why": "Bestias chicas que crecen en la mano; 15 de vida en retail: un primer jefe. Mazo curado: Bestias guardianas, Muro de bestias con Provocar que vuelven cuando las matás.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "BAR_536",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 1
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-bestias",
+   "core": [
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "rottooth",
+   "hero": "GILA_BOSS_21h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Rottooth",
+   "sourceChecked": true,
+   "pool": [
+    "druid-jungle-king",
+    "druid-giant-army"
+   ],
+   "race": 20,
+   "why": "Pega con el héroe un turno; 15 de vida en retail. Mazo curado: Bestias guardianas, Muro de bestias con Provocar que vuelven cuando las matás.",
+   "deck": [
+    {
+     "id": "OG_051",
+     "count": 1
+    },
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "BAR_536",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "UNG_075",
+     "count": 1
+    },
+    {
+     "id": "UNG_109",
+     "count": 2
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-bestias",
+   "core": [
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "UNG_109",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "ravencaller-cozzlewurt",
+   "hero": "GILA_BOSS_38h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ravencaller_Cozzlewurt",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "hunter-summoner"
+   ],
+   "race": 20,
+   "why": "Un bicho de coste 1 por turno; 15 de vida en retail. Mazo curado: Jauría, Muchas bestias chicas que se potencian entre ellas y pegan rápido.",
+   "deck": [
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "DS1_175",
+     "count": 1
+    },
+    {
+     "id": "SCH_617",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "BT_213",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "EX1_538",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "AV_334",
+     "count": 1
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "DMF_087",
+     "count": 1
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "ONY_009",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-jauria",
+   "core": [
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "EX1_538",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "gobbles",
+   "hero": "GILA_BOSS_65h",
+   "rounds": [
+    1
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gobbles",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "hunter-deathrattle"
+   ],
+   "race": 20,
+   "why": "Roba cuando muere una bestia propia; 10 de vida en retail. Mazo curado: Jauría, Muchas bestias chicas que se potencian entre ellas y pegan rápido.",
+   "deck": [
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "SCH_617",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "TRL_546",
+     "count": 2
+    },
+    {
+     "id": "AV_334",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "YOG_506",
+     "count": 1
+    },
+    {
+     "id": "DMF_087",
+     "count": 1
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-jauria",
+   "core": [
+    {
+     "id": "CFM_315",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "cutthroat-willie",
+   "hero": "GILA_BOSS_22h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Cutthroat_Willie",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-thief",
+    "rogue-outlaws"
+   ],
+   "why": "1 de daño y roba: un pícaro de tempo; 25 de vida en retail. Mazo curado: Monedas y golpes bajos, Cartas baratas seguidas y combos simples, con bichos que crecen.",
+   "deck": [
+    {
+     "id": "CFM_630",
+     "count": 2
+    },
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "DMF_519",
+     "count": 1
+    },
+    {
+     "id": "EX1_124",
+     "count": 2
+    },
+    {
+     "id": "REV_939",
+     "count": 1
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "TRL_507",
+     "count": 2
+    },
+    {
+     "id": "DAL_415",
+     "count": 2
+    },
+    {
+     "id": "EX1_044",
+     "count": 2
+    },
+    {
+     "id": "EX1_613",
+     "count": 1
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "DED_510",
+     "count": 1
+    },
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-monedas",
+   "core": [
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "CFM_630",
+     "count": 2
+    },
+    {
+     "id": "EX1_044",
+     "count": 2
+    },
+    {
+     "id": "DAL_415",
+     "count": 2
+    },
+    {
+     "id": "EX1_124",
+     "count": 2
+    },
+    {
+     "id": "EX1_613",
+     "count": 1
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "groddo-the-bogwarden",
+   "hero": "GILA_BOSS_24h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Groddo_the_Bogwarden",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-swarm",
+    "warlock-sacrifice"
+   ],
+   "prefer": [
+    217
+   ],
+   "why": "Cada esbirro rival que muere le da un zombi; 30 de vida en retail. Mazo curado: Sacrificios, Sus bichos mueren a propósito y cada muerte le da algo.",
+   "deck": [
+    {
+     "id": "BAR_910",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 2
+    },
+    {
+     "id": "SCH_147",
+     "count": 2
+    },
+    {
+     "id": "VAC_939",
+     "count": 1
+    },
+    {
+     "id": "AV_312",
+     "count": 1
+    },
+    {
+     "id": "EX1_304",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "ICC_469",
+     "count": 2
+    },
+    {
+     "id": "UNG_083",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "DMF_533",
+     "count": 2
+    },
+    {
+     "id": "LOE_089",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sacrificio",
+   "core": [
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "LOE_089",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "ICC_469",
+     "count": 2
+    },
+    {
+     "id": "EX1_304",
+     "count": 2
+    },
+    {
+     "id": "UNG_083",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "manhunter-ivan",
+   "hero": "GILA_BOSS_25h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Manhunter_Ivan",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-secrets",
+    "hunter-summoner"
+   ],
+   "why": "Su poder pone un secreto por turno; el arco, el cuidador y los lobos crecen con cada uno.",
+   "deck": [
+    {
+     "id": "BOT_402",
+     "count": 1
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "BT_203",
+     "count": 1
+    },
+    {
+     "id": "EX1_554",
+     "count": 2
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "ICC_200",
+     "count": 2
+    },
+    {
+     "id": "KAR_004",
+     "count": 2
+    },
+    {
+     "id": "LOE_021",
+     "count": 1
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "AV_335",
+     "count": 1
+    },
+    {
+     "id": "DMF_086",
+     "count": 1
+    },
+    {
+     "id": "EX1_536",
+     "count": 2
+    },
+    {
+     "id": "EX1_539",
+     "count": 1
+    },
+    {
+     "id": "KAR_006",
+     "count": 1
+    },
+    {
+     "id": "TRL_530",
+     "count": 1
+    },
+    {
+     "id": "ICC_204",
+     "count": 1
+    },
+    {
+     "id": "ULD_154",
+     "count": 2
+    },
+    {
+     "id": "LOOT_080",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "UNG_919",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-trampas",
+   "core": [
+    {
+     "id": "KAR_004",
+     "count": 2
+    },
+    {
+     "id": "EX1_554",
+     "count": 2
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "ICC_200",
+     "count": 2
+    },
+    {
+     "id": "LOE_021",
+     "count": 1
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "EX1_536",
+     "count": 2
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "LOOT_080",
+     "count": 2
+    },
+    {
+     "id": "ICC_204",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "blood-witch-gretta",
+   "hero": "GILA_BOSS_30h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Blood_Witch_Gretta",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-blood",
+    "warlock-destruction"
+   ],
+   "spells": 10,
+   "why": "Hechizos que cuestan vida: mazo con hechizos. 30 de vida en retail. Mazo curado: Pacto de sangre, Se lastima solo y cobra por cada punto de vida.",
+   "deck": [
+    {
+     "id": "DED_503",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 2
+    },
+    {
+     "id": "VAC_942",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "GIL_508",
+     "count": 2
+    },
+    {
+     "id": "ULD_161",
+     "count": 2
+    },
+    {
+     "id": "YOP_033",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "LOOT_043",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sangre",
+   "core": [
+    {
+     "id": "GIL_508",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "LOOT_043",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "gnarlroot",
+   "hero": "GILA_BOSS_31h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gnarlroot",
+   "sourceChecked": true,
+   "pool": [
+    "druid-swarm",
+    "druid-giant-army"
+   ],
+   "why": "Un ent 2/2 por 2 de vida; 30 de vida en retail. Mazo curado: Enjambre, Llena la mesa de ents y bichitos, y los agranda a todos a la vez.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "GIL_816",
+     "count": 1
+    },
+    {
+     "id": "TTN_950",
+     "count": 2
+    },
+    {
+     "id": "AV_294",
+     "count": 1
+    },
+    {
+     "id": "BAR_533",
+     "count": 1
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "YOG_403",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 1
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "GDB_882",
+     "count": 2
+    },
+    {
+     "id": "YOP_026",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-enjambre",
+   "core": [
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "YOP_026",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "DAL_354",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "niira-the-trickster",
+   "hero": "GILA_BOSS_32h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Niira_the_Trickster",
+   "sourceChecked": true,
+   "pool": [
+    "druid-swarm",
+    "druid-wise-decisions"
+   ],
+   "why": "+1/+1 a todos: le conviene la mesa llena. 25 de vida en retail. Mazo curado: Enjambre, Llena la mesa de ents y bichitos, y los agranda a todos a la vez.",
+   "deck": [
+    {
+     "id": "CFM_614",
+     "count": 2
+    },
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "TTN_950",
+     "count": 1
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "DRG_312",
+     "count": 1
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "REV_307",
+     "count": 1
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "MIS_301",
+     "count": 2
+    },
+    {
+     "id": "YOG_403",
+     "count": 2
+    },
+    {
+     "id": "BAR_534",
+     "count": 1
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "YOP_026",
+     "count": 2
+    },
+    {
+     "id": "BOT_422",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-enjambre",
+   "core": [
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "BOT_422",
+     "count": 2
+    },
+    {
+     "id": "EX1_571",
+     "count": 2
+    },
+    {
+     "id": "CFM_614",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "DAL_354",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "chupacabran",
+   "hero": "GILA_BOSS_35h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Chupacabran",
+   "sourceChecked": true,
+   "pool": [
+    "druid-jungle-king",
+    "druid-swarm"
+   ],
+   "race": 20,
+   "why": "Robo de vida a un esbirro; 30 de vida en retail. Mazo curado: Bestias guardianas, Muro de bestias con Provocar que vuelven cuando las matás.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "BAR_533",
+     "count": 1
+    },
+    {
+     "id": "BAR_536",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "TRL_507",
+     "count": 1
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "ICC_054",
+     "count": 2
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-bestias",
+   "core": [
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "ICC_054",
+     "count": 2
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "griselda",
+   "hero": "GILA_BOSS_36h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Griselda",
+   "sourceChecked": true,
+   "pool": [
+    "mage-arcane",
+    "mage-frost"
+   ],
+   "spells": 10,
+   "why": "Convierte un esbirro al azar en rana: sale mejor con pocos esbirros. 30 de vida en retail. Mazo curado: Invierno eterno, Te congela la mesa mientras sus bichos grandes pegan.",
+   "deck": [
+    {
+     "id": "BAR_305",
+     "count": 2
+    },
+    {
+     "id": "LOOT_231",
+     "count": 2
+    },
+    {
+     "id": "GVG_002",
+     "count": 2
+    },
+    {
+     "id": "BAR_888",
+     "count": 2
+    },
+    {
+     "id": "BOT_103",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "CS2_026",
+     "count": 2
+    },
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "TOY_376",
+     "count": 1
+    },
+    {
+     "id": "WC_805",
+     "count": 2
+    },
+    {
+     "id": "CS2_022",
+     "count": 2
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "OG_085",
+     "count": 2
+    },
+    {
+     "id": "GIL_640",
+     "count": 2
+    },
+    {
+     "id": "YOD_029",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-hielo",
+   "core": [
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 2
+    },
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "CS2_022",
+     "count": 2
+    },
+    {
+     "id": "OG_085",
+     "count": 2
+    },
+    {
+     "id": "CS2_026",
+     "count": 2
+    },
+    {
+     "id": "GVG_002",
+     "count": 2
+    },
+    {
+     "id": "GIL_640",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "wharrgarbl",
+   "hero": "GILA_BOSS_37h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Wharrgarbl",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-murlocs",
+    "shaman-battlecrier"
+   ],
+   "race": 14,
+   "why": "Roba tres múrlocs: mazo de múrlocs. 30 de vida en retail. Mazo curado: Marea de múrlocs, Múrlocs baratos que se llaman unos a otros.",
+   "deck": [
+    {
+     "id": "DAL_077",
+     "count": 2
+    },
+    {
+     "id": "EX1_508",
+     "count": 2
+    },
+    {
+     "id": "BAR_043",
+     "count": 2
+    },
+    {
+     "id": "DAL_049",
+     "count": 2
+    },
+    {
+     "id": "DAL_710",
+     "count": 2
+    },
+    {
+     "id": "UNG_073",
+     "count": 2
+    },
+    {
+     "id": "UNG_937",
+     "count": 2
+    },
+    {
+     "id": "BAR_041",
+     "count": 2
+    },
+    {
+     "id": "TID_004",
+     "count": 2
+    },
+    {
+     "id": "BAR_860",
+     "count": 1
+    },
+    {
+     "id": "GVG_040",
+     "count": 1
+    },
+    {
+     "id": "TRL_520",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 2
+    },
+    {
+     "id": "DAL_726",
+     "count": 1
+    },
+    {
+     "id": "LOOT_131",
+     "count": 1
+    },
+    {
+     "id": "TSC_034",
+     "count": 2
+    },
+    {
+     "id": "OG_161",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-murlocs",
+   "core": [
+    {
+     "id": "EX1_508",
+     "count": 2
+    },
+    {
+     "id": "UNG_073",
+     "count": 2
+    },
+    {
+     "id": "UNG_937",
+     "count": 2
+    },
+    {
+     "id": "DAL_726",
+     "count": 1
+    },
+    {
+     "id": "DAL_710",
+     "count": 2
+    },
+    {
+     "id": "UNG_089",
+     "count": 2
+    },
+    {
+     "id": "DAL_077",
+     "count": 2
+    },
+    {
+     "id": "TRL_520",
+     "count": 2
+    },
+    {
+     "id": "DAL_049",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "baran-the-blind",
+   "hero": "GILA_BOSS_42h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Baran_the_Blind",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-armor",
+    "warrior-taunt"
+   ],
+   "why": "Gasta la armadura en daño: mazo de armadura. 30 de vida en retail. Mazo curado: Fortaleza, Junta armadura y la usa como arma.",
+   "deck": [
+    {
+     "id": "BOT_059",
+     "count": 2
+    },
+    {
+     "id": "BT_233",
+     "count": 2
+    },
+    {
+     "id": "ETC_355",
+     "count": 1
+    },
+    {
+     "id": "EX1_410",
+     "count": 2
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_606",
+     "count": 2
+    },
+    {
+     "id": "LOOT_367",
+     "count": 2
+    },
+    {
+     "id": "TTN_469",
+     "count": 1
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "LOOT_364",
+     "count": 2
+    },
+    {
+     "id": "SW_030",
+     "count": 2
+    },
+    {
+     "id": "TOY_651",
+     "count": 2
+    },
+    {
+     "id": "WORK_023",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "TRL_324",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-armadura",
+   "core": [
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "LOOT_364",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_606",
+     "count": 2
+    },
+    {
+     "id": "LOOT_367",
+     "count": 2
+    },
+    {
+     "id": "EX1_410",
+     "count": 2
+    },
+    {
+     "id": "BOT_059",
+     "count": 2
+    },
+    {
+     "id": "TRL_324",
+     "count": 2
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "doctor-sezavo",
+   "hero": "GILA_BOSS_44h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Doctor_Sezavo",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-blood",
+    "warlock-discard"
+   ],
+   "why": "1 de daño, cura si mata; 20 de vida en retail. Mazo curado: Pacto de sangre, Se lastima solo y cobra por cada punto de vida.",
+   "deck": [
+    {
+     "id": "GIL_608",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "EX1_393",
+     "count": 1
+    },
+    {
+     "id": "SW_084",
+     "count": 2
+    },
+    {
+     "id": "VAC_942",
+     "count": 2
+    },
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "GIL_508",
+     "count": 2
+    },
+    {
+     "id": "ULD_161",
+     "count": 1
+    },
+    {
+     "id": "YOP_033",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_693",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sangre",
+   "core": [
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "GIL_693",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "GIL_508",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "the-mute",
+   "hero": "GILA_BOSS_66h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/The_Mute",
+   "sourceChecked": true,
+   "pool": [
+    "priest-holy",
+    "priest-discipline"
+   ],
+   "why": "Silencio por 1; 25 de vida en retail. Mazo curado: Voto de silencio, Bichos enormes con contras en el texto; su poder los silencia y quedan sanos.",
+   "deck": [
+    {
+     "id": "TSC_065",
+     "count": 2
+    },
+    {
+     "id": "TSC_211",
+     "count": 2
+    },
+    {
+     "id": "KAR_013",
+     "count": 2
+    },
+    {
+     "id": "TOY_384",
+     "count": 2
+    },
+    {
+     "id": "SW_057",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "BAR_069",
+     "count": 2
+    },
+    {
+     "id": "DAL_065",
+     "count": 2
+    },
+    {
+     "id": "FP1_016",
+     "count": 2
+    },
+    {
+     "id": "ICC_099",
+     "count": 2
+    },
+    {
+     "id": "TTN_931",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "BOT_448",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-silencio",
+   "core": [
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "DAL_065",
+     "count": 2
+    },
+    {
+     "id": "FP1_016",
+     "count": 2
+    },
+    {
+     "id": "BOT_448",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "ICC_099",
+     "count": 2
+    },
+    {
+     "id": "KAR_013",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "grubb-the-swampdrinker",
+   "hero": "GILA_BOSS_23h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Grubb_the_Swampdrinker",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "warrior-everybody-hurts"
+   ],
+   "why": "Sacrifica un esbirro por su ataque a la cara; 50 de vida en retail. Mazo curado: A la carga, Todo lo que baja ataca en el mismo turno.",
+   "deck": [
+    {
+     "id": "BT_723",
+     "count": 1
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    },
+    {
+     "id": "TRL_327",
+     "count": 2
+    },
+    {
+     "id": "AV_219",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 2
+    },
+    {
+     "id": "BT_140",
+     "count": 2
+    },
+    {
+     "id": "OG_276",
+     "count": 2
+    },
+    {
+     "id": "FP1_021",
+     "count": 1
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "ICC_064",
+     "count": 2
+    },
+    {
+     "id": "ULD_206",
+     "count": 2
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-embestida",
+   "core": [
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "TRL_327",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    },
+    {
+     "id": "FP1_021",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "sazzmi-gentlehorn",
+   "hero": "GILA_BOSS_29h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sazzmi_Gentlehorn",
+   "sourceChecked": true,
+   "pool": [
+    "priest-domination",
+    "priest-holy"
+   ],
+   "why": "Roba esbirros de 1 de ataque o menos; 35 de vida en retail. Mazo curado: Dominio mental, Te roba cartas y bichos, y te gana con tus propias amenazas.",
+   "deck": [
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "NX2_019",
+     "count": 2
+    },
+    {
+     "id": "BAR_312",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 1
+    },
+    {
+     "id": "REV_246",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "LOOT_388",
+     "count": 2
+    },
+    {
+     "id": "TRL_527",
+     "count": 1
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "GDB_129",
+     "count": 2
+    },
+    {
+     "id": "ICC_853",
+     "count": 1
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "LOE_104",
+     "count": 1
+    },
+    {
+     "id": "LOOT_008",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-dominio",
+   "core": [
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "LOOT_008",
+     "count": 2
+    },
+    {
+     "id": "LOE_104",
+     "count": 1
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "the-scarecrow",
+   "hero": "GILA_BOSS_33h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/The_Scarecrow",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-deathrattle",
+    "hunter-summoner"
+   ],
+   "prefer": [
+    217
+   ],
+   "why": "Sacrifica un esbirro y se cura 8: le sirven los estertores. 40 de vida en retail. Mazo curado: Últimos alientos, Sus bichos dejan algo al morir, y después los trae de vuelta.",
+   "deck": [
+    {
+     "id": "OG_179",
+     "count": 2
+    },
+    {
+     "id": "REV_356",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GDB_840",
+     "count": 1
+    },
+    {
+     "id": "KAR_005",
+     "count": 2
+    },
+    {
+     "id": "UNG_800",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "TRL_546",
+     "count": 2
+    },
+    {
+     "id": "WORK_018",
+     "count": 2
+    },
+    {
+     "id": "BOT_039",
+     "count": 2
+    },
+    {
+     "id": "ICC_021",
+     "count": 1
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "SCH_244",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "ICC_825",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-estertores",
+   "core": [
+    {
+     "id": "OG_179",
+     "count": 2
+    },
+    {
+     "id": "UNG_800",
+     "count": 2
+    },
+    {
+     "id": "BOT_039",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "ICC_825",
+     "count": 2
+    },
+    {
+     "id": "ICC_021",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "inquisitor-havnixx",
+   "hero": "GILA_BOSS_34h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Inquisitor_Hav'nixx",
+   "sourceChecked": true,
+   "pool": [
+    "priest-domination",
+    "priest-combo-caster"
+   ],
+   "why": "Parte al medio la vida del jugador por 4; 40 de vida en retail. Mazo curado: Dominio mental, Te roba cartas y bichos, y te gana con tus propias amenazas.",
+   "deck": [
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "CFM_661",
+     "count": 1
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "NX2_019",
+     "count": 2
+    },
+    {
+     "id": "BAR_312",
+     "count": 2
+    },
+    {
+     "id": "EX1_341",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "LOOT_528",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "AV_331",
+     "count": 1
+    },
+    {
+     "id": "MAW_022",
+     "count": 1
+    },
+    {
+     "id": "TID_920",
+     "count": 2
+    },
+    {
+     "id": "UNG_963",
+     "count": 1
+    },
+    {
+     "id": "DEEP_021",
+     "count": 1
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "LOE_104",
+     "count": 2
+    },
+    {
+     "id": "TRL_259",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-dominio",
+   "core": [
+    {
+     "id": "LOE_104",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "TRL_259",
+     "count": 1
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "CFM_661",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "splintergraft",
+   "hero": "GILA_BOSS_40h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Splintergraft_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "druid-giant-army",
+    "druid-wise-decisions"
+   ],
+   "why": "Copias 2/2 por 2 de cualquier esbirro; 40 de vida en retail. Mazo curado: Rampa y gigantes, Junta maná rápido y baja un bicho gordo por turno hasta el final.",
+   "deck": [
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "BT_134",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 1
+    },
+    {
+     "id": "LOOT_054",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "SCH_613",
+     "count": 2
+    },
+    {
+     "id": "AT_090",
+     "count": 1
+    },
+    {
+     "id": "NEW1_007",
+     "count": 1
+    },
+    {
+     "id": "BT_133",
+     "count": 2
+    },
+    {
+     "id": "DMF_059",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-gigantes",
+   "core": [
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "DMF_059",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "NEW1_007",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "cultist-sthara",
+   "hero": "GILA_BOSS_45h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Cultist_S'thara",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-discard",
+    "warlock-greed"
+   ],
+   "why": "Robar hace daño a los dos: brujo que roba mucho. 40 de vida en retail. Mazo curado: Pacto de sangre, Se lastima solo y cobra por cada punto de vida.",
+   "deck": [
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 1
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "VAC_942",
+     "count": 1
+    },
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "GIL_508",
+     "count": 2
+    },
+    {
+     "id": "ULD_161",
+     "count": 2
+    },
+    {
+     "id": "YOP_033",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "LOOT_043",
+     "count": 2
+    },
+    {
+     "id": "ULD_167",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "CFM_094",
+     "count": 1
+    },
+    {
+     "id": "DAL_185",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sangre",
+   "core": [
+    {
+     "id": "GIL_508",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "LOOT_043",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "CFM_094",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "vitus-the-exiled",
+   "hero": "GILA_BOSS_46h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Vitus_the_Exiled",
+   "sourceChecked": true,
+   "pool": [
+    "paladin-silver-hand",
+    "paladin-many-blessings"
+   ],
+   "why": "Mesa ancha de bichos baratos, todos con +1/+1 por su aura.",
+   "deck": [
+    {
+     "id": "BOT_909",
+     "count": 1
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "ULD_145",
+     "count": 1
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "YOD_012",
+     "count": 1
+    },
+    {
+     "id": "CFM_905",
+     "count": 1
+    },
+    {
+     "id": "DMF_237",
+     "count": 1
+    },
+    {
+     "id": "MAW_015",
+     "count": 1
+    },
+    {
+     "id": "DAL_087",
+     "count": 1
+    },
+    {
+     "id": "DMF_235",
+     "count": 1
+    },
+    {
+     "id": "EX1_093",
+     "count": 1
+    },
+    {
+     "id": "EX1_595",
+     "count": 1
+    },
+    {
+     "id": "LOOT_093",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 1
+    },
+    {
+     "id": "EX1_384",
+     "count": 1
+    },
+    {
+     "id": "LOOT_313",
+     "count": 1
+    },
+    {
+     "id": "UNG_015",
+     "count": 1
+    },
+    {
+     "id": "GIL_596",
+     "count": 1
+    },
+    {
+     "id": "OG_229",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-estandarte",
+   "core": [
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "LOOT_093",
+     "count": 2
+    },
+    {
+     "id": "DAL_087",
+     "count": 1
+    },
+    {
+     "id": "CFM_668",
+     "count": 1
+    },
+    {
+     "id": "LOOT_313",
+     "count": 1
+    },
+    {
+     "id": "GIL_596",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "shudderwock",
+   "hero": "GILA_BOSS_47h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Shudderwock_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-dire-demons",
+    "warlock-swarm"
+   ],
+   "prefer": [
+    218
+   ],
+   "why": "Gritos de batalla dobles (para los dos): mazo de gritos. 50 de vida en retail. Mazo curado: Señores demonio, Pocos demonios, grandes, y los pone en mesa sin pagarlos.",
+   "deck": [
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 1
+    },
+    {
+     "id": "VAC_940",
+     "count": 1
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "DMF_113",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "DMF_110",
+     "count": 2
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "CFM_751",
+     "count": 2
+    },
+    {
+     "id": "GDB_320",
+     "count": 1
+    },
+    {
+     "id": "BT_304",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-demonios",
+   "core": [
+    {
+     "id": "CFM_751",
+     "count": 2
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "garrow-the-rancorous",
+   "hero": "GILA_BOSS_51h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Garrow,_the_Rancorous",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-death-dealer",
+    "rogue-bag-of-tricks"
+   ],
+   "why": "1 de daño por cada esbirro rival; 40 de vida en retail. Mazo curado: Muerte lenta, Bichos con Último aliento que se disparan dos y tres veces.",
+   "deck": [
+    {
+     "id": "RLK_833",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "REV_845",
+     "count": 2
+    },
+    {
+     "id": "RLK_216",
+     "count": 1
+    },
+    {
+     "id": "ULD_184",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "ICC_702",
+     "count": 2
+    },
+    {
+     "id": "LOE_019",
+     "count": 2
+    },
+    {
+     "id": "BOT_565",
+     "count": 2
+    },
+    {
+     "id": "GVG_078",
+     "count": 2
+    },
+    {
+     "id": "GVG_096",
+     "count": 2
+    },
+    {
+     "id": "BOT_508",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "BOT_066",
+     "count": 2
+    },
+    {
+     "id": "BT_703",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-veneno",
+   "core": [
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "BOT_565",
+     "count": 2
+    },
+    {
+     "id": "LOE_019",
+     "count": 2
+    },
+    {
+     "id": "BOT_066",
+     "count": 2
+    },
+    {
+     "id": "BOT_508",
+     "count": 2
+    },
+    {
+     "id": "GVG_096",
+     "count": 2
+    },
+    {
+     "id": "GVG_078",
+     "count": 2
+    },
+    {
+     "id": "ICC_702",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "crooked-pete",
+   "hero": "GILA_BOSS_52h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Crooked_Pete",
+   "sourceChecked": true,
+   "pool": [
+    "priest-resurrection",
+    "priest-holy"
+   ],
+   "why": "Sigilo hasta su turno a un esbirro; la fase de bestia no está. 40 de vida en retail. Mazo curado: Resurrección, Lo que matás vuelve una y otra vez.",
+   "deck": [
+    {
+     "id": "CS2_235",
+     "count": 1
+    },
+    {
+     "id": "RLK_812",
+     "count": 1
+    },
+    {
+     "id": "TRL_502",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_802",
+     "count": 1
+    },
+    {
+     "id": "ULD_266",
+     "count": 1
+    },
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "DAL_558",
+     "count": 1
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "ULD_268",
+     "count": 1
+    },
+    {
+     "id": "YOP_009",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "AV_325",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "GIL_805",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-resurreccion",
+   "core": [
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "GIL_805",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 1
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "DAL_558",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "ICC_802",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "cragtorr",
+   "hero": "GILA_BOSS_54h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Cragtorr",
+   "sourceChecked": true,
+   "pool": [
+    "druid-giant-army",
+    "druid-jungle-king"
+   ],
+   "why": "Abarata los esbirros de la mano: mazo de esbirros caros. 40 de vida en retail. Mazo curado: Rampa y gigantes, Junta maná rápido y baja un bicho gordo por turno hasta el final.",
+   "deck": [
+    {
+     "id": "BOT_031",
+     "count": 1
+    },
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "BT_134",
+     "count": 1
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 1
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 2
+    },
+    {
+     "id": "BT_130",
+     "count": 2
+    },
+    {
+     "id": "GVG_094",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "ICC_047",
+     "count": 2
+    },
+    {
+     "id": "LOOT_329",
+     "count": 1
+    },
+    {
+     "id": "TRL_255",
+     "count": 2
+    },
+    {
+     "id": "VAC_950",
+     "count": 1
+    },
+    {
+     "id": "BOT_523",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-gigantes",
+   "core": [
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "BOT_523",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "azalina-soulthief",
+   "hero": "GILA_BOSS_55h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Azalina_Soulthief_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-swarm",
+    "warlock-sacrifice"
+   ],
+   "why": "Tres fuegos fatuos por 2; 50 de vida en retail. Mazo curado: Nido de diablillos, Diablillos por todos lados desde el primer turno.",
+   "deck": [
+    {
+     "id": "GIL_608",
+     "count": 1
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "REV_242",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 1
+    },
+    {
+     "id": "KAR_089",
+     "count": 1
+    },
+    {
+     "id": "REV_245",
+     "count": 1
+    },
+    {
+     "id": "BOT_224",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "DMF_533",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-diablillos",
+   "core": [
+    {
+     "id": "EX1_185",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "BOT_224",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "gustave-the-gutripper",
+   "hero": "GILA_BOSS_62h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gustave,_the_Gutripper",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-mechanized",
+    "hunter-summoner"
+   ],
+   "why": "Destruye el esbirro de menor ataque; 50 de vida en retail. Mazo curado: Bestias enormes, Solo bichos de mucha vida; lo chico de la mesa se muere solo.",
+   "deck": [
+    {
+     "id": "BT_202",
+     "count": 2
+    },
+    {
+     "id": "OG_179",
+     "count": 1
+    },
+    {
+     "id": "BT_213",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "TRL_546",
+     "count": 2
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 1
+    },
+    {
+     "id": "GIL_828",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "CFM_333",
+     "count": 1
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "SCH_244",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "GVG_049",
+     "count": 1
+    },
+    {
+     "id": "SCH_610",
+     "count": 1
+    },
+    {
+     "id": "EX1_543",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-enormes",
+   "core": [
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "GVG_049",
+     "count": 1
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "EX1_543",
+     "count": 1
+    },
+    {
+     "id": "TRL_546",
+     "count": 2
+    },
+    {
+     "id": "CFM_333",
+     "count": 1
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "GIL_828",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "sephira-dusktalon",
+   "hero": "GILA_BOSS_63h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sephira_Dusktalon",
+   "sourceChecked": true,
+   "pool": [
+    "druid-wise-decisions",
+    "druid-chaos"
+   ],
+   "spells": 10,
+   "why": "Cada hechizo del jugador le roba un hechizo; 40 de vida en retail. Mazo curado: Furia del bosque, Hechizos que limpian la mesa y bichos que aprovechan cada hechizo.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 1
+    },
+    {
+     "id": "TID_001",
+     "count": 2
+    },
+    {
+     "id": "DMF_057",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "REV_307",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 2
+    },
+    {
+     "id": "TRL_343",
+     "count": 1
+    },
+    {
+     "id": "LOOT_054",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 1
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "LOOT_130",
+     "count": 2
+    },
+    {
+     "id": "NEW1_007",
+     "count": 2
+    },
+    {
+     "id": "KAR_075",
+     "count": 2
+    },
+    {
+     "id": "DMF_060",
+     "count": 1
+    },
+    {
+     "id": "ICC_085",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-hechizos",
+   "core": [
+    {
+     "id": "KAR_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_130",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "LOOT_054",
+     "count": 2
+    },
+    {
+     "id": "NEW1_007",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 2
+    },
+    {
+     "id": "ICC_085",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "winslow-tobtock",
+   "hero": "GILA_BOSS_64h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Winslow_Tobtock",
+   "sourceChecked": true,
+   "pool": [
+    "priest-combo-caster",
+    "priest-chaos"
+   ],
+   "why": "Baraja las dos manos y vuelve a robar; 40 de vida en retail. Mazo curado: Dominio mental, Te roba cartas y bichos, y te gana con tus propias amenazas.",
+   "deck": [
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "NX2_019",
+     "count": 2
+    },
+    {
+     "id": "BAR_312",
+     "count": 1
+    },
+    {
+     "id": "EX1_055",
+     "count": 2
+    },
+    {
+     "id": "REV_246",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "GDB_129",
+     "count": 1
+    },
+    {
+     "id": "MAW_022",
+     "count": 2
+    },
+    {
+     "id": "TID_920",
+     "count": 2
+    },
+    {
+     "id": "DEEP_021",
+     "count": 2
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "TRL_258",
+     "count": 1
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "EX1_091",
+     "count": 1
+    },
+    {
+     "id": "CS1_113",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-dominio",
+   "core": [
+    {
+     "id": "CS1_113",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "EX1_091",
+     "count": 1
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "TRL_258",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "plaguemaster-rancel",
+   "hero": "GILA_BOSS_68h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Plaguemaster_Rancel",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-blood",
+    "warlock-dire-demons"
+   ],
+   "why": "2 de daño y veneno si sobrevive; 40 de vida en retail. Mazo curado: Señores demonio, Pocos demonios, grandes, y los pone en mesa sin pagarlos.",
+   "deck": [
+    {
+     "id": "OG_241",
+     "count": 1
+    },
+    {
+     "id": "VAC_940",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "SW_084",
+     "count": 2
+    },
+    {
+     "id": "DMF_113",
+     "count": 1
+    },
+    {
+     "id": "EX1_304",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    },
+    {
+     "id": "VAC_943",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 1
+    },
+    {
+     "id": "GDB_320",
+     "count": 1
+    },
+    {
+     "id": "CFM_750",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-demonios",
+   "core": [
+    {
+     "id": "CFM_750",
+     "count": 1
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 1
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "experiment-3c",
+   "hero": "GILA_BOSS_27h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Experiment_3C",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-mutations",
+    "shaman-totems"
+   ],
+   "why": "Sacrifica un esbirro y roba 3; 60 de vida en retail. Mazo curado: Evolución, Sus bichos cambian cada turno por otros más caros.",
+   "deck": [
+    {
+     "id": "DAL_071",
+     "count": 2
+    },
+    {
+     "id": "OG_027",
+     "count": 2
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    },
+    {
+     "id": "DAL_432",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "YOD_020",
+     "count": 2
+    },
+    {
+     "id": "BT_106",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "GIL_561",
+     "count": 1
+    },
+    {
+     "id": "UNG_075",
+     "count": 2
+    },
+    {
+     "id": "YOG_523",
+     "count": 2
+    },
+    {
+     "id": "BAR_848",
+     "count": 2
+    },
+    {
+     "id": "BT_102",
+     "count": 2
+    },
+    {
+     "id": "DAL_009",
+     "count": 1
+    },
+    {
+     "id": "BOT_245",
+     "count": 1
+    },
+    {
+     "id": "OG_028",
+     "count": 2
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-evolucion",
+   "core": [
+    {
+     "id": "BOT_245",
+     "count": 1
+    },
+    {
+     "id": "OG_027",
+     "count": 2
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    },
+    {
+     "id": "DAL_071",
+     "count": 2
+    },
+    {
+     "id": "YOG_523",
+     "count": 2
+    },
+    {
+     "id": "OG_028",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "DAL_432",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "DAL_009",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "forlorn-lovers",
+   "hero": "GILA_BOSS_39h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Forlorn_Lovers",
+   "sourceChecked": true,
+   "pool": [
+    "priest-resurrection",
+    "priest-holy"
+   ],
+   "prefer": [
+    217
+   ],
+   "why": "Sus esbirros muertos vuelven al mazo; 70 de vida en retail. Mazo curado: Resurrección, Lo que matás vuelve una y otra vez.",
+   "deck": [
+    {
+     "id": "RLK_833",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "DAL_558",
+     "count": 1
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "KAR_035",
+     "count": 2
+    },
+    {
+     "id": "ULD_268",
+     "count": 2
+    },
+    {
+     "id": "YOP_009",
+     "count": 2
+    },
+    {
+     "id": "CFM_662",
+     "count": 1
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "ICC_027",
+     "count": 2
+    },
+    {
+     "id": "LOOT_008",
+     "count": 1
+    },
+    {
+     "id": "DAL_724",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-resurreccion",
+   "core": [
+    {
+     "id": "DAL_724",
+     "count": 2
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "DAL_558",
+     "count": 1
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_027",
+     "count": 2
+    },
+    {
+     "id": "LOOT_008",
+     "count": 1
+    },
+    {
+     "id": "CFM_662",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "infinite-toki",
+   "hero": "GILA_BOSS_48h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Infinite_Toki",
+   "sourceChecked": true,
+   "pool": [
+    "mage-elementals",
+    "mage-big-spells"
+   ],
+   "why": "Megaviento furioso a un esbirro que muere al final del turno; 60 de vida en retail. Mazo curado: Elementales, Un elemental por turno; cada uno mejora al siguiente.",
+   "deck": [
+    {
+     "id": "LOOT_231",
+     "count": 2
+    },
+    {
+     "id": "DAL_603",
+     "count": 2
+    },
+    {
+     "id": "DMF_100",
+     "count": 2
+    },
+    {
+     "id": "TTN_095",
+     "count": 1
+    },
+    {
+     "id": "DMF_062",
+     "count": 2
+    },
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "TTN_475",
+     "count": 2
+    },
+    {
+     "id": "UNG_021",
+     "count": 2
+    },
+    {
+     "id": "GIL_645",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "YOG_519",
+     "count": 2
+    },
+    {
+     "id": "TRL_311",
+     "count": 2
+    },
+    {
+     "id": "UNG_847",
+     "count": 2
+    },
+    {
+     "id": "EX1_249",
+     "count": 1
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
+    },
+    {
+     "id": "WW_025",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-elementales",
+   "core": [
+    {
+     "id": "EX1_249",
+     "count": 1
+    },
+    {
+     "id": "YOG_519",
+     "count": 2
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
+    },
+    {
+     "id": "LOOT_231",
+     "count": 2
+    },
+    {
+     "id": "TRL_311",
+     "count": 2
+    },
+    {
+     "id": "UNG_847",
+     "count": 2
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "UNG_021",
+     "count": 2
+    },
+    {
+     "id": "GIL_645",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "face-collector",
+   "hero": "GILA_BOSS_56h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Face_Collector_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-outlaws",
+    "rogue-adrenaline-rush"
+   ],
+   "why": "Transforma un esbirro en uno de coste +2 por 0; 60 de vida en retail. Mazo curado: Mil caras, Llena de fichas baratas y las cambia por bichos más caros.",
+   "deck": [
+    {
+     "id": "DRG_035",
+     "count": 2
+    },
+    {
+     "id": "CS2_233",
+     "count": 1
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "OG_330",
+     "count": 2
+    },
+    {
+     "id": "GIL_677",
+     "count": 1
+    },
+    {
+     "id": "GIL_902",
+     "count": 1
+    },
+    {
+     "id": "VAC_332",
+     "count": 2
+    },
+    {
+     "id": "LOOT_026",
+     "count": 2
+    },
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "VAC_333",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "ULD_327",
+     "count": 1
+    },
+    {
+     "id": "YOD_017",
+     "count": 2
+    },
+    {
+     "id": "BT_703",
+     "count": 2
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-caras",
+   "core": [
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "DRG_035",
+     "count": 2
+    },
+    {
+     "id": "GIL_677",
+     "count": 1
+    },
+    {
+     "id": "LOOT_026",
+     "count": 2
+    },
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "OG_330",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "CS2_233",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "raeth-ghostsong",
+   "hero": "GILA_BOSS_57h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Raeth_Ghostsong",
+   "sourceChecked": true,
+   "pool": [
+    "priest-discipline",
+    "priest-domination"
+   ],
+   "why": "1 a todos los esbirros, se recarga si mata; 60 de vida en retail. Mazo curado: Dragones de la sombra, Dragones y cartas que se activan con un dragón en la mano.",
+   "deck": [
+    {
+     "id": "BT_262",
+     "count": 2
+    },
+    {
+     "id": "FP1_007",
+     "count": 2
+    },
+    {
+     "id": "BRM_033",
+     "count": 2
+    },
+    {
+     "id": "DRG_307",
+     "count": 1
+    },
+    {
+     "id": "LOOT_528",
+     "count": 2
+    },
+    {
+     "id": "ONY_017",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "AT_017",
+     "count": 2
+    },
+    {
+     "id": "LOOT_410",
+     "count": 1
+    },
+    {
+     "id": "MAW_022",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "TRL_258",
+     "count": 1
+    },
+    {
+     "id": "OG_271",
+     "count": 2
+    },
+    {
+     "id": "YOD_014",
+     "count": 1
+    },
+    {
+     "id": "LOOT_008",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "BRM_031",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-dragones",
+   "core": [
+    {
+     "id": "BRM_033",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "AT_017",
+     "count": 2
+    },
+    {
+     "id": "LOOT_528",
+     "count": 2
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "OG_271",
+     "count": 2
+    },
+    {
+     "id": "BRM_031",
+     "count": 1
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "LOOT_008",
+     "count": 1
+    },
+    {
+     "id": "TRL_258",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "lord-godfrey",
+   "hero": "GILA_BOSS_59h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Lord_Godfrey_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-destruction",
+    "hunter-secrets"
+   ],
+   "why": "2 de daño a un esbirro y sus vecinos; 60 de vida en retail. Mazo curado: Tiro a quemarropa, Le dispara a todo lo que bajás y remata con daño directo.",
+   "deck": [
+    {
+     "id": "RLK_818",
+     "count": 2
+    },
+    {
+     "id": "BOT_251",
+     "count": 1
+    },
+    {
+     "id": "EX1_617",
+     "count": 2
+    },
+    {
+     "id": "KAR_006",
+     "count": 2
+    },
+    {
+     "id": "SW_321",
+     "count": 2
+    },
+    {
+     "id": "TRL_530",
+     "count": 2
+    },
+    {
+     "id": "YOG_082",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "DAL_372",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "LOOT_077",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "YOD_036",
+     "count": 2
+    },
+    {
+     "id": "DAL_379",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-quemarropa",
+   "core": [
+    {
+     "id": "DAL_379",
+     "count": 1
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "EX1_617",
+     "count": 2
+    },
+    {
+     "id": "LOOT_077",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "DAL_372",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "captain-shivers",
+   "hero": "GILA_BOSS_60h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Captain_Shivers",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-outlaws",
+    "rogue-greed"
+   ],
+   "why": "Su poder (0) le roba un arma por turno; sus piratas la afilan y te pega con el héroe.",
+   "deck": [
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "LOOT_542",
+     "count": 1
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "TSC_963",
+     "count": 1
+    },
+    {
+     "id": "CS2_233",
+     "count": 1
+    },
+    {
+     "id": "LOOT_033",
+     "count": 1
+    },
+    {
+     "id": "TOY_505",
+     "count": 1
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "EX1_133",
+     "count": 2
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 1
+    },
+    {
+     "id": "SCH_622",
+     "count": 1
+    },
+    {
+     "id": "TSC_085",
+     "count": 1
+    },
+    {
+     "id": "VAC_701",
+     "count": 1
+    },
+    {
+     "id": "CFM_651",
+     "count": 1
+    },
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "UNG_061",
+     "count": 1
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "CS2_077",
+     "count": 1
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "UNG_064",
+     "count": 1
+    },
+    {
+     "id": "TRL_127",
+     "count": 1
+    },
+    {
+     "id": "AT_070",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-armas",
+   "core": [
+    {
+     "id": "LOOT_542",
+     "count": 1
+    },
+    {
+     "id": "EX1_133",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 1
+    },
+    {
+     "id": "UNG_061",
+     "count": 1
+    },
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 1
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    },
+    {
+     "id": "AT_070",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "hagatha-the-witch",
+   "hero": "GILA_BOSS_61h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Hagatha_the_Witch_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-overload",
+    "shaman-legendary"
+   ],
+   "why": "Evolución: cada turno un bicho suyo se vuelve uno más caro; su poder le da un hechizo por bicho jugado.",
+   "deck": [
+    {
+     "id": "DAL_071",
+     "count": 1
+    },
+    {
+     "id": "OG_027",
+     "count": 2
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "YOD_020",
+     "count": 1
+    },
+    {
+     "id": "BT_106",
+     "count": 1
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "REV_924",
+     "count": 1
+    },
+    {
+     "id": "OG_024",
+     "count": 1
+    },
+    {
+     "id": "OG_328",
+     "count": 2
+    },
+    {
+     "id": "YOG_523",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "DAL_009",
+     "count": 1
+    },
+    {
+     "id": "DAL_052",
+     "count": 1
+    },
+    {
+     "id": "BOT_245",
+     "count": 1
+    },
+    {
+     "id": "OG_028",
+     "count": 1
+    },
+    {
+     "id": "GIL_807",
+     "count": 1
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    },
+    {
+     "id": "DAL_047",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-evolucion",
+   "core": [
+    {
+     "id": "OG_027",
+     "count": 2
+    },
+    {
+     "id": "DAL_071",
+     "count": 1
+    },
+    {
+     "id": "FP1_003",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 2
+    },
+    {
+     "id": "AT_046",
+     "count": 2
+    },
+    {
+     "id": "OG_328",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "DAL_052",
+     "count": 1
+    },
+    {
+     "id": "OG_028",
+     "count": 1
+    },
+    {
+     "id": "LOOT_149",
+     "count": 2
+    },
+    {
+     "id": "BOT_245",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "gnomenapper",
+   "hero": "GILA_BOSS_26h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gnomenapper",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-thief",
+    "rogue-outlaws"
+   ],
+   "why": "Mete un esbirro rival en una bolsa 0/3 por 2; si la bolsa muere, el esbirro vuelve. 40 de vida en retail. Mazo curado: Ladrón de mazos, Juega con tus cartas, y las suyas premian eso.",
+   "deck": [
+    {
+     "id": "VAC_335",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "OG_330",
+     "count": 2
+    },
+    {
+     "id": "TRL_507",
+     "count": 2
+    },
+    {
+     "id": "WW_416",
+     "count": 2
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "VAC_332",
+     "count": 2
+    },
+    {
+     "id": "BOT_087",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "GIL_672",
+     "count": 2
+    },
+    {
+     "id": "VAC_333",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "KAR_070",
+     "count": 2
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "GIL_598",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-ladron",
+   "core": [
+    {
+     "id": "BOT_087",
+     "count": 2
+    },
+    {
+     "id": "GIL_598",
+     "count": 1
+    },
+    {
+     "id": "GIL_672",
+     "count": 2
+    },
+    {
+     "id": "KAR_070",
+     "count": 2
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "OG_330",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "brushwood-centurion",
+   "hero": "GILA_BOSS_41h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Brushwood_Centurion",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "warrior-armor"
+   ],
+   "why": "Todos los esbirros atacan a un esbirro rival al azar: le sirven esbirros grandes. 60 de vida en retail. Mazo curado: Muralla de Provocar, Muros con Provocar que dejan algo al morir.",
+   "deck": [
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "WW_367",
+     "count": 2
+    },
+    {
+     "id": "AV_323",
+     "count": 2
+    },
+    {
+     "id": "EX1_102",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "OG_249",
+     "count": 2
+    },
+    {
+     "id": "TTN_711",
+     "count": 1
+    },
+    {
+     "id": "WORK_023",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "TOY_606",
+     "count": 2
+    },
+    {
+     "id": "WW_346",
+     "count": 1
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-vendas",
+   "core": [
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "OG_249",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "gravekeeper-damph",
+   "hero": "GILA_BOSS_43h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Gravekeeper_Damph",
+   "sourceChecked": true,
+   "pool": [
+    "priest-resurrection",
+    "priest-discipline"
+   ],
+   "prefer": [
+    217
+   ],
+   "why": "Dispara dos veces los estertores de todos: mazo de estertores. 35 de vida en retail. Mazo curado: Resurrección, Lo que matás vuelve una y otra vez.",
+   "deck": [
+    {
+     "id": "RLK_812",
+     "count": 2
+    },
+    {
+     "id": "TRL_502",
+     "count": 1
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "ICC_802",
+     "count": 1
+    },
+    {
+     "id": "ULD_266",
+     "count": 1
+    },
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "ICC_099",
+     "count": 2
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "TOY_893",
+     "count": 1
+    },
+    {
+     "id": "YOP_009",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "GIL_805",
+     "count": 2
+    },
+    {
+     "id": "ULD_208",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-resurreccion",
+   "core": [
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "GIL_805",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_802",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "glinda-crowskin",
+   "hero": "GILA_BOSS_49h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Glinda_Crowskin_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-swarm",
+    "warlock-sacrifice"
+   ],
+   "prefer": [
+    190
+   ],
+   "why": "Inmune mientras tenga un esbirro: mazo de muchos esbirros. 50 de vida en retail. Mazo curado: Nido de diablillos, Diablillos por todos lados desde el primer turno.",
+   "deck": [
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "BAR_914",
+     "count": 1
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 1
+    },
+    {
+     "id": "KAR_089",
+     "count": 1
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "REV_245",
+     "count": 1
+    },
+    {
+     "id": "AV_309",
+     "count": 2
+    },
+    {
+     "id": "DAL_007",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "GVG_045",
+     "count": 2
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "DMF_533",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-diablillos",
+   "core": [
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "GVG_045",
+     "count": 2
+    },
+    {
+     "id": "DAL_007",
+     "count": 2
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "OG_241",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    },
+    {
+     "id": "GIL_191",
+     "count": 2
+    },
+    {
+     "id": "DAL_606",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "the-whisperer",
+   "hero": "GILA_BOSS_50h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/The_Whisperer",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-bag-of-tricks",
+    "rogue-thief"
+   ],
+   "spells": 12,
+   "why": "Todos los hechizos tienen Eco, también los del jugador. 25 de vida en retail. Mazo curado: Monedas y golpes bajos, Cartas baratas seguidas y combos simples, con bichos que crecen.",
+   "deck": [
+    {
+     "id": "CFM_630",
+     "count": 2
+    },
+    {
+     "id": "CFM_691",
+     "count": 1
+    },
+    {
+     "id": "DMF_519",
+     "count": 2
+    },
+    {
+     "id": "RLK_573",
+     "count": 1
+    },
+    {
+     "id": "BAR_319",
+     "count": 1
+    },
+    {
+     "id": "EX1_124",
+     "count": 2
+    },
+    {
+     "id": "GIL_506",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "AV_201",
+     "count": 2
+    },
+    {
+     "id": "ETC_072",
+     "count": 2
+    },
+    {
+     "id": "EX1_613",
+     "count": 1
+    },
+    {
+     "id": "LOE_019",
+     "count": 2
+    },
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "TRL_092",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-monedas",
+   "core": [
+    {
+     "id": "LOOT_211",
+     "count": 2
+    },
+    {
+     "id": "EX1_613",
+     "count": 1
+    },
+    {
+     "id": "GIL_506",
+     "count": 2
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "EX1_124",
+     "count": 2
+    },
+    {
+     "id": "CFM_630",
+     "count": 2
+    },
+    {
+     "id": "TRL_092",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "grum",
+   "hero": "GILA_BOSS_58h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Grum",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "warrior-taunt"
+   ],
+   "why": "Devuelve un esbirro al mazo de su dueño, 4 más barato. 40 de vida en retail. Mazo curado: Muralla de Provocar, Muros con Provocar que dejan algo al morir.",
+   "deck": [
+    {
+     "id": "BOT_020",
+     "count": 1
+    },
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "FP1_024",
+     "count": 2
+    },
+    {
+     "id": "WW_367",
+     "count": 2
+    },
+    {
+     "id": "AV_321",
+     "count": 2
+    },
+    {
+     "id": "AV_323",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "DMF_521",
+     "count": 1
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "ICC_027",
+     "count": 1
+    },
+    {
+     "id": "RLK_029",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-vendas",
+   "core": [
+    {
+     "id": "DAL_088",
+     "count": 2
+    },
+    {
+     "id": "FP1_024",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_027",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "ratcatcher-hannigul",
+   "hero": "GILA_BOSS_67h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Ratcatcher_Hannigul",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-swarm",
+    "warlock-dire-demons"
+   ],
+   "why": "+1 de ataque a los vecinos de cada esbirro que muere: mazo de muchos esbirros. 40 de vida en retail. Mazo curado: Nido de diablillos, Diablillos por todos lados desde el primer turno.",
+   "deck": [
+    {
+     "id": "GIL_608",
+     "count": 1
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "REV_242",
+     "count": 2
+    },
+    {
+     "id": "VAC_940",
+     "count": 1
+    },
+    {
+     "id": "BAR_914",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "BOT_224",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GVG_045",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    },
+    {
+     "id": "KAR_096",
+     "count": 1
+    },
+    {
+     "id": "DMF_533",
+     "count": 2
+    },
+    {
+     "id": "ONY_033",
+     "count": 2
+    },
+    {
+     "id": "CFM_750",
+     "count": 1
+    },
+    {
+     "id": "DAL_561",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-diablillos",
+   "core": [
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "OG_113",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "BOT_224",
+     "count": 2
+    },
+    {
+     "id": "GVG_045",
+     "count": 2
+    },
+    {
+     "id": "CFM_750",
+     "count": 1
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "hero": "GILA_BOSS_52h2",
+   "name": "Beastly Pete",
+   "why": "Segunda fase de Crooked Pete; las fases no están."
+  },
+  {
+   "hero": "GILA_BOSS_*h2/h3, *px",
+   "name": "variantes",
+   "why": "Fases y versiones heroicas: solo entra el poder normal de cada héroe."
+  }
+ ]
+}

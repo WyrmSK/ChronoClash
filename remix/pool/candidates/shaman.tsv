@@ -1,0 +1,401 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+TIME_218	std	TIME_TRAVEL	SPELL	COMMON	0				Static Shock	Deal 1 damage to a minion. Give your hero +1 Attack this turn.
+CORE_GIL_531	std	CORE_MODERN	MINION	COMMON	0	0	1	Beast	Witch's Apprentice	Taunt Battlecry: Add a random Shaman spell to your hand.
+CORE_GIL_836	std	CORE_MODERN	SPELL	RARE	1				Blazing Invocation	Discover a Battlecry minion. It costs (1) less.
+JAIL_452	std	1988	MINION	RARE	1	4	3		Disguised Detective	Can be played on either side. Overload that player for (2).
+BE_302	std	1994	SPELL	RARE	1				Flame Shock	Deal 2 damage to two different enemies. Overload: (1).
+CORE_EX1_238	std	CORE_MODERN	SPELL	COMMON	1				Lightning Bolt	Deal 3 damage. Overload: (1)
+TIME_212	std	TIME_TRAVEL	SPELL	COMMON	1				Lightning Rod	Deal 2 damage to a friendly minion to deal 4 damage to a random enemy minion.
+JAIL_987	std	1988	LOCATION	EPIC	1	0	3		Low Security Wing	Get a random Shaman minion. It's locked in your hand until you play another card.
+TLC_464	std	THE_LOST_CITY	SPELL	RARE	1				Mountain Map	Discover a minion with a type you haven't played. If you play it this turn, also pick one of the others.
+CS3_007	std	CORE_MODERN	MINION	COMMON	1	3	2		Novice Zapper	Spell Damage +1 Overload: (1)
+EDR_529	std	1946	MINION	EPIC	1	1	2		Plucky Podling	If this would transform into a minion, it transforms into one that costs (2) more.
+TLC_229	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Spirit of the Mountain	Quest: Play 6 minions of unique types. Reward: Ashalon.
+DINO_412	std	THE_LOST_CITY	MINION	RARE	1	0	3	Totem	Tortotem	At the end of your turn, get a random minion with multiple minion types.
+CORE_BOT_451	std	CORE_MODERN	SPELL	RARE	1				Voltaic Burst	Summon two 1/1 Sparks with Rush. Overload: (1)
+CORE_WC_042	std	CORE_MODERN	MINION	COMMON	1	1	3	Elemental	Wailing Vapor	After you play an Elemental, gain +1 Attack.
+EDR_231	std	1946	SPELL	COMMON	2				Aspect's Embrace	Restore 4 Health. Draw a card. Imbue your Hero Power.
+TLC_225	std	THE_LOST_CITY	MINION	COMMON	2	1	2	Elemental	Cinderfin	Deathrattle:& Summon a 2/1 Sizzling Cinder.
+EDR_234	std	1946	SPELL	RARE	2				Emerald Bounty	Draw 2 cards. You can't play them for 2 turns.
+FIR_923	std	1946	SPELL	RARE	2				Flames of the Firelord	Deal 4 damage to a random enemy minion. If you're holding a card that costs (8) or more, deal 8 instead.
+TIME_214	std	TIME_TRAVEL	MINION	RARE	2	1	4	Elemental	Flux Revenant	Taunt Whenever you would damage this with a Nature spell, it gains +2/+1 instead.
+JAIL_802	std	1988	MINION	COMMON	2	2	3	Elemental	Gallagio Goon	After you play a Battlecry minion, give it +1/+1.
+TIME_213	std	TIME_TRAVEL	MINION	COMMON	2	2	3		Primordial Overseer	Battlecry: If you've cast a Nature spell while holding this,& gain +1/+1 and draw a card.
+CATA_561	std	1980	SPELL	RARE	2				Ritual of Power	Herald {0}. Get two 1/1 Elementals with Rush.
+CATA_565	std	1980	MINION	RARE	2	0	2	Elemental	Skywall Sentinel	Taunt Battlecry: Herald {0}.
+TIME_215	std	TIME_TRAVEL	SPELL	RARE	2				Thunderquake	Deal 1 damage to all minions. Get a Static Shock.
+CORE_AT_052	std	CORE_MODERN	MINION	COMMON	2	3	4	Totem	Totem Golem	Overload: (1)
+BE_842	std	1994	SPELL	EPIC	2				Unnatural Cold	Freeze an enemy. Gain 3 Armor. Draw a card.
+TLC_228	std	THE_LOST_CITY	MINION	LEGENDARY	3	1	5		Bralma Searstone	Your Elementals deal 1 extra damage.
+CATA_563	std	1980	MINION	EPIC	3	4	3	Elemental	Crackling Cloudstrider	Battlecry: Choose a spell in your hand that costs (4) or less to absorb.  Deathrattle: Cast it.
+JAIL_EVENT_102	std	1941	SPELL	EPIC	3				Desperate Bribe	Summon two 2-Cost minions for each player. Transform your minions into ones that cost (1) more.
+BE_870	std	1994	MINION	RARE	3	2	2	Elemental	Elemental of Madness	Battlecry: Discover any spell with Cost equal to this minion's Attack. It costs (0) this turn.
+FIR_927	std	1946	MINION	RARE	3	3	2	Dragon	Emberscarred Whelp	Battlecry: Discover a 5-Cost card.& Gain 1 Mana Crystal next turn only.~GAMEPLAY_ASPROXY_FIR_927
+CORE_CS2_053	std	CORE_MODERN	SPELL	EPIC	3				Far Sight	Draw a card. That card costs (3) less.
+DINO_406	std	THE_LOST_CITY	SPELL	COMMON	3				Fire Breath	Deal 4 damage. Give your Elementals +1/+1.
+TLC_222	std	THE_LOST_CITY	SPELL	COMMON	3				Flight of the Firehawk	Draw two minions of different minion types. Give them +1/+1.
+CORE_LOOT_373	std	CORE_MODERN	SPELL	COMMON	3				Healing Rain	Restore 12 Health randomly split among all friendly characters.
+CORE_EX1_246	std	CORE_MODERN	SPELL	COMMON	3				Hex	Transform a minion into a 0/1 Frog with Taunt.
+TLC_227	std	THE_LOST_CITY	SPELL	EPIC	3				Lava Flow	Deal 2 damage to the lowest Health enemy, three times. Overload: (1)
+CORE_EX1_259	std	CORE_MODERN	SPELL	RARE	3				Lightning Storm	Deal 3 damage to all_enemy minions. Overload: (1)
+EDR_518	std	1946	MINION	RARE	3	2	4	Elemental	Living Garden	Battlecry: Imbue your Hero Power. Reduce the Cost of a _minion in your hand by (1).
+JAIL_801	std	1988	SPELL	COMMON	3				Molten Gold	Deal 4 damage. (Cast @ |4(spell, spells) to turn into a minion!)
+TIME_216	std	TIME_TRAVEL	SPELL	RARE	3				Nascent Bolt	Deal 5 damage to a minion. If it survives, draw 2 cards.
+BE_114	std	1994	SPELL	COMMON	3				Shadow Sculpt	Assemble a minion. It costs (2) less.
+TLC_223	std	THE_LOST_CITY	MINION	RARE	3	2	3	Elemental	Volcanic Thrasher	Battlecry: Draw a Fire spell. Kindred: Give it Spell Damage +2.
+CATA_567	std	1980	SPELL	EPIC	4				Ascendance	Transform all friendly minions into ones that cost (1) more. They summon the originals when they die.
+CATA_569	std	1980	SPELL	COMMON	4				Ceremonial Clash	Summon a random 3, 2, and 1-Cost minion. Overload: (1)
+DINO_413	std	THE_LOST_CITY	MINION	RARE	4	3	4	Beast	Chillspine Stegodon	Battlecry: Deal 2 damage to two random enemy minions. _Kindred: And Freeze them.
+BE_349	std	1994	WEAPON	COMMON	4	2	2		Eyemaul	After your hero attacks,& summon two 2/2 Elementals with Rush.
+TIME_013	std	TIME_TRAVEL	MINION	LEGENDARY	4	2	6		Farseer Wo	Elusive After you cast a spell,& Discover a Nature spell from the past.
+JAIL_457	std	1988	MINION	COMMON	4	3	3	Mech	Hijacked Securitybot	Prepare Battlecry:& Give your other minions +1/+1.
+TLC_224	std	THE_LOST_CITY	MINION	COMMON	4	2	5	Elemental	Mechanized Magma	Whenever you play a Fire spell, gain stats equal to its Cost.
+BE_171	std	1994	MINION	EPIC	4	4	5		Primus of Power	Taunt. Battlecry: If you've played two different spell schools while holding this, _summon a copy of this.
+CATA_724	std	1980	MINION	COMMON	4	7	7		Stormbinder	Deathrattle: Unlock your Overloaded Mana Crystals. Overload: (3)
+JAIL_458	std	1988	WEAPON	LEGENDARY	4	2	3		Tiny Pal	Battlecry: Choose your elemental ammunition! (After your hero attacks, choose another).
+CATA_564	std	1980	MINION	COMMON	5	5	5		Air Support	Battlecry: Give a friendly minion Mega-Windfury. It can't attack heroes.
+EDR_230	std	1946	MINION	EPIC	5	4	4	Elemental	Beanstalk Brute	Battlecry:& Give +4/+4 to_the top 3 minions in_your deck.
+CORE_EX1_250	std	CORE_MODERN	MINION	EPIC	5	7	9	Elemental	Earth Elemental	Taunt Overload: (2)
+JAIL_803	std	1988	SPELL	RARE	5				Frostshatter	Freeze an enemy. Draw 2 cards. (Cast @ |4(spell, spells) to turn into a minion!)
+CORE_OG_031	std	CORE_MODERN	WEAPON	EPIC	5	4	2		Hammer of Twilight	Deathrattle:& Summon a 4/2 Elemental.
+TIME_209	std	TIME_TRAVEL	MINION	LEGENDARY	5	3	2		Muradin, High King	Fabled, Rush. Battlecry: Bring the High King's Hammer to ME! Deathrattle: Add it to your hand.
+CORE_CATA_004	std	CORE_MODERN	MINION	LEGENDARY	5	3	5		Rehgar Earthfury	After this or an adjacent minion attacks,& get a Lightning Bolt.
+BE_303	std	1994	MINION	RARE	5	3	3	Elemental	Scorchfist Scholar	Battlecry: If you've played two different spell schools while holding this, deal 4 __damage to all enemies.
+TLC_482	std	THE_LOST_CITY	MINION	EPIC	5	3	4	Elemental	Slagclaw	Battlecry: Summon two 2/1 Sizzling Cinders. Kindred: Trigger your Sizzling Cinders' Deathrattles.
+EDR_233	std	1946	SPELL	COMMON	5				Spirits of the Forest	Choose One - Summon three 2/3 Wolves with Taunt; or Summon two 4/3 Falcons with Windfury.
+TIME_217	std	TIME_TRAVEL	MINION	EPIC	5	5	5	Elemental	Stormrook	Whenever you would damage this with a Nature spell, summon a random __5-Cost minion instead.
+CORE_CS2_042	std	CORE_MODERN	MINION	COMMON	6	6	5	Elemental	Fire Elemental	Battlecry: Deal 4 damage.
+CORE_AV_107	std	CORE_MODERN	SPELL	RARE	6				Glaciate	Discover an 8-Cost minion. Summon and Freeze it.
+EDR_477	std	1946	MINION	COMMON	6	6	6		Glowroot Lure	Taunt. Costs (1) less for each time you used your Hero_Power this game.
+END_030	std	TIME_TRAVEL	MINION	RARE	6	4	6	Dragon	Haywire Hornswog	Elusive, Taunt Costs (1) less for each Mana Crystal you've _Overloaded this game.
+JAIL_806	std	1988	MINION	RARE	6	6	6		Hexmarshal	Battlecry: Get a random _spell that costs (5) or more. If your deck started with no __spells, it costs (5) less.
+TIME_014	std	TIME_TRAVEL	SPELL	EPIC	6				Instant Multiverse	Rewind Summon 12 Mana worth of random minions. Overload: (3)
+CORE_TRL_345	std	CORE_MODERN	MINION	LEGENDARY	6	4	6	Beast	Krag'wa, the Frog	Battlecry: Return all spells you played last turn to_your hand.
+EDR_238	std	1946	MINION	LEGENDARY	6	4	4		Merithra	Battlecry: Resurrect all different friendly minions that cost (8) or more.
+JAIL_800	std	1988	MINION	LEGENDARY	6	6	7		Mug'Zee	Start of Game: If your deck has no other minions, get Mug's Hero Power. If it has no spells, get Zee's!
+TLC_221	std	THE_LOST_CITY	SPELL	RARE	6				Sizzling Swarm	Deal 3 damage. Summon that many 2/1 Sizzling Cinders.
+BE_337	std	1994	MINION	LEGENDARY	6	5	5	Elemental	Therazane the Earthmother	Battlecry:& Your next spell of each school casts twice.
+BE_778	std	1994	SPELL	COMMON	6				Watch Over	Choose two different C'Thun abilities to trigger.
+TSC_639	std	1658	MINION	LEGENDARY	7	3	5	Beast	Glugg the Gulper	Colossal +3  After a friendly minion dies, gain its original stats.
+BE_209	std	1994	MINION	LEGENDARY	7	7	7	Elemental	Neptulon, Lord of Tides	Battlecry: For the rest of the game, Elementals you summon have their stats set to 5/5.
+JAIL_805	std	1988	SPELL	EPIC	7				Stormfury	Lifesteal. Deal 2 damage to all enemy minions. (Cast @ |4(spell, spells) to turn into a minion!)
+CATA_153	std	1980	MINION	LEGENDARY	8	2	8	Elemental	Al'Akir, Lord of Storms	Colossal +2, Rush, Windfury Battlecry: Get 2 minions with Cost equal to this minion's Attack. They cost (1).
+FIR_778	std	1946	MINION	COMMON	9	9	9	Elemental	Avatar of Destruction	Taunt Deathrattle:& Deal 9 damage to all enemy minions.
+CATA_568	std	1980	SPELL	RARE	9				Muradin's Last Stand	Draw 2 cards. Costs (1) less for each time a friendly character attacked this game.
+EDR_031	std	1946	MINION	LEGENDARY	9	5	11	Beast	Ohn'ahra	At the end of your turn,& play the top 3 cards from_your deck.
+CATA_570	std	1980	MINION	LEGENDARY	10	10	10	Elemental	Morchok	Battlecry: Draw a card and reduce its Cost by (10). Repeat this with excess Cost reduction.
+EDR_232	std	1946	SPELL	RARE	10				Typhoon	Each minion gets shuffled into a random player's deck.
+CS2_041	wild	CORE	SPELL	FREE	0				Ancestral Healing	Restore a minion to full Health and give it Taunt.
+BOT_246	wild	BOOMSDAY	SPELL	COMMON	0				Beakered Lightning	Deal 1 damage to all minions. Overload: (2) @spelldmg
+ETC_367	wild	1809	SPELL	EPIC	0				Melomania	Each time you play a minion this turn, add a random Shaman spell to your hand.
+DAL_071	wild	DALARAN	SPELL	COMMON	0				Mutate	Transform a friendly minion into a random one that costs (1) more.
+HERO_02	wild	CORE	HERO	FREE	0	0	30		Thrall	
+EX1_244	wild	CORE	SPELL	FREE	0				Totemic Might	Give your Totems +2_Health.
+ULD_171	wild	ULDUM	SPELL	COMMON	0				Totemic Surge	Give your Totems +2_Attack.
+GIL_600	wild	GILNEAS	SPELL	COMMON	0				Zap!	Deal 2 damage to a minion. Overload: (1) @spelldmg
+TSC_772	wild	1658	SPELL	RARE	1				Azsharan Scroll	Discover a Fire, Frost or Nature spell. Put a 'Sunken Scroll' on the bottom of your deck.
+NX2_008	wild	1776	SPELL	COMMON	1				Blazing Transmutation	Choose a minion. Discover one that costs (1) more to transform it into.
+NX2_009	wild	1776	SPELL	RARE	1				Cold Storage	Freeze a minion. Add a copy of it to your hand.
+SW_031	wild	1578	SPELL	LEGENDARY	1				Command the Elements	Questline: Play 3 cards  with Overload. Reward: Unlock your Overloaded Mana Crystals.
+REV_920	wild	1691	SPELL	RARE	1				Convincing Disguise	Transform a friendly minion into one that costs (2) more. Infuse (@): Transform all friendly minions instead.
+ULD_291	wild	ULDUM	SPELL	LEGENDARY	1				Corrupt the Waters	Quest: Play 6 Battlecry cards. Reward: Heart of Vir'naal.
+EX1_243	wild	EXPERT1	MINION	COMMON	1	3	1	Elemental	Dust Devil	Windfury. Overload: (2)
+EX1_245	wild	EXPERT1	SPELL	COMMON	1				Earth Shock	Silence a minion, then deal 1 damage to it. @spelldmg
+OG_027	wild	OG	SPELL	RARE	1				Evolve	Transform your minions into random minions that cost (1) more.
+CFM_313	wild	GANGS	SPELL	EPIC	1				Finders Keepers	Discover a card with_Overload. Overload: (1)
+GDB_864	wild	1935	SPELL	COMMON	1				First Contact	Summon two random 1-Cost minions. Overload: (1)
+ETC_359	wild	1809	MINION	COMMON	1	2	1	Naga	Flowrider	Battlecry: If you're Overloaded, Discover a spell from your deck.
+EX1_251	wild	EXPERT1	SPELL	COMMON	1				Forked Lightning	Deal 2 damage to 2_random enemy minions. Overload: (2)
+CS2_037	wild	CORE	SPELL	FREE	1				Frost Shock	Deal 1 damage to an enemy character and Freeze it. @spelldmg
+SW_095	wild	1578	SPELL	COMMON	1				Investment Opportunity	Draw an Overload card.
+DRG_248	wild	DRAGONS	SPELL	COMMON	1				Invocation of Frost	Freeze an enemy.  Invoke Galakrond.
+TTN_317	wild	1858	SPELL	RARE	1				Lightning Reflexes	Discover a Nature spell. If you play it this turn, Discover another.
+SC_407	wild	1935	SPELL	COMMON	1				Lock On	Set a minion’s Health to 1. Your next Starship launch costs (2) less.
+REV_923	wild	1691	LOCATION	RARE	1	0	3		Muck Pools	Transform a friendly minion into one that costs (1) more.
+MIS_307	wild	1897	MINION	RARE	1	1	1	Murloc	Murloc Growfin	Gigantify Battlecry: Summon a Tinyfin with Rush and stats equal to this minion's.
+SW_114	wild	1578	SPELL	EPIC	1				Overdraft	Tradeable Unlock your Overloaded Mana Crystals to deal that much damage.
+TOY_508	wild	1897	SPELL	COMMON	1				Pop-Up Book	Deal 2 damage. Summon two 0/1 Frogs with Taunt.
+OG_023	wild	OG	SPELL	COMMON	1				Primal Fusion	Give a minion +1/+1 for each of your Totems.
+DMF_700	wild	1466	SPELL	COMMON	1				Revolve	Transform all minions into random ones with the same Cost.
+ETC_358	wild	1809	MINION	EPIC	1	1	2	Murloc	Saxophone Soloist	Battlecry: If you control no other minions, add a Saxophone Soloist to your hand.
+TSC_637	wild	1658	SPELL	COMMON	1				Scalding Geyser	Deal 2 damage. Dredge.
+TSC_631	wild	1658	SPELL	COMMON	1				Schooling	Add three 1/1 Piranha Swarmers to your hand.
+RLK_912	wild	1776	MINION	EPIC	1	1	3	Undead	Scourge Troll	Deathrattles given to this minion trigger twice.
+YOG_524	wild	1858	MINION	COMMON	1	1	2	Beast	Shock Hopper	Battlecry: Get a random Overload card.
+DAL_433	wild	DALARAN	MINION	RARE	1	2	1	Murloc	Sludge Slurper	Battlecry: Add a Lackey to your hand. Overload: (1)
+BAR_751	wild	1525	MINION	COMMON	1	1	2	Murloc	Spawnpool Forager	Deathrattle: Summon a 1/1 Tinyfin.
+KAR_063	wild	KARA	WEAPON	COMMON	1	1	0		Spirit Claws	Has +2 Attack while you have Spell Damage.
+DRG_215	wild	DRAGONS	SPELL	RARE	1				Storm's Wrath	Give your minions +1/+1. Overload: (1)
+DRG_216	wild	DRAGONS	MINION	COMMON	1	1	3	Elemental	Surging Tempest	Has +1 Attack while you_have Overloaded Mana Crystals.
+MAW_003	wild	1691	SPELL	COMMON	1				Totemic Evidence	Choose a basic Totem and summon it. Infuse (@ |4(Totem, Totems)): Summon all 4 instead.
+TRL_012	wild	TROLL	SPELL	COMMON	1				Totemic Smash	Deal 2 damage. Overkill: Summon a basic Totem. @spelldmg
+LOE_018	wild	LOE	MINION	COMMON	1	1	3		Tunnel Trogg	Whenever you Overload, gain +1 Attack per locked Mana Crystal.
+UNG_942	wild	UNGORO	SPELL	LEGENDARY	1				Unite the Murlocs	Quest: Summon 8 Murlocs. Reward: Megafin.
+AV_266	wild	1626	SPELL	COMMON	1				Windchill	Freeze a minion. Draw a card.
+WW_080	wild	1892	SPELL	RARE	2				Amphibious Elixir	Restore 5 Health. Discover a spell.
+CS2_038	wild	EXPERT1	SPELL	RARE	2				Ancestral Spirit	Give a minion "Deathrattle: Resummon this minion."
+TSC_922	wild	1658	MINION	COMMON	2	0	3	Totem	Anchored Totem	After you summon a 1-Cost minion, give it +2/+1.
+SW_025	wild	1578	WEAPON	RARE	2	2	2		Auctionhouse Gavel	After your hero attacks, reduce the Cost of a Battlecry minion in your hand by (1).
+TRL_082	wild	TROLL	SPELL	EPIC	2				Big Bad Voodoo	Give a friendly minion "Deathrattle: Summon a random minion that costs (1) more."
+SW_115	wild	1578	MINION	LEGENDARY	2	1	4		Bolner Hammerbeak	After you play a Battlecry minion, repeat the first __Battlecry played this turn._
+ONY_013	wild	1626	SPELL	RARE	2				Bracing Cold	Restore 5 Health to your hero. Reduce the Cost of a random spell in your hand by (2).
+ICC_058	wild	ICECROWN	MINION	COMMON	2	2	2	Murloc	Brrrloc	Battlecry: Freeze an_enemy.
+WW_327	wild	1892	MINION	COMMON	2	2	2	Murloc	Cactus Cutter	Battlecry: Draw a spell. If you cast it this turn, gain +1/+2 and Taunt.
+DMF_704	wild	1466	MINION	COMMON	2	2	2	Elemental	Cagematch Custodian	Battlecry: Draw a weapon.
+REV_917	wild	1691	WEAPON	COMMON	2	1	3		Carving Chisel	After your hero attacks, summon a random basic Totem.
+BAR_044	wild	1525	SPELL	EPIC	2				Chain Lightning (Rank 1)	Deal 2 damage to a minion and a random adjacent one. (Upgrades when you have 5 Mana.)
+YOG_522	wild	1858	SPELL	RARE	2				Conductivity	The next spell you cast this turn also targets adjacent minions.
+GVG_038	wild	GVG	SPELL	COMMON	2				Crackle	Deal 3-6 damage. Overload: (1) @spelldmg
+LOOT_060	wild	LOOTAPALOOZA	SPELL	COMMON	2				Crushing Hand	Deal 8 damage to a minion. Overload: (3) @spelldmg
+ICC_056	wild	ICECROWN	SPELL	EPIC	2				Cryostasis	Give a minion +3/+3 and Freeze it.
+DMF_706	wild	1466	SPELL	EPIC	2				Deathmatch Pavilion	Summon a 3/2 Duelist. If your hero attacked this turn, summon another.
+RLK_909	wild	1776	SPELL	COMMON	2				Deathweaver Aura	Give a minion "Deathrattle: Summon two 3/2 Zombies." Overload: (1)
+CFM_696	wild	GANGS	SPELL	RARE	2				Devolve	Transform all enemy minions into random ones that cost (1) less.
+SCH_236	wild	1443	MINION	RARE	2	2	3		Diligent Notetaker	Spellburst: Return the spell to your hand.
+TTN_833	wild	1858	MINION	COMMON	2	2	3		Disciple of Golganneth	At the end of your turn, reduce the Cost of a random Overload card in your hand by (1).
+ULD_276	wild	ULDUM	MINION	COMMON	2	0	2	Totem	EVIL Totem	At the end of your turn, add a Lackey to your hand.
+GIL_586	wild	GILNEAS	SPELL	RARE	2				Earthen Might	Give a minion +2/+2. If it's an Elemental, add a random Elemental to your hand.
+BOT_093	wild	BOOMSDAY	SPELL	COMMON	2				Elementary Reaction	Draw a card. Copy it if_you played an Elemental last turn.
+OG_026	wild	OG	MINION	EPIC	2	3	2		Eternal Sentinel	Battlecry: Unlock your Overloaded Mana Crystals.
+YOD_020	wild	1403	SPELL	COMMON	2				Explosive Evolution	Transform a minion into a random one that costs (3) more.
+UNG_202	wild	UNGORO	MINION	RARE	2	1	1	Elemental	Fire Plume Harbinger	Battlecry: Reduce the Cost of Elementals in your hand_by (1).
+EX1_565	wild	CORE	MINION	FREE	2	0	3	Totem	Flametongue Totem	Adjacent minions have +2_Attack.
+TTN_830	wild	1858	SPELL	EPIC	2				Flash of Lightning	Draw a card. Next turn, your Nature spells cost (1) less.
+AV_259	wild	1626	SPELL	COMMON	2				Frostbite	Deal 3 damage. Honorable Kill: Your opponent's next spell costs (2) more.
+GIL_678	wild	GILNEAS	MINION	COMMON	2	2	2	Murloc	Ghost Light Angler	Echo
+WORK_011	wild	1905	MINION	COMMON	2	0	3	Totem	Hydration Totem	At the end of your turn, give adjacent minions +1/+1.
+ICC_089	wild	ICECROWN	SPELL	COMMON	2				Ice Fishing	Draw 2 Murlocs from your deck.
+WORK_030	wild	1905	SPELL	RARE	2				Icecrown Brochure	Deal 3 damage to a minion and Freeze its neighbors. (Flips each turn.)
+CFM_717	wild	GANGS	WEAPON	RARE	2	2	0		Jade Claws	Battlecry: Summon a{1} {0} Jade Golem. Overload: (1)@Battlecry: Summon a Jade Golem. Overload: (1)
+LOOT_062	wild	LOOTAPALOOZA	MINION	COMMON	2	1	1		Kobold Hermit	Battlecry: Choose a basic Totem. Summon it.
+YOP_023	wild	1466	SPELL	RARE	2				Landslide	Deal 1 damage to all enemy minions. If you're Overloaded, deal 1 damage again.
+BRM_011	wild	BRM	SPELL	RARE	2				Lava Shock	Deal 2 damage. Unlock your Overloaded Mana Crystals. @spelldmg
+TRL_352	wild	TROLL	WEAPON	RARE	2	1	0		Likkim	Has +2 Attack while you have Overloaded Mana Crystals.
+KAR_073	wild	KARA	SPELL	RARE	2				Maelstrom Portal	Deal_1_damage to_all_enemy_minions. Summon_a_random 1-Cost minion. @spelldmg
+VAC_323	wild	1905	SPELL	COMMON	2				Malted Magma	Deal 1 damage to all enemies. (3 Drinks left!)
+BOT_533	wild	BOOMSDAY	MINION	COMMON	2	2	3	Elemental	Menacing Nimbus	Battlecry: Add a random Elemental to your hand.
+SC_409	wild	1935	MINION	COMMON	2	1	3	Mech	Missile Pod	Starship Piece Battlecry: Deal 1 damage to all enemies. Also triggers on launch.
+GIL_530	wild	HOF	MINION	RARE	2	2	3	Beast	Murkspark Eel	Battlecry: If your deck has only even-Cost cards, deal_2 damage.
+LOOT_517	wild	LOOTAPALOOZA	MINION	RARE	2	1	1	Elemental	Murmuring Elemental	Battlecry: Your next Battlecry this turn triggers_twice.
+DEEP_008	wild	1892	MINION	COMMON	2	0	2	Totem	Needlerock Totem	At the end of your turn, gain 2 Armor and draw a card.
+BOT_543	wild	BOOMSDAY	MINION	EPIC	2	2	3		Omega Mind	Battlecry: If you have 10 Mana Crystals, your spells  have Lifesteal this turn.
+WC_020	wild	1525	SPELL	RARE	2				Perpetual Flame	Deal 3 damage to a random enemy minion. If it dies, recast this. Overload: (1)
+GDB_444	wild	1935	MINION	RARE	2	3	2		Planetary Navigator	Battlecry: The next Draenei you play costs (2) less, but has Overload: (2).
+UNG_201	wild	UNGORO	MINION	RARE	2	0	3	Totem	Primalfin Totem	At the end of your turn, summon a 1/1 Murloc.
+FP1_025	wild	NAXX	SPELL	COMMON	2				Reincarnate	Destroy a non-Legendary minion, then return it to life with full Health.
+CS2_045	wild	CORE	SPELL	FREE	2				Rockbiter Weapon	Give a friendly character +3 Attack this turn.
+SCH_301	wild	1443	WEAPON	COMMON	2	1	3		Rune Dagger	After your hero attacks, gain Spell Damage +1 this turn.
+ULD_158	wild	ULDUM	MINION	COMMON	2	2	2	Elemental	Sandstorm Elemental	Battlecry: Deal 1 damage to all enemy minions. Overload: (1)
+VAC_308	wild	1905	SPELL	RARE	2				Siren Song	Get two random spells from spell schools you haven't cast this game.
+AV_260	wild	1626	MINION	RARE	2	3	2	Elemental	Sleetbreaker	Battlecry: Add a Windchill to your hand.
+DAL_710	wild	DALARAN	SPELL	COMMON	2				Soul of the Murloc	Give your minions "Deathrattle: Summon a 1/1 Murloc."
+BAR_040	wild	1525	MINION	COMMON	2	3	2	Murloc	South Coast Chieftain	Battlecry: If you control another Murloc, deal 2_damage.
+UNG_956	wild	UNGORO	SPELL	EPIC	2				Spirit Echo	Give your minions "Deathrattle: Return _this to your hand."
+ONY_012	wild	1626	SPELL	COMMON	2				Spirit Mount	Give a minion +1/+2 and Spell Damage +1. When it dies, summon a Spirit Raptor.
+OG_206	wild	OG	SPELL	COMMON	2				Stormcrack	Deal 4 damage to a minion. Overload: (1)
+EX1_247	wild	EXPERT1	WEAPON	COMMON	2	2	0		Stormforged Axe	Overload: (1)
+BAR_043	wild	1525	MINION	RARE	2	1	3		Tinyfin's Caravan	At the start of your turn, draw a Murloc.
+GDB_451	wild	1935	SPELL	RARE	2				Triangulate	Discover a different spell from your deck. Shuffle 3 copies of it into your deck.
+WW_027	wild	1892	SPELL	EPIC	2				Trusty Companion	Give a minion +2/+3. If it has a minion type, draw one of that type.
+AT_046	wild	TGT	MINION	COMMON	2	3	2		Tuskarr Totemic	Battlecry: Summon a random basic Totem.
+DAL_049	wild	DALARAN	MINION	RARE	2	2	3	Murloc	Underbelly Angler	After you play a Murloc, add a random Murloc to your hand.
+GVG_039	wild	GVG	MINION	RARE	2	0	3	Totem	Vitality Totem	At the end of your turn, restore 4 Health to your hero.
+GVG_037	wild	GVG	MINION	COMMON	2	3	2	Mech	Whirling Zap-o-matic	Windfury
+CS2_039	wild	CORE	SPELL	FREE	2				Windfury	Give a minion Windfury.
+DAL_432	wild	DALARAN	SPELL	EPIC	2				Witch's Brew	Restore 4 Health. Repeatable this turn.
+BAR_045	wild	1525	MINION	COMMON	3	2	5	Elemental	Arid Stormer	Battlecry: If you played an Elemental last turn, gain Rush and Windfury.
+TRL_059	wild	TROLL	MINION	RARE	3	3	3	Elemental	Bog Slosher	Battlecry: Return a friendly minion to your hand and give it +2/+2.
+BT_106	wild	1414	MINION	RARE	3	3	3		Bogstrok Clacker	Battlecry: Transform adjacent minions into random minions that cost (1) more.
+DED_509	wild	1578	MINION	COMMON	3	3	3	Beast	Brilliant Macaw	Battlecry: Repeat the last Battlecry you played.
+VAC_450	wild	1905	MINION	LEGENDARY	3	2	2	Murloc	Carefree Cookie	Demon Hunter Tourist After a friendly minion dies, summon a random minion that costs (1) more.
+VAC_449	wild	1905	MINION	LEGENDARY	3	3	3	Naga	Carress, Cabaret Star	While in your hand, play two different spell schools to transform.@ ({0} left!)@ (Ready!)
+SW_035	wild	1578	SPELL	RARE	3				Charged Call	Discover a @-Cost minion and summon it.  (Upgraded for each Overload  card you played this game!)
+AT_050	wild	TGT	WEAPON	EPIC	3	2	0		Charged Hammer	Deathrattle: Your Hero Power becomes 'Deal 2 damage.'
+AV_251	wild	1626	MINION	EPIC	3	3	4		Cheaty Snobold	After an enemy is Frozen, deal 3 damage to it.
+ETC_369	wild	1809	SPELL	COMMON	3				Chill Vibes	Restore 8 Health. Finale: Summon a 3/3 Elemental with Taunt.
+TID_004	wild	1658	MINION	COMMON	3	3	2	Murloc	Clownfish	Battlecry: Your next two Murlocs cost (2) less.
+DED_522	wild	1578	MINION	LEGENDARY	3	2	3	Murloc	Cookie the Cook	Lifesteal Deathrattle: Equip a 2/3 __Stirring Rod with Lifesteal._
+WW_325	wild	1892	SPELL	COMMON	3				Dehydrate	Lifesteal. Deal 4 damage to a minion. Quickdraw: Costs (1).
+ICC_081	wild	ICECROWN	MINION	COMMON	3	2	8		Drakkari Defender	Taunt Overload: (3)
+BOT_411	wild	BOOMSDAY	MINION	LEGENDARY	3	3	3	Elemental	Electra Stormsurge	Battlecry: Your next spell this turn casts twice.
+TOY_507	wild	1897	LOCATION	RARE	3	0	2		Fairy Tale Forest	Draw a Battlecry minion. It costs (1) less.
+MAW_005	wild	1691	MINION	RARE	3	3	3		Framester	Battlecry: Shuffle 3 'Framed' cards into the opponent's deck. When drawn, they Overload for (2).
+NX2_007	wild	1776	MINION	RARE	3	2	3	Elemental	Frostfin Chomper	Battlecry: If you played an Elemental last turn, summon three 1/1 Murlocs.
+DMF_709	wild	1466	MINION	LEGENDARY	3	0	4	Totem	Grand Totem Eys'or	At the end of your turn, give +1/+1 to all other Totems in your hand, deck and battlefield.
+TRL_058	wild	TROLL	SPELL	EPIC	3				Haunting Visions	The next spell you cast this turn costs (3) less. Discover a spell.
+UNG_938	wild	UNGORO	MINION	COMMON	3	2	4	Elemental	Hot Spring Guardian	Taunt Battlecry: Restore 3_Health.
+ICC_236	wild	ICECROWN	WEAPON	RARE	3	1	0		Ice Breaker	Destroy any Frozen minion damaged by_this.
+TOY_046	wild	1897	SPELL	COMMON	3				Incredible Value	Discover a 4-Cost minion. Set its Attack and Health to 7.
+SCH_507	wild	1443	MINION	LEGENDARY	3	3	3		Instructor Fireheart	Battlecry: Discover a spell that costs (1) or more. If you play it this turn, repeat this effect.
+ETC_813	wild	1809	WEAPON	RARE	3	3	2		Jazz Bass	Deathrattle: Your next spell costs (@) less. (Overload while equipped to improve!)
+BT_109	wild	1414	MINION	LEGENDARY	3	4	3	Naga	Lady Vashj	Spell Damage +1 Deathrattle: Shuffle 'Vashj Prime' into your deck.
+EX1_241	wild	EXPERT1	SPELL	RARE	3				Lava Burst	Deal 5 damage. Overload: (2) @spelldmg
+DRG_219	wild	DRAGONS	SPELL	RARE	3				Lightning Breath	Deal 4 damage to a minion. If you're holding a Dragon, also damage its neighbors.
+DMF_707	wild	1466	MINION	EPIC	3	3	4	Murloc	Magicfin	After a friendly Murloc dies, add a random Legendary minion to your hand.
+EX1_575	wild	EXPERT1	MINION	RARE	3	0	3	Totem	Mana Tide Totem	At the end of your turn, draw a card.
+BT_115	wild	1414	MINION	COMMON	3	3	4	Elemental	Marshspawn	Battlecry: If you cast a spell last turn, Discover a spell.
+VAC_328	wild	1905	MINION	COMMON	3	3	8	Elemental	Meltemental	Taunt This is permanently Frozen.
+WW_326	wild	1892	MINION	RARE	3	4	5	Elemental	Minecart Cruiser	Rush, Overload: (2) Battlecry: If you played an Elemental last turn, don't Overload.
+SCH_271	wild	1443	SPELL	RARE	3				Molten Blast	Deal 2 damage. Summon that many 1/1 Elementals.
+VAC_329	wild	1905	SPELL	EPIC	3				Natural Talent	Get a random Naga and a random spell. They cost (2) less.
+BAR_041	wild	1525	SPELL	RARE	3				Nofin Can Stop Us	Give your minions +1/+1. Give your Murlocs an extra +1/+1.
+REV_935	wild	1691	MINION	RARE	3	0	3	Totem	Party Favor Totem	At the end of your turn,  summon a random basic  Totem. Infuse (@):  Summon two instead.
+TSC_633	wild	1658	MINION	RARE	3	2	5	Murloc	Piranha Poacher	At the end of your turn, add a 1/1 Piranha Swarmer to your hand.
+DMF_703	wild	1466	MINION	RARE	3	1	2		Pit Master	Battlecry: Summon a 3/2_Duelist. Corrupt: Summon two.
+ULD_172	wild	ULDUM	SPELL	EPIC	3				Plague of Murlocs	Transform all minions into random Murlocs.
+GVG_036	wild	GVG	WEAPON	RARE	3	3	0		Powermace	Deathrattle: Give a random friendly Mech +2/+2.
+WC_005	wild	1525	MINION	RARE	3	2	3		Primal Dungeoneer	Battlecry: Draw a spell. If it's a Nature spell, also draw an Elemental.
+LOOT_344	wild	LOOTAPALOOZA	SPELL	RARE	3				Primal Talismans	Give your minions "Deathrattle: Summon a random basic Totem."
+REV_924	wild	1691	SPELL	EPIC	3				Primordial Wave	Transform enemy minions  into ones that cost (1) less  and friendly minions into  ones that cost (1) more.
+TSC_635	wild	1658	MINION	LEGENDARY	3	3	4	Elemental	Radiance of Azshara	Fire Spell Damage +2 Your Nature spells cost (1) less. After you cast a Frost spell, gain 3 Armor.
+JAM_012	wild	1809	MINION	RARE	3	3	2		Remixed Totemcarver	Gains an extra effect in your hand that changes each turn.
+BT_100	wild	1414	SPELL	COMMON	3				Serpentshrine Portal	Deal 3 damage. Summon a random 3-Cost minion. Overload: (1)
+RLK_910	wild	1776	SPELL	RARE	3				Shadow Suffusion	Give your minions "Deathrattle: Deal 3 damage to a random enemy."
+AV_250	wild	1626	SPELL	EPIC	3				Snowball Fight!	Deal 1 damage to a minion and Freeze it. If it survives, repeat this on another minion!
+DMF_702	wild	1466	SPELL	COMMON	3				Stormstrike	Deal 3 damage to a minion. Give your hero +3 Attack this turn.
+TTN_835	wild	1858	MINION	LEGENDARY	3	3	4		Thorim, Stormlord	Battlecry: Unlock your Overloaded Mana Crystals. Draw that many cards.
+BT_113	wild	1414	SPELL	COMMON	3				Totemic Reflection	Give a minion +2/+2. If it's a Totem, summon a copy of it.
+WORK_013	wild	1905	MINION	LEGENDARY	3	3	3	Elemental	Turbulus	Hunter Tourist. Battlecry: Give +1/+1 to all other Battlecry minions in your hand, deck, and battlefield.
+TTN_722	wild	1858	SPELL	COMMON	3				Turn the Tides	Give your hero +3 Attack this turn. Summon a 3/3 Elemental with Rush. Overload: (1)
+GDB_901	wild	1935	MINION	COMMON	3	3	2	Elemental	Ultraviolet Breaker	Battlecry: Deal 3 damage to an enemy minion. Shuffle 3 Asteroids into your deck.
+RLK_552	wild	1776	MINION	COMMON	3	3	2	Undead	Unliving Champion	Battlecry: If a friendly Undead died after your last turn, summon two 3/2 Zombies.
+ULD_170	wild	ULDUM	MINION	RARE	3	3	3	Beast	Weaponized Wasp	Battlecry: If you control a Lackey, deal 3_damage.
+DMF_705	wild	1466	WEAPON	RARE	3	3	2		Whack-A-Gnoll Hammer	After your hero attacks, give a random friendly minion +1/+1.
+KAR_021	wild	KARA	MINION	COMMON	3	3	4		Wicked Witchdoctor	Whenever you cast a spell, summon a random basic_Totem.
+TRL_085	wild	TROLL	MINION	LEGENDARY	3	1	3		Zentimo	Whenever you target a minion with a spell, cast it again on its neighbors.
+GVG_029	wild	GVG	SPELL	EPIC	4				Ancestor's Call	Put a random minion from each player's hand into the battlefield.
+ICC_078	wild	ICECROWN	SPELL	RARE	4				Avalanche	Freeze a minion and deal 3 damage to adjacent ones. @spelldmg
+TOY_500	wild	1897	SPELL	RARE	4				Baking Soda Volcano	Lifesteal. Deal 10 damage randomly split among all minions. Overload: (1)
+REV_925	wild	1691	MINION	LEGENDARY	4	3	6	Naga	Baroness Vashj	If this would transform into a minion, summon that minion instead.
+TSC_923	wild	1658	SPELL	EPIC	4				Bioluminescence	Give your minions Spell Damage +1.
+GDB_434	wild	1935	MINION	EPIC	4	3	6	Elemental	Bolide Behemoth	Battlecry: Your Asteroids deal 1 more damage this game. Spellburst: Shuffle 3 of them into your deck.
+ETC_357	wild	1809	MINION	RARE	4	3	3	Elemental	Brass Elemental	Rush, Divine Shield, Taunt, Windfury
+BAR_048	wild	1525	MINION	LEGENDARY	4	5	4		Bru'kan	Nature Spell Damage +3
+VAC_954	wild	1905	MINION	RARE	4	3	3	Naga	Cabaret Headliner	Battlecry: Reduce the Cost of a spell of each school in your hand by (2).
+CFM_310	wild	GANGS	SPELL	COMMON	4				Call in the Finishers	Summon four 1/1 Murlocs.
+SW_033	wild	1578	MINION	COMMON	4	6	4	Elemental	Canal Slogger	Rush, Lifesteal Overload: (1)
+TTN_801	wild	1858	MINION	EPIC	4	3	5	Elemental	Champion of Storms	After you cast a Nature spell, summon a 4/2 Elemental. Forge: With Rush.
+REV_936	wild	1691	MINION	COMMON	4	1	1		Crud Caretaker	Battlecry: Summon a 3/5 Elemental with Taunt.
+DEEP_009	wild	1892	SPELL	COMMON	4				Digging Straight Down	Deal 8 damage to a minion. Excavate a treasure.
+DMF_701	wild	1466	SPELL	RARE	4				Dunk Tank	Deal 4 damage. Corrupt: Then deal 2 damage to all enemy minions.
+BAR_750	wild	1525	MINION	RARE	4	2	6	Elemental	Earth Revenant	Taunt  Battlecry: Deal 1 damage to all enemy minions.
+BRM_012	wild	BRM	MINION	COMMON	4	3	6	Elemental	Fireguard Destroyer	Battlecry: Gain 1-4 Attack. Overload: (1)
+BAR_860	wild	1525	MINION	LEGENDARY	4	2	3	Murloc	Firemancer Flurgl	After you play a Murloc, deal 1 damage to all enemies.
+OG_024	wild	OG	MINION	COMMON	4	7	7		Flamewreathed Faceless	Overload: (2)
+SW_032	wild	1578	MINION	RARE	4	4	5	Elemental	Granite Forgeborn	Battlecry: Reduce the Cost of Elementals in your hand and deck by (1).
+TOY_504	wild	1897	MINION	LEGENDARY	4	4	3		Hagatha the Fabled	Battlecry: Draw 2 spells that cost (5) or more. Transform them into Slimes that cast the spells.
+YOG_523	wild	1858	MINION	COMMON	4	4	4		Infested Watcher	Taunt Deathrattle: Get two 1/1 Chaotic Tendrils.
+CFM_061	wild	GANGS	MINION	RARE	4	4	6		Jinyu Waterspeaker	Battlecry: Restore 6 Health. Overload: (1)
+CFM_697	wild	GANGS	MINION	EPIC	4	3	5		Lotus Illusionist	After this minion attacks a hero, transform it into a _random 6-Cost minion.
+OG_328	wild	OG	MINION	RARE	4	4	5		Master of Evolution	Battlecry: Transform a friendly minion into a random one that costs (1) more.
+VAC_324	wild	1905	SPELL	COMMON	4				Matching Outfits	Transform a minion into a random one that costs (1) more, then summon a copy of it.
+RLK_553	wild	1776	SPELL	RARE	4				Prescience	Draw 2 minions. For each that costs (5) or more, summon a_ 2/3 Spirit with Taunt.
+LOE_016	wild	LOE	MINION	COMMON	4	2	6	Elemental	Rumbling Elemental	After you play a Battlecry minion, deal 2 damage to a random enemy.
+TOY_513	wild	1897	MINION	COMMON	4	4	4	Elemental	Sand Art Elemental	Miniaturize Battlecry: Give your hero +1 Attack and Windfury this turn.
+GVG_040	wild	GVG	MINION	EPIC	4	2	5	Murloc	Siltfin Spiritwalker	Whenever another friendly Murloc dies, draw a card. Overload: (1)
+SW_026	wild	1578	MINION	COMMON	4	2	5	Undead	Spirit Alpha	After you play a card with Overload, summon a 2/3 Spirit Wolf with Taunt.
+ULD_413	wild	ULDUM	WEAPON	EPIC	4	3	0		Splitting Axe	Battlecry: Summon copies of your Totems.
+DRG_211	wild	DRAGONS	MINION	COMMON	4	5	7	Dragon	Squallhunter	Spell Damage +2 Overload: (2)
+BOT_291	wild	BOOMSDAY	MINION	RARE	4	3	4	Elemental	Storm Chaser	Battlecry: Draw a spell from your deck that costs_(5) or more.
+DED_511	wild	1578	MINION	RARE	4	3	6	Pirate	Suckerhook	At the end of your turn, transform your weapon into one that costs (1) more.
+TTN_725	wild	1858	WEAPON	RARE	4	1	3		Tempest Hammer	After your hero attacks, deal 3 damage to the lowest Health enemy.
+YOD_042	wild	1403	WEAPON	LEGENDARY	4	1	4		The Fist of Ra-den	After you cast a spell, summon a Legendary minion of that Cost. Lose 1 Durability.
+REV_921	wild	1691	MINION	LEGENDARY	4	5	4		The Stonewright	Battlecry: For the rest of the game, your Totems have +2 Attack.
+BOT_407	wild	BOOMSDAY	MINION	EPIC	4	3	6	Elemental	Thunderhead	After you play a card with Overload, summon two 1/1 Sparks with Rush.
+TID_003	wild	1658	MINION	COMMON	4	4	4	Murloc	Tidelost Burrower	Battlecry: Dredge. If it's a Murloc, summon a 2/2 copy of it.
+BT_110	wild	1414	SPELL	RARE	4				Torrent	Deal 8 damage to a minion. Costs (3) less if you cast a spell last turn.
+GIL_583	wild	GILNEAS	MINION	EPIC	4	2	3	Beast	Totem Cruncher	Taunt Battlecry: Destroy your Totems. Gain +2/+2 for each destroyed.
+ULD_173	wild	ULDUM	MINION	LEGENDARY	4	2	6		Vessina	While you're Overloaded, your other minions have +2 Attack.
+BT_101	wild	1414	SPELL	RARE	4				Vivid Spores	Give your minions "Deathrattle: Resummon this minion."
+AV_268	wild	1626	SPELL	RARE	4				Wildpaw Cavern	At the end of your turn, summon a 3/4 Elemental that Freezes. Lasts 3 turns.
+EX1_587	wild	CORE	MINION	FREE	4	3	3		Windspeaker	Battlecry: Give a friendly minion Windfury.
+ETC_356	wild	1809	SPELL	RARE	5				Altered Chord	Lifesteal Deal 6 damage to a minion. Costs (3) less if you're Overloaded.
+DRG_096	wild	DRAGONS	MINION	LEGENDARY	5	5	5		Bandersmosh	Each turn this is in your hand, transform it into a 5/5 copy of a random Legendary minion.
+CS2_046	wild	CORE	SPELL	FREE	5				Bloodlust	Give your minions +3_Attack this turn.
+BT_102	wild	1414	WEAPON	EPIC	5	4	2		Boggspine Knuckles	After your hero attacks, transform your minions into random ones that cost (1) more.
+TID_005	wild	1658	SPELL	RARE	5				Command of Neptulon	Summon two 5/4 Elementals with Rush. Overload: (1)
+TSC_648	wild	1658	MINION	RARE	5	3	4	Naga	Coral Keeper	Battlecry: Summon a 3/3 Elemental for each spell school you've cast this game.
+DRG_218	wild	DRAGONS	MINION	RARE	5	3	3		Corrupt Elementalist	Battlecry: Invoke Galakrond twice.
+TTN_831	wild	1858	SPELL	COMMON	5				Crash of Thunder	Deal 3 damage to all enemies. Costs (1) less for each Nature spell you've cast this turn.
+DRG_223	wild	DRAGONS	MINION	EPIC	5	5	5	Elemental	Cumulo-Maximus	Battlecry: If you have Overloaded Mana Crystals, deal 5 damage.
+WW_010	wild	1892	MINION	LEGENDARY	5	4	5		Doctor Holli'dae	Battlecry: If your deck started with no duplicates, equip the Staff of the Nine Frogs.
+ONY_011	wild	1626	SPELL	RARE	5				Don't Stand in the Fire!	Deal 10 damage randomly split among all enemy minions. Overload: (1)
+EX1_567	wild	EXPERT1	WEAPON	EPIC	5	2	0		Doomhammer	Windfury, Overload: (2)
+DRG_217	wild	DRAGONS	SPELL	EPIC	5				Dragon's Pack	Summon two 2/3 Spirit Wolves with Taunt. If you've Invoked twice, give them +3/+3.
+GDB_447	wild	1935	MINION	LEGENDARY	5	6	4		Farseer Nobundo	Deathrattle: Open the Galaxy's Lens. It absorbs the power of the next spell you cast.
+VAC_305	wild	1905	SPELL	RARE	5				Frosty Décor	Summon two 2/4 Elementals with Taunt and "Deathrattle: Gain 4 Armor".
+DAL_009	wild	DALARAN	SPELL	RARE	5				Hagatha's Scheme	Deal @ damage to all minions. (Upgrades each turn!) @spelldmg
+RLK_554	wild	1776	MINION	COMMON	5	2	2	Undead	Harkener of Dread	Taunt, Reborn Deathrattle: Summon a 4/4 Undead with Taunt.
+DMF_708	wild	1466	MINION	LEGENDARY	5	4	5		Inara Stormcrash	On your turn, your hero has +2 Attack and Windfury.
+ETC_371	wild	1809	MINION	LEGENDARY	5	5	5		Inzah	Battlecry: For the rest of the game, your Overload cards cost (1) less.
+ETC_362	wild	1809	SPELL	LEGENDARY	5				JIVE, INSECT!	Transform a minion into Ragnaros the Firelord. Overload: (2)
+BAR_848	wild	1525	MINION	EPIC	5	5	6	Elemental	Lilypad Lurker	Battlecry: If you played an Elemental last turn, transform an enemy minion into a 0/1 Frog with Taunt.
+WW_024	wild	1892	MINION	COMMON	5	5	4	Elemental	Living Prairie	Battlecry: If you played an Elemental last turn, summon two 3/3 Cows with Rush.
+YOP_022	wild	1466	MINION	COMMON	5	4	4		Mistrunner	Battlecry: Give a friendly minion +3/+3. Overload: (1)
+DAL_052	wild	DALARAN	MINION	EPIC	5	4	4		Muckmorpher	Battlecry: Transform into a 4/4 copy of a different minion in your deck.
+MIS_306	wild	1897	MINION	COMMON	5	10	10	Beast	Rocket Hopper	Rush Overload: (4)
+RLK_550	wild	1776	MINION	LEGENDARY	5	3	6	Undead	Rotgill	Battlecry: Give your other minions "Deathrattle: Give __your minions +1/+1."
+DAL_726	wild	DALARAN	MINION	LEGENDARY	5	4	4	Murloc	Scargil	Your Murlocs cost (1).
+BT_114	wild	1414	MINION	EPIC	5	5	6	Elemental	Shattered Rumbler	Battlecry: If you cast a spell last turn, deal 2 damage to all other minions.
+SC_413	wild	1935	MINION	RARE	5	5	5	Mech	Siege Tank	Battlecry: Deal 10 damage to a random enemy minion. (Transforms if you launched a Starship this game.)
+TRL_060	wild	TROLL	MINION	RARE	5	0	3	Undead	Spirit of the Frog	Stealth for 1 turn. Whenever you cast a spell, draw a spell from your deck that costs (1) more.
+UNG_208	wild	UNGORO	MINION	EPIC	5	4	4	Elemental	Stone Sentinel	Battlecry: If you played an Elemental last turn, summon two 2/3 Elementals with Taunt.
+ICC_481	wild	ICECROWN	HERO	LEGENDARY	5	0	30		Thrall, Deathseer	Battlecry: Transform your minions into random ones that cost (2) more.
+SCH_615	wild	1443	MINION	EPIC	5	5	5	Totem	Totem Goliath	Deathrattle: Summon all four basic Totems. Overload: (1)
+ICC_088	wild	ICECROWN	MINION	RARE	5	2	7		Voodoo Hexxer	Taunt Freeze any character damaged by this minion.
+MIS_701	wild	1897	SPELL	COMMON	5				Wave of Nostalgia	Transform ALL minions into random Legendary ones from the past.
+CFM_324	wild	GANGS	MINION	LEGENDARY	5	5	5		White Eyes	Taunt Deathrattle: Shuffle 'The Storm Guardian' into your deck.
+LOOT_518	wild	LOOTAPALOOZA	MINION	EPIC	5	5	5		Windshear Stormcaller	Battlecry: If you control all 4 basic Totems, summon Al'Akir_the_Windlord.
+BOT_099	wild	BOOMSDAY	SPELL	RARE	6				Eureka!	Summon a copy of_a_random minion from your hand.
+TTN_800	wild	1858	MINION	LEGENDARY	6	5	7		Golganneth, the Thunderer	Titan Your first spell each turn costs (3) less.
+LOOT_358	wild	LOOTAPALOOZA	MINION	LEGENDARY	6	7	7	Elemental	Grumble, Worldshaker	Battlecry: Return your other minions to your hand. They cost (1).
+JAM_011	wild	1809	WEAPON	RARE	6	3	4		Horn of the Windlord	Windfury Whenever your hero attacks a minion, set its stats to 3/3.
+CFM_312	wild	GANGS	MINION	COMMON	6	5	5		Jade Chieftain	Battlecry: Summon a{1} {0} Jade Golem. Give it Taunt. @Battlecry: Summon a Jade Golem. Give it Taunt.
+GDB_445	wild	1935	SPELL	RARE	6				Meteor Storm	Deal 5 damage to all minions. Shuffle 5 Asteroids into your deck.
+ICC_289	wild	ICECROWN	MINION	LEGENDARY	6	4	4		Moorabi	Whenever another minion is Frozen, add a copy of it to your hand.
+DRG_224	wild	DRAGONS	MINION	LEGENDARY	6	5	5	Dragon	Nithogg	Battlecry: Summon two 0/3 Eggs. Next turn they hatch into 4/4 Drakes with Rush.
+TOY_506	wild	1897	SPELL	EPIC	6				Once Upon a Time...	Summon a random 3-Cost Beast, Dragon, Elemental, and Murloc.
+TRL_351	wild	TROLL	SPELL	COMMON	6				Rain of Toads	Summon three 2/4 Toads with Taunt. Overload: (3)
+TOY_501	wild	1897	MINION	LEGENDARY	6	5	5		Shudderblock	Miniaturize Battlecry: Your next Battlecry triggers 3 times, but can't _damage the enemy hero.
+AV_255	wild	1626	MINION	COMMON	6	5	5	Elemental	Snowfall Guardian	Battlecry: Freeze all other minions.
+BT_230	wild	1414	MINION	LEGENDARY	6	6	5	Beast	The Lurker Below	Battlecry: Deal 3 damage to an enemy minion. If it dies, repeat on one of its neighbors.
+AT_054	wild	TGT	MINION	LEGENDARY	6	4	4	Undead	The Mistcaller	Battlecry: Give all minions in your hand and deck +1/+1.
+BOT_245	wild	BOOMSDAY	SPELL	LEGENDARY	6				The Storm Bringer	Transform your minions into random Legendary minions.
+OG_028	wild	OG	MINION	RARE	6	5	5		Thing from Below	Taunt Costs (1) less for each Totem you've summoned this game.
+SW_034	wild	1578	SPELL	EPIC	6				Tiny Toys	Summon four random 5-Cost minions. Make them 2/2.
+AV_257	wild	1626	MINION	LEGENDARY	7	6	6	Elemental	Bearon Gla'shear	Battlecry: For each Frost spell you've cast this game, summon a 3/4 Elemental that Freezes.@ (@)
+RLK_551	wild	1776	MINION	EPIC	7	3	8	Undead	Blightblood Berserker	Taunt, Lifesteal, Reborn Deathrattle: Deal 3 damage to a random enemy.
+GIL_807	wild	GILNEAS	MINION	EPIC	7	4	8	Elemental	Bogshaper	Whenever you cast a spell, draw a minion from your_deck.
+GDB_443	wild	1935	MINION	COMMON	7	5	5		Cosmonaut	Battlecry: Discover a spell from your deck. Reduce its Cost by (5).
+ULD_181	wild	ULDUM	SPELL	RARE	7				Earthquake	Deal 5 damage to all minions, then deal 2 damage to all minions.
+LOE_113	wild	LOE	SPELL	RARE	7				Everyfin is Awesome	Give your minions +2/+2. Costs (1) less for each Murloc you control.
+DRG_620	wild	DRAGONS	HERO	LEGENDARY	7	0	30		Galakrond, the Tempest	Battlecry: Summon two 2/2 Storms with Rush. (@)
+WW_090	wild	1892	SPELL	RARE	7				Giant Tumbleweed!!!	Deal 6 damage to all minions. Summon a 6/6 Tumbleweed.
+UNG_211	wild	UNGORO	MINION	LEGENDARY	7	7	7	Elemental	Kalimos, Primal Lord	Battlecry: If you played an Elemental last turn, cast an Elemental Invocation.
+LOOT_064	wild	LOOTAPALOOZA	SPELL	RARE	7				Lesser Sapphire Spellstone	Summon 1 copy of a friendly minion. @(Overload 3 Mana Crystals to upgrade.)
+GVG_042	wild	GVG	MINION	LEGENDARY	7	7	7	Elemental	Neptulon	Battlecry: Add 4 random Murlocs to your hand. Overload: (3)
+ETC_370	wild	1809	SPELL	COMMON	7				Pack the House	Summon a random 6, 5, 4, and 3-Cost minion. Overload: (2)
+VAC_301	wild	1905	MINION	EPIC	7	4	4	Naga	Razzle-Dazzler	Battlecry: Summon a random 5-Cost minion. ___Repeat for each spell school___ _you've cast this game.@ (@)
+TOY_503	wild	1897	MINION	EPIC	7	3	7	Elemental	Shining Sentinel	Taunt, Elusive Battlecry: Summon a copy of this.
+WW_026	wild	1892	MINION	LEGENDARY	7	7	7	Elemental	Skarr, the Catastrophe	Battlecry: Deal @ damage to all enemies (improved by each turn in a row you've _played an Elemental).
+TTN_727	wild	1858	MINION	RARE	7	6	6	Dragon	Thorignir Drake	Rush Whenever this attacks, summon two 3/1 Whelps to attack the target first.
+TOY_877	wild	1897	SPELL	RARE	7				Wish Upon a Star	Give +2/+3 to all minions in your hand, deck, and battlefield.
+TSC_630	wild	1658	MINION	EPIC	7	5	4	Naga	Wrathspine Enchanter	Battlecry: Cast a copy of a Fire, Frost, and Nature spell in your hand (targets chosen randomly).
+NEW1_010	wild	EXPERT1	MINION	LEGENDARY	8	3	6	Elemental	Al'Akir the Windlord	Charge, Divine Shield, Taunt, Windfury
+AV_258	wild	1626	HERO	LEGENDARY	8	0	30		Bru'kan of the Elements	Battlecry: Call upon the power of two Elements!
+REV_517	wild	1691	SPELL	COMMON	8				Criminal Lineup	Choose a friendly minion. Summon 3 copies of it. Overload: (2)
+GIL_504	wild	GILNEAS	HERO	LEGENDARY	8	0	30		Hagatha the Witch	Battlecry: Deal 3 damage to all minions.
+LOOT_506	wild	LOOTAPALOOZA	WEAPON	LEGENDARY	8	3	0		The Runespear	After your hero attacks, Discover a spell and cast it with random targets.
+SCH_535	wild	1443	SPELL	COMMON	8				Tidal Wave	Lifesteal Deal 3 damage to all minions.
+MAW_030	wild	1691	MINION	RARE	8	6	10		Torghast Custodian	Battlecry: For each enemy minion, randomly gain Rush, Divine Shield, or Windfury.
+DAL_047	wild	DALARAN	MINION	COMMON	8	4	8	Elemental	Walking Fountain	Lifesteal, Rush, Windfury
+RLK_911	wild	1776	SPELL	RARE	9				From De Other Side	Summon a copy of each minion in your hand. They attack random enemy minions, then die.
+ULD_169	wild	ULDUM	MINION	RARE	9	3	4		Mogu Fleshshaper	Rush. Costs (1) less for each minion on the battlefield.
+GDB_448	wild	1935	MINION	LEGENDARY	9	6	6	Elemental	Murmur	Your Battlecry minions cost (1), but immediately die after being played.
+GDB_479	wild	1935	SPELL	EPIC	9				Nebula	Discover two 8-Cost minions to summon with Taunt and Elusive.
+RLK_913	wild	1776	MINION	LEGENDARY	9	6	8		Overlord Drakuru	Rush, Windfury After this attacks and kills a minion, resurrect it on your side.
+GIL_820	wild	GILNEAS	MINION	LEGENDARY	9	6	6		Shudderwock	Battlecry: Repeat all other Battlecries from cards you played this game (targets chosen randomly).
+WW_382	wild	1892	MINION	EPIC	9	4	16	Elemental	Walking Mountain	Rush, Lifesteal, Mega-Windfury Overload: (2)
+YOD_041	wild	1403	SPELL	COMMON	10				Eye of the Storm	Summon three 5/6 Elementals with Taunt. Overload: (3)
+REV_838	wild	1691	MINION	EPIC	10	8	8	Totem	Gigantotem	Costs (1) less for each Totem you've summoned this game.
+ICC_090	wild	ICECROWN	MINION	EPIC	11	8	8	Elemental	Snowfury Giant	Costs (1) less for each Mana Crystal you've Overloaded this game.

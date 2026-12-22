@@ -1,0 +1,3570 @@
+{
+ "about": "Campeones del Rumble Run (Rastakhan's Rumble, TRLA) para la run del remix (remix.9, R9; remix/bosses/rastakhan.md). Mismo formato que naxx-brm-bosses.json, con 'board' (el santuario en juego; desde remix 8.37 su forma dormida TRLA_xxxt: el santuario arranca Dormant 3 turnos del jefe (8.51, decisión del usuario del 15/12: 8.49 lo había llevado a 4; 3 como el santuario que muere, para que el contador del cliente lo muestre) y recién ahí despierta para que el jugador arme mesa) y 'family' (el campeón: no se repite en una run). Cada campeón usa el poder básico de su clase. Una fila por santuario: bajo en rondas 2-3, medio en 4-5 y alto en 6-7, como los desafíos 1-2, 3-5 y 6-8. Sin núcleo: el mazo lo arma remix/tools/make_bosses.py --adventure-decks con la curva de 'deckRules' desde 'pool' ('spells': cuántos hechizos lleva, para los santuarios que viven de hechizos).",
+ "baseHealth": {
+  "1": 10,
+  "2": 20,
+  "3": 20,
+  "4": 35,
+  "5": 35,
+  "6": 50,
+  "7": 50
+ },
+ "deckRules": {
+  "size": 30,
+  "maxCopies": 2,
+  "maxLegendaryCopies": 1,
+  "curve": {
+   "1": 2,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "preferShare": 0.5,
+  "aboutCurve": "Cada mazo sigue esta curva (cartas por coste; 10 incluye lo que cuesta más). Cada hueco se llena con una carta del pool de ese coste, después de ±1 y ±2. Hasta 'preferShare' del mazo sale de cartas que tienen un tag de 'prefer' o la raza 'race'; el resto, de cualquier carta del pool. Sembrado por id del jefe: el mismo mazo cada vez que se genera."
+ },
+ "tagNames": {
+  "190": "Taunt",
+  "192": "Spell Damage",
+  "194": "Divine Shield",
+  "197": "Charge",
+  "208": "Freeze",
+  "215": "Overload",
+  "217": "Deathrattle",
+  "219": "Secret",
+  "220": "Combo",
+  "443": "Choose One",
+  "685": "Lifesteal",
+  "791": "Rush"
+ },
+ "skipped": [
+  {
+   "card": "TRLA_154",
+   "name": "Tribute from the Tides (Zentimo, alto)",
+   "why": "Sus Gritos de batalla se activan tres veces; el motor repite un Grito de batalla una vez más como mucho. Está en el motor, con prueba, pero la fila queda afuera."
+  },
+  {
+   "card": "TRLA_107",
+   "name": "Tribal Shrine",
+   "why": "No tiene campeón en el Rumble Run."
+  },
+  {
+   "hero": "TRLA_209h",
+   "name": "Rikkar",
+   "why": "Es el héroe del jugador, no un jefe."
+  }
+ ],
+ "bosses": [
+  {
+   "id": "war-master-voone-akalis-horn",
+   "family": "war-master-voone",
+   "hero": "TRLA_200h",
+   "heroPower": "CS2_102",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/War_Master_Voone_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_171t"
+   ],
+   "pool": [
+    "warrior-charge",
+    "warrior-weapons"
+   ],
+   "prefer": [
+    791,
+    197
+   ],
+   "why": "Akali's Horn: sus esbirros tienen \"Overkill: puede atacar de nuevo\". Carga y Embestir para aprovecharlo. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: A la carga, Todo lo que baja ataca en el mismo turno.",
+   "deck": [
+    {
+     "id": "BT_723",
+     "count": 1
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    },
+    {
+     "id": "SCH_311",
+     "count": 1
+    },
+    {
+     "id": "TRL_327",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 2
+    },
+    {
+     "id": "ICC_281",
+     "count": 2
+    },
+    {
+     "id": "CS2_106",
+     "count": 2
+    },
+    {
+     "id": "DAL_773",
+     "count": 2
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "GIL_803",
+     "count": 2
+    },
+    {
+     "id": "ULD_206",
+     "count": 1
+    },
+    {
+     "id": "DMF_528",
+     "count": 1
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "TOY_103",
+     "count": 1
+    },
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-embestida",
+   "core": [
+    {
+     "id": "UNG_087",
+     "count": 2
+    },
+    {
+     "id": "TRL_327",
+     "count": 2
+    },
+    {
+     "id": "GIL_547",
+     "count": 1
+    },
+    {
+     "id": "GIL_803",
+     "count": 2
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "GIL_528",
+     "count": 2
+    },
+    {
+     "id": "GIL_155",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 2
+    },
+    {
+     "id": "GIL_580",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "war-master-voone-akalis-war-drum",
+   "family": "war-master-voone",
+   "hero": "TRLA_200h",
+   "heroPower": "CS2_102",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/War_Master_Voone_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_170t"
+   ],
+   "pool": [
+    "warrior-armor",
+    "warrior-legendary",
+    "warrior-greed",
+    "warrior-chaos"
+   ],
+   "race": 24,
+   "why": "Akali's War Drum: el primer Dragón que invoca cada turno abarata en 1 los Dragones de su mano. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Guardia dragón, Dragones en curva que se activan entre ellos.",
+   "deck": [
+    {
+     "id": "EX1_400",
+     "count": 1
+    },
+    {
+     "id": "TOY_386",
+     "count": 2
+    },
+    {
+     "id": "AT_071",
+     "count": 2
+    },
+    {
+     "id": "BRM_033",
+     "count": 2
+    },
+    {
+     "id": "DRG_081",
+     "count": 2
+    },
+    {
+     "id": "RLK_915",
+     "count": 2
+    },
+    {
+     "id": "TRL_326",
+     "count": 2
+    },
+    {
+     "id": "AT_017",
+     "count": 2
+    },
+    {
+     "id": "DRG_500",
+     "count": 2
+    },
+    {
+     "id": "LOOT_118",
+     "count": 2
+    },
+    {
+     "id": "TRL_328",
+     "count": 1
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "TRL_323",
+     "count": 2
+    },
+    {
+     "id": "ICC_027",
+     "count": 2
+    },
+    {
+     "id": "TRL_569",
+     "count": 1
+    },
+    {
+     "id": "BRM_031",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-dragones",
+   "core": [
+    {
+     "id": "AT_071",
+     "count": 2
+    },
+    {
+     "id": "TRL_326",
+     "count": 2
+    },
+    {
+     "id": "BRM_031",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "BRM_033",
+     "count": 2
+    },
+    {
+     "id": "TRL_323",
+     "count": 2
+    },
+    {
+     "id": "LOOT_118",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "ICC_027",
+     "count": 2
+    },
+    {
+     "id": "EX1_400",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "war-master-voone-akalis-champion",
+   "family": "war-master-voone",
+   "hero": "TRLA_200h",
+   "heroPower": "CS2_102",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/War_Master_Voone_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_104t"
+   ],
+   "pool": [
+    "warrior-armor",
+    "warrior-taunt"
+   ],
+   "prefer": [
+    190
+   ],
+   "why": "Akali's Champion: el santuario tiene tanto ataque como armadura su héroe. Armadura y Provocar. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Muralla de Provocar, Muros con Provocar que dejan algo al morir.",
+   "deck": [
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "FP1_024",
+     "count": 2
+    },
+    {
+     "id": "WW_367",
+     "count": 2
+    },
+    {
+     "id": "AV_323",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "LOOT_364",
+     "count": 2
+    },
+    {
+     "id": "DMF_521",
+     "count": 2
+    },
+    {
+     "id": "WORK_023",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "TOY_606",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "OG_131",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "warrior-vendas",
+   "core": [
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "AT_068",
+     "count": 2
+    },
+    {
+     "id": "FP1_024",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "EX1_016",
+     "count": 1
+    },
+    {
+     "id": "OG_131",
+     "count": 1
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "EX1_097",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "zentimo-kragwas-grace",
+   "family": "zentimo",
+   "hero": "TRLA_201h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Zentimo_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_155t"
+   ],
+   "pool": [
+    "shaman-overload",
+    "shaman-unique"
+   ],
+   "prefer": [
+    215
+   ],
+   "spells": 12,
+   "why": "Krag'wa's Grace: sus hechizos cuestan 2 menos. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Sobrecarga, Cartas demasiado buenas por su coste; cada cristal bloqueado le da algo.",
+   "deck": [
+    {
+     "id": "GIL_600",
+     "count": 2
+    },
+    {
+     "id": "DRG_216",
+     "count": 2
+    },
+    {
+     "id": "EX1_251",
+     "count": 2
+    },
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "BOT_093",
+     "count": 2
+    },
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "ULD_158",
+     "count": 1
+    },
+    {
+     "id": "BT_100",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "TRL_085",
+     "count": 1
+    },
+    {
+     "id": "BAR_750",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "SW_033",
+     "count": 1
+    },
+    {
+     "id": "DRG_223",
+     "count": 1
+    },
+    {
+     "id": "EX1_567",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-sobrecarga",
+   "core": [
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "EX1_251",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "GIL_600",
+     "count": 2
+    },
+    {
+     "id": "BOT_093",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "zentimo-kragwas-lure",
+   "family": "zentimo",
+   "hero": "TRLA_201h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Zentimo_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_109t"
+   ],
+   "pool": [
+    "shaman-overload",
+    "shaman-totems"
+   ],
+   "prefer": [
+    215
+   ],
+   "why": "Krag'wa's Lure: cuando aplica Sobrecarga, sus esbirros ganan ese ataque. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Sobrecarga, Cartas demasiado buenas por su coste; cada cristal bloqueado le da algo.",
+   "deck": [
+    {
+     "id": "CFM_313",
+     "count": 2
+    },
+    {
+     "id": "DRG_216",
+     "count": 2
+    },
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "TRL_352",
+     "count": 2
+    },
+    {
+     "id": "ULD_158",
+     "count": 2
+    },
+    {
+     "id": "UNG_201",
+     "count": 1
+    },
+    {
+     "id": "WC_020",
+     "count": 1
+    },
+    {
+     "id": "EX1_241",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "BAR_750",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "SW_026",
+     "count": 1
+    },
+    {
+     "id": "EX1_567",
+     "count": 2
+    },
+    {
+     "id": "AT_054",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "shaman-sobrecarga",
+   "core": [
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "EX1_567",
+     "count": 2
+    },
+    {
+     "id": "LOE_018",
+     "count": 2
+    },
+    {
+     "id": "TRL_352",
+     "count": 2
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "OG_206",
+     "count": 2
+    },
+    {
+     "id": "GVG_038",
+     "count": 2
+    },
+    {
+     "id": "CFM_313",
+     "count": 2
+    },
+    {
+     "id": "EX1_575",
+     "count": 2
+    },
+    {
+     "id": "AT_054",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "captain-hooktusk-bottled-terror",
+   "family": "captain-hooktusk",
+   "hero": "TRLA_202h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Captain_Hooktusk_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_106t"
+   ],
+   "pool": [
+    "rogue-outlaws",
+    "rogue-evasive"
+   ],
+   "prefer": [
+    217
+   ],
+   "why": "Bottled Terror: sus otros esbirros tienen Sigilo; al morir, el santuario les da +2 de ataque. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Muerte lenta, Bichos con Último aliento que se disparan dos y tres veces.",
+   "deck": [
+    {
+     "id": "RLK_833",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "RLK_216",
+     "count": 2
+    },
+    {
+     "id": "ULD_184",
+     "count": 2
+    },
+    {
+     "id": "YOD_016",
+     "count": 1
+    },
+    {
+     "id": "BOT_286",
+     "count": 1
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "LOE_019",
+     "count": 2
+    },
+    {
+     "id": "BOT_565",
+     "count": 2
+    },
+    {
+     "id": "GVG_078",
+     "count": 2
+    },
+    {
+     "id": "GVG_096",
+     "count": 2
+    },
+    {
+     "id": "TOY_893",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "LOOT_412",
+     "count": 2
+    },
+    {
+     "id": "BOT_066",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-veneno",
+   "core": [
+    {
+     "id": "LOOT_412",
+     "count": 2
+    },
+    {
+     "id": "GVG_078",
+     "count": 2
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "LOE_019",
+     "count": 2
+    },
+    {
+     "id": "GVG_096",
+     "count": 2
+    },
+    {
+     "id": "BOT_565",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "captain-hooktusk-treasure-from-below",
+   "family": "captain-hooktusk",
+   "hero": "TRLA_202h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Captain_Hooktusk_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_186t"
+   ],
+   "pool": [
+    "rogue-thief",
+    "rogue-bag-of-tricks"
+   ],
+   "prefer": [
+    220
+   ],
+   "why": "Treasure from Below: al empezar su turno te roba la carta de arriba del mazo, 2 más barata. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Ladrón de mazos, Juega con tus cartas, y las suyas premian eso.",
+   "deck": [
+    {
+     "id": "AT_029",
+     "count": 1
+    },
+    {
+     "id": "VAC_335",
+     "count": 2
+    },
+    {
+     "id": "DAL_714",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "ULD_328",
+     "count": 2
+    },
+    {
+     "id": "AT_033",
+     "count": 2
+    },
+    {
+     "id": "GIL_677",
+     "count": 1
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "VAC_332",
+     "count": 1
+    },
+    {
+     "id": "BOT_087",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "UNG_061",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "UNG_064",
+     "count": 2
+    },
+    {
+     "id": "AV_298",
+     "count": 2
+    },
+    {
+     "id": "NEW1_005",
+     "count": 1
+    },
+    {
+     "id": "GIL_598",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-ladron",
+   "core": [
+    {
+     "id": "GIL_598",
+     "count": 1
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "UNG_061",
+     "count": 2
+    },
+    {
+     "id": "DAL_716",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 2
+    },
+    {
+     "id": "BOT_087",
+     "count": 2
+    },
+    {
+     "id": "DAL_714",
+     "count": 2
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "AT_033",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "captain-hooktusk-pirates-mark",
+   "family": "captain-hooktusk",
+   "hero": "TRLA_202h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Captain_Hooktusk_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_187t"
+   ],
+   "pool": [
+    "rogue-unique",
+    "rogue-bag-of-tricks"
+   ],
+   "spells": 12,
+   "why": "Pirate's Mark: cada hechizo que lanza se lanza otra vez, sobre el mismo objetivo. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Arsenal pirata, Siempre con un arma en la mano, y piratas que la afilan.",
+   "deck": [
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "LOOT_033",
+     "count": 2
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "TRL_124",
+     "count": 2
+    },
+    {
+     "id": "TSC_085",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 1
+    },
+    {
+     "id": "DAL_416",
+     "count": 1
+    },
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "DAL_366",
+     "count": 1
+    },
+    {
+     "id": "OG_161",
+     "count": 1
+    },
+    {
+     "id": "TSC_932",
+     "count": 2
+    },
+    {
+     "id": "AT_070",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-armas",
+   "core": [
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "AT_070",
+     "count": 1
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "LOOT_033",
+     "count": 2
+    },
+    {
+     "id": "OG_161",
+     "count": 1
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "high-priest-thekal-shirvallahs-grace",
+   "family": "high-priest-thekal",
+   "hero": "TRLA_203h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Priest_Thekal_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_138t"
+   ],
+   "pool": [
+    "paladin-many-blessings",
+    "paladin-unique"
+   ],
+   "prefer": [
+    194
+   ],
+   "spells": 10,
+   "why": "Shirvallah's Grace: un hechizo sobre un esbirro suyo se copia sobre el santuario. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Bendiciones, Un par de bichos con muchas bendiciones encima; hay que sacárselos ya.",
+   "deck": [
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "EX1_363",
+     "count": 2
+    },
+    {
+     "id": "DAL_568",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "DAL_146",
+     "count": 2
+    },
+    {
+     "id": "GIL_685",
+     "count": 2
+    },
+    {
+     "id": "ONY_020",
+     "count": 2
+    },
+    {
+     "id": "RLK_922",
+     "count": 2
+    },
+    {
+     "id": "TID_098",
+     "count": 2
+    },
+    {
+     "id": "BRM_001",
+     "count": 2
+    },
+    {
+     "id": "EX1_355",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "LOE_053",
+     "count": 2
+    },
+    {
+     "id": "ULD_143",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-bendiciones",
+   "core": [
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "GIL_685",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "LOE_053",
+     "count": 2
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "EX1_355",
+     "count": 2
+    },
+    {
+     "id": "BRM_001",
+     "count": 2
+    },
+    {
+     "id": "EX1_363",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "high-priest-thekal-shirvallahs-vengeance",
+   "family": "high-priest-thekal",
+   "hero": "TRLA_203h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Priest_Thekal_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_137t"
+   ],
+   "pool": [
+    "paladin-silver-hand",
+    "paladin-many-blessings"
+   ],
+   "prefer": [
+    194
+   ],
+   "why": "Shirvallah's Vengeance: cada vez que su héroe recibe daño, te pega 5. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: El estandarte, Mesa ancha de bichos baratos, todos con bonificación.",
+   "deck": [
+    {
+     "id": "BOT_909",
+     "count": 2
+    },
+    {
+     "id": "CFM_305",
+     "count": 1
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "DMF_237",
+     "count": 2
+    },
+    {
+     "id": "MAW_015",
+     "count": 2
+    },
+    {
+     "id": "SW_315",
+     "count": 2
+    },
+    {
+     "id": "BAR_881",
+     "count": 1
+    },
+    {
+     "id": "DAL_087",
+     "count": 2
+    },
+    {
+     "id": "WORK_003",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "DAL_088",
+     "count": 2
+    },
+    {
+     "id": "GIL_596",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-estandarte",
+   "core": [
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "CFM_668",
+     "count": 2
+    },
+    {
+     "id": "NEW1_019",
+     "count": 2
+    },
+    {
+     "id": "DAL_087",
+     "count": 2
+    },
+    {
+     "id": "GIL_596",
+     "count": 2
+    },
+    {
+     "id": "GVG_058",
+     "count": 2
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "BOT_909",
+     "count": 2
+    },
+    {
+     "id": "LOOT_363",
+     "count": 2
+    },
+    {
+     "id": "CFM_305",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "high-priest-thekal-shirvallahs-protection",
+   "family": "high-priest-thekal",
+   "hero": "TRLA_203h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Priest_Thekal_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_105t"
+   ],
+   "pool": [
+    "paladin-divine-shield",
+    "paladin-silver-hand"
+   ],
+   "prefer": [
+    190
+   ],
+   "why": "Shirvallah's Protection: un esbirro suyo que sobrevive al daño gana Escudo divino. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Escudos divinos, Bichos con Escudo divino que cuestan dos golpes cada uno.",
+   "deck": [
+    {
+     "id": "BOT_909",
+     "count": 2
+    },
+    {
+     "id": "CFM_305",
+     "count": 1
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "OG_221",
+     "count": 2
+    },
+    {
+     "id": "RLK_921",
+     "count": 1
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "AT_078",
+     "count": 1
+    },
+    {
+     "id": "ETC_337",
+     "count": 2
+    },
+    {
+     "id": "EX1_590",
+     "count": 2
+    },
+    {
+     "id": "ETC_324",
+     "count": 2
+    },
+    {
+     "id": "ICC_071",
+     "count": 2
+    },
+    {
+     "id": "SCH_143",
+     "count": 2
+    },
+    {
+     "id": "ICC_858",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "LOOT_313",
+     "count": 2
+    },
+    {
+     "id": "ETC_321",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "paladin-escudos",
+   "core": [
+    {
+     "id": "EX1_590",
+     "count": 2
+    },
+    {
+     "id": "LOOT_313",
+     "count": 2
+    },
+    {
+     "id": "ICC_071",
+     "count": 2
+    },
+    {
+     "id": "OG_221",
+     "count": 2
+    },
+    {
+     "id": "ICC_858",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "EX1_008",
+     "count": 2
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "BOT_909",
+     "count": 2
+    },
+    {
+     "id": "CFM_305",
+     "count": 1
+    },
+    {
+     "id": "AT_078",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "zuljin-halazzis-guise",
+   "family": "zuljin",
+   "hero": "TRLA_204h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Zul'jin_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_163t"
+   ],
+   "pool": [
+    "hunter-beast-training",
+    "hunter-summoner"
+   ],
+   "race": 20,
+   "why": "Halazzi's Guise: cada Bestia que invoca gana Embestir, Provocar o Veneno. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Jauría, Muchas bestias chicas que se potencian entre ellas y pegan rápido.",
+   "deck": [
+    {
+     "id": "CFM_315",
+     "count": 1
+    },
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "SCH_604",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "BT_213",
+     "count": 1
+    },
+    {
+     "id": "CS2_237",
+     "count": 1
+    },
+    {
+     "id": "UNG_915",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "TRL_546",
+     "count": 1
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "DMF_087",
+     "count": 2
+    },
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "DAL_378",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-jauria",
+   "core": [
+    {
+     "id": "DS1_178",
+     "count": 2
+    },
+    {
+     "id": "TRL_348",
+     "count": 2
+    },
+    {
+     "id": "OG_216",
+     "count": 2
+    },
+    {
+     "id": "DS1_070",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "DS1_175",
+     "count": 2
+    },
+    {
+     "id": "UNG_915",
+     "count": 2
+    },
+    {
+     "id": "ICC_415",
+     "count": 2
+    },
+    {
+     "id": "DAL_378",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "zuljin-halazzis-hunt",
+   "family": "zuljin",
+   "hero": "TRLA_204h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Zul'jin_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_162t"
+   ],
+   "pool": [
+    "hunter-beast-training",
+    "hunter-chaos"
+   ],
+   "prefer": [
+    791
+   ],
+   "why": "Halazzi's Hunt: Overkill de sus esbirros abarata en 1 las cartas de su mano. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Tiro a quemarropa, Le dispara a todo lo que bajás y remata con daño directo.",
+   "deck": [
+    {
+     "id": "TSC_023",
+     "count": 2
+    },
+    {
+     "id": "ETC_833",
+     "count": 2
+    },
+    {
+     "id": "WW_807",
+     "count": 2
+    },
+    {
+     "id": "YOP_027",
+     "count": 2
+    },
+    {
+     "id": "EX1_617",
+     "count": 2
+    },
+    {
+     "id": "TRL_546",
+     "count": 1
+    },
+    {
+     "id": "WORK_018",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "YOD_036",
+     "count": 2
+    },
+    {
+     "id": "DAL_379",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-quemarropa",
+   "core": [
+    {
+     "id": "DAL_379",
+     "count": 1
+    },
+    {
+     "id": "EX1_537",
+     "count": 2
+    },
+    {
+     "id": "DAL_371",
+     "count": 2
+    },
+    {
+     "id": "GIL_518",
+     "count": 2
+    },
+    {
+     "id": "GIL_607",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 2
+    },
+    {
+     "id": "EX1_617",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "zuljin-halazzis-trap",
+   "family": "zuljin",
+   "hero": "TRLA_204h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Zul'jin_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_110t"
+   ],
+   "pool": [
+    "hunter-secrets",
+    "hunter-unique"
+   ],
+   "prefer": [
+    219
+   ],
+   "spells": 14,
+   "why": "Halazzi's Trap: después de cada hechizo pone un Secreto de Cazador al azar. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Trampas, Siempre tiene secretos puestos, y sus cartas crecen con cada uno.",
+   "deck": [
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "BT_203",
+     "count": 2
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "ICC_200",
+     "count": 2
+    },
+    {
+     "id": "KAR_004",
+     "count": 2
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "KAR_006",
+     "count": 2
+    },
+    {
+     "id": "TRL_530",
+     "count": 2
+    },
+    {
+     "id": "DS1_183",
+     "count": 1
+    },
+    {
+     "id": "LOE_047",
+     "count": 1
+    },
+    {
+     "id": "ULD_154",
+     "count": 2
+    },
+    {
+     "id": "DMF_087",
+     "count": 2
+    },
+    {
+     "id": "LOOT_080",
+     "count": 2
+    },
+    {
+     "id": "EX1_534",
+     "count": 2
+    },
+    {
+     "id": "BOT_429",
+     "count": 1
+    },
+    {
+     "id": "TOY_356",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "hunter-trampas",
+   "core": [
+    {
+     "id": "LOOT_080",
+     "count": 2
+    },
+    {
+     "id": "ICC_200",
+     "count": 2
+    },
+    {
+     "id": "TRL_530",
+     "count": 2
+    },
+    {
+     "id": "KAR_004",
+     "count": 2
+    },
+    {
+     "id": "LOOT_079",
+     "count": 2
+    },
+    {
+     "id": "EX1_080",
+     "count": 2
+    },
+    {
+     "id": "KAR_006",
+     "count": 2
+    },
+    {
+     "id": "LOE_047",
+     "count": 1
+    },
+    {
+     "id": "FP1_004",
+     "count": 2
+    },
+    {
+     "id": "BOT_429",
+     "count": 1
+    },
+    {
+     "id": "DS1_183",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "wardruid-loti-bonds-of-balance",
+   "family": "wardruid-loti",
+   "hero": "TRLA_205h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Wardruid_Loti_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_116t"
+   ],
+   "pool": [
+    "druid-jungle-king",
+    "druid-swarm"
+   ],
+   "race": 20,
+   "why": "Bonds of Balance: al final de su turno el santuario gana el ataque de su héroe. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Enjambre, Llena la mesa de ents y bichitos, y los agranda a todos a la vez.",
+   "deck": [
+    {
+     "id": "CFM_614",
+     "count": 2
+    },
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "AV_294",
+     "count": 2
+    },
+    {
+     "id": "BOT_419",
+     "count": 1
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "DRG_312",
+     "count": 1
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "MIS_301",
+     "count": 2
+    },
+    {
+     "id": "UNG_075",
+     "count": 1
+    },
+    {
+     "id": "YOG_403",
+     "count": 1
+    },
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "GDB_882",
+     "count": 2
+    },
+    {
+     "id": "YOP_026",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-enjambre",
+   "core": [
+    {
+     "id": "BAR_534",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "NEW1_026",
+     "count": 2
+    },
+    {
+     "id": "GIL_553",
+     "count": 2
+    },
+    {
+     "id": "CFM_614",
+     "count": 2
+    },
+    {
+     "id": "BOT_420",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "BOT_419",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "wardruid-loti-gonks-mark",
+   "family": "wardruid-loti",
+   "hero": "TRLA_205h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Wardruid_Loti_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_115t"
+   ],
+   "pool": [
+    "druid-swarm",
+    "druid-giant-army"
+   ],
+   "why": "Gonk's Mark: cada esbirro que invoca recibe +1/+1. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Bestias guardianas, Muro de bestias con Provocar que vuelven cuando las matás.",
+   "deck": [
+    {
+     "id": "DAL_354",
+     "count": 2
+    },
+    {
+     "id": "BAR_536",
+     "count": 1
+    },
+    {
+     "id": "BOT_419",
+     "count": 2
+    },
+    {
+     "id": "DAL_733",
+     "count": 2
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "WC_004",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "FP1_019",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "UNG_100",
+     "count": 1
+    },
+    {
+     "id": "NEW1_040",
+     "count": 1
+    },
+    {
+     "id": "AV_291",
+     "count": 2
+    },
+    {
+     "id": "YOD_003",
+     "count": 1
+    },
+    {
+     "id": "ICC_835",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-bestias",
+   "core": [
+    {
+     "id": "GIL_571",
+     "count": 2
+    },
+    {
+     "id": "UNG_100",
+     "count": 1
+    },
+    {
+     "id": "KAR_065",
+     "count": 2
+    },
+    {
+     "id": "ICC_835",
+     "count": 1
+    },
+    {
+     "id": "GIL_188",
+     "count": 2
+    },
+    {
+     "id": "AV_211",
+     "count": 2
+    },
+    {
+     "id": "UNG_101",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "FP1_019",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "wardruid-loti-gonks-armament",
+   "family": "wardruid-loti",
+   "hero": "TRLA_205h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Wardruid_Loti_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_112t"
+   ],
+   "pool": [
+    "druid-mana-growth",
+    "druid-wise-decisions"
+   ],
+   "prefer": [
+    443
+   ],
+   "why": "Gonk's Armament: cada vez que gana armadura recupera su maná. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Rampa y gigantes, Junta maná rápido y baja un bicho gordo por turno hasta el final.",
+   "deck": [
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "BAR_533",
+     "count": 2
+    },
+    {
+     "id": "ICC_051",
+     "count": 2
+    },
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "CS2_012",
+     "count": 1
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "BAR_535",
+     "count": 2
+    },
+    {
+     "id": "BT_130",
+     "count": 1
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "SCH_613",
+     "count": 2
+    },
+    {
+     "id": "CFM_343",
+     "count": 2
+    },
+    {
+     "id": "NEW1_007",
+     "count": 1
+    },
+    {
+     "id": "CFM_902",
+     "count": 1
+    },
+    {
+     "id": "EX1_573",
+     "count": 1
+    },
+    {
+     "id": "LOOT_153",
+     "count": 1
+    },
+    {
+     "id": "DMF_059",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "druid-gigantes",
+   "core": [
+    {
+     "id": "CFM_713",
+     "count": 2
+    },
+    {
+     "id": "AT_038",
+     "count": 2
+    },
+    {
+     "id": "EX1_573",
+     "count": 1
+    },
+    {
+     "id": "LOOT_351",
+     "count": 2
+    },
+    {
+     "id": "CS2_013",
+     "count": 2
+    },
+    {
+     "id": "DMF_059",
+     "count": 2
+    },
+    {
+     "id": "LOOT_153",
+     "count": 1
+    },
+    {
+     "id": "REV_318",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 2
+    },
+    {
+     "id": "NEW1_007",
+     "count": 1
+    },
+    {
+     "id": "CS2_012",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "high-priestess-jeklik-blood-pact",
+   "family": "high-priestess-jeklik",
+   "hero": "TRLA_206h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Priestess_Jeklik_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_113t"
+   ],
+   "pool": [
+    "warlock-blood",
+    "warlock-destruction"
+   ],
+   "spells": 12,
+   "why": "Blood Pact: sus hechizos cuestan vida en vez de maná. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Pacto de sangre, Se lastima solo y cobra por cada punto de vida.",
+   "deck": [
+    {
+     "id": "DED_503",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "ICC_041",
+     "count": 2
+    },
+    {
+     "id": "VAC_942",
+     "count": 2
+    },
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "BT_307",
+     "count": 2
+    },
+    {
+     "id": "ULD_161",
+     "count": 2
+    },
+    {
+     "id": "YOP_033",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "GIL_693",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "EX1_399",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sangre",
+   "core": [
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "GIL_693",
+     "count": 2
+    },
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "EX1_399",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "high-priestess-jeklik-dark-reliquary",
+   "family": "high-priestess-jeklik",
+   "hero": "TRLA_206h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Priestess_Jeklik_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_178t"
+   ],
+   "pool": [
+    "warlock-discard",
+    "warlock-dire-demons"
+   ],
+   "race": 15,
+   "why": "Dark Reliquary: cada carta que descarta invoca un Demonio al azar. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Descarte, Tira cartas para bajar cosas enormes antes de tiempo.",
+   "deck": [
+    {
+     "id": "DMF_119",
+     "count": 1
+    },
+    {
+     "id": "EX1_308",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "SCH_147",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "ICC_218",
+     "count": 2
+    },
+    {
+     "id": "KAR_205",
+     "count": 2
+    },
+    {
+     "id": "WW_441",
+     "count": 2
+    },
+    {
+     "id": "BT_301",
+     "count": 2
+    },
+    {
+     "id": "RLK_534",
+     "count": 2
+    },
+    {
+     "id": "TRL_252",
+     "count": 1
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    },
+    {
+     "id": "ONY_035",
+     "count": 2
+    },
+    {
+     "id": "RLK_535",
+     "count": 1
+    },
+    {
+     "id": "TRL_247",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-descarte",
+   "core": [
+    {
+     "id": "KAR_089",
+     "count": 2
+    },
+    {
+     "id": "EX1_308",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    },
+    {
+     "id": "TRL_252",
+     "count": 1
+    },
+    {
+     "id": "ICC_218",
+     "count": 2
+    },
+    {
+     "id": "KAR_205",
+     "count": 2
+    },
+    {
+     "id": "TRL_247",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "high-priestess-jeklik-hireeks-hunger",
+   "family": "high-priestess-jeklik",
+   "hero": "TRLA_206h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/High_Priestess_Jeklik_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_179t"
+   ],
+   "pool": [
+    "warlock-blood",
+    "warlock-sacrifice"
+   ],
+   "prefer": [
+    685
+   ],
+   "why": "Hir'eek's Hunger: el daño que recibe su héroe en su propio turno te lo come tu héroe. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Pacto de sangre, Se lastima solo y cobra por cada punto de vida.",
+   "deck": [
+    {
+     "id": "DED_503",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "DEEP_030",
+     "count": 1
+    },
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "DAL_605",
+     "count": 1
+    },
+    {
+     "id": "YOP_033",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "LOOT_043",
+     "count": 2
+    },
+    {
+     "id": "EX1_399",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "CFM_094",
+     "count": 1
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    },
+    {
+     "id": "DRG_209",
+     "count": 1
+    },
+    {
+     "id": "TTN_462",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-sangre",
+   "core": [
+    {
+     "id": "EX1_399",
+     "count": 2
+    },
+    {
+     "id": "CFM_900",
+     "count": 2
+    },
+    {
+     "id": "LOOT_018",
+     "count": 2
+    },
+    {
+     "id": "GIL_565",
+     "count": 2
+    },
+    {
+     "id": "LOOT_043",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "BOT_226",
+     "count": 2
+    },
+    {
+     "id": "DAL_185",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 2
+    },
+    {
+     "id": "CFM_094",
+     "count": 1
+    },
+    {
+     "id": "DAL_605",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "hex-lord-malacrass-janalais-flame",
+   "family": "hex-lord-malacrass",
+   "hero": "TRLA_207h",
+   "heroPower": "CS2_034",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Hex_Lord_Malacrass_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_128t"
+   ],
+   "pool": [
+    "mage-fire",
+    "mage-arcane"
+   ],
+   "prefer": [
+    192
+   ],
+   "why": "Jan'alai's Flame: Fireblast cuesta 0 y se recarga cada vez que mata un esbirro. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Fuego a la cara, Daño de hechizo acumulado y fuego directo a tu héroe.",
+   "deck": [
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "LOOT_231",
+     "count": 2
+    },
+    {
+     "id": "SCH_310",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "DAL_603",
+     "count": 1
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "SW_112",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "LOE_002",
+     "count": 2
+    },
+    {
+     "id": "SCH_348",
+     "count": 1
+    },
+    {
+     "id": "TRL_315",
+     "count": 2
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "TOY_370",
+     "count": 1
+    },
+    {
+     "id": "LOE_003",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-fuego",
+   "core": [
+    {
+     "id": "LOE_002",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "LOE_003",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "hex-lord-malacrass-janalais-mantle",
+   "family": "hex-lord-malacrass",
+   "hero": "TRLA_207h",
+   "heroPower": "CS2_034",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Hex_Lord_Malacrass_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_108t"
+   ],
+   "pool": [
+    "mage-arcane",
+    "mage-unique"
+   ],
+   "spells": 14,
+   "why": "Jan'alai's Mantle: Daño con hechizos +1 por cada hechizo en su mano. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Fuego a la cara, Daño de hechizo acumulado y fuego directo a tu héroe.",
+   "deck": [
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "LOOT_231",
+     "count": 1
+    },
+    {
+     "id": "SCH_310",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "GDB_456",
+     "count": 1
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "SCH_348",
+     "count": 2
+    },
+    {
+     "id": "TRL_315",
+     "count": 1
+    },
+    {
+     "id": "UNG_843",
+     "count": 1
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "DRG_321",
+     "count": 1
+    },
+    {
+     "id": "LOE_003",
+     "count": 2
+    },
+    {
+     "id": "LOOT_172",
+     "count": 1
+    },
+    {
+     "id": "SW_111",
+     "count": 1
+    },
+    {
+     "id": "DMF_103",
+     "count": 2
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
+    },
+    {
+     "id": "EX1_279",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-fuego",
+   "core": [
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
+    },
+    {
+     "id": "EX1_279",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "EX1_277",
+     "count": 2
+    },
+    {
+     "id": "BOT_604",
+     "count": 2
+    },
+    {
+     "id": "CS2_142",
+     "count": 2
+    },
+    {
+     "id": "LOE_003",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 2
+    },
+    {
+     "id": "LOOT_172",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "hex-lord-malacrass-janalais-progeny",
+   "family": "hex-lord-malacrass",
+   "hero": "TRLA_207h",
+   "heroPower": "CS2_034",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Hex_Lord_Malacrass_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_129t"
+   ],
+   "pool": [
+    "mage-frost",
+    "mage-unique"
+   ],
+   "prefer": [
+    208
+   ],
+   "spells": 12,
+   "why": "Jan'alai's Progeny: cada vez que congela algo recibe un Frostfire (1 de maná: 1 de daño). Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Invierno eterno, Te congela la mesa mientras sus bichos grandes pegan.",
+   "deck": [
+    {
+     "id": "BAR_305",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "GVG_002",
+     "count": 2
+    },
+    {
+     "id": "AV_282",
+     "count": 2
+    },
+    {
+     "id": "BAR_888",
+     "count": 1
+    },
+    {
+     "id": "CS2_026",
+     "count": 2
+    },
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "TOY_376",
+     "count": 2
+    },
+    {
+     "id": "WC_805",
+     "count": 1
+    },
+    {
+     "id": "CS2_022",
+     "count": 2
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "OG_085",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "GIL_640",
+     "count": 2
+    },
+    {
+     "id": "BOT_601",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-hielo",
+   "core": [
+    {
+     "id": "ICC_252",
+     "count": 2
+    },
+    {
+     "id": "BOT_601",
+     "count": 2
+    },
+    {
+     "id": "CS2_022",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "OG_085",
+     "count": 2
+    },
+    {
+     "id": "GIL_640",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "princess-talanji-bwonsamdis-tome",
+   "family": "princess-talanji",
+   "hero": "TRLA_208h",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Princess_Talanji_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_146t"
+   ],
+   "pool": [
+    "priest-combo-caster",
+    "priest-unique"
+   ],
+   "spells": 12,
+   "why": "Bwonsamdi's Tome: después de cada hechizo recibe un hechizo de Sacerdote al azar. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Resurrección, Lo que matás vuelve una y otra vez.",
+   "deck": [
+    {
+     "id": "CS2_235",
+     "count": 2
+    },
+    {
+     "id": "TRL_502",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "RLK_070",
+     "count": 2
+    },
+    {
+     "id": "ICC_702",
+     "count": 2
+    },
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "DAL_065",
+     "count": 2
+    },
+    {
+     "id": "DAL_558",
+     "count": 1
+    },
+    {
+     "id": "RLK_813",
+     "count": 2
+    },
+    {
+     "id": "TOY_893",
+     "count": 1
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "GIL_805",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-resurreccion",
+   "core": [
+    {
+     "id": "GIL_805",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "DAL_558",
+     "count": 1
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "princess-talanji-bwonsamdis-covenant",
+   "family": "princess-talanji",
+   "hero": "TRLA_208h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Princess_Talanji_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_147t"
+   ],
+   "pool": [
+    "priest-holy",
+    "priest-discipline"
+   ],
+   "prefer": [
+    685
+   ],
+   "why": "Bwonsamdi's Covenant: si te curan a vos o a tus esbirros, es daño. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Dominio mental, Te roba cartas y bichos, y te gana con tus propias amenazas.",
+   "deck": [
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "CS2_235",
+     "count": 1
+    },
+    {
+     "id": "NX2_019",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 1
+    },
+    {
+     "id": "GVG_072",
+     "count": 2
+    },
+    {
+     "id": "REV_246",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    },
+    {
+     "id": "ICC_853",
+     "count": 1
+    },
+    {
+     "id": "KAR_035",
+     "count": 2
+    },
+    {
+     "id": "MAW_022",
+     "count": 2
+    },
+    {
+     "id": "TID_920",
+     "count": 2
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "LOE_104",
+     "count": 2
+    },
+    {
+     "id": "LOOT_008",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-dominio",
+   "core": [
+    {
+     "id": "CFM_603",
+     "count": 2
+    },
+    {
+     "id": "CS2_003",
+     "count": 2
+    },
+    {
+     "id": "LOE_104",
+     "count": 2
+    },
+    {
+     "id": "LOOT_008",
+     "count": 2
+    },
+    {
+     "id": "GVG_014",
+     "count": 1
+    },
+    {
+     "id": "EX1_622",
+     "count": 2
+    },
+    {
+     "id": "EX1_339",
+     "count": 2
+    },
+    {
+     "id": "UNG_035",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "princess-talanji-bwonsamdis-sanctum",
+   "family": "princess-talanji",
+   "hero": "TRLA_208h",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Princess_Talanji_(boss)",
+   "sourceChecked": true,
+   "board": [
+    "TRLA_114t"
+   ],
+   "pool": [
+    "priest-resurrection",
+    "priest-unique"
+   ],
+   "prefer": [
+    217
+   ],
+   "why": "Bwonsamdi's Sanctum: sus Estertores se activan dos veces más. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Resurrección, Lo que matás vuelve una y otra vez.",
+   "deck": [
+    {
+     "id": "CFM_661",
+     "count": 1
+    },
+    {
+     "id": "RLK_812",
+     "count": 1
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "RLK_070",
+     "count": 2
+    },
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "TOY_893",
+     "count": 1
+    },
+    {
+     "id": "YOP_009",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "LOE_111",
+     "count": 1
+    },
+    {
+     "id": "GIL_805",
+     "count": 2
+    },
+    {
+     "id": "ULD_208",
+     "count": 2
+    },
+    {
+     "id": "LOOT_507",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-resurreccion",
+   "core": [
+    {
+     "id": "BRM_017",
+     "count": 2
+    },
+    {
+     "id": "DAL_724",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "ICC_213",
+     "count": 2
+    },
+    {
+     "id": "GIL_805",
+     "count": 2
+    },
+    {
+     "id": "LOOT_507",
+     "count": 2
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 2
+    },
+    {
+     "id": "LOE_111",
+     "count": 1
+    },
+    {
+     "id": "CFM_661",
+     "count": 1
+    }
+   ]
+  }
+ ]
+}

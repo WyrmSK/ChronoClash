@@ -1,0 +1,2667 @@
+{
+ "about": "Jefes de One Night in Karazhan y League of Explorers para la run del remix (remix.9, tanda 3; remix/bosses/kara-loe.md). Mismo formato que naxx-brm-bosses.json. 'core' son las cartas propias de la aventura (ya están en 'deck'); el resto del mazo lo arma remix/tools/naxx_brm_decks.py --name kara-loe con la curva de 'deckRules' desde 'pool'. No van en remix.7: make_remix.py --adventure-files dalaran,naxx-brm los deja afuera.",
+ "baseHealth": {
+  "1": 10,
+  "2": 20,
+  "3": 20,
+  "4": 35,
+  "5": 35,
+  "6": 50,
+  "7": 50
+ },
+ "deckRules": {
+  "size": 30,
+  "maxCopies": 2,
+  "maxLegendaryCopies": 1,
+  "curve": {
+   "1": 2,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "preferShare": 0.5,
+  "aboutCurve": "Cada mazo sigue esta curva (cartas por coste; 10 incluye lo que cuesta más). Cada hueco se llena con una carta del pool de ese coste, después de ±1 y ±2. Hasta 'preferShare' del mazo sale de cartas que tienen un tag de 'prefer' o la raza 'race'; el resto, de cualquier carta del pool. Sembrado por id del jefe: el mismo mazo cada vez que se genera."
+ },
+ "bosses": [
+  {
+   "id": "nazra-wildaxe",
+   "hero": "KARA_13_01",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Free_Medivh!",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "warrior-weapons"
+   ],
+   "why": "Orca de la Horda: The Horde invoca un Orc Warrior 3/2 por 2 de maná cada turno. Hay que ganarle la mesa.",
+   "core": [
+    {
+     "id": "KARA_13_03",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "GIL_580",
+     "count": 1
+    },
+    {
+     "id": "TRL_327",
+     "count": 1
+    },
+    {
+     "id": "GIL_155",
+     "count": 1
+    },
+    {
+     "id": "KARA_13_03",
+     "count": 2
+    },
+    {
+     "id": "TRL_507",
+     "count": 1
+    },
+    {
+     "id": "DAL_773",
+     "count": 1
+    },
+    {
+     "id": "OG_315",
+     "count": 1
+    },
+    {
+     "id": "TRL_360",
+     "count": 2
+    },
+    {
+     "id": "GIL_528",
+     "count": 1
+    },
+    {
+     "id": "ICC_018",
+     "count": 1
+    },
+    {
+     "id": "LOOT_118",
+     "count": 1
+    },
+    {
+     "id": "OG_322",
+     "count": 1
+    },
+    {
+     "id": "EX1_116",
+     "count": 1
+    },
+    {
+     "id": "GVG_119",
+     "count": 1
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "OG_033",
+     "count": 1
+    },
+    {
+     "id": "BOT_102",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "ICC_096",
+     "count": 1
+    },
+    {
+     "id": "LOOT_203",
+     "count": 2
+    },
+    {
+     "id": "OG_220",
+     "count": 1
+    },
+    {
+     "id": "DAL_592",
+     "count": 2
+    },
+    {
+     "id": "LOOT_380",
+     "count": 1
+    },
+    {
+     "id": "BOT_069",
+     "count": 1
+    },
+    {
+     "id": "DAL_070",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "julianne",
+   "hero": "KARA_06_02",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Julianne",
+   "sourceChecked": true,
+   "pool": [
+    "priest-holy",
+    "paladin-divine-shield"
+   ],
+   "why": "La Ópera: True Love invoca a Romulo 4/2, que la hace Immune. Primero Romulo, después ella.",
+   "core": [],
+   "deck": [
+    {
+     "id": "DAL_544",
+     "count": 2
+    },
+    {
+     "id": "EX1_341",
+     "count": 1
+    },
+    {
+     "id": "LOOT_088",
+     "count": 2
+    },
+    {
+     "id": "TRL_501",
+     "count": 1
+    },
+    {
+     "id": "AT_129",
+     "count": 1
+    },
+    {
+     "id": "EX1_590",
+     "count": 1
+    },
+    {
+     "id": "ICC_801",
+     "count": 2
+    },
+    {
+     "id": "LOOT_388",
+     "count": 1
+    },
+    {
+     "id": "BOT_911",
+     "count": 1
+    },
+    {
+     "id": "ICC_071",
+     "count": 1
+    },
+    {
+     "id": "ICC_853",
+     "count": 1
+    },
+    {
+     "id": "KAR_035",
+     "count": 1
+    },
+    {
+     "id": "BOT_050",
+     "count": 1
+    },
+    {
+     "id": "EX1_184",
+     "count": 1
+    },
+    {
+     "id": "GVG_069",
+     "count": 1
+    },
+    {
+     "id": "ICC_858",
+     "count": 1
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "EX1_624",
+     "count": 1
+    },
+    {
+     "id": "LOE_011",
+     "count": 1
+    },
+    {
+     "id": "LOOT_313",
+     "count": 1
+    },
+    {
+     "id": "EX1_350",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "TRL_513",
+     "count": 2
+    },
+    {
+     "id": "TRL_300",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "the-crone",
+   "hero": "KARA_04_01h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/The_Crone",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-charge",
+    "mage-chaos"
+   ],
+   "prefer": [
+    "197"
+   ],
+   "why": "Dorothee 0/10 arranca del lado del jugador: los esbirros a su izquierda tienen Charge y a su derecha Taunt. Si Dorothee muere, Twister hace 20 de daño. Los Flying Monkeys (4/2 Charge) van por ella.",
+   "core": [
+    {
+     "id": "KARA_04_05",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_020",
+     "count": 1
+    },
+    {
+     "id": "EX1_277",
+     "count": 1
+    },
+    {
+     "id": "AT_071",
+     "count": 1
+    },
+    {
+     "id": "GVG_075",
+     "count": 1
+    },
+    {
+     "id": "GVG_108",
+     "count": 1
+    },
+    {
+     "id": "LOOT_103",
+     "count": 1
+    },
+    {
+     "id": "AT_002",
+     "count": 1
+    },
+    {
+     "id": "GIL_147",
+     "count": 1
+    },
+    {
+     "id": "KARA_04_05",
+     "count": 2
+    },
+    {
+     "id": "BOT_555",
+     "count": 1
+    },
+    {
+     "id": "BRM_026",
+     "count": 1
+    },
+    {
+     "id": "DAL_058",
+     "count": 1
+    },
+    {
+     "id": "GVG_107",
+     "count": 1
+    },
+    {
+     "id": "EX1_116",
+     "count": 1
+    },
+    {
+     "id": "KAR_114",
+     "count": 1
+    },
+    {
+     "id": "LOOT_106",
+     "count": 2
+    },
+    {
+     "id": "BOT_102",
+     "count": 1
+    },
+    {
+     "id": "BOT_601",
+     "count": 2
+    },
+    {
+     "id": "EX1_067",
+     "count": 2
+    },
+    {
+     "id": "GVG_105",
+     "count": 2
+    },
+    {
+     "id": "GVG_110",
+     "count": 1
+    },
+    {
+     "id": "ICC_838",
+     "count": 1
+    },
+    {
+     "id": "TRL_329",
+     "count": 1
+    },
+    {
+     "id": "BOT_069",
+     "count": 1
+    },
+    {
+     "id": "DAL_070",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "big-bad-wolf",
+   "hero": "KARA_05_01h",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Big_Bad_Wolf_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "druid-jungle-king"
+   ],
+   "race": 20,
+   "why": "La Ópera: Trembling deja los esbirros enemigos en 1/1 (y a coste 1). Pega con Big Bad Claws y bestias.",
+   "core": [
+    {
+     "id": "KARA_05_02",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "DAL_587",
+     "count": 2
+    },
+    {
+     "id": "CS2_237",
+     "count": 1
+    },
+    {
+     "id": "EX1_554",
+     "count": 1
+    },
+    {
+     "id": "GIL_143",
+     "count": 1
+    },
+    {
+     "id": "UNG_915",
+     "count": 1
+    },
+    {
+     "id": "KARA_05_02",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 1
+    },
+    {
+     "id": "UNG_075",
+     "count": 1
+    },
+    {
+     "id": "GIL_828",
+     "count": 1
+    },
+    {
+     "id": "ICC_021",
+     "count": 2
+    },
+    {
+     "id": "LOOT_056",
+     "count": 1
+    },
+    {
+     "id": "AT_090",
+     "count": 1
+    },
+    {
+     "id": "CFM_333",
+     "count": 1
+    },
+    {
+     "id": "DAL_589",
+     "count": 1
+    },
+    {
+     "id": "UNG_087",
+     "count": 1
+    },
+    {
+     "id": "EX1_534",
+     "count": 1
+    },
+    {
+     "id": "LOOT_217",
+     "count": 2
+    },
+    {
+     "id": "OG_122",
+     "count": 1
+    },
+    {
+     "id": "EX1_188",
+     "count": 1
+    },
+    {
+     "id": "GVG_049",
+     "count": 1
+    },
+    {
+     "id": "LOOT_149",
+     "count": 1
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    },
+    {
+     "id": "OG_308",
+     "count": 1
+    },
+    {
+     "id": "AT_103",
+     "count": 1
+    },
+    {
+     "id": "EX1_543",
+     "count": 1
+    },
+    {
+     "id": "TRL_542",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "the-curator",
+   "hero": "KARA_07_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Curator",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "warlock-dire-demons"
+   ],
+   "why": "Su héroe tiene Taunt: hay que pegarle a él antes que a nada. Las piezas de la galería se escapan: esbirros al azar de cinco tribus.",
+   "core": [
+    {
+     "id": "KARA_07_03",
+     "count": 2
+    },
+    {
+     "id": "KARA_07_05",
+     "count": 1
+    },
+    {
+     "id": "KARA_07_06",
+     "count": 1
+    },
+    {
+     "id": "KARA_07_07",
+     "count": 1
+    },
+    {
+     "id": "KARA_07_08",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "KARA_07_03",
+     "count": 2
+    },
+    {
+     "id": "EX1_531",
+     "count": 2
+    },
+    {
+     "id": "FP1_002",
+     "count": 1
+    },
+    {
+     "id": "KAR_005",
+     "count": 1
+    },
+    {
+     "id": "CFM_316",
+     "count": 1
+    },
+    {
+     "id": "EX1_597",
+     "count": 1
+    },
+    {
+     "id": "KARA_07_05",
+     "count": 1
+    },
+    {
+     "id": "KARA_07_07",
+     "count": 1
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "GIL_584",
+     "count": 1
+    },
+    {
+     "id": "KARA_07_06",
+     "count": 1
+    },
+    {
+     "id": "AT_090",
+     "count": 2
+    },
+    {
+     "id": "OG_309",
+     "count": 1
+    },
+    {
+     "id": "UNG_087",
+     "count": 1
+    },
+    {
+     "id": "AT_023",
+     "count": 1
+    },
+    {
+     "id": "CFM_663",
+     "count": 1
+    },
+    {
+     "id": "DAL_185",
+     "count": 1
+    },
+    {
+     "id": "KARA_07_08",
+     "count": 1
+    },
+    {
+     "id": "DAL_774",
+     "count": 1
+    },
+    {
+     "id": "EX1_188",
+     "count": 1
+    },
+    {
+     "id": "ICC_825",
+     "count": 1
+    },
+    {
+     "id": "DAL_607",
+     "count": 1
+    },
+    {
+     "id": "OG_308",
+     "count": 1
+    },
+    {
+     "id": "AT_103",
+     "count": 1
+    },
+    {
+     "id": "TRL_542",
+     "count": 1
+    },
+    {
+     "id": "DAL_561",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "netherspite",
+   "hero": "KARA_08_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Netherspite",
+   "sourceChecked": true,
+   "pool": [
+    "priest-dragon-priest",
+    "warrior-everybody-hurts"
+   ],
+   "race": 24,
+   "why": "Dragón del vacío: Nether Rage le da +3 de ataque cada turno; Nether Breath, Heroic Strike y Terrifying Roar (sin los portales; Empowerment, su carta, no tiene ilustración en el cliente).",
+   "core": [
+    {
+     "id": "KARA_08_03",
+     "count": 1
+    },
+    {
+     "id": "CS2_105",
+     "count": 2
+    },
+    {
+     "id": "KARA_08_05",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_447",
+     "count": 1
+    },
+    {
+     "id": "FP1_024",
+     "count": 1
+    },
+    {
+     "id": "CS2_105",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_604",
+     "count": 1
+    },
+    {
+     "id": "KARA_08_05",
+     "count": 2
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "ICC_031",
+     "count": 1
+    },
+    {
+     "id": "KARA_08_03",
+     "count": 1
+    },
+    {
+     "id": "LOE_110",
+     "count": 1
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "EX1_399",
+     "count": 1
+    },
+    {
+     "id": "ICC_029",
+     "count": 1
+    },
+    {
+     "id": "TRL_526",
+     "count": 2
+    },
+    {
+     "id": "BOT_218",
+     "count": 1
+    },
+    {
+     "id": "KAR_033",
+     "count": 1
+    },
+    {
+     "id": "OG_271",
+     "count": 2
+    },
+    {
+     "id": "DAL_550",
+     "count": 1
+    },
+    {
+     "id": "GIL_190",
+     "count": 2
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "ICC_405",
+     "count": 1
+    },
+    {
+     "id": "TRL_541",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "terestian-illhoof",
+   "hero": "KARA_09_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "health": 20,
+   "source": "https://hearthstone.wiki.gg/wiki/Terestian_Illhoof",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-dire-demons",
+    "warlock-destruction"
+   ],
+   "race": 15,
+   "why": "Dark Pact: solo los Icky Imps le hacen daño. Cada Imp que muere vuelve y le saca 2 de vida: hay que matar sus Imps. Vida 20 (10 Imps).",
+   "core": [
+    {
+     "id": "KARA_09_03a",
+     "count": 4
+    },
+    {
+     "id": "KARA_09_03",
+     "count": 2
+    },
+    {
+     "id": "KARA_09_05",
+     "count": 1
+    },
+    {
+     "id": "KARA_09_06",
+     "count": 2
+    },
+    {
+     "id": "KARA_09_07",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "KARA_09_03a",
+     "count": 4
+    },
+    {
+     "id": "KARA_09_03",
+     "count": 2
+    },
+    {
+     "id": "BOT_224",
+     "count": 2
+    },
+    {
+     "id": "CS2_203",
+     "count": 1
+    },
+    {
+     "id": "ICC_218",
+     "count": 1
+    },
+    {
+     "id": "DAL_582",
+     "count": 1
+    },
+    {
+     "id": "GIL_584",
+     "count": 1
+    },
+    {
+     "id": "KARA_09_05",
+     "count": 1
+    },
+    {
+     "id": "LOOT_043",
+     "count": 1
+    },
+    {
+     "id": "GVG_100",
+     "count": 2
+    },
+    {
+     "id": "ICC_075",
+     "count": 1
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "KARA_09_06",
+     "count": 2
+    },
+    {
+     "id": "KARA_09_07",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    },
+    {
+     "id": "GIL_825",
+     "count": 1
+    },
+    {
+     "id": "TRL_257",
+     "count": 1
+    },
+    {
+     "id": "DAL_607",
+     "count": 1
+    },
+    {
+     "id": "AT_103",
+     "count": 1
+    },
+    {
+     "id": "CFM_750",
+     "count": 1
+    },
+    {
+     "id": "DAL_561",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "shade-of-aran",
+   "hero": "KARA_12_01",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Shade_of_Aran",
+   "sourceChecked": true,
+   "pool": [
+    "mage-arcane",
+    "mage-big-spells"
+   ],
+   "prefer": [
+    "192"
+   ],
+   "why": "Ley Lines: los dos jugadores tienen Spell Damage +3. Mazo de hechizos (sin Flame Wreath). Juega Flame Wreath: cuando un enemigo ataca, 5 (8 con Ley Lines) a los otros enemigos.",
+   "core": [
+    {
+     "id": "KARA_12_03",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "EX1_180",
+     "count": 1
+    },
+    {
+     "id": "UNG_018",
+     "count": 1
+    },
+    {
+     "id": "DAL_182",
+     "count": 1
+    },
+    {
+     "id": "GIL_529",
+     "count": 2
+    },
+    {
+     "id": "NEW1_012",
+     "count": 2
+    },
+    {
+     "id": "OG_303",
+     "count": 2
+    },
+    {
+     "id": "BOT_103",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_023",
+     "count": 1
+    },
+    {
+     "id": "KARA_12_03",
+     "count": 2
+    },
+    {
+     "id": "DAL_177",
+     "count": 1
+    },
+    {
+     "id": "DAL_576",
+     "count": 2
+    },
+    {
+     "id": "GIL_664",
+     "count": 1
+    },
+    {
+     "id": "OG_085",
+     "count": 1
+    },
+    {
+     "id": "UNG_948",
+     "count": 1
+    },
+    {
+     "id": "EX1_564",
+     "count": 1
+    },
+    {
+     "id": "LOE_053",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 2
+    },
+    {
+     "id": "GIL_549",
+     "count": 1
+    },
+    {
+     "id": "DAL_774",
+     "count": 2
+    },
+    {
+     "id": "DAL_578",
+     "count": 1
+    },
+    {
+     "id": "LOOT_414",
+     "count": 1
+    },
+    {
+     "id": "EX1_563",
+     "count": 1
+    },
+    {
+     "id": "KAR_711",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "nightbane",
+   "hero": "KARA_11_01",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Nightbane",
+   "sourceChecked": true,
+   "pool": [
+    "priest-dragon-priest",
+    "druid-giant-army"
+   ],
+   "race": 24,
+   "why": "Manastorm: los dos empiezan con 10 cristales de maná. Mazo de dragones grandes desde el primer turno.",
+   "core": [],
+   "deck": [
+    {
+     "id": "OG_051",
+     "count": 2
+    },
+    {
+     "id": "UNG_078",
+     "count": 2
+    },
+    {
+     "id": "LOOT_528",
+     "count": 1
+    },
+    {
+     "id": "TIME_045",
+     "count": 2
+    },
+    {
+     "id": "BOT_404",
+     "count": 1
+    },
+    {
+     "id": "LOE_079",
+     "count": 1
+    },
+    {
+     "id": "LOOT_410",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "KAR_114",
+     "count": 1
+    },
+    {
+     "id": "TRL_526",
+     "count": 2
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "OG_271",
+     "count": 2
+    },
+    {
+     "id": "TRL_255",
+     "count": 2
+    },
+    {
+     "id": "BOT_423",
+     "count": 1
+    },
+    {
+     "id": "LOOT_538",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    },
+    {
+     "id": "EX1_573",
+     "count": 1
+    },
+    {
+     "id": "NEW1_038",
+     "count": 1
+    },
+    {
+     "id": "AT_045",
+     "count": 1
+    },
+    {
+     "id": "OG_317",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "medivh",
+   "hero": "KARA_00_03",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/An_Uninvited_Guest",
+   "sourceChecked": true,
+   "pool": [
+    "mage-arcane",
+    "mage-big-spells"
+   ],
+   "why": "El Prólogo, Medivh como jefe: Brilliance roba 3. Sus hechizos del prólogo: Archmage's Insight, Astral Portal, Mage Armor, Evocation.",
+   "core": [
+    {
+     "id": "KARA_00_05",
+     "count": 1
+    },
+    {
+     "id": "KARA_00_07",
+     "count": 2
+    },
+    {
+     "id": "KARA_00_08",
+     "count": 2
+    },
+    {
+     "id": "KARA_00_09",
+     "count": 1
+    },
+    {
+     "id": "KARA_00_11",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "KARA_00_11",
+     "count": 1
+    },
+    {
+     "id": "KARA_00_07",
+     "count": 2
+    },
+    {
+     "id": "KARA_00_09",
+     "count": 1
+    },
+    {
+     "id": "KARA_00_08",
+     "count": 2
+    },
+    {
+     "id": "AT_005",
+     "count": 1
+    },
+    {
+     "id": "GIL_147",
+     "count": 2
+    },
+    {
+     "id": "KARA_00_05",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 1
+    },
+    {
+     "id": "CS2_022",
+     "count": 1
+    },
+    {
+     "id": "LOE_107",
+     "count": 1
+    },
+    {
+     "id": "OG_085",
+     "count": 1
+    },
+    {
+     "id": "CFM_060",
+     "count": 1
+    },
+    {
+     "id": "DAL_539",
+     "count": 1
+    },
+    {
+     "id": "EX1_564",
+     "count": 1
+    },
+    {
+     "id": "LOOT_172",
+     "count": 1
+    },
+    {
+     "id": "BOT_539",
+     "count": 1
+    },
+    {
+     "id": "EX1_095",
+     "count": 2
+    },
+    {
+     "id": "GIL_549",
+     "count": 1
+    },
+    {
+     "id": "CFM_623",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_032",
+     "count": 1
+    },
+    {
+     "id": "DAL_774",
+     "count": 1
+    },
+    {
+     "id": "DAL_609",
+     "count": 1
+    },
+    {
+     "id": "KAR_097",
+     "count": 1
+    },
+    {
+     "id": "AT_103",
+     "count": 2
+    },
+    {
+     "id": "EX1_279",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "prince-malchezaar",
+   "hero": "KARA_13_06",
+   "rounds": [
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Free_Medivh!/Prince_Malchezaar",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-dire-demons",
+    "warlock-destruction"
+   ],
+   "race": 15,
+   "why": "El final de Karazhan: Legion invoca un Abyssal 6/6 cada turno. Shadow Bolt Volley y Demonic Presence.",
+   "core": [
+    {
+     "id": "KARA_13_11",
+     "count": 2
+    },
+    {
+     "id": "KARA_13_12",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "GIL_543",
+     "count": 1
+    },
+    {
+     "id": "GIL_608",
+     "count": 1
+    },
+    {
+     "id": "BOT_443",
+     "count": 2
+    },
+    {
+     "id": "FP1_024",
+     "count": 1
+    },
+    {
+     "id": "KAR_089",
+     "count": 1
+    },
+    {
+     "id": "BOT_224",
+     "count": 1
+    },
+    {
+     "id": "KARA_13_11",
+     "count": 2
+    },
+    {
+     "id": "KARA_13_12",
+     "count": 1
+    },
+    {
+     "id": "EX1_303",
+     "count": 1
+    },
+    {
+     "id": "FP1_022",
+     "count": 1
+    },
+    {
+     "id": "GIL_584",
+     "count": 1
+    },
+    {
+     "id": "LOOT_018",
+     "count": 1
+    },
+    {
+     "id": "CFM_667",
+     "count": 1
+    },
+    {
+     "id": "GVG_100",
+     "count": 1
+    },
+    {
+     "id": "ICC_075",
+     "count": 2
+    },
+    {
+     "id": "BOT_521",
+     "count": 1
+    },
+    {
+     "id": "DAL_565",
+     "count": 1
+    },
+    {
+     "id": "DAL_751",
+     "count": 1
+    },
+    {
+     "id": "KAR_041",
+     "count": 1
+    },
+    {
+     "id": "CFM_751",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 1
+    },
+    {
+     "id": "DAL_607",
+     "count": 1
+    },
+    {
+     "id": "TRL_555",
+     "count": 1
+    },
+    {
+     "id": "CFM_750",
+     "count": 1
+    },
+    {
+     "id": "DAL_561",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "sun-raider-phaerix",
+   "hero": "LOEA01_01",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sun_Raider_Phaerix",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-deathrattle",
+    "rogue-death-dealer"
+   ],
+   "prefer": [
+    "217"
+   ],
+   "board": [
+    "LOEA01_11"
+   ],
+   "why": "Arranca con la Rod of the Sun 0/5: quien la controla es Immune. Al matarla pasa al otro lado. Tol'vir Hoplite les pega 5 a los dos héroes.",
+   "core": [
+    {
+     "id": "LOEA01_12",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "CFM_691",
+     "count": 1
+    },
+    {
+     "id": "DAL_587",
+     "count": 1
+    },
+    {
+     "id": "FP1_024",
+     "count": 1
+    },
+    {
+     "id": "GIL_513",
+     "count": 1
+    },
+    {
+     "id": "KAR_005",
+     "count": 2
+    },
+    {
+     "id": "DAL_604",
+     "count": 1
+    },
+    {
+     "id": "LOEA01_12",
+     "count": 2
+    },
+    {
+     "id": "UNG_076",
+     "count": 1
+    },
+    {
+     "id": "ICC_025",
+     "count": 1
+    },
+    {
+     "id": "ICC_099",
+     "count": 2
+    },
+    {
+     "id": "ICC_812",
+     "count": 1
+    },
+    {
+     "id": "FP1_014",
+     "count": 1
+    },
+    {
+     "id": "ICC_098",
+     "count": 1
+    },
+    {
+     "id": "OG_309",
+     "count": 1
+    },
+    {
+     "id": "UNG_900",
+     "count": 1
+    },
+    {
+     "id": "AT_128",
+     "count": 1
+    },
+    {
+     "id": "BOT_066",
+     "count": 1
+    },
+    {
+     "id": "CFM_902",
+     "count": 1
+    },
+    {
+     "id": "EX1_534",
+     "count": 1
+    },
+    {
+     "id": "DAL_775",
+     "count": 2
+    },
+    {
+     "id": "ICC_825",
+     "count": 2
+    },
+    {
+     "id": "LOOT_184",
+     "count": 2
+    },
+    {
+     "id": "LOOT_511",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "chieftain-scarvash",
+   "hero": "LOEA05_01",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Chieftain_Scarvash",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "shaman-overload"
+   ],
+   "why": "Trogg Hate: un turno los esbirros enemigos cuestan (2) más, el siguiente los hechizos.",
+   "core": [],
+   "deck": [
+    {
+     "id": "CFM_313",
+     "count": 1
+    },
+    {
+     "id": "DAL_433",
+     "count": 1
+    },
+    {
+     "id": "CFM_717",
+     "count": 1
+    },
+    {
+     "id": "OG_026",
+     "count": 1
+    },
+    {
+     "id": "TRL_352",
+     "count": 2
+    },
+    {
+     "id": "BOT_021",
+     "count": 1
+    },
+    {
+     "id": "EX1_241",
+     "count": 2
+    },
+    {
+     "id": "KAR_026",
+     "count": 2
+    },
+    {
+     "id": "BOT_296",
+     "count": 1
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "UNG_070",
+     "count": 1
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "EX1_399",
+     "count": 1
+    },
+    {
+     "id": "EX1_567",
+     "count": 1
+    },
+    {
+     "id": "KAR_037",
+     "count": 1
+    },
+    {
+     "id": "BOT_218",
+     "count": 2
+    },
+    {
+     "id": "LOE_009",
+     "count": 2
+    },
+    {
+     "id": "LOOT_064",
+     "count": 2
+    },
+    {
+     "id": "TRL_513",
+     "count": 2
+    },
+    {
+     "id": "ICC_090",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "zinaar",
+   "hero": "LOEA02_01",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Zinaar",
+   "sourceChecked": true,
+   "pool": [
+    "mage-elementals",
+    "shaman-battlecrier"
+   ],
+   "race": 18,
+   "why": "Djinn's Intuition: roba una carta y le da al jugador un Deseo de 0 (Descubrir un hechizo, un esbirro, una carta de 4 o un Compañero, o 2 Deseos más).",
+   "core": [],
+   "deck": [
+    {
+     "id": "LOOT_117",
+     "count": 2
+    },
+    {
+     "id": "DAL_748",
+     "count": 1
+    },
+    {
+     "id": "EX1_049",
+     "count": 1
+    },
+    {
+     "id": "LOOT_103",
+     "count": 1
+    },
+    {
+     "id": "UNG_202",
+     "count": 1
+    },
+    {
+     "id": "BOT_411",
+     "count": 1
+    },
+    {
+     "id": "ICC_852",
+     "count": 1
+    },
+    {
+     "id": "TRL_059",
+     "count": 1
+    },
+    {
+     "id": "UNG_938",
+     "count": 1
+    },
+    {
+     "id": "AT_121",
+     "count": 1
+    },
+    {
+     "id": "CS2_033",
+     "count": 1
+    },
+    {
+     "id": "ICC_912",
+     "count": 2
+    },
+    {
+     "id": "AT_096",
+     "count": 1
+    },
+    {
+     "id": "LOE_053",
+     "count": 1
+    },
+    {
+     "id": "UNG_208",
+     "count": 1
+    },
+    {
+     "id": "CFM_312",
+     "count": 1
+    },
+    {
+     "id": "LOOT_358",
+     "count": 1
+    },
+    {
+     "id": "TRL_311",
+     "count": 1
+    },
+    {
+     "id": "UNG_847",
+     "count": 1
+    },
+    {
+     "id": "BRM_029",
+     "count": 1
+    },
+    {
+     "id": "UNG_211",
+     "count": 1
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
+    },
+    {
+     "id": "GIL_119",
+     "count": 2
+    },
+    {
+     "id": "OG_120",
+     "count": 1
+    },
+    {
+     "id": "UNG_907",
+     "count": 1
+    },
+    {
+     "id": "GIL_820",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "lord-slitherspear",
+   "hero": "LOEA09_1",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Lord_Slitherspear",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-murlocs",
+    "rogue-adrenaline-rush"
+   ],
+   "why": "Getting Hungry invoca una Hungry Naga 1/1 por 0 de maná, cada turno. Sin el Cauldron de Sir Finley.",
+   "core": [
+    {
+     "id": "LOEA09_6",
+     "count": 2
+    },
+    {
+     "id": "LOEA09_8",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "DAL_433",
+     "count": 1
+    },
+    {
+     "id": "OG_027",
+     "count": 1
+    },
+    {
+     "id": "AT_046",
+     "count": 1
+    },
+    {
+     "id": "KAR_073",
+     "count": 1
+    },
+    {
+     "id": "LOEA09_6",
+     "count": 2
+    },
+    {
+     "id": "BOT_559",
+     "count": 1
+    },
+    {
+     "id": "EX1_044",
+     "count": 1
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "BOT_407",
+     "count": 2
+    },
+    {
+     "id": "CFM_063",
+     "count": 1
+    },
+    {
+     "id": "FP1_016",
+     "count": 1
+    },
+    {
+     "id": "EX1_564",
+     "count": 1
+    },
+    {
+     "id": "LOEA09_8",
+     "count": 2
+    },
+    {
+     "id": "LOOT_131",
+     "count": 1
+    },
+    {
+     "id": "BOT_099",
+     "count": 1
+    },
+    {
+     "id": "ICC_900",
+     "count": 2
+    },
+    {
+     "id": "OG_161",
+     "count": 1
+    },
+    {
+     "id": "GIL_198",
+     "count": 1
+    },
+    {
+     "id": "LOOT_064",
+     "count": 1
+    },
+    {
+     "id": "OG_318",
+     "count": 1
+    },
+    {
+     "id": "DAL_560",
+     "count": 1
+    },
+    {
+     "id": "FP1_013",
+     "count": 1
+    },
+    {
+     "id": "GIL_616",
+     "count": 1
+    },
+    {
+     "id": "OG_173",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "archaedas",
+   "hero": "LOEA08_01",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Archaedas_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-taunt",
+    "druid-giant-army"
+   ],
+   "prefer": [
+    "190"
+   ],
+   "why": "Stonesculpting: una estatua 0/2 para cada lado; Animate Earthen convierte las suyas en muros con Taunt.",
+   "core": [
+    {
+     "id": "LOEA06_03",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "LOOT_117",
+     "count": 2
+    },
+    {
+     "id": "OG_123",
+     "count": 1
+    },
+    {
+     "id": "CORE_GVG_085",
+     "count": 2
+    },
+    {
+     "id": "LOEA06_03",
+     "count": 2
+    },
+    {
+     "id": "UNG_078",
+     "count": 1
+    },
+    {
+     "id": "BOT_021",
+     "count": 2
+    },
+    {
+     "id": "KAR_026",
+     "count": 2
+    },
+    {
+     "id": "TLC_101",
+     "count": 2
+    },
+    {
+     "id": "BOT_296",
+     "count": 2
+    },
+    {
+     "id": "BOT_404",
+     "count": 1
+    },
+    {
+     "id": "BOT_434",
+     "count": 1
+    },
+    {
+     "id": "UNG_070",
+     "count": 1
+    },
+    {
+     "id": "CFM_756",
+     "count": 2
+    },
+    {
+     "id": "ICC_047",
+     "count": 1
+    },
+    {
+     "id": "TRL_255",
+     "count": 1
+    },
+    {
+     "id": "UNG_002",
+     "count": 1
+    },
+    {
+     "id": "BOT_423",
+     "count": 1
+    },
+    {
+     "id": "LOE_009",
+     "count": 1
+    },
+    {
+     "id": "FP1_013",
+     "count": 1
+    },
+    {
+     "id": "TRL_513",
+     "count": 2
+    },
+    {
+     "id": "LOOT_521",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "giantfin",
+   "hero": "LOEA10_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Giantfin",
+   "sourceChecked": true,
+   "pool": [
+    "paladin-murlocs",
+    "shaman-murlocs"
+   ],
+   "race": 14,
+   "why": "Mrglmrgl MRGL!: roba hasta tener tantas cartas como el rival. Mazo de murlocs.",
+   "core": [],
+   "deck": [
+    {
+     "id": "LOEA10_3",
+     "count": 1
+    },
+    {
+     "id": "CFM_650",
+     "count": 1
+    },
+    {
+     "id": "EX1_508",
+     "count": 1
+    },
+    {
+     "id": "AT_046",
+     "count": 1
+    },
+    {
+     "id": "DAL_049",
+     "count": 1
+    },
+    {
+     "id": "DAL_710",
+     "count": 1
+    },
+    {
+     "id": "ICC_058",
+     "count": 1
+    },
+    {
+     "id": "UNG_073",
+     "count": 2
+    },
+    {
+     "id": "UNG_953",
+     "count": 1
+    },
+    {
+     "id": "BOT_700",
+     "count": 1
+    },
+    {
+     "id": "EX1_556",
+     "count": 2
+    },
+    {
+     "id": "AT_076",
+     "count": 1
+    },
+    {
+     "id": "DAL_087",
+     "count": 1
+    },
+    {
+     "id": "GVG_040",
+     "count": 2
+    },
+    {
+     "id": "TRL_520",
+     "count": 1
+    },
+    {
+     "id": "DAL_726",
+     "count": 1
+    },
+    {
+     "id": "KAR_702",
+     "count": 1
+    },
+    {
+     "id": "LOOT_131",
+     "count": 1
+    },
+    {
+     "id": "UNG_208",
+     "count": 1
+    },
+    {
+     "id": "ICC_900",
+     "count": 1
+    },
+    {
+     "id": "OG_161",
+     "count": 2
+    },
+    {
+     "id": "LOE_113",
+     "count": 1
+    },
+    {
+     "id": "DAL_560",
+     "count": 1
+    },
+    {
+     "id": "GIL_616",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "lady-naz-jar",
+   "hero": "LOEA12_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Lady_Naz%27jar_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "shaman-totems",
+    "druid-swarm"
+   ],
+   "why": "Pearl of the Tides: al final de su turno todos los esbirros se transforman en uno que cuesta (1) más. Mazo de esbirros baratos.",
+   "core": [],
+   "deck": [
+    {
+     "id": "CFM_602",
+     "count": 1
+    },
+    {
+     "id": "DAL_354",
+     "count": 1
+    },
+    {
+     "id": "AT_080",
+     "count": 1
+    },
+    {
+     "id": "BOT_419",
+     "count": 1
+    },
+    {
+     "id": "EX1_565",
+     "count": 2
+    },
+    {
+     "id": "AT_083",
+     "count": 1
+    },
+    {
+     "id": "EX1_158",
+     "count": 1
+    },
+    {
+     "id": "GIL_561",
+     "count": 1
+    },
+    {
+     "id": "ICC_901",
+     "count": 1
+    },
+    {
+     "id": "AT_091",
+     "count": 2
+    },
+    {
+     "id": "FP1_019",
+     "count": 2
+    },
+    {
+     "id": "AT_090",
+     "count": 1
+    },
+    {
+     "id": "GIL_646",
+     "count": 1
+    },
+    {
+     "id": "TRL_521",
+     "count": 1
+    },
+    {
+     "id": "UNG_111",
+     "count": 1
+    },
+    {
+     "id": "DAL_565",
+     "count": 1
+    },
+    {
+     "id": "LOE_089",
+     "count": 2
+    },
+    {
+     "id": "NEW1_040",
+     "count": 1
+    },
+    {
+     "id": "BOT_507",
+     "count": 1
+    },
+    {
+     "id": "DAL_554",
+     "count": 1
+    },
+    {
+     "id": "OG_195",
+     "count": 1
+    },
+    {
+     "id": "DAL_256",
+     "count": 1
+    },
+    {
+     "id": "EX1_573",
+     "count": 1
+    },
+    {
+     "id": "EX1_562",
+     "count": 1
+    },
+    {
+     "id": "AT_120",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "the-steel-sentinel",
+   "hero": "LOEA14_1",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/The_Steel_Sentinel",
+   "sourceChecked": true,
+   "pool": [
+    "warrior-armor",
+    "paladin-mechanized"
+   ],
+   "race": 17,
+   "why": "Platemail Armor: su héroe recibe de a 1 de daño por golpe. Hay que pegarle muchas veces.",
+   "core": [],
+   "deck": [
+    {
+     "id": "BOT_020",
+     "count": 1
+    },
+    {
+     "id": "BOT_907",
+     "count": 2
+    },
+    {
+     "id": "DAL_759",
+     "count": 1
+    },
+    {
+     "id": "LOOT_367",
+     "count": 1
+    },
+    {
+     "id": "CFM_807",
+     "count": 1
+    },
+    {
+     "id": "GIL_561",
+     "count": 1
+    },
+    {
+     "id": "GVG_084",
+     "count": 2
+    },
+    {
+     "id": "AT_091",
+     "count": 1
+    },
+    {
+     "id": "BOT_911",
+     "count": 2
+    },
+    {
+     "id": "GVG_006",
+     "count": 1
+    },
+    {
+     "id": "AT_127",
+     "count": 1
+    },
+    {
+     "id": "GVG_062",
+     "count": 2
+    },
+    {
+     "id": "AT_099",
+     "count": 2
+    },
+    {
+     "id": "BOT_102",
+     "count": 2
+    },
+    {
+     "id": "BOT_107",
+     "count": 2
+    },
+    {
+     "id": "TRL_324",
+     "count": 1
+    },
+    {
+     "id": "BOT_912",
+     "count": 1
+    },
+    {
+     "id": "LOOT_519",
+     "count": 1
+    },
+    {
+     "id": "GVG_116",
+     "count": 1
+    },
+    {
+     "id": "GVG_121",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "skelesaurus-hex",
+   "hero": "LOEA13_1",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Skelesaurus_Hex",
+   "sourceChecked": true,
+   "pool": [
+    "hunter-beast-training",
+    "shaman-chaos"
+   ],
+   "race": 20,
+   "why": "Ancient Power: cada turno los dos reciben una carta al azar que cuesta (0).",
+   "core": [],
+   "deck": [
+    {
+     "id": "CFM_315",
+     "count": 1
+    },
+    {
+     "id": "TRL_119",
+     "count": 1
+    },
+    {
+     "id": "CFM_696",
+     "count": 1
+    },
+    {
+     "id": "EX1_531",
+     "count": 1
+    },
+    {
+     "id": "KAR_005",
+     "count": 1
+    },
+    {
+     "id": "UNG_915",
+     "count": 1
+    },
+    {
+     "id": "CFM_316",
+     "count": 2
+    },
+    {
+     "id": "LOOT_078",
+     "count": 2
+    },
+    {
+     "id": "AT_108",
+     "count": 1
+    },
+    {
+     "id": "CFM_808",
+     "count": 1
+    },
+    {
+     "id": "ICC_021",
+     "count": 1
+    },
+    {
+     "id": "LOE_047",
+     "count": 1
+    },
+    {
+     "id": "CFM_333",
+     "count": 1
+    },
+    {
+     "id": "GVG_090",
+     "count": 1
+    },
+    {
+     "id": "ICC_243",
+     "count": 1
+    },
+    {
+     "id": "UNG_087",
+     "count": 1
+    },
+    {
+     "id": "BOT_245",
+     "count": 1
+    },
+    {
+     "id": "GVG_105",
+     "count": 1
+    },
+    {
+     "id": "OG_122",
+     "count": 1
+    },
+    {
+     "id": "UNG_919",
+     "count": 1
+    },
+    {
+     "id": "EX1_188",
+     "count": 1
+    },
+    {
+     "id": "ICC_825",
+     "count": 1
+    },
+    {
+     "id": "LOOT_149",
+     "count": 1
+    },
+    {
+     "id": "LOOT_153",
+     "count": 2
+    },
+    {
+     "id": "EX1_543",
+     "count": 1
+    },
+    {
+     "id": "GIL_820",
+     "count": 1
+    },
+    {
+     "id": "TRL_542",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "rafaam",
+   "hero": "LOEA15_1",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Arch-Thief_Rafaam_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-thief",
+    "rogue-bag-of-tricks"
+   ],
+   "why": "El Archiladrón (su primer combate, en el Salón de los Exploradores): Unstable Portal le da un esbirro al azar (3) más barato.",
+   "core": [],
+   "deck": [
+    {
+     "id": "DAL_728",
+     "count": 1
+    },
+    {
+     "id": "LOOT_542",
+     "count": 1
+    },
+    {
+     "id": "EX1_049",
+     "count": 1
+    },
+    {
+     "id": "GIL_815",
+     "count": 2
+    },
+    {
+     "id": "TRL_156",
+     "count": 1
+    },
+    {
+     "id": "GIL_827",
+     "count": 1
+    },
+    {
+     "id": "GVG_102",
+     "count": 2
+    },
+    {
+     "id": "TRL_527",
+     "count": 1
+    },
+    {
+     "id": "AT_121",
+     "count": 1
+    },
+    {
+     "id": "CFM_651",
+     "count": 1
+    },
+    {
+     "id": "ICC_811",
+     "count": 1
+    },
+    {
+     "id": "OG_080",
+     "count": 1
+    },
+    {
+     "id": "BOT_511",
+     "count": 1
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "KAR_070",
+     "count": 1
+    },
+    {
+     "id": "UNG_064",
+     "count": 1
+    },
+    {
+     "id": "GVG_028",
+     "count": 1
+    },
+    {
+     "id": "NEW1_005",
+     "count": 1
+    },
+    {
+     "id": "BRM_029",
+     "count": 1
+    },
+    {
+     "id": "DAL_719",
+     "count": 1
+    },
+    {
+     "id": "GIL_198",
+     "count": 1
+    },
+    {
+     "id": "GIL_598",
+     "count": 1
+    },
+    {
+     "id": "LOOT_541",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    },
+    {
+     "id": "TRL_541",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "rafaam-unleashed",
+   "hero": "LOEA16_1",
+   "rounds": [
+    7
+   ],
+   "health": 30,
+   "source": "https://hearthstone.wiki.gg/wiki/Rafaam_Unleashed",
+   "sourceChecked": true,
+   "pool": [
+    "rogue-thief",
+    "mage-legendary"
+   ],
+   "why": "Staff of Origination: Immune mientras carga (tres turnos suyos); al cuarto invoca uno de los jefes de LoE como esbirro 5/5 y queda expuesto hasta su turno siguiente. El poder del jugador pasa a ser Rummage: Descubrir un artefacto (10). Juega Lantern of Power, Timepiece of Horror y Mirror of Doom. Vida 30.",
+   "core": [
+    {
+     "id": "LOEA16_3",
+     "count": 2
+    },
+    {
+     "id": "LOEA16_4",
+     "count": 2
+    },
+    {
+     "id": "LOEA16_5",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "EX1_182",
+     "count": 2
+    },
+    {
+     "id": "GIL_691",
+     "count": 1
+    },
+    {
+     "id": "GIL_696",
+     "count": 2
+    },
+    {
+     "id": "TRL_156",
+     "count": 1
+    },
+    {
+     "id": "BOT_103",
+     "count": 1
+    },
+    {
+     "id": "EX1_083",
+     "count": 1
+    },
+    {
+     "id": "GIL_827",
+     "count": 2
+    },
+    {
+     "id": "BOT_087",
+     "count": 2
+    },
+    {
+     "id": "DAL_416",
+     "count": 1
+    },
+    {
+     "id": "DAL_716",
+     "count": 1
+    },
+    {
+     "id": "AT_127",
+     "count": 1
+    },
+    {
+     "id": "BOT_280",
+     "count": 1
+    },
+    {
+     "id": "BOT_548",
+     "count": 1
+    },
+    {
+     "id": "FP1_015",
+     "count": 1
+    },
+    {
+     "id": "EX1_112",
+     "count": 1
+    },
+    {
+     "id": "GVG_028",
+     "count": 1
+    },
+    {
+     "id": "LOOT_108",
+     "count": 1
+    },
+    {
+     "id": "GIL_198",
+     "count": 1
+    },
+    {
+     "id": "GVG_118",
+     "count": 1
+    },
+    {
+     "id": "LOEA16_3",
+     "count": 2
+    },
+    {
+     "id": "LOEA16_4",
+     "count": 2
+    },
+    {
+     "id": "LOEA16_5",
+     "count": 2
+    }
+   ]
+  }
+ ],
+ "skipped": "Quedan afuera (ver kara-loe.md): el ajedrez (White/Black King), la fase de Kindly Grandmother, el Malchezaar del Prólogo (el mismo Legion que el final), Temple Escape y Mine Shaft (escapes por turnos)."
+}

@@ -1,0 +1,415 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+CORE_CS2_072	std	CORE_MODERN	SPELL	COMMON	0				Backstab	Deal 2 damage to an undamaged minion.
+CORE_EX1_145	std	CORE_MODERN	SPELL	EPIC	0				Preparation	The next spell you cast this turn costs (2) less.
+BE_071	std	1994	SPELL	COMMON	0				Shadow Dance	Deal 1 damage to all undamaged enemies.
+CORE_RLK_567	std	CORE_MODERN	SPELL	LEGENDARY	0				Shadow of Demise	Each time you cast a spell, transform this into a copy of it.
+CATA_200	std	1980	MINION	COMMON	1	2	1	Demon	Agent of the Old Ones	Battlecry: Choose a card in your hand to  transform into a Coin.
+BE_720	std	1994	MINION	COMMON	1	1	3	Beast	Broodchamber Tunneler	Battlecry: Get a 1-Cost Larva with a Combo that triggers a Hero Power from another class.
+FIR_922	std	1946	WEAPON	COMMON	1	1	2		Cindersword	Battlecry: If you're holding a minion with a Dark Gift, gain +3 Attack.
+CORE_CS2_074	std	CORE_MODERN	SPELL	COMMON	1				Deadly Poison	Give your weapon +2_Attack.
+TIME_039	std	TIME_TRAVEL	SPELL	RARE	1				Deja Vu	Discover a copy of a card in your opponent's hand.
+CAP_004	std	1988	MINION	EPIC	1	4	2		Disguised Operator	Can be played on either side. Rush. Deathrattle: Your opponent draws 2 cards.
+CAP_002	std	1988	SPELL	RARE	1				Follow the Footsteps	Discover a Stealth minion. Give it this effect for a turn.
+TLC_517	std	THE_LOST_CITY	SPELL	EPIC	1				Knockback	Deal @ damage to a minion (improved for each time you've shuffled cards into your deck).
+TLC_513	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Lie in Wait	Quest: Shuffle cards into your deck, 5 times. Reward: Master Dusk.
+TLC_514	std	THE_LOST_CITY	MINION	COMMON	1	1	2		Merchant of Legend	Battlecry: Discover a Legendary minion. Shuffle the other two into_your deck.
+EDR_522	std	1946	SPELL	COMMON	1				Mimicry	Your opponent draws 2 cards. You get copies of them.
+EDR_528	std	1946	SPELL	COMMON	1				Nightmare Fuel	Discover a copy of a minion in your opponent's deck. Combo: With a Dark Gift.
+JAIL_501	std	1988	MINION	RARE	1	1	1		Picklock	All numbers on this card equal your remaining Mana. Battlecry: Deal @ damage to an enemy minion.
+TIME_876	std	TIME_TRAVEL	MINION	EPIC	1	1	1		Shapeshifter	Each turn this is in your hand, transform into a random minion in your opponent's hand.
+CORE_BT_701	std	CORE_MODERN	MINION	COMMON	1	3	1		Spymistress	Stealth
+CORE_KAR_069	std	CORE_MODERN	MINION	COMMON	1	1	2	Pirate	Swashburglar	Battlecry:& Add a random card from another class to_your hand.
+CAP_006	std	1988	SPELL	EPIC	1				Tricks of the Trade	Deal 1 damage. If a Stealthed minion attacked while holding this, deal 3 instead.
+BE_541	std	1994	MINION	RARE	2	3	2		Agent of N'Zoth	Deathrattle: Get a copy of a random different Deathrattle minion in your hand.
+DINO_408	std	THE_LOST_CITY	WEAPON	RARE	2	2	2		Crystal Tusk	Battlecry: Shuffle the left- most card in your hand into your deck. Deathrattle: Draw 2 cards.
+TLC_515	std	THE_LOST_CITY	SPELL	RARE	2				Cultist Map	Discover a card from your deck. If you play it this turn, also pick one of the others.
+CORE_EX1_131	std	CORE_MODERN	MINION	COMMON	2	3	2		Defias Ringleader	Combo:& Summon a 2/1 Defias Bandit.
+END_000	std	TIME_TRAVEL	SPELL	COMMON	2				Eventuality	Deal 2 damage. Imbue your Hero Power.
+TLC_521	std	THE_LOST_CITY	MINION	RARE	2	2	3		Eyes in the Sky	Battlecry: Look at 3 cards in your enemy's deck. Pick one to put on top.
+CORE_EX1_129	std	CORE_MODERN	SPELL	COMMON	2				Fan of Knives	Deal 1 damage to all enemy minions. Draw_a card.
+TIME_711	std	TIME_TRAVEL	SPELL	RARE	2				Flashback	Summon two random 1-Cost minions from the past. Combo: With +1 Attack.
+CORE_DMF_511	std	CORE_MODERN	MINION	COMMON	2	3	2		Foxy Fraud	Battlecry: Your next Combo card this turn costs_(2) less.
+CATA_203	std	1980	SPELL	COMMON	2				Garona's Last Stand	Tradeable Destroy a Legendary minion.
+BE_724	std	1994	SPELL	RARE	2				Incubate	Get three 1-Cost Larvae with Combos that trigger a Hero Power from another class.
+TLC_518	std	THE_LOST_CITY	SPELL	COMMON	2				Interrogation	Shuffle three 3/3 Ninjas with Stealth into your deck that are Summoned When Drawn.
+CORE_TID_931	std	CORE_MODERN	SPELL	COMMON	2				Jackpot!	Add two random spells from other classes that cost (5) or more to your hand.
+JAIL_720	std	1988	MINION	COMMON	2	2	2		Lotus Bookie	Deathrattle:& Get a Coin.
+JAIL_225	std	1988	SPELL	RARE	2				Nab	Deal 3 damage to a minion. If it dies, shuffle a copy of it into your deck that costs (2).
+CATA_785	std	1980	SPELL	RARE	2				Rite of Twilight	Herald {0}. Combo: Deal 3 damage.
+CAP_003	std	1988	MINION	COMMON	2	1	3		SI:7 Supplier	Stealth After this attacks,& draw a card.
+BE_702	std	1994	MINION	EPIC	2	3	2		Shadowcrafter	Combo: Assemble a minion from another class.
+CORE_EX1_278	std	CORE_MODERN	SPELL	COMMON	2				Shiv	Deal 1 damage. Draw a card.
+CAP_001	std	1988	SPELL	RARE	2				Silent Strike	Give a minion +3 Attack. If it's Stealthed, deal its Attack damage to a random enemy minion.
+FIR_920	std	1946	SPELL	RARE	2				Smoke Bomb	Discover a Combo, Battlecry, or Stealth minion with a Dark Gift.
+EDR_540	std	1946	MINION	RARE	2	2	3	Beast	Twisted Webweaver	Whenever you play another minion you've already played,& draw a card.
+EDR_523	std	1946	SPELL	RARE	2				Web of Deception	Return a friendly minion to your hand to summon a 4/4 Spider with Stealth.
+TLC_519	std	THE_LOST_CITY	SPELL	RARE	3				Ambush Predators	Summon a 1/1 Spitter with Stealth and Poisonous. Kindred: Do it again.
+BE_722	std	1994	MINION	COMMON	3	4	2	Beast	Aqir Swarmer	Deathrattle: Get two 1-Cost Larvae with Combos that trigger a Hero Power from another class.
+EDR_525	std	1946	WEAPON	EPIC	3	1	3		Barbed Thorn	Choose One - Gain Poisonous this turn; or Gain "Deathrattle: Deal 2 damage to all enemies."
+JAIL_503	std	1988	WEAPON	COMMON	3	3	2		Blackpaw's Whip	Costs (1) less for each Coin you're holding.  Deathrattle: Draw a card.
+TIME_001	std	TIME_TRAVEL	SPELL	RARE	3				Chrono Daggers	Rewind Throw 3 knives at random enemies that deal 2 damage each.
+DINO_427	std	THE_LOST_CITY	MINION	COMMON	3	2	4		Costume Merchant	Battlecry: Get a random Mask from another class. _Combo: It costs (2) less.
+CATA_215	std	1980	SPELL	RARE	3				Daze	Return an enemy  minion to its owner's hand. They can't play it next turn.
+CATA_EVENT_402	std	1941	SPELL	EPIC	3				Deadly Bribe	Destroy a minion and give your opponent a Coin. Combo: You get one too.
+EDR_781	std	1946	MINION	RARE	3	2	3		Harbinger of the Blighted	Whenever this enters your hand from the battlefield, summon two random 2-Cost minions.
+JAIL_470	std	1988	MINION	RARE	3	2	2		Lotus Troublemaker	Battlecry: Deal 1 damage to a random enemy. Shoot @ |4(time, times)! (While in hand or deck play cards for 2 Mana to shoot more!)
+CATA_158	std	1980	MINION	EPIC	3	4	1		Maniacal Follower	Stealth Deathrattle: Herald {0}.
+DINO_407	std	THE_LOST_CITY	MINION	LEGENDARY	3	3	4	Beast	Mirrex, the Crystalline	While in your hand, this is a 3/4 copy of the last minion your opponent played.
+EDR_526	std	1946	MINION	LEGENDARY	3	3	3	Beast	Renferal, the Malignant	Battlecry: Trap @ random |4(card, cards) in your opponent's hand for a turn. (Improved for each time you've played this.)
+TIME_036	std	TIME_TRAVEL	MINION	EPIC	3	2	4		Royal Informant	Battlecry: Look at the right- most card in your opponent's hand. Either get a copy of it or increase its Cost by (2).
+CORE_EX1_134	std	CORE_MODERN	MINION	RARE	3	3	3		SI:7 Agent	Combo: Deal 3 damage.
+CAP_000	std	1988	MINION	COMMON	3	1	2		SI:7 Slayer	Stealth. Whenever a friendly Stealthed minion attacks, give it +2/+2.
+CORE_CFM_781	std	CORE_MODERN	MINION	LEGENDARY	3	2	4		Shaku, the Collector	Stealth Whenever this attacks,&  add a card from another class to your hand.
+CATA_202	std	1980	SPELL	COMMON	3				Stolen Power	Get a random Shatter card from another class. (It's already combined).
+JAIL_706	std	1988	SPELL	COMMON	3				Thief's Tools	Get two random 4-Cost spells. Reduce their Costs by (2).
+EDR_521	std	1946	MINION	COMMON	3	4	3	Demon	Tricky Satyr	Battlecry: Get a copy of the lowest Cost card in your opponent's hand.
+CORE_CS2_076	std	CORE_MODERN	SPELL	COMMON	4				Assassinate	Destroy an enemy minion.
+CATA_786	std	1980	MINION	RARE	4	3	5		Chaos Supplicant	After you cast a spell, cast a random spell of the same Cost from another class.
+JAIL_909	std	1988	MINION	EPIC	4	2	2		Defias Wannabe	Prepare Combo: Gain +1/+1 for each other card played this turn.@ (@)
+BE_703	std	1994	MINION	LEGENDARY	4	6	4		Drest'agath	Deathrattle: Draw an Old God. If you can't, get a random Old God.
+FIR_919	std	1946	MINION	RARE	4	3	2	Elemental	Everburning Phoenix	Costs (1) less for each card you've played this turn. Deathrattle: At end of turn, get another Phoenix.
+TIME_770	std	TIME_TRAVEL	SPELL	COMMON	4				Fast Forward	Draw 2 cards. Pick one to have its Cost reduced by (2).
+TIME_875	std	TIME_TRAVEL	MINION	LEGENDARY	4	5	4		Garona Halforcen	Fabled. Battlecry: If your opponent is holding King Llane, destroy him and cut their Health in half.
+CAP_005	std	1988	MINION	LEGENDARY	4	4	4		Mathias Shaw	Stealth. Whenever a friendly Stealthed minion attacks,& reduce the Cost of a random ___card in your hand by (3).
+TLC_516	std	THE_LOST_CITY	MINION	COMMON	4	5	4		Neferset Weaponsmith	Battlecry: Get a random weapon from another class. Combo: Give it +2 Attack.
+CORE_ULD_280	std	CORE_MODERN	MINION	RARE	4	4	4	Pirate	Sahket Sapper	Deathrattle: Return a _random enemy minion to_ your_opponent's_hand.
+EDR_524	std	1946	MINION	EPIC	4	3	5	Demon	Shadowcloaked Assailant	Battlecry: If you're holding one of the same cards as your opponent, shuffle theirs into their deck.
+TIME_710	std	TIME_TRAVEL	MINION	COMMON	4	3	3		Troubled Double	Stealth Combo: Summon a copy of this.
+CORE_DAL_720	std	CORE_MODERN	WEAPON	EPIC	4	4	2		Waggle Pick	Deathrattle: Return a random friendly minion to your hand. It costs (2) less.
+BE_723	std	1994	MINION	EPIC	4	4	4		Wandering Seeker	After you play a Combo card,& deal 3 damage to a random enemy.
+CORE_BOT_576	std	CORE_MODERN	MINION	COMMON	5	4	4		Crazed Chemist	Combo: Give a friendly minion +4 Attack.
+CATA_481	std	1980	MINION	LEGENDARY	5	5	3		Iso'rath	Battlecry: Devour 2 random cards from the opponent's hand, then go Dormant for 2 turns. Deathrattle: Return them.
+JAIL_474	std	1988	SPELL	EPIC	5				Jade Guardians	Get two random 8-Cost minions. They cost (1) less for each card you played for 2 Mana this game.@ (@)
+JAIL_500	std	1988	SPELL	LEGENDARY	5				Slice and Dice	Replay all other cards played this turn (targeting enemies if possible). End your turn.
+BE_725	std	1994	MINION	LEGENDARY	5	6	5		The Unknowable One	Battlecry: Set the Attack and Health of all Combo __minions in your hand to 6.__
+TIME_713	std	TIME_TRAVEL	MINION	LEGENDARY	5	4	6	Pirate	Time Adm'ral Hooktail	Battlecry: Summon a 0/8 Chest for your opponent. It's FULL of Coins!
+JAIL_504	std	1988	MINION	LEGENDARY	6	6	3		Aya, Lotus Kingpin	You always go second. Battlecry: Pick an upgraded counterfeit to replace your __Coins this game. Get 3.
+TSC_937	std	1658	MINION	LEGENDARY	6	6	5	Beast	Crabatoa	Colossal +2 Your Crabatoa Claws have +2 Attack.
+TLC_522	std	THE_LOST_CITY	MINION	LEGENDARY	6	6	4		Opu the Unseen	Stealth. Battlecry, Combo, and Deathrattle:& Cast 'Fan of Knives'.
+CATA_154	std	1980	MINION	LEGENDARY	6	5	5	Dragon	Sinestra	Colossal +2 Your spells from other classes cast twice.
+TLC_520	std	THE_LOST_CITY	MINION	EPIC	6	5	5		Underbrush Tracker	Rush Costs (1) less for each time you've shuffled cards into your deck.
+TIME_712	std	TIME_TRAVEL	SPELL	COMMON	7				Dethrone	Destroy a minion. Combo: Summon a random 8-Cost minion.
+BE_721	std	1994	MINION	RARE	8	4	5	Beast	Aqir Goliath	Costs (2) less for each Combo card played this turn. Battlecry: Draw a card.
+EDR_527	std	1946	MINION	LEGENDARY	9	7	7	Beast	Ashamane	Battlecry: Fill your hand with copies of cards from your opponent's deck. They cost (3) less.
+CATA_201	std	1980	MINION	EPIC	9	4	12	Dragon	Twilight Mistress	Battlecry: Return all enemy minions to their owner's hand.
+CFM_630	wild	GANGS	SPELL	RARE	0				Counterfeit Coin	Gain 1 Mana Crystal this turn only.
+NX2_004	wild	1776	SPELL	COMMON	0				Ransack	Deal 1 damage to a minion. If you've played a card from another class this turn, deal 4 instead.
+EX1_144	wild	EXPERT1	SPELL	COMMON	0				Shadowstep	Return a friendly minion to your hand. It_costs (2) less.
+HERO_03	wild	CORE	HERO	FREE	0	0	30		Valeera Sanguinar	
+YOG_410	wild	1858	SPELL	RARE	1				Assembly Line	Discover a Mech from another class.
+ULD_326	wild	ULDUM	SPELL	LEGENDARY	1				Bazaar Burglary	Quest: Add 4 cards from other classes to your hand. Reward: Ancient Blades.
+BT_711	wild	1414	MINION	RARE	1	1	2		Blackjack Stunner	Battlecry: If you control a Secret, return a minion to its owner's hand. It costs (2) more.
+DED_004	wild	1578	WEAPON	COMMON	1	2	2		Blackwater Cutlass	Tradeable After you Trade this, reduce the Cost of a spell in your hand by (1).
+OG_070	wild	OG	MINION	COMMON	1	1	2		Bladed Cultist	Combo: Gain +1/+1.
+WW_412	wild	1892	WEAPON	COMMON	1	1	3		Bloodrock Co. Shovel	Deathrattle: Excavate a treasure.
+DRG_035	wild	DRAGONS	MINION	COMMON	1	1	1	Pirate	Bloodsail Flybooter	Battlecry: Add two 1/1 Pirates to your hand.
+ETC_076	wild	1809	SPELL	EPIC	1				Breakdance	Return a friendly minion to your hand. Summon a Dancer with its stats and Rush.
+AT_029	wild	TGT	MINION	COMMON	1	2	1	Pirate	Buccaneer	Whenever you equip a weapon, give it +1 Attack.
+CS2_073	wild	EXPERT1	SPELL	COMMON	1				Cold Blood	Give a minion +2 Attack. Combo: +4 Attack instead.
+EX1_128	wild	HOF	SPELL	COMMON	1				Conceal	Give your minions Stealth until your next_turn.
+RLK_568	wild	1776	MINION	COMMON	1	1	2		Concoctor	Battlecry: Add a random Concoction to your hand.
+DAL_728	wild	DALARAN	SPELL	COMMON	1				Daring Escape	Return all friendly minions to your hand.
+TOY_510	wild	1897	SPELL	RARE	1				Dig for Treasure	Draw a minion. If it's a Pirate, get a Coin.
+ICC_233	wild	ICECROWN	SPELL	EPIC	1				Doomerang	Throw your weapon at a minion. It deals its damage, then returns to_your hand.
+REV_938	wild	1691	SPELL	RARE	1				Door of Shadows	Draw a spell. Infuse_(@): Add a Temporary copy of it to your hand.
+DRG_028	wild	DRAGONS	SPELL	RARE	1				Dragon's Hoard	Discover a Legendary_minion from another class.
+TSC_963	wild	1658	MINION	COMMON	1	3	1	Pirate	Filletfighter	Battlecry: Deal 1 damage.
+SW_052	wild	1578	SPELL	LEGENDARY	1				Find the Imposter	Questline: Play 2 SI:7 cards. Reward: Add a Spy Gizmo to your hand.
+DEEP_022	wild	1892	SPELL	RARE	1				Fool's Gold	Get a random Golden Pirate and Elemental from other classes.
+TTN_922	wild	1858	SPELL	RARE	1				Gear Shift	Shuffle the two left-most cards in your hand into your deck. Draw 3 cards.
+RLK_573	wild	1776	SPELL	COMMON	1				Ghostly Strike	Deal 1 damage. Combo: Draw a card.
+TSC_916	wild	1658	SPELL	RARE	1				Gone Fishin'	Dredge. Combo: Draw a card.
+CFM_691	wild	GANGS	MINION	COMMON	1	1	1		Jade Swarmer	Stealth Deathrattle: Summon a{1} {0} Jade Golem.@Stealth Deathrattle: Summon a Jade Golem.
+NX2_006	wild	1776	MINION	COMMON	1	1	3	Pirate	Jolly Roger	After your hero attacks, summon a 1/1 Undead Pirate.
+OG_072	wild	OG	SPELL	RARE	1				Journey Below	Discover a Deathrattle card.
+LOOT_542	wild	LOOTAPALOOZA	WEAPON	LEGENDARY	1	1	0		Kingsbane	Always keeps enchantments. Deathrattle: Shuffle this into your deck.
+ICC_221	wild	ICECROWN	SPELL	COMMON	1				Leeching Poison	Give your weapon Lifesteal this turn.
+ETC_074	wild	1809	SPELL	COMMON	1				Mixtape	Discover a copy of a card your opponent played this game.
+BAR_321	wild	1525	SPELL	RARE	1				Paralytic Poison	Give your weapon +1 Attack and "Your hero is Immune while attacking."
+DED_005	wild	1578	SPELL	RARE	1				Parrrley	Swap this for a card in your opponent's deck.
+VAC_335	wild	1905	SPELL	COMMON	1				Petty Theft	Get two random 1-Cost spells from other classes.
+ULD_186	wild	ULDUM	MINION	COMMON	1	1	2	Beast	Pharaoh Cat	Battlecry: Add a random Reborn minion to your_hand.
+EX1_182	wild	EXPERT1	SPELL	COMMON	1				Pilfer	Add a random card from another class to_your hand.
+LOE_010	wild	LOE	MINION	COMMON	1	2	1	Beast	Pit Snake	Poisonous
+ULD_715	wild	ULDUM	SPELL	RARE	1				Plague of Madness	Each player equips a 2/2 Knife with Poisonous.
+BOT_283	wild	BOOMSDAY	MINION	RARE	1	1	1	Mech	Pogo-Hopper	Battlecry: Gain +2/+2 for each other Pogo-Hopper you played this game.
+DRG_030	wild	DRAGONS	SPELL	COMMON	1				Praise Galakrond!	Give a minion +1 Attack. Invoke Galakrond.
+DMF_519	wild	1466	MINION	RARE	1	2	1	Pirate	Prize Plunderer	Combo: Deal 1 damage to a minion for each other card you've played this turn.
+SW_412	wild	1578	SPELL	RARE	1				SI:7 Extortion	Tradeable Deal 3 damage to an undamaged character.
+WC_017	wild	1525	SPELL	RARE	1				Savory Deviate Delight	Transform a minion in both players' hands into a Pirate or Stealth minion.
+TRL_074	wild	TROLL	WEAPON	COMMON	1	1	0		Serrated Tooth	Deathrattle: Give your minions Rush.
+TID_078	wild	1658	MINION	RARE	1	1	3	Elemental	Shattershambler	Battlecry: Your next Deathrattle minion costs (1)  _less, but immediately dies when played.
+BAR_318	wild	1525	SPELL	COMMON	1				Silverleaf Poison	Give your weapon "After your hero attacks, draw a card."
+CS2_075	wild	CORE	SPELL	FREE	1				Sinister Strike	Deal 3 damage to the_enemy hero. @spelldmg
+GDB_875	wild	1935	MINION	COMMON	1	2	1		Spacerock Collector	Battlecry: Your next Combo card costs (1) less.
+UNG_856	wild	UNGORO	SPELL	COMMON	1				Spore Hallucination	Discover a card from your opponent's class.
+GDB_102	wild	1935	SPELL	RARE	1				Starship Schematic	Discover a Starship Piece from another class. It costs (1) less.
+WW_411	wild	1892	SPELL	COMMON	1				Stick Up	Discover a Quickdraw card from another class.
+TTN_726	wild	1858	SPELL	EPIC	1				Tar Slick	Minions take double damage this turn. Deal 1 damage.
+UNG_067	wild	UNGORO	SPELL	LEGENDARY	1				The Caverns Below	Quest: Play four minions with the same name. Reward: Crystal Core.
+DAL_010	wild	DALARAN	SPELL	RARE	1				Togwaggle's Scheme	Choose a minion. Shuffle @ |4(copy, copies) of it into your deck. (Upgrades each turn!)
+MIS_708	wild	1897	SPELL	RARE	1				Twisted Pack	Add 5 random cards from other classes to your hand. They are Temporary.
+BAR_323	wild	1525	SPELL	EPIC	1				Yoink!	Discover a Hero Power and set its Cost to (0). Swap back after 2 uses.
+BT_707	wild	1414	SPELL	RARE	2				Ambush	Secret: After your opponent plays a minion, summon a 2/3 Ambusher with Poisonous.
+BT_702	wild	1414	MINION	RARE	2	3	2		Ashtongue Slayer	Battlecry: Give a Stealthed minion +3 Attack and Immune this turn.
+BT_042	wild	1414	SPELL	EPIC	2				Bamboozle	Secret: When one of your minions is attacked, transform it into a random one that costs (3) more.
+EX1_126	wild	EXPERT1	SPELL	COMMON	2				Betrayal	Force an enemy minion to deal its damage to the minions next to it.
+UNG_063	wild	UNGORO	MINION	EPIC	2	1	2		Biteweed	Combo: Gain +1/+1 for each other card you've played this turn.
+CS2_233	wild	EXPERT1	SPELL	RARE	2				Blade Flurry	Destroy your weapon and deal its damage to all enemy minions. @spelldmg
+SC_761	wild	1935	SPELL	COMMON	2				Blink	Draw a Protoss minion. Combo: It costs (2) less.
+TRL_071	wild	TROLL	MINION	RARE	2	1	1	Pirate	Bloodsail Howler	Rush Battlecry: Gain +1/+1 for each other Pirate you control.
+LOOT_033	wild	LOOTAPALOOZA	MINION	COMMON	2	3	1		Cavern Shinyfinder	Battlecry: Draw a weapon from your deck.
+GIL_506	wild	GILNEAS	SPELL	COMMON	2				Cheap Shot	Echo  Deal 2 damage to a_minion. @spelldmg
+LOOT_204	wild	LOOTAPALOOZA	SPELL	COMMON	2				Cheat Death	Secret: When a friendly minion dies, return it to your hand. It costs (2) less.
+ULD_328	wild	ULDUM	SPELL	COMMON	2				Clever Disguise	Add 2 random spells from another class to_your hand.
+AT_031	wild	TGT	MINION	RARE	2	2	2	Undead	Cutpurse	Whenever this minion attacks a hero, add the Coin to your hand.
+WW_006	wild	1892	SPELL	EPIC	2				Dart Throw	Throw two 2 damage darts at random enemy minions. (If both hit the same minion, get a Coin!)
+BT_709	wild	1414	SPELL	COMMON	2				Dirty Tricks	Secret: After your opponent casts a spell, draw 2 cards.
+ETC_077	wild	1809	MINION	COMMON	2	4	1	Mech	Disc Jockey	Combo: Add a random Combo card to your hand.
+REV_825	wild	1691	SPELL	COMMON	2				Double Cross	Secret: When your opponent spends all their Mana, draw two cards.
+UNG_823	wild	UNGORO	SPELL	RARE	2				Envenom Weapon	Give your weapon Poisonous.
+GDB_870	wild	1935	MINION	RARE	2	1	3	Demon	Eredar Skulker	Combo and Spellburst: Gain +2 Attack and Stealth.
+LOOT_214	wild	LOOTAPALOOZA	SPELL	EPIC	2				Evasion	Secret: After your hero takes damage, become Immune this turn.
+EX1_124	wild	EXPERT1	SPELL	COMMON	2				Eviscerate	Deal 2 damage. Combo: Deal 4 damage instead. @spelldmg
+AV_601	wild	1626	MINION	EPIC	2	2	2	Undead	Forsaken Lieutenant	Stealth. After you play a Deathrattle minion, become a 2/2 copy of it with Rush.
+TTN_719	wild	1858	SPELL	COMMON	2				From the Scrapheap	Get three 1/1 Magnetic Sparkbots with random Bonus Effects.
+CFM_693	wild	GANGS	MINION	RARE	2	2	3		Gadgetzan Ferryman	Combo: Return a friendly minion to your hand.
+BRM_007	wild	BRM	SPELL	COMMON	2				Gang Up	Choose a minion. Shuffle 3 copies of it into your deck.
+SW_311	wild	1578	SPELL	EPIC	2				Garrote	Deal 2 damage to the enemy hero. Shuffle 3 Bleeds into your deck that deal 2 more when drawn.
+RLK_570	wild	1776	MINION	RARE	2	3	2	Undead	Ghoulish Alchemist	Battlecry: Your next Concoction costs (0).
+GVG_023	wild	GVG	MINION	COMMON	2	3	2	Mech	Goblin Auto-Barber	Battlecry: Give your weapon +1 Attack.
+ETC_717	wild	1809	SPELL	RARE	2				Harmonic Hip Hop	Deal 1 damage. Give your weapon +3 Attack. (Swaps each turn.)
+TID_080	wild	1658	MINION	RARE	2	1	2	Naga	Inkveil Ambusher	Stealth Has +3 Attack and Immune while attacking.
+TTN_925	wild	1858	MINION	RARE	2	3	2		Kaja'mite Creation	Battlecry: Discover a spell from another class that costs (3) or less.
+REV_828	wild	1691	SPELL	EPIC	2				Kidnap	Secret: After your opponent plays a minion, stuff it in a 0/4 Sack.
+BOT_288	wild	BOOMSDAY	MINION	COMMON	2	3	2		Lab Recruiter	Battlecry: Shuffle 3 copies of a friendly minion into your deck.
+GDB_873	wild	1935	SPELL	EPIC	2				Lucky Comet	Discover a Combo minion. The next one you play triggers its Combo twice.
+SW_050	wild	1578	MINION	LEGENDARY	2	3	2		Maestra of the Masquerade	You start the game as a different class until you play a Rogue card.
+VAC_336	wild	1905	MINION	LEGENDARY	2	3	2		Maestra, Mask Merchant	Warlock Tourist Battlecry: Discover a Hero card from the past (from another class).
+UNG_060	wild	UNGORO	SPELL	RARE	2				Mimic Pod	Draw a card, then add a copy of it to your hand.
+MAW_019	wild	1691	SPELL	COMMON	2				Murder Accusation	Choose a minion. Destroy it after another enemy minion dies.
+VAC_460	wild	1905	SPELL	COMMON	2				Oh, Manager!	Deal 2 damage. Combo: Get a Coin.
+JAM_021	wild	1809	MINION	COMMON	2	2	1	Undead	One Hit Wonder	Rush Combo: Gain Poisonous.
+GVG_025	wild	GVG	MINION	RARE	2	4	1	Pirate	One-eyed Cheat	Whenever you summon a Pirate, gain Stealth.
+EX1_522	wild	EXPERT1	MINION	EPIC	2	1	2		Patient Assassin	Stealth  Poisonous
+MAW_018	wild	1691	SPELL	COMMON	2				Perjury	Secret: When your turn starts, Discover and cast a Secret from another class.
+GIL_696	wild	GILNEAS	SPELL	RARE	2				Pick Pocket	Echo Add a random card to your hand (from your opponent's class).
+TTN_728	wild	1858	SPELL	RARE	2				Pit Stop	Discover a Mech from your deck. Give it +2/+1.
+SCH_706	wild	1443	SPELL	COMMON	2				Plagiarize	Secret: At the end of your opponent's turn, add copies of the cards they played to your hand.
+RLK_569	wild	1776	SPELL	RARE	2				Potion Belt	Discover 2 Concoctions.
+RLK_572	wild	1776	MINION	LEGENDARY	2	1	4	Undead	Potionmaster Putricide	After a minion dies, add a Concoction to your hand.
+DEEP_014	wild	1892	WEAPON	COMMON	2	1	2		Quick Pick	After your hero attacks, draw a card.
+AV_710	wild	1626	SPELL	COMMON	2				Reconnaissance	Discover a Deathrattle minion from another class. It costs (2) less.
+ICC_201	wild	ICECROWN	SPELL	RARE	2				Roll the Bones	Draw a card. If it has Deathrattle, cast this again.
+RLK_216	wild	1776	MINION	COMMON	2	2	1	Undead	Rotten Rodent	Battlecry: Reduce the Cost of all Deathrattle cards in your deck by (1).
+EX1_581	wild	CORE	SPELL	FREE	2				Sap	Return an enemy minion to your opponent's hand.
+GDB_876	wild	1935	MINION	COMMON	2	3	2		Scrounging Shipwright	Battlecry: Get a random Starship Piece from another class.
+SCH_305	wild	1443	SPELL	EPIC	2				Secret Passage	Replace your hand with 4 cards from your deck. Swap back next turn.
+REV_939	wild	1691	SPELL	RARE	2				Serrated Bone Spike	Deal 3 damage to a  minion. If it dies, your  next card this turn  costs (2) less.
+DMF_513	wild	1466	SPELL	RARE	2				Shadow Clone	Secret: After a minion attacks your hero, summon a copy of it with_Stealth.
+BT_188	wild	1414	MINION	LEGENDARY	2	1	4		Shadowjeweler Hanar	After you play a Secret, Discover a Secret from a different class.
+WW_416	wild	1892	SPELL	RARE	2				Shell Game	Get a random Epic, Rare, and Common card from other classes.
+YOP_017	wild	1466	SPELL	RARE	2				Shenanigans	Secret: When your opponent draws their second card in a turn, transform it into a Banana.
+YOD_016	wild	1403	MINION	COMMON	2	1	3	Pirate	Skyvateer	Stealth Deathrattle: Draw a card.
+REV_827	wild	1691	SPELL	COMMON	2				Sticky Situation	Secret: After your opponent casts a spell, summon a 3/4 Spider with Stealth.
+TRL_156	wild	TROLL	SPELL	COMMON	2				Stolen Steel	Discover a weapon (from another class).
+LOOT_210	wild	LOOTAPALOOZA	SPELL	COMMON	2				Sudden Betrayal	Secret: When a minion attacks your hero, instead it attacks one of_its neighbors.
+DMF_517	wild	1466	MINION	COMMON	2	3	2		Sweet Tooth	Corrupt: Gain +2 Attack and Stealth.
+DMF_515	wild	1466	SPELL	COMMON	2				Swindle	Draw a spell. Combo: And a minion.
+YOG_526	wild	1858	SPELL	COMMON	2				Tentacle Grip	Deal 3 damage. Combo: Get a 1/1 Chaotic Tendril.
+DMF_071	wild	1466	MINION	LEGENDARY	2	3	2		Tenwu of the Red Smoke	Battlecry: Return a friendly minion to your hand. It costs (1) this turn.
+AV_402	wild	1626	WEAPON	EPIC	2	2	2		The Lobotomizer	Honorable Kill: Get a copy of the top card of your opponent's deck.
+TOY_514	wild	1897	SPELL	COMMON	2				Thistle Tea Set	Discover a spell from another class. Get a copy of it.
+ONY_032	wild	1626	SPELL	COMMON	2				Tooth of Nefarian	Deal 3 damage. Honorable Kill: Discover a spell from another class.
+TOY_505	wild	1897	MINION	COMMON	2	2	3		Toy Boat	After you summon a Pirate, draw a card.
+DAL_714	wild	DALARAN	MINION	RARE	2	2	3		Underbelly Fence	Battlecry: If you're holding a card from another class, _gain +1/+1 and Rush.
+OG_330	wild	OG	MINION	RARE	2	2	2		Undercity Huckster	Deathrattle: Add a random card to your hand (from your opponent's class).
+AT_030	wild	TGT	MINION	COMMON	2	3	2	Undead	Undercity Valiant	Combo: Deal 1 damage.
+BOT_084	wild	BOOMSDAY	SPELL	COMMON	2				Violet Haze	Add 2 random Deathrattle cards to_your hand.
+YOD_018	wild	1403	SPELL	COMMON	2				Waxmancy	Discover a Battlecry minion. Reduce its Cost by (2).
+ULD_231	wild	ULDUM	MINION	EPIC	2	1	2		Whirlkick Master	Whenever you play a Combo card, add a random Combo card to your hand.
+BAR_319	wild	1525	SPELL	COMMON	2				Wicked Stab (Rank 1)	Deal 2 damage. (Upgrades when you have 5 Mana.)
+BT_713	wild	1414	MINION	LEGENDARY	3	3	4		Akama	Stealth Deathrattle: Shuffle 'Akama Prime' into your deck.
+WW_413	wild	1892	MINION	RARE	3	4	3		Antique Flinger	Battlecry: If you've Excavated twice, destroy an enemy minion.
+TOY_516	wild	1897	MINION	COMMON	3	3	2	Pirate	Bargain Bin Buccaneer	Rush Combo: Summon a copy of this.
+GDB_465	wild	1935	SPELL	COMMON	3				Barrel Roll	Deal 5 damage to an undamaged character. Costs (1) if you're building a Starship.
+ETC_072	wild	1809	MINION	RARE	3	4	3	Mech	Beatboxer	Combo: Deal 4 damage randomly split among  all enemies.
+AT_035	wild	TGT	SPELL	EPIC	3				Beneath the Grounds	Shuffle 3 Ambushes into your opponent's deck. When drawn, you summon a 4/4 Nerubian.
+GIL_827	wild	GILNEAS	MINION	COMMON	3	3	3	Beast	Blink Fox	Battlecry: Add a random card to your hand (from your opponent's class).
+ETC_079	wild	1809	SPELL	LEGENDARY	3				Bounce Around (ft. Garona)	Return all friendly minions to your hand. They cost (1) this turn.
+WW_363	wild	1892	MINION	RARE	3	3	4		Bounty Wrangler	Quickdraw or Combo: Get a Coin.
+AT_033	wild	TGT	SPELL	RARE	3				Burgle	Add 2 random cards to your hand (from your opponent's class).
+GVG_024	wild	GVG	WEAPON	EPIC	3	1	0		Cogmaster's Wrench	Has +2 Attack while you have a Mech.
+AV_201	wild	1626	MINION	COMMON	3	1	5		Coldtooth Yeti	Combo: Gain +3 Attack.
+TTN_921	wild	1858	MINION	COMMON	3	4	3	Mech	Coppertail Snoop	Magnetic Whenever this attacks, get a Coin.
+TSC_085	wild	1658	MINION	COMMON	3	2	5	Pirate	Cutlass Courier	After your hero attacks, draw a Pirate.
+GIL_902	wild	GILNEAS	MINION	COMMON	3	2	4	Pirate	Cutthroat Buccaneer	Combo: Give your weapon +1 Attack.
+KAR_094	wild	KARA	MINION	COMMON	3	3	2		Deadly Fork	Deathrattle: Add a 3/2 weapon to your hand.
+AV_711	wild	1626	MINION	COMMON	3	3	3		Double Agent	Battlecry: If you're holding a card from another class, _summon a copy of this.
+MIS_706	wild	1897	MINION	RARE	3	3	2	Beast	Dust Bunny	Battlecry and Deathrattle: Add a random piece of junk to your hand (a Coin, Rock, Banana, or Knife).
+DAL_415	wild	DALARAN	MINION	COMMON	3	1	5		EVIL Miscreant	Combo: Add two random Lackeys to your hand.
+EX1_613	wild	EXPERT1	MINION	LEGENDARY	3	2	2		Edwin VanCleef	Combo: Gain +2/+2 for each other card you've played this turn.
+BAR_320	wild	1525	MINION	COMMON	3	1	4	Mech	Efficient Octo-bot	Frenzy: Reduce the Cost of cards in your hand by (1).
+GIL_677	wild	GILNEAS	MINION	LEGENDARY	3	2	2		Face Collector	Echo Battlecry: Add a random Legendary minion to your hand.
+BAR_317	wild	1525	MINION	RARE	3	3	2		Field Contact	After you play a Battlecry or Combo card, draw a card.
+REV_959	wild	1691	MINION	EPIC	3	4	3		Ghastly Gravedigger	Battlecry: If you control a Secret, choose a card in your opponent's hand to _shuffle into their deck.
+BT_710	wild	1414	MINION	EPIC	3	3	3		Greyheart Sage	Battlecry: If you control a Stealthed minion, draw 2 cards.
+EX1_137	wild	EXPERT1	SPELL	RARE	3				Headcrack	Deal 2 damage to the enemy hero. Combo: Return this to your hand next turn. @spelldmg
+ULD_285	wild	ULDUM	WEAPON	COMMON	3	2	0		Hooked Scimitar	Combo: Gain +2 Attack.
+GVG_027	wild	GVG	MINION	RARE	3	2	2	Mech	Iron Sensei	At the end of your turn, give another friendly Mech +2/+2.
+VAC_334	wild	1905	LOCATION	RARE	3	0	4		Knickknack Shack	Draw a card. If you play it this turn, reopen this.
+SW_434	wild	1578	MINION	COMMON	3	3	4	Beast	Loan Shark	Battlecry: Give your opponent a Coin. __Deathrattle: You get two.
+VAC_330	wild	1905	WEAPON	RARE	3	3	2		Metal Detector	Deathrattle: Get a Coin.
+ETC_075	wild	1809	SPELL	COMMON	3				Mic Drop	Draw 2 cards. Finale: Give your weapon +2 Attack.
+TTN_920	wild	1858	MINION	LEGENDARY	3	2	5	Mech	Mimiron, the Mastermind	After you play a Mech, get a random one of Mimiron's Gadgets.
+BOT_286	wild	BOOMSDAY	WEAPON	RARE	3	3	0		Necrium Blade	Deathrattle: Trigger the Deathrattle of a random friendly minion.
+EX1_133	wild	EXPERT1	WEAPON	RARE	3	2	0		Perdition's Blade	Battlecry: Deal 1 damage. Combo: Deal 2 instead.
+ICC_809	wild	ICECROWN	MINION	COMMON	3	2	3	Undead	Plague Scientist	Combo: Give a friendly minion Poisonous.
+GDB_881	wild	1935	SPELL	RARE	3				Pressure Points	Deal 3 damage to a minion. Reduce the Cost of Combo cards in your hand by (1).
+TRL_124	wild	TROLL	SPELL	RARE	3				Raiding Party	Draw 2 Pirates from_your deck. Combo: And a weapon.
+ETC_518	wild	1809	WEAPON	EPIC	3	3	2		Record Scratcher	Deathrattle: Refresh @ Mana |4(Crystal, Crystals). (Play Combo cards while ____equipped to improve!)__
+ETC_073	wild	1809	MINION	RARE	3	1	3		Rhyme Spinner	Rush Combo: Gain +1/+1 for each other Combo card you've  played this game.@ (@)
+WORK_006	wild	1905	MINION	RARE	3	3	2	Mech	Robocaller	Battlecry: Draw an {0}, {1}, and {2}-Cost card. (Numbers dialed randomly each turn!)
+SW_413	wild	1578	MINION	COMMON	3	2	4		SI:7 Operative	Rush After this attacks a minion, gain Stealth.
+ONY_030	wild	1626	MINION	COMMON	3	1	3		SI:7 Smuggler	Battlecry: Summon a random @-Cost minion. (Upgraded for each other SI:7 card you _have played this game.)
+TTN_923	wild	1858	MINION	COMMON	3	3	4	Mech	SP-3Y3-D3R	Magnetic Stealth for 1 turn.
+VAC_332	wild	1905	MINION	COMMON	3	3	2	Pirate	Sea Shill	Battlecry: The next card you play from another class costs (2) less.
+DRG_247	wild	DRAGONS	SPELL	RARE	3				Seal Fate	Deal 3 damage to an undamaged character. Invoke Galakrond. @spelldmg
+SCH_622	wild	1443	WEAPON	RARE	3	1	4		Self-Sharpening Sword	After your hero attacks, gain +1 Attack.
+CFM_636	wild	GANGS	MINION	COMMON	3	5	1	Undead	Shadow Rager	Stealth
+OG_176	wild	OG	SPELL	COMMON	3				Shadow Strike	Deal 5 damage to an undamaged character. @spelldmg
+ICC_850	wild	ICECROWN	WEAPON	RARE	3	3	0		Shadowblade	Battlecry: Your hero is Immune this turn.
+AT_032	wild	TGT	MINION	RARE	3	4	3		Shady Dealer	Battlecry: If you have a Pirate, gain +1/+1.
+WC_016	wild	1525	SPELL	RARE	3				Shroud of Concealment	Draw 2 minions. Any played this turn gain Stealth for 1 turn.
+REV_750	wild	1691	LOCATION	RARE	3	0	2		Sinstone Graveyard 	Summon a @/@ Ghost. (Has +1/+1 for each other card you played this turn!)
+LOOT_165	wild	LOOTAPALOOZA	MINION	LEGENDARY	3	2	2		Sonya Shadowdancer	After a friendly minion dies, add a 1/1 copy of it to your hand. It costs (1).
+YOP_016	wild	1466	MINION	RARE	3	3	3		Sparkjoy Cheat	Battlecry: If you're holding a Secret, cast it and draw a card.
+NX2_005	wild	1776	MINION	RARE	3	1	1	Undead	Stitched Creation	Combo: Gain +2/+2. Infuse ({0}): Gain +3/+3. Manathirst ({1}): Gain +4/+4.
+VAC_701	wild	1905	MINION	EPIC	3	3	3	Pirate	Swarthy Swordshiner	Battlecry: Set the Attack and Durability of your weapon to 3.
+BAR_322	wild	1525	WEAPON	EPIC	3	2	2		Swinetusk Shank	After you play a Poison, _gain +1 Durability.
+TSC_086	wild	1658	WEAPON	RARE	3	2	3		Swordfish	Battlecry: Dredge. If it's a Pirate, give this weapon and the Pirate +2 Attack.
+GDB_472	wild	1935	MINION	LEGENDARY	3	3	3	Demon	Talgath	Undamaged enemy minions take double damage. Combo: Get a Backstab.
+TOY_512	wild	1897	LOCATION	RARE	3	0	3		The Crystal Cove	The next minion you summon this turn has its stats set to 4/4.
+DMF_514	wild	1466	MINION	RARE	3	4	3		Ticket Master	Deathrattle: Shuffle 3 Tickets into your deck. When drawn, summon a 3/3 Plush Bear.
+JAM_020	wild	1809	MINION	COMMON	3	2	1	Demon	Tough Crowd	Outcast: Return a minion to its owner's hand.
+LOE_019	wild	LOE	MINION	RARE	3	3	4	Undead	Unearthed Raptor	Battlecry: Choose a friendly minion. Gain a copy of its_Deathrattle.
+WW_364	wild	1892	MINION	LEGENDARY	3	3	3		Velarok Windblade	While this is in your hand, play a card from another class to reveal Velarok's true form!
+RLK_571	wild	1776	MINION	EPIC	3	2	4	Undead	Vile Apothecary	At the end of your turn, add a random Concoction to your hand.
+SCH_519	wild	1443	MINION	COMMON	3	3	3		Vulpera Toxinblade	Your weapon has +2_Attack.
+WC_015	wild	1525	MINION	COMMON	3	2	5	Beast	Water Moccasin	Stealth Has Poisonous while you _have no other minions.
+BOT_087	wild	BOOMSDAY	SPELL	EPIC	4				Academic Espionage	Shuffle 10 cards from your opponent's class into your deck. They_cost (1).
+WORK_004	wild	1905	SPELL	RARE	4				Agency Espionage	Shuffle a card from each other class into your deck. They cost (1). Draw one.
+FP1_026	wild	NAXX	MINION	COMMON	4	5	5		Anub'ar Ambusher	Deathrattle: Return a random friendly minion to your hand.
+BAR_324	wild	1525	MINION	LEGENDARY	4	3	2	Undead	Apothecary Helbrim	Battlecry and Deathrattle: Add a random Poison to your hand.
+CS2_080	wild	CORE	WEAPON	FREE	4	2	0		Assassin's Blade	
+BOT_565	wild	BOOMSDAY	MINION	RARE	4	2	4	Mech	Blightnozzle Crawler	Deathrattle: Summon a 1/1 Ooze with Poisonous and Rush.
+DMF_512	wild	1466	SPELL	EPIC	4				Cloak of Shadows	Give your hero Stealth until your next turn.
+VAC_333	wild	1905	MINION	RARE	4	4	4	Pirate	Conniving Conman	Battlecry: Replay the last card you played from another class.
+SW_310	wild	1578	WEAPON	EPIC	4	4	2		Counterfeit Blade	Battlecry: Get a copy of a random friendly Deathrattle minion that died this game.
+WW_417	wild	1892	MINION	LEGENDARY	4	4	3	Mech	Drilly the Kid	Battlecry, Quickdraw, and Deathrattle: Excavate a treasure.
+MIS_903	wild	1897	SPELL	COMMON	4				Dubious Purchase	Draw 3 cards. Combo: Destroy a random enemy minion.
+DED_510	wild	1578	MINION	LEGENDARY	4	4	4	Pirate	Edwin, Defias Kingpin	Battlecry: Draw a card. If you play it this turn, gain +2/+2 and repeat this effect.
+LOOT_211	wild	LOOTAPALOOZA	MINION	RARE	4	3	3		Elven Minstrel	Combo: Draw 2 minions from your deck.
+LOOT_026	wild	LOOTAPALOOZA	MINION	EPIC	4	4	4		Fal'dorei Strider	Battlecry: Shuffle 3 Ambushes into your deck. When drawn, summon a 4/4 Spider.
+REV_829	wild	1691	MINION	LEGENDARY	4	5	4	Elemental	Halkias	Stealth. Deathrattle: Store Halkias's soul inside of a friendly Secret. It resummons Halkias when triggered.
+DAL_416	wild	DALARAN	MINION	COMMON	4	4	4	Pirate	Hench-Clan Burglar	Battlecry: Discover a spell from another class.
+SCH_426	wild	1443	MINION	LEGENDARY	4	4	2		Infiltrator Lilian	Stealth Deathrattle: Summon a 4/2 Forsaken Lilian that attacks a random enemy.
+TTN_730	wild	1858	MINION	EPIC	4	3	2	Mech	Lab Constructor	At the end of your turn, summon a copy of this. Forge: Gain Magnetic.
+ICC_811	wild	ICECROWN	MINION	LEGENDARY	4	4	5	Undead	Lilian Voss	Battlecry: Replace spells in your hand with random spells (from your opponent's class).
+NEW1_014	wild	EXPERT1	MINION	RARE	4	4	4		Master of Disguise	Battlecry: Give a friendly minion Stealth until your next turn.
+GIL_510	wild	GILNEAS	MINION	RARE	4	3	5	Undead	Mistwraith	Whenever you play an Echo_card, gain +1/+1.
+DRG_031	wild	DRAGONS	MINION	EPIC	4	2	5		Necrium Apothecary	Combo: Draw a Deathrattle minion from your deck and gain its Deathrattle.
+RLK_529	wild	1776	MINION	RARE	4	2	5		Noxious Infiltrator	Poisonous Battlecry: If a friendly Undead died after your last turn, deal 1 damage to a minion.
+UNG_061	wild	UNGORO	WEAPON	RARE	4	3	0		Obsidian Shard	Costs (1) less for each non-Rogue class card you've added to your hand this game.
+BAR_316	wild	1525	MINION	RARE	4	4	4		Oil Rig Ambusher	Battlecry: Deal 2 damage. If this entered your hand _this turn, deal 4 instead.
+EX1_191	wild	CORE	MINION	FREE	4	3	3	Undead	Plaguebringer	Battlecry: Give a friendly minion Poisonous.
+REV_826	wild	1691	MINION	COMMON	4	3	4		Private Eye	Battlecry: Cast a Secret from your deck. _Combo: Cast 2 instead.
+JAM_019	wild	1809	MINION	LEGENDARY	4	3	5		Rhythmdancer Risa	Rush After your hero attacks, return this to your hand and set its Cost to (1).
+ICC_240	wild	ICECROWN	MINION	RARE	4	5	3	Undead	Runeforge Haunter	During your turn, your weapon doesn't lose Durability.
+SW_411	wild	1578	MINION	COMMON	4	3	3		SI:7 Informant	Battlecry: Gain +1/+1 for each other SI:7 card you've played this game.
+GVG_047	wild	GVG	SPELL	EPIC	4				Sabotage	Destroy a random enemy minion. Combo: And your opponent's weapon.
+BAR_552	wild	1525	MINION	LEGENDARY	4	3	3		Scabbs Cutterbutter	Combo: The next two cards you play this turn cost (2) less.
+RLK_217	wild	1776	MINION	EPIC	4	4	4	Undead	Scourge Illusionist	Deathrattle: Add a 4/4 copy of another Deathrattle minion in your deck to your hand. It costs (4) less.
+CFM_694	wild	GANGS	MINION	RARE	4	4	4		Shadow Sensei	Battlecry: Give a Stealthed minion +2/+2.
+ULD_286	wild	ULDUM	SPELL	EPIC	4				Shadow of Death	Choose a minion. Shuffle 3 'Shadows' into your deck that summon a copy when drawn.
+WORK_005	wild	1905	SPELL	COMMON	4				Sharp Shipment	Give your weapon +2/+2.
+SCH_234	wild	1443	MINION	RARE	4	4	4		Shifty Sophomore	Stealth Spellburst: Add a Combo card to your hand.
+SW_405	wild	1578	SPELL	RARE	4				Sketchy Information	Draw a Deathrattle card that costs (4) or less. Trigger its Deathrattle.
+TOY_515	wild	1897	MINION	LEGENDARY	4	3	3		Sonya Waterdancer	After you play a 1-Cost minion, get a copy of it that costs (0).
+OG_267	wild	OG	MINION	COMMON	4	4	4	Pirate	Southsea Squidface	Deathrattle: Give your weapon +2 Attack.
+GIL_672	wild	GILNEAS	WEAPON	EPIC	4	2	0		Spectral Cutlass	Lifesteal Whenever you play a card from another class, gain +1 Durability.
+TRL_092	wild	TROLL	MINION	RARE	4	0	3	Undead	Spirit of the Shark	Stealth for 1 turn. Your minions' Battlecries __and Combos trigger twice._
+GVG_022	wild	GVG	SPELL	COMMON	4				Tinker's Sharpsword Oil	Give your weapon +3 Attack. Combo: Give a random friendly minion +3 Attack.
+YOG_527	wild	1858	MINION	COMMON	4	4	4	Mech	Tiny Worldbreaker	Battlecry: If you control another Mech, deal 4 damage.
+VAC_464	wild	1905	MINION	LEGENDARY	4	4	5	Pirate	Treasure Hunter Eudora	Battlecry: Go on a Sidequest to Discover amazing loot! Play 3 cards from other classes to complete it.
+DRG_027	wild	DRAGONS	MINION	EPIC	4	3	3		Umbral Skulker	Battlecry: If you've Invoked twice, add 3 Coins to your hand.
+DAL_716	wild	DALARAN	SPELL	RARE	4				Vendetta	Deal 4 damage to a minion. Costs (0) if you're holding a card from another class. @spelldmg
+TRL_157	wild	TROLL	SPELL	COMMON	4				Walk the Plank	Destroy an undamaged minion.
+TOY_522	wild	1897	WEAPON	EPIC	4	3	3		Watercannon	After your hero attacks, summon a 1/1 Pirate that attacks a random enemy.
+OG_080	wild	OG	MINION	LEGENDARY	4	3	2		Xaril, Poisoned Mind	Battlecry and Deathrattle: Add a random Toxin card to your hand.
+ULD_288	wild	ULDUM	MINION	LEGENDARY	5	5	5	Undead	Anka, the Buried	Battlecry: Change each Deathrattle minion in your hand into a 1/1 that costs (1).
+TSC_912	wild	1658	SPELL	EPIC	5				Azsharan Vessel	Summon two 3/3 Pirates with Stealth. Put a 'Sunken Vessel' on the bottom of your deck.
+ULD_327	wild	ULDUM	MINION	RARE	5	3	5		Bazaar Mugger	Rush Battlecry: Add a random minion from another class to your hand.
+ICC_065	wild	ICECROWN	MINION	COMMON	5	5	5	Undead	Bone Baron	Deathrattle: Add two 1/1 Skeletons to your hand.
+TSC_933	wild	1658	MINION	EPIC	5	4	4	Pirate	Bootstrap Sunkeneer	Combo: Put an enemy minion on the bottom of _your opponent's deck.
+AV_403	wild	1626	MINION	LEGENDARY	5	5	5		Cera'thine Fleetrunner	Battlecry: Replace your minions in hand and deck  with ones from other classes. They cost (2) less.
+AV_405	wild	1626	SPELL	RARE	5				Contraband Stash	Replay 5 cards from other classes you've played this game.
+BRM_008	wild	BRM	MINION	RARE	5	4	3		Dark Iron Skulker	Battlecry: Deal 2 damage to all undamaged enemy minions.
+KAR_070	wild	KARA	MINION	RARE	5	5	6		Ethereal Peddler	Battlecry: If you're holding any cards from another class, reduce their Cost by (2).
+TRL_409	wild	TROLL	MINION	LEGENDARY	5	2	2	Beast	Gral, the Shark	Battlecry: Eat a minion in your deck and gain its stats. Deathrattle: Add it to your hand.
+LOOT_412	wild	LOOTAPALOOZA	MINION	RARE	5	3	3		Kobold Illusionist	Deathrattle: Summon a minion from your hand. Set its stats to 1/1.
+LOOT_503	wild	LOOTAPALOOZA	SPELL	RARE	5				Lesser Onyx Spellstone	Destroy 1 random enemy minion. @(Play 3 Deathrattle cards to upgrade.)
+CFM_634	wild	GANGS	MINION	EPIC	5	5	5		Lotus Assassin	Stealth. Whenever this attacks and kills a minion, gain Stealth.
+ETC_078	wild	1809	MINION	LEGENDARY	5	5	5	Mech	MC Blingtron	Battlecry: Both players equip 1/2 Microphones. Your opponent's increases all damage they take by 1!
+DMF_518	wild	1466	SPELL	EPIC	5				Malevolent Strike	Destroy a minion.  Costs (1) less for each _ card in your deck that _ didn't start there.
+BOT_243	wild	BOOMSDAY	MINION	LEGENDARY	5	4	2	Undead	Myra Rotspring	Battlecry: Discover a Deathrattle minion. Also gain its Deathrattle.
+BOT_242	wild	BOOMSDAY	SPELL	LEGENDARY	5				Myra's Unstable Element	Draw the rest of your deck.
+BOT_508	wild	BOOMSDAY	SPELL	EPIC	5				Necrium Vial	Trigger a friendly minion's Deathrattle twice.
+REV_940	wild	1691	MINION	LEGENDARY	5	3	4		Necrolord Draka	Battlecry: Equip a @/3 Dagger. (+1 Attack for each other card you played this turn, up to 10!)
+GVG_088	wild	GVG	MINION	RARE	5	6	6		Ogre Ninja	Stealth 50% chance to attack the wrong enemy.
+TOY_521	wild	1897	MINION	RARE	5	4	3	Pirate	Sandbox Scoundrel	Miniaturize Battlecry: Your next card this turn costs (2) less.
+YOD_017	wild	1403	MINION	EPIC	5	3	2		Shadow Sculptor	Combo: Draw a card for each card you've played this turn.
+OG_291	wild	OG	MINION	EPIC	5	4	4		Shadowcaster	Battlecry: Choose a friendly minion. Add a 1/1 copy to_your hand that costs_(1).
+TOY_511	wild	1897	MINION	LEGENDARY	5	5	5	Pirate	Shoplifter Goldbeard	After you summon a Pirate, summon a copy of it that attacks a random enemy, then dies.
+AV_400	wild	1626	SPELL	RARE	5				Snowfall Graveyard	Your Deathrattles trigger twice. Lasts 3 turns.
+CS2_077	wild	CORE	SPELL	FREE	5				Sprint	Draw 4 cards.
+DRG_034	wild	DRAGONS	MINION	RARE	5	4	4		Stowaway	Battlecry: If there are cards in your deck that didn't start there, draw 2 of them.
+GDB_466	wild	1935	MINION	LEGENDARY	5	5	4		The Gravitational Displacer	Starship Piece When this is launched, summon a copy of the Starship.
+UNG_064	wild	UNGORO	MINION	EPIC	5	3	4		Vilespine Slayer	Combo: Destroy a minion.
+DRG_036	wild	DRAGONS	MINION	LEGENDARY	5	7	5	Dragon	Waxadred	Deathrattle: Shuffle a Candle into your deck that resummons Waxadred when drawn.
+WW_415	wild	1892	MINION	EPIC	5	0	7		Wishing Well	After you play a Coin, get a random Legendary minion from another class and set its Cost to (1).
+TSC_932	wild	1658	SPELL	COMMON	6				Blood in the Water	Deal 3 damage to an enemy. Summon a 5/5 Shark with Rush.
+DRG_033	wild	DRAGONS	SPELL	COMMON	6				Candle Breath	Draw 3 cards. Costs (3)_less while you're holding a Dragon.
+TRL_127	wild	TROLL	SPELL	EPIC	6				Cannon Barrage	Deal 3 damage to a random enemy. Repeat for each of your Pirates. @spelldmg
+GIL_557	wild	GILNEAS	MINION	RARE	6	5	3	Pirate	Cursed Castaway	Rush Deathrattle: Draw a Combo card from your deck.
+SC_752	wild	1935	MINION	RARE	6	5	3		Dark Templar	Stealth. Battlecry: Destroy an enemy minion. Play another Templar to merge into an Archon!
+DRG_037	wild	DRAGONS	MINION	LEGENDARY	6	4	4		Flik Skyshiv	Battlecry: Destroy a minion and all copies of it (wherever they are).
+DMF_516	wild	1466	MINION	LEGENDARY	6	5	7		Grand Empress Shek'zara	Battlecry: Discover a card in your deck and draw all copies of it.
+DAL_417	wild	DALARAN	MINION	LEGENDARY	6	5	5		Heistbaron Togwaggle	Battlecry: If you control a_Lackey, choose a fantastic treasure.
+SC_765	wild	1935	MINION	RARE	6	3	5		High Templar	Battlecry: Deal 2 damage to all enemies. Play another Templar to merge into an Archon!
+NEW1_005	wild	EXPERT1	MINION	EPIC	6	5	3	Undead	Kidnapper	Combo: Return a minion to_its owner's hand.
+CFM_342	wild	GANGS	MINION	EPIC	6	5	5	Pirate	Luckydo Buccaneer	Battlecry: If your weapon has at least 3 Attack, gain +4/+4.
+MAW_020	wild	1691	MINION	RARE	6	4	4		Scribbling Stenographer	Rush. Costs (1) less for each card you've played this turn.
+TSC_936	wild	1658	MINION	RARE	6	4	4	Naga	Swiftscale Trickster	Battlecry: Your next spell this turn costs (0).
+OG_073	wild	OG	SPELL	RARE	6				Thistle Tea	Draw a card. Add 2 extra copies of it to your hand.
+GVG_028	wild	GVG	MINION	LEGENDARY	6	5	8		Trade Prince Gallywix	Whenever your opponent casts a spell, gain a copy of it and give them a Coin.
+DAL_366	wild	DALARAN	SPELL	EPIC	6				Unidentified Contract	Destroy a minion. Gains a bonus effect in_your hand.
+TTN_721	wild	1858	MINION	LEGENDARY	6	3	5	Mech	V-07-TR-0N Prime	T1T4N This minion's abilities repeat on another random friendly minion.
+NEW1_004	wild	HOF	SPELL	COMMON	6				Vanish	Return all minions to their owner's hand.
+AV_298	wild	1626	MINION	RARE	6	3	5		Wildpaw Gnoll	Rush Costs (1) less for each non-Rogue Class card added to your hand this game.
+OG_282	wild	OG	MINION	EPIC	7	4	4		Blade of C'Thun	Battlecry: Destroy a minion. Add its Attack and Health to_your C'Thun's (wherever it is).
+BT_703	wild	1414	MINION	COMMON	7	7	5		Cursed Vagrant	Deathrattle: Summon a 7/5 Shadow with Stealth.
+DRG_610	wild	DRAGONS	HERO	LEGENDARY	7	0	30		Galakrond, the Nightmare	Battlecry: Draw 1 card. It costs (0). (@)
+TRL_077	wild	TROLL	MINION	EPIC	7	5	7		Gurubashi Hypemon	Battlecry: Discover a 1/1 copy of a Battlecry minion. It costs (1).
+TSC_934	wild	1658	MINION	LEGENDARY	7	7	7	Pirate	Pirate Admiral Hooktusk	Battlecry: If you've summoned 7 other Pirates this game, plunder the enemy!@ ({0} left!)@ (Ready!)
+SW_417	wild	1578	MINION	RARE	7	4	4		SI:7 Assassin	Costs (1) less for each SI:7 card you've played this game. Combo: Destroy an enemy minion.
+DAL_719	wild	DALARAN	MINION	LEGENDARY	7	6	6		Tak Nozwhisker	Whenever you shuffle a card into your deck, add a copy to your hand.
+GIL_598	wild	GILNEAS	MINION	LEGENDARY	7	6	6		Tess Greymane	Battlecry: Replay every card from another class you've played this game (targets chosen randomly).
+WW_410	wild	1892	SPELL	COMMON	7				Triple Sevens	Deal 7 damage to a minion. Draw 7 cards.
+TRL_126	wild	TROLL	MINION	LEGENDARY	8	6	3	Pirate	Captain Hooktusk	Battlecry: Summon 3 Pirates from your deck. Give them Rush.
+TOY_519	wild	1897	SPELL	EPIC	8				Everything Must Go!	Summon two random 4-Cost minions. Costs (1) less for each card you've drawn this turn.
+GDB_467	wild	1935	SPELL	EPIC	8				Quasar	Shuffle your hand into your deck. Reduce the Cost of cards in your deck by (3).
+AV_203	wild	1626	HERO	LEGENDARY	8	0	30		Shadowcrafter Scabbs	Battlecry: Return all minions to their owner's  hands. Summon two 4/2 Shadows with Stealth.
+ONY_031	wild	1626	SPELL	RARE	8				Smokescreen	Draw 5 cards. Trigger any Deathrattles drawn.
+VAC_700	wild	1905	SPELL	EPIC	8				Snatch and Grab	Destroy two random enemy minions. Costs (1) less for each card you've played from another class.
+ICC_827	wild	ICECROWN	HERO	LEGENDARY	9	0	30		Valeera the Hollow	Battlecry: Gain Stealth until your next turn.

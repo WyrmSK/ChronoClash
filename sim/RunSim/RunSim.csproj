@@ -1,0 +1,94 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The run simulator (docs/TESTING.md, "Run simulator"): plays whole remix runs with no client, the run rules of
+       plugin/Runs and the NPC AI of plugin/Npc on both sides, and reports how hard each round is and what broke. It builds
+       the remix.8 variant with the README's command into its intermediate folder (never into data/), as remix-variant does. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <DefineConstants>$(DefineConstants);SOURCE_ENGINE;ENGINE_SOURCE</DefineConstants>
+    <EngineSource>true</EngineSource>
+    <NoWarn>$(NoWarn);CS0649;CS0618;CS0169;CS0414;CS0162;CS0168;CS0219;CS8632</NoWarn>
+    <SoloStonePython Condition="'$(SoloStonePython)' == '' and '$(OS)' == 'Windows_NT'">python</SoloStonePython>
+    <SoloStonePython Condition="'$(SoloStonePython)' == ''">python3</SoloStonePython>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../engine/SabberStoneCore/SabberStoneCore.csproj" />
+    <!-- The run rules, as the plugin compiles them. -->
+    <Compile Include="../../plugin/Runs/*.cs" LinkBase="Runs" />
+    <!-- The NPC AI and the shared driver, as engine-proof compiles them. -->
+    <Compile Include="../../plugin/Npc/*.cs" LinkBase="Npc" />
+    <Compile Include="../../plugin/Npc/World/*.cs" LinkBase="Npc/World" />
+    <Compile Include="../../plugin/arena/ArenaReplyTable.cs" LinkBase="arena" />
+    <Compile Include="../../plugin/arena/ArenaMatchmaker.cs" LinkBase="arena" />
+    <Compile Include="../../plugin/arena/ArenaContract.cs" LinkBase="arena" />
+    <Compile Include="../../plugin/arena/DraftRules.cs" LinkBase="arena" />
+    <Compile Include="../../plugin/arena/ArenaRun.cs" LinkBase="arena" />
+    <Compile Include="../../plugin/arena/ArenaService.cs" LinkBase="arena" />
+    <Compile Include="../../plugin/FairBotState.cs" Link="FairBotState.cs" />
+    <Compile Include="../../plugin/BotSearch.cs" Link="BotSearch.cs" />
+    <Compile Include="../../plugin/BotDriver.cs" Link="BotDriver.cs" />
+    <Compile Include="../../plugin/LocalBot.cs" Link="LocalBot.cs" />
+    <Compile Include="../../plugin/StableSeed.cs" Link="StableSeed.cs" />
+    <Compile Include="../../plugin/NativeStallClock.cs" Link="NativeStallClock.cs" />
+    <Compile Include="../../plugin/NativeHeraldText.cs" Link="NativeHeraldText.cs" />
+    <Compile Include="../../plugin/LocalizedCardText.cs" Link="LocalizedCardText.cs" />
+    <Compile Include="../../plugin/GameLanguage.cs" Link="GameLanguage.cs" />
+    <Compile Include="../../plugin/LocalProfile.cs" Link="LocalProfile.cs" />
+    <Compile Include="../../plugin/DeckStats.cs" Link="DeckStats.cs" />
+    <Compile Include="../../plugin/TouchUiMode.cs" Link="TouchUiMode.cs" />
+    <Compile Include="../../plugin/ClientBindingRows.cs" Link="ClientBindingRows.cs" />
+    <Compile Include="../../plugin/LocalAchievements.cs" Link="LocalAchievements.cs" />
+    <Compile Include="../../plugin/LocalProfileAchievements.cs" Link="LocalProfileAchievements.cs" />
+    <Compile Include="../../plugin/LocalAchievementCollector.cs" Link="LocalAchievementCollector.cs" />
+    <Compile Include="../../plugin/LocalProfileCheats.cs" Link="LocalProfileCheats.cs" />
+    <Compile Include="../../plugin/ProfileCatalog.cs" Link="ProfileCatalog.cs" />
+    <Compile Include="../../plugin/OfflineGuard.cs" Link="OfflineGuard.cs" />
+    <Compile Include="../../plugin/LocalClassRewards.cs" Link="LocalClassRewards.cs" />
+    <Compile Include="../../plugin/LocalEconomy.cs" Link="LocalEconomy.cs" />
+    <Compile Include="../../plugin/LocalDecks.cs" Link="LocalDecks.cs" />
+    <Compile Include="../../plugin/LocalDeckCards.cs" Link="LocalDeckCards.cs" />
+    <Compile Include="../../plugin/LocalCardCatalog.cs" Link="LocalCardCatalog.cs" />
+    <Compile Include="../../plugin/RecipeLibrary.cs" Link="RecipeLibrary.cs" />
+    <Compile Include="../../plugin/LocalShop.cs" Link="LocalShop.cs" />
+    <Compile Include="../../plugin/LadderRules.cs" Link="LadderRules.cs" />
+    <Compile Include="../../plugin/LocalProfileLadder.cs" Link="LocalProfileLadder.cs" />
+    <Compile Include="../../plugin/LocalLadderMilestones.cs" Link="LocalLadderMilestones.cs" />
+    <Compile Include="../../plugin/LocalProfileMilestones.cs" Link="LocalProfileMilestones.cs" />
+    <Compile Include="../../plugin/FairPackRules.cs" Link="FairPackRules.cs" />
+    <Compile Include="../../plugin/LocalCardMastery.cs" Link="LocalCardMastery.cs" />
+    <Compile Include="../../plugin/LocalCrafting.cs" Link="LocalCrafting.cs" />
+    <Compile Include="../../plugin/GrindTiers.cs" Link="GrindTiers.cs" />
+    <Compile Include="../../plugin/NpcDifficultyIds.cs" Link="NpcDifficultyIds.cs" />
+    <Compile Include="../../research/modern-mechanics/ProofDecks.cs" Link="ProofDecks.cs" />
+    <Compile Include="../../tests/shared/MiniJSON.cs" Link="MiniJSON.cs" />
+    <EmbeddedResource Include="../../data/runs/rewards-v1.json" LogicalName="SoloStone.RunRewards.rewards-v1.json" />
+    <!-- RunBossPilot's shipped skill tiers: a run boss met without an opponent world scales from these, as in the plugin. -->
+    <EmbeddedResource Include="../../data/npc/skills-v1.json" LogicalName="SoloStone.Npc.skills-v1.json" />
+    <EmbeddedResource Include="../../data/shop/catalog-v1.json" LogicalName="SoloStone.Shop.catalog-v1.json" />
+    <EmbeddedResource Include="../../data/pools/offline-standard-v1.json" LogicalName="SoloStone.Shop.active-pool.json" />
+    <EmbeddedResource Include="../../data/shop/recipes-v1.json" LogicalName="SoloStone.Shop.recipes-v1.json" />
+    <EmbeddedResource Include="../../data/progression/card-mastery.json" LogicalName="SoloStone.Progression.card-mastery.json" />
+    <EmbeddedResource Include="../../data/arena/arena-rules-v1.json" LogicalName="SoloStone.Arena.arena-rules-v1.json" />
+  </ItemGroup>
+  <Import Project="../../data/packs/FairPackResources.props" />
+
+  <!-- The README's remix.8 command (remix/README.md, "remix.8"), the same as tests/remix-variant: the sim plays what the
+       player plays. Written into obj/ and copied next to the program as variant/loot-v1.remix8.json. -->
+  <Target Name="SetRunSimVariantPath">
+    <PropertyGroup>
+      <RunSimVariant>$([System.IO.Path]::Combine('$(MSBuildProjectDirectory)', '$(IntermediateOutputPath)', 'remix8', 'loot-v1.remix8.json'))</RunSimVariant>
+    </PropertyGroup>
+  </Target>
+  <Target Name="BuildRunSimVariant" BeforeTargets="CoreCompile" DependsOnTargets="SetRunSimVariantPath">
+    <MakeDir Directories="$([System.IO.Path]::GetDirectoryName('$(RunSimVariant)'))" />
+    <Exec Command="&quot;$(SoloStonePython)&quot; -X utf8 &quot;$(MSBuildProjectDirectory)/../../remix/tools/make_remix.py&quot; --affixes --legendary-affixes --draft-start --boss-curve full --adventure-files dalaran,icc,kara-loe,monster-hunt,naxx-brm,rastakhan,tombs-of-terror --boss-relics --ascension --boss-affixes --triple-merge --anomalies --anomaly-choose --hero-powers choose --relic-every-round --loot-picks 3 --pick-rounds none --affix-chance 100 --draft-affixes --class-share 0.66 --class-mix 2:1 --boss-deck-size 10,14,18,22,26 --boss-affix-floor --boss-deck-upgrade --places --midrange-finals --remix-relics --relic-list --shop --lab --events --events-retired --map-rules --map-enhanced --rerolls 3 --rerolls-per-win 1 --boss-golden 3:1,4:2,5:3,6:4,7:5,8:6 --boss-hand 4:2,6:3 --boss-comeback 4:1,6:2 --boss-treasures 4:2,5:3,6:4,7:5,8:6 --boss-mana 1:-1,2:0 --boss-curve-fix 4 --smithy --camp --out &quot;$(RunSimVariant)&quot;"
+          StandardOutputImportance="low" />
+  </Target>
+  <Target Name="CopyRunSimVariant" AfterTargets="Build" DependsOnTargets="SetRunSimVariantPath">
+    <Copy SourceFiles="$(RunSimVariant)" DestinationFolder="$(OutDir)variant" />
+  </Target>
+</Project>

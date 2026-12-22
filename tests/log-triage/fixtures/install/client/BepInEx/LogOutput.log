@@ -1,0 +1,12 @@
+[Message:   BepInEx] BepInEx 5.4.23.5 - synthetic fixture
+[Info   : SoloStone] RUNMODE run started loot class=MAGE hero=HERO_08 seed=1001
+[Info   : SoloStone] RUNMODE fight f-1 round=1 boss=test-boss-a health=15 deck=10 passives=0
+[Info   : SoloStone] RUN_FIGHT_SUMMARY {"mode":"loot","seed":1001,"class":"MAGE","round":1,"boss":"test-boss-a","bossName":"Test Boss A","asc":2,"result":"win","turns":6,"gameTurns":11,"hpStart":15,"armorStart":0,"hpEnd":15,"armorEnd":3,"bossHpStart":10,"bossHpEnd":0,"deck":10,"relics":0,"affixed":2,"golden":0,"anomaly":null,"seconds":240.5}
+[Warning: SoloStone] RUN_AFFIX_DISPLAY no display for affix test-affix
+[Info   : SoloStone] RUN_FIGHT_SUMMARY {"mode":"loot","seed":1001,"class":"MAGE","round":2,"boss":"test-boss-b","bossName":"Test Boss B","asc":2,"result":"win","turns":22,"gameTurns":44,"hpStart":20,"armorStart":0,"hpEnd":4,"armorEnd":0,"bossHpStart":30,"bossHpEnd":0,"deck":14,"relics":1,"affixed":3,"golden":1,"anomaly":"TEST_ANOMALY_1","seconds":900.0}
+[Info   : SoloStone] RUN_FIGHT_SUMMARY {"mode":"loot","seed":1001,"class":"MAGE","round":2,"boss":"test-boss-b","bossName":"Test Boss B","asc":2,"result":"win","turns":22,"gameTurns":44,"hpStart":20,"armorStart":0,"hpEnd":4,"armorEnd":0,"bossHpStart":30,"bossHpEnd":0,"deck":14,"relics":1,"affixed":3,"golden":1,"anomaly":"TEST_ANOMALY_1","seconds":900.0}
+[Info   : SoloStone] RUN_FIGHT_SUMMARY {"mode":"loot","seed":1001,"class":"MAGE","round":3,"boss":"test-boss-c","bossName":"Test Boss C","asc":2,"result":"loss","turns":7,"gameTurns":13,"hpStart":25,"armorStart":0,"hpEnd":0,"armorEnd":0,"bossHpStart":40,"bossHpEnd":31,"deck":17,"relics":1,"affixed":3,"golden":1,"anomaly":null,"seconds":420.0}
+[Info   : SoloStone] RUN_SUMMARY {"mode":"loot","seed":1001,"class":"MAGE","result":"lost","rounds":3,"bossesDefeated":2,"asc":2,"fights":3,"turns":35,"seconds":1560.5,"deck":17,"relics":1}
+[Info   : SoloStone] RUN_FIGHT_SUMMARY {"mode":"loot","seed":2002,"class":"ROGUE","round":1,"boss":"test-boss-d","bossName":"Test | Boss D","asc":0,"result":"concede","turns":3,"gameTurns":6,"hpStart":15,"armorStart":0,"hpEnd":12,"armorEnd":0,"bossHpStart":10,"bossHpEnd":10,"deck":10,"relics":0,"affixed":0,"golden":0,"anomaly":null,"seconds":95.0}
+[Info   : SoloStone] RUN_FIGHT_SUMMARY {"mode":"loot","seed":2002,"class":"ROGUE","round":1,"boss":"test-boss-d"
+[Info   : SoloStone] RUN_SUMMARY {"mode":"loot","seed":3003,"class":"WARRIOR","result":"abandoned","rounds":1,"bossesDefeated":0,"asc":0,"fights":0,"turns":0,"seconds":0.0,"deck":10,"relics":0}

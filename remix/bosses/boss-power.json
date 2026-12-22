@@ -1,0 +1,100 @@
+{
+ "about": "Jefes más fuertes por regla (remix 8.9), sin tocar jefe por jefe. Dos bloques opt-in: make_remix.py --boss-affix-floor pone 'affixFloor' como bossAffixes.floor (necesita --boss-affixes), y --boss-deck-upgrade pone 'deckUpgrade' como bossDeckUpgrade en la raíz. Lo tira el plugin: RunBossAffixRules (plugin/Runs/RunRemixOptions.cs) y RunBossDeckUpgrade (plugin/Runs/RunBossDeckUpgrade.cs).",
+ "affixFloor": {
+  "about": "Piso de afijos: después del presupuesto de puntos (boss-affixes.json), cada carta distinta del mazo del jefe que quedó sin afijo y que puede tomar uno recibe un afijo de este rango, gratis. Las entradas del presupuesto (raras, épicas, legendarias) quedan igual que sin el piso. fromRound: desde qué ronda.",
+  "tier": "common",
+  "fromRound": 3
+ },
+ "deckUpgrade": {
+  "about": "El mazo del jefe crece con la ronda. En cada ronda cambia sus 'swaps' cartas de relleno más baratas (cartas de botín; nunca su núcleo, su tablero ni sus cartas propias) por cartas de su tema que cuesten más, hasta 'costGain' de maná más. Su tema: los 'themeBuckets' paquetes que listan más cartas de su mazo, de la clase del primero (los mismos pools que el botín del jugador). Un valor por ronda (índice 0 = ronda 1); una ronda más allá de la lista usa el último. Sembrado por run, jefe y ronda. remix 8.37: con 'plan' (abajo) cada cambio toma la carta más fuerte del plan del mazo (nunca una 'chaos' ni de otra tribu o mecánica) y cambia primero lo que está fuera del plan. 'plannedSwaps': los jefes curados (archetypes.json) ya no quedan quietos: desde la ronda 4 cambian esa cantidad de sus cartas que no son núcleo, al mismo coste o hasta 'costGain' más, solo por cartas más fuertes de su plan.",
+  "swaps": [0, 0, 3, 4, 8, 10, 12, 14],
+  "costGain": [1, 1, 1, 2, 3, 3, 3, 4],
+  "themeBuckets": 2,
+  "plannedSwaps": [0, 0, 0, 3, 4, 5, 6, 6]
+ },
+ "plan": {
+  "about": "remix 8.37 (rebalance provisional; el usuario: 'la fuerza de las jugadas que tienen'). Lo lee RunBossPlan (plugin/Runs/RunBossPlan.cs) para la mejora del mazo, la curva y las limpiezas. El plan del mazo son sus tags de arquetipo activos (el bloque 'archetypes' de la variante, los tags de remix/pool/picks) que nombran un plan (peso 3: tribus, Secretos, Jade, Daño de hechizo, Último aliento...). Fuera del plan: una carta 'chaos' (juega cartas al azar) o una con un tag de plan que no es del mazo (Jade Spirit en un mazo de Elementales). 'power': cuánto suma cada tag de la carta a su fuerza (más 3 si comparte el plan); negativo, más floja.",
+  "power": {
+   "removal": 3,
+   "aoe": 3,
+   "draw": 2,
+   "taunt": 2,
+   "divine-shield": 2,
+   "token": 2,
+   "discover": 1,
+   "deathrattle": 1,
+   "rush": 1,
+   "lifesteal": 1,
+   "scaling": 1,
+   "resurrect": 1,
+   "self-damage": -1,
+   "discard": -2,
+   "chaos": -4
+  }
+ },
+ "curveFix": {
+  "about": "remix 8.19 (--boss-curve-fix RONDA): desde esa ronda el mazo del jefe tiene como mucho 'maxCost7' cartas de coste 7 o más y 'maxCost6' de coste 6 o más; el exceso (primero lo que no es su núcleo, primero lo más caro) se cambia por esbirros de su clase o neutrales de coste 'fillMin' a 'fillMax'. Después tiene al menos 'earlyMinions' esbirros de coste 'earlyCost' o menos, cambiando sus cartas más caras que no son núcleo por esbirros de coste 'fillMin' a 'earlyCost'. Los de Provocar primero (presencia que cuida al jefe); nunca un esbirro con Cargar, Viento furioso o Sigilo (daño a la cara antes de que el jugador responda). Va antes de las limpiezas (--boss-comeback). Mismos pools que deckUpgrade. Lo tira el plugin: RunBossPower (plugin/Runs/RunBossPower.cs).",
+  "maxCost7": 4,
+  "maxCost6": 7,
+  "earlyMinions": 10,
+  "earlyCost": 3,
+  "fillMin": 2,
+  "fillMax": 4
+ },
+ "noHandDiscount": {
+  "about": "remix 8.23 (--boss-no-hand-discount): los afijos que bajan el coste de una carta. Las cartas que coloca la mano extra del jefe (--boss-hand) nunca los llevan: se cambian por otro afijo que la carta pueda tener (del mismo rango primero), así los puntos de afijos se gastan igual. Caso real: Jeeru, élite de la ronda 5, tenía un 8/8 con cost-2 en su mano inicial y 5 de maná en su primer turno. Lo tira el plugin: RunBossPower.HandAffixes.",
+  "affixes": ["cost-0", "cost-1", "cost-2", "lightened"]
+ },
+ "treasures": {
+  "about": "remix 8.19 (--boss-treasures R:N,...): desde la ronda R el jefe empieza también con N tesoros pasivos del pool del jugador, encima de sus reliquias. Nunca estos (no andan para el jefe o rompen la pelea), ni uno con cara 'playerOnly', ni los de --drop-passives (ya no están en el pool), ni los que la run ya tiene, ni sus propias reliquias. remix 8.37: también fuera los que juegan cartas al azar ajenas al plan del jefe (los secretos de Mysterious Tome con Ragnaros), 'prefer' va primero (mesa y recursos, no daño suelto ni estadísticas), y el jefe final de la run (no una élite de su escalón) suma 'final' tesoros más. remix 8.39 (el usuario: que el jefe 'haga enhance de su juego, sin caer en repetitivo'; curar, revivir o copiar está bien si el jefe además amenaza, lo que no quiere es una guerra de desgaste sin peligro): fuera solo los que repiten sin amenazar (Shadowcasting 101, Ring of Refreshment), y como mucho uno de 'sustain'.",
+  "withheld": ["GILA_852b", "TRLA_807", "DALA_738", "GILA_901", "ULDA_045", "LOOTA_800", "DALA_748", "LOOTA_802", "LOOTA_801", "LOOTA_803", "GILA_813", "ULDA_103", "ULDA_508", "ULDA_042", "DALA_736", "LOOTA_833", "DALA_712", "GILA_910", "DALA_701", "DALA_720", "PVPDR_AV_Passive03", "DALA_737", "GILA_607", "PVPDR_TSC_Passive2", "PVPDR_TSC_Passive4", "PVPDR_BAR_Passive25", "GILA_812", "PVPDR_AV_Passive04", "PVPDR_AV_Passive30", "PVPDR_SW_Passive20", "DALA_700", "ULDA_603", "DALA_909", "PVPDR_TSC_Passive3", "DALA_716", "PVPDR_BAR_Passive04"],
+  "reasons": {
+   "PVPDR_BAR_Passive04": "Radiant Aegis (remix 8.88): un escudo en cada esbirro del jefe, demasiado para el jugador.",
+   "PVPDR_TSC_Passive3": "Salvage Kit (remix 8.57): Piezas de repuesto al azar, fuera del plan del jefe, y nada en un mazo sin Mecas.",
+   "DALA_716": "Starship Hangar (remix 8.57): no hace nada en un mazo sin Naves estelares.",
+   "PVPDR_SW_Passive20": "Ever-Changing Elixir (+2, remix 8.44 la que queda): transforma sus esbirros en otros al azar.",
+   "DALA_700": "Party Portal (remix 8.44): cada hechizo le invoca un esbirro al azar, ajeno a su plan.",
+   "ULDA_603": "Confiscated Goods (remix 8.44): armas al azar, ajenas a su plan.",
+   "DALA_909": "Desperate Hour (remix 8.44): solo defiende (le limpia la mesa al jugador al bajar de 10); nada de guerras de desgaste.",
+   "GILA_852b": "War Echoes: solo del jugador (RemixRelics.PlayerOnly).",
+   "TRLA_807": "Grave Echoes (remix 9.21): solo del jugador (RemixRelics.PlayerOnly).",
+   "DALA_738": "A Prince's Ring: cambia el poder de héroe propio del jefe por uno de Caballero de la Muerte.",
+   "GILA_901": "Chaotic Power: cada turno cambia el poder del jefe por uno básico; el jefe pierde el suyo.",
+   "ULDA_045": "Primordial Bulwark: niega el golpe letal del jugador y le hace 20 de daño.",
+   "LOOTA_800": "Potion of Vitality: duplica la vida del jefe (200 o más en la final).",
+   "DALA_748": "Elixir of Vile: con la vida de un jefe, sus hechizos salen casi gratis.",
+   "LOOTA_802": "Justicar's Ring: deja el poder del jefe en (0); queda al costo impreso.",
+   "LOOTA_801": "Crystal Gem: un cristal de maná más, encima de --boss-mana (el ritmo del jefe lo manda --boss-mana).",
+   "LOOTA_803": "Scepter of Summoning: con --boss-mana el jefe baja esbirros de 7 a 10 en su turno 2 (sims 8.19: letal antes del turno 4).",
+   "GILA_813": "Expedite: todos sus esbirros cuestan (1) menos, encima de --boss-mana.",
+   "ULDA_103": "Alchemist's Stone: abarata la mano en cadena, encima de --boss-mana.",
+   "ULDA_508": "Robes of Diminishing: sus hechizos robados cuestan (0); en las sims 8.19 el jefe lanzó 5 hechizos en su turno 1.",
+   "ULDA_042": "Darklight Torch: el poder de un jefe está hecho para una vez por turno; en las sims 8.19 Octosari lo usó sin fin hasta desbordar la vida del jugador.",
+   "DALA_736": "Stargazing: dos veces por turno el poder de un jefe, hecho para una vez.",
+   "LOOTA_833": "Mysterious Tome: 3 secretos al azar de cualquier clase (Ragnaros jugó Snake Trap, Sacred Trial y Getaway Kodo).",
+   "DALA_712": "Arcane Rain: un hechizo al azar por turno, fuera del plan del jefe.",
+   "GILA_910": "Evolution: cada esbirro jugado pasa a uno al azar; el mazo deja de ser el suyo.",
+   "DALA_701": "Hand Roulette: transforma cartas de su mano en otras al azar.",
+   "DALA_720": "Call of Legends: lo que invoca pasa a legendarios al azar.",
+   "PVPDR_AV_Passive03": "Ring of Phaseshifting: legendarios al azar a la mano.",
+   "DALA_737": "Resourcefulness: un arma al azar, de cualquier clase.",
+   "GILA_607": "Pillage the Fallen: armas al azar, de cualquier clase.",
+   "PVPDR_TSC_Passive2": "Coil Casting: hechizos al azar a la mano.",
+   "PVPDR_TSC_Passive4": "Beckoning Bicorn: Patches en un mazo que no es de piratas.",
+   "PVPDR_BAR_Passive25": "Divine Illumination: Descubrir cartas fuera del plan.",
+   "GILA_812": "Spoils of War: copias de los esbirros del jugador en su mano.",
+   "PVPDR_AV_Passive04": "Shadowcasting 101: deja una copia 1/1 a (1) de su primer esbirro cada turno; el jefe repite su esbirro grande cada turno por 1 de maná (el usuario: artificial y tedioso).",
+   "PVPDR_AV_Passive30": "Ring of Refreshment: el poder del jefe se renueva con cada hechizo; lo repite varias veces por turno (como Stargazing)."
+  },
+  "prefer": ["LOOTA_804", "LOOTA_846", "LOOTA_845", "GILA_415", "DALA_722", "PVPDR_BAR_Passive01", "PVPDR_REV_Passive2", "DALA_731", "PVPDR_SW_Passive_04", "GILA_814", "ULDA_046", "ULDA_005"],
+  "aboutPrefer": "Primero estos (en un orden sorteado entre ellos): los que hacen más fuertes las jugadas del jefe y aprietan al jugador. Small Backpacks y Rally the Troops roban; Ring of Haste, Meek Mastery y Rocket Backpacks dan tempo; Battle Totem, Battle Echo, Totem of the Dead, Lunar Signet y Mummy Magic le sacan más a cada esbirro; Caltrops y Band of Bees disputan la mesa. Ninguno es solo defensa, estadística suelta o daño a la cara. remix 8.44: Rocket Backpacks es la de Dalaran (DALA_731; la copia de Duelos, PVPDR_SCH_Passive11, se quitó). Glyph of Warding sale de aquí (frena al jugador, no mejora al jefe) y queda en el pool.",
+  "minRound": {"PVPDR_AV_Passive23": 7},
+  "aboutMinRound": "remix 8.49 (el usuario 15/12: Bronze Signet le da demasiado al jefe, cada esbirro que roba se copia a su mano): la primera ronda en que un jefe puede tener cada tesoro. Bronze Signet sale de 'prefer' y solo la tiene un jefe de la ronda 7 en adelante (incluye la final). No toca las ofertas de reliquias del jugador. Lo aplica RunBossPower.TakeTreasures.",
+  "sustain": ["DALA_728", "GILA_506", "PVPDR_BAR_Passive24", "GILA_805", "ULDA_208", "PVPDR_BAR_Passive06"],
+  "aboutSustain": "remix 8.39: los que sobre todo curan, suman vida o armadura (Recycling, First Aid Kit, Invigorating Light, Entrenchment) o solo defienden (Titanic Ring, Hold the Line). Están bien si el jefe además amenaza, pero no deben mandar: un jefe lleva como mucho uno de esta lista, nunca de 'prefer', y el resto de sus tesoros son de amenaza (primero 'prefer'). Así la pelea no se vuelve una guerra de desgaste. Lo aplica RunBossPower.TakeTreasures.",
+  "swarm": {"tags": ["totem", "token"], "withheld": ["ULDA_046"], "instead": ["LOOTA_824"]},
+  "aboutSwarm": "remix 8.44 (el usuario 13/12, Disidra Stormglory): un jefe cuyo mazo llena la mesa de esbirros chicos (tótems, fichas: el tag activo de su mazo) nunca recibe Band of Bees (todo lo de coste 2 o menos venenoso); en su lugar toma primero Khadgar's Scrying Orb (hechizos 1 menos), fuerte y sin escalar por esbirro. El resto de los jefes la sigue teniendo en prefer. Lo aplica RunBossPower.TakeTreasures (treasureSwarm). Los tesoros de clase (reliquias de una clase) nunca van a un jefe.",
+  "final": 2,
+  "aboutFinal": "Tesoros de más del jefe final de la run (su ronda, nunca una élite del mismo escalón ni la pelea opcional): queda claramente por encima del élite más duro."
+ }
+}

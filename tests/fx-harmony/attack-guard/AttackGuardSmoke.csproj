@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The remix's attack-guard smoke (8.23 bug 23) and its client doubles live in their own assembly: upstream's spell
+       startup guard smoke (#342) declares doubles of the same client types (Actor, Card, SpellController) in the suite's. -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType><TargetFramework>net48</TargetFramework><LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../plugin/NativeAttackGuard.cs;../../../plugin/BugMarkRules.cs" LinkBase="plugin" />
+    <PackageDownload Include="MonoMod.RuntimeDetour" Version="[22.1.29.1]" />
+    <PackageDownload Include="MonoMod.Utils" Version="[22.1.29.1]" />
+    <PackageDownload Include="Mono.Cecil" Version="[0.10.4]" />
+    <PackageDownload Include="HarmonyX" Version="[2.9.0]" />
+    <Reference Include="0Harmony"><HintPath>$([MSBuild]::EnsureTrailingSlash('$(NuGetPackageRoot)'))harmonyx/2.9.0/lib/net35/0Harmony.dll</HintPath></Reference>
+    <Reference Include="Mono.Cecil"><HintPath>$([MSBuild]::EnsureTrailingSlash('$(NuGetPackageRoot)'))mono.cecil/0.10.4/lib/net35/Mono.Cecil.dll</HintPath></Reference>
+    <Reference Include="MonoMod.Utils"><HintPath>$([MSBuild]::EnsureTrailingSlash('$(NuGetPackageRoot)'))monomod.utils/22.1.29.1/lib/net35/MonoMod.Utils.dll</HintPath></Reference>
+    <Reference Include="MonoMod.RuntimeDetour"><HintPath>$([MSBuild]::EnsureTrailingSlash('$(NuGetPackageRoot)'))monomod.runtimedetour/22.1.29.1/lib/net35/MonoMod.RuntimeDetour.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

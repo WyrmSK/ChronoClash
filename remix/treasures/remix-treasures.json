@@ -1,0 +1,1176 @@
+{
+ "schemaVersion": 1,
+ "about": "Tesoros pasivos propios del remix (engine/.../Adventures/DungeonRun/RemixTreasures.cs y RemixRelics.cs). \"passive\": los multiplicadores, que make_remix.py suma con --remix-treasures. \"relics\": las reliquias de remix 8.4, que suma con --remix-relics. Cada uno usa la cara (arte) de una carta del cliente que ninguna run juega; \"name\" es el nombre del cliente. El plugin le pone el título (\"title\", solo las reliquias) y el texto (\"text\") del remix por CardDefOverride, desde \"relicFaces\" de la definición. \"playerOnly\": un jefe nunca la tiene. Detalle en remix/treasures/remix-treasures.md.",
+ "passive": [
+  {
+   "id": "DALA_740",
+   "name": "Wondrous Wisdomball",
+   "remix": "The first spell you cast each turn is cast twice.",
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first spell you cast each turn is cast twice.",
+    "esES": "<b>Pasivo</b>\nEl primer hechizo que lanzas cada turno se lanza dos veces.",
+    "esMX": "<b>Pasivo</b>\nEl primer hechizo que lanzas cada turno se lanza dos veces."
+   }
+  },
+  {
+   "id": "TRLA_804",
+   "name": "Everlasting Devotion",
+   "remix": "After you summon a minion, summon a copy of it (twice per turn).",
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you summon a minion, summon a copy of it. <i>(Twice per turn.)</i>",
+    "esES": "<b>Pasivo</b>\nDespués de que invoques un esbirro, invoca una copia de él. <i>(Dos por turno).</i>",
+    "esMX": "<b>Pasivo</b>\nDespués de que invoques un esbirro, invoca una copia de él. <i>(Dos por turno).</i>"
+   }
+  },
+  {
+   "id": "TRLA_802",
+   "name": "Favor of the Gods",
+   "remix": "After you give a friendly minion stats, give the same to your other minions of its type.",
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you give a friendly minion stats, give the same to your other minions of its type.",
+    "esES": "<b>Pasivo</b>\nDespués de que des estadísticas a un esbirro aliado, dales lo mismo a tus otros esbirros de su tipo.",
+    "esMX": "<b>Pasivo</b>\nDespués de que des estadísticas a un esbirro aliado, dales lo mismo a tus otros esbirros de su tipo."
+   }
+  },
+  {
+   "id": "TRLA_809",
+   "name": "Windfall Blessing",
+   "remix": "Your 1-Cost minions have +2/+2.",
+   "text": {
+    "enUS": "<b>Passive</b>\nYour 1-Cost minions have +2/+2.",
+    "esES": "<b>Pasivo</b>\nTus esbirros de coste 1 tienen +2/+2.",
+    "esMX": "<b>Pasivo</b>\nTus esbirros de costo 1 tienen +2/+2."
+   }
+  },
+  {
+   "id": "TRLA_801",
+   "name": "Sacred Ritual",
+   "remix": "Your spells deal double damage.",
+   "text": {
+    "enUS": "<b>Passive</b>\nYour spells deal double damage.",
+    "esES": "<b>Pasivo</b>\nTus hechizos infligen el doble de daño.",
+    "esMX": "<b>Pasivo</b>\nTus hechizos infligen el doble de daño."
+   }
+  },
+  {
+   "id": "PVPDR_BAR_Passive09",
+   "name": "Conduit of the Storms",
+   "textOnly": true,
+   "remix": "While you are Overloaded on your turn, +2 Attack: at its start, or as soon as you Overload.",
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever you're <b>Overloaded</b> on your turn, your hero has +2 Attack that turn.",
+    "esES": "<b>Pasivo</b>\nSi tienes <b>Sobrecarga</b> en tu turno, tu héroe tiene +2 p. de ataque ese turno.",
+    "esMX": "<b>Pasivo</b>\nSi tienes <b>Sobrecarga</b> en tu turno, tu héroe tiene +2 de Ataque ese turno."
+   }
+  },
+  {
+   "id": "PVPDR_BAR_Passive22",
+   "name": "Firekeeper's Idol",
+   "textOnly": true,
+   "remix": "After you cast a Fire spell, summon a 2/2 Elemental with Rush.",
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you cast a Fire spell, summon a 2/2 Elemental with <b>Rush</b>.",
+    "esES": "<b>Pasivo</b>\nDespués de que lances un hechizo de Fuego, invoca un elemental 2/2 con <b>Embestir</b>.",
+    "esMX": "<b>Pasivo</b>\nDespués de que lances un hechizo de Fuego, invoca un elemental 2/2 con <b>Acometida</b>."
+   }
+  },
+  {
+   "id": "PVPDR_BAR_Passive15",
+   "name": "Spreading Saplings",
+   "textOnly": true,
+   "remix": "After you cast a Nature spell, summon a 1/1 Sapling with Rush.",
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you cast a Nature spell, summon a 1/1 Sapling with <b>Rush</b>.",
+    "esES": "<b>Pasivo</b>\nDespués de que lances un hechizo de Naturaleza, invoca un arbolito 1/1 con <b>Embestir</b>.",
+    "esMX": "<b>Pasivo</b>\nDespués de que lances un hechizo de Naturaleza, invoca un arbolito 1/1 con <b>Acometida</b>."
+   }
+  },
+  {
+   "id": "LOOTA_802",
+   "name": "Justicar's Ring",
+   "textOnly": true,
+   "remix": "Your Hero Power is upgraded and costs (1) less (9.22: it was set to (1), or to (0) with no upgrade).",
+   "text": {
+    "enUS": "<b>Passive</b>\nYour Hero Power is upgraded and costs (1) less.",
+    "esES": "<b>Pasivo</b>\nTu poder de héroe se mejora y cuesta (1) menos.",
+    "esMX": "<b>Pasivo</b>\nTu Poder de héroe se mejora y cuesta (1) menos."
+   }
+  }
+ ],
+ "relics": [
+  {
+   "id": "TRLA_805",
+   "name": "Pact with the Loa",
+   "title": {
+    "enUS": "Pact of Rebirth",
+    "esES": "Pacto de renacer",
+    "esMX": "Pacto de renacer"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first minion you play each turn has <b>Reborn</b>.",
+    "esES": "<b>Pasivo</b>\nEl primer esbirro que juegas cada turno tiene <b>Renacer</b>.",
+    "esMX": "<b>Pasivo</b>\nEl primer esbirro que juegas cada turno tiene <b>Renacer</b>."
+   }
+  },
+  {
+   "id": "DALA_720",
+   "name": "Swampqueen's Call",
+   "title": {
+    "enUS": "Call of Legends",
+    "esES": "Llamado de leyendas",
+    "esMX": "Llamado de leyendas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nEach minion you summon (not played from your hand or by your Hero Power) becomes a random <b>Legendary</b> minion.",
+    "esES": "<b>Pasivo</b>\nCada esbirro que invocas (no jugado desde tu mano ni con tu Poder de héroe) se transforma en un esbirro <b>legendario</b> aleatorio.",
+    "esMX": "<b>Pasivo</b>\nCada esbirro que invocas (no jugado desde tu mano ni con tu Poder de héroe) se transforma en un esbirro <b>legendario</b> aleatorio."
+   }
+  },
+  {
+   "id": "DALA_722",
+   "name": "Annoy-o Horn",
+   "title": {
+    "enUS": "Battle Echo",
+    "esES": "Eco de grito",
+    "esMX": "Eco de grito"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play a <b>Battlecry</b> minion, another random friendly minion's <b>Battlecry</b> triggers.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues un esbirro con <b>Grito de batalla</b>, se activa el <b>Grito de batalla</b> de otro esbirro aliado aleatorio.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues un esbirro con <b>Grito de batalla</b>, se activa el <b>Grito de batalla</b> de otro esbirro aliado aleatorio."
+   }
+  },
+  {
+   "id": "GILA_602",
+   "name": "Victorious Rally",
+   "title": {
+    "enUS": "Vanguard",
+    "esES": "Vanguardia",
+    "esMX": "Vanguardia"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour minions have +1/+1 and <b>Rush</b>.",
+    "esES": "<b>Pasivo</b>\nTus esbirros tienen +1/+1 y <b>Embestir</b>.",
+    "esMX": "<b>Pasivo</b>\nTus esbirros tienen +1/+1 y <b>Acometida</b>."
+   }
+  },
+  {
+   "id": "GILA_812",
+   "name": "Bestiary",
+   "title": {
+    "enUS": "Spoils of War",
+    "esES": "Botín de guerra",
+    "esMX": "Botín de guerra"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhen one of your minions kills an enemy minion, add a 1/1 copy of it to your hand. It costs half as much (rounded up).",
+    "esES": "<b>Pasivo</b>\nCuando uno de tus esbirros mata a un esbirro enemigo, añade a tu mano una copia 1/1 de él. Cuesta la mitad (redondeando hacia arriba).",
+    "esMX": "<b>Pasivo</b>\nCuando uno de tus esbirros mata a un esbirro enemigo, agrega a tu mano una copia 1/1 de él. Cuesta la mitad (redondeando hacia arriba)."
+   }
+  },
+  {
+   "id": "TRLA_803",
+   "name": "Fortified Spirit",
+   "title": {
+    "enUS": "Field Hospital",
+    "esES": "Hospital de campaña",
+    "esMX": "Hospital de campaña"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the end of each turn, restore your minions to full Health.",
+    "esES": "<b>Pasivo</b>\nAl final de cada turno, restaura toda la Salud de tus esbirros.",
+    "esMX": "<b>Pasivo</b>\nAl final de cada turno, restaura toda la Salud de tus esbirros."
+   }
+  },
+  {
+   "id": "DALA_702",
+   "name": "Gnomish Army Knife",
+   "title": {
+    "enUS": "Mutation",
+    "esES": "Mutación",
+    "esMX": "Mutación"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour minions gain a random keyword as they enter play.",
+    "esES": "<b>Pasivo</b>\nTus esbirros obtienen una palabra clave aleatoria al entrar en juego.",
+    "esMX": "<b>Pasivo</b>\nTus esbirros obtienen una palabra clave aleatoria al entrar en juego."
+   }
+  },
+  {
+   "id": "GILA_910",
+   "name": "Puzzle Box",
+   "title": {
+    "enUS": "Evolution",
+    "esES": "Evolución",
+    "esMX": "Evolución"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play a minion, transform it into a random one that costs (1) more.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues un esbirro, transfórmalo en uno aleatorio que cueste (1) más.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues un esbirro, transfórmalo en uno aleatorio que cueste (1) más."
+   }
+  },
+  {
+   "id": "DALA_701",
+   "name": "The Box",
+   "title": {
+    "enUS": "Hand Roulette",
+    "esES": "Ruleta de mano",
+    "esMX": "Ruleta de mano"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the start of your turn, transform a random card in your hand into one that costs more. It keeps its Cost.",
+    "esES": "<b>Pasivo</b>\nAl comienzo de tu turno, transforma una carta aleatoria de tu mano en una que cueste más. Conserva su coste.",
+    "esMX": "<b>Pasivo</b>\nAl comienzo de tu turno, transforma una carta aleatoria de tu mano en una que cueste más. Conserva su costo."
+   }
+  },
+  {
+   "id": "GILA_901",
+   "name": "Chaos Theory",
+   "title": {
+    "enUS": "Chaotic Power",
+    "esES": "Poder caótico",
+    "esMX": "Poder caótico"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the start of your turn, your Hero Power becomes another class's basic one.",
+    "esES": "<b>Pasivo</b>\nAl comienzo de tu turno, tu Poder de héroe pasa a ser el básico de otra clase.",
+    "esMX": "<b>Pasivo</b>\nAl comienzo de tu turno, tu Poder de héroe pasa a ser el básico de otra clase."
+   }
+  },
+  {
+   "id": "DALA_712",
+   "name": "Orb of the Untold",
+   "title": {
+    "enUS": "Arcane Rain",
+    "esES": "Lluvia arcana",
+    "esMX": "Lluvia arcana"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the end of your turn, cast a random spell that costs as much as your Mana Crystals.",
+    "esES": "<b>Pasivo</b>\nAl final de tu turno, lanza un hechizo aleatorio que cueste lo mismo que tus Cristales de maná.",
+    "esMX": "<b>Pasivo</b>\nAl final de tu turno, lanza un hechizo aleatorio que cueste lo mismo que tus Cristales de maná."
+   }
+  },
+  {
+   "id": "GILA_852b",
+   "name": "Militia Horn",
+   "title": {
+    "enUS": "War Echoes",
+    "esES": "Ecos de guerra",
+    "esMX": "Ecos de guerra"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhen a <b>Battlecry</b> minion is summoned on your side (not played), its <b>Battlecry</b> triggers. <i>(5 per turn.)</i>",
+    "esES": "<b>Pasivo</b>\nCuando se invoca de tu lado un esbirro con <b>Grito de batalla</b> (no jugado), se activa su <b>Grito de batalla</b>. <i>(5 por turno).</i>",
+    "esMX": "<b>Pasivo</b>\nCuando se invoca de tu lado un esbirro con <b>Grito de batalla</b> (no jugado), se activa su <b>Grito de batalla</b>. <i>(5 por turno).</i>"
+   },
+   "playerOnly": true
+  },
+  {
+   "id": "TRLA_807",
+   "name": "Boon Reaper",
+   "title": {
+    "enUS": "Grave Echoes",
+    "esES": "Ecos de tumba",
+    "esMX": "Ecos de tumba"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhen a <b>Deathrattle</b> minion is summoned on your side (not played), its <b>Deathrattle</b> triggers. <i>(5 per turn.)</i>",
+    "esES": "<b>Pasivo</b>\nCuando se invoca de tu lado un esbirro con <b>Último aliento</b> (no jugado), se activa su <b>Último aliento</b>. <i>(5 por turno).</i>",
+    "esMX": "<b>Pasivo</b>\nCuando se invoca de tu lado un esbirro con <b>Último aliento</b> (no jugado), se activa su <b>Último aliento</b>. <i>(5 por turno).</i>"
+   },
+   "playerOnly": true
+  },
+  {
+   "id": "DALA_706",
+   "name": "EVIL Propaganda",
+   "n": 121,
+   "title": {
+    "enUS": "E.V.I.L. Promotion",
+    "esES": "Ascenso de la M.A.L.",
+    "esMX": "Ascenso de la M.A.L."
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour <b>Lackeys</b> have +1/+1.",
+    "esES": "<b>Pasivo</b>\nTus <b>lacayos</b> tienen +1/+1.",
+    "esMX": "<b>Pasivo</b>\nTus <b>lacayos</b> tienen +1/+1."
+   }
+  },
+  {
+   "id": "DALA_711",
+   "name": "Dreamgrove Ring",
+   "n": 122,
+   "title": {
+    "enUS": "Twin Paths",
+    "esES": "Senderos gemelos",
+    "esMX": "Senderos gemelos"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour <b>Choose One</b> cards have both effects combined.",
+    "esES": "<b>Pasivo</b>\nTus cartas de <b>Elige una</b> tienen ambos efectos combinados.",
+    "esMX": "<b>Pasivo</b>\nTus cartas de <b>Elige una</b> tienen ambos efectos combinados."
+   }
+  },
+  {
+   "id": "DALA_700",
+   "name": "Continuum Collider",
+   "n": 123,
+   "title": {
+    "enUS": "Party Portal",
+    "esES": "Portal festivo",
+    "esMX": "Portal festivo"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you cast a spell, summon a random minion of the same Cost.",
+    "esES": "<b>Pasivo</b>\nDespués de que lances un hechizo, invoca un esbirro aleatorio del mismo coste.",
+    "esMX": "<b>Pasivo</b>\nDespués de que lances un hechizo, invoca un esbirro aleatorio del mismo costo."
+   }
+  },
+  {
+   "id": "ULDA_304",
+   "name": "Staff of Renewal",
+   "n": 124,
+   "title": {
+    "enUS": "Blessing of Elune",
+    "esES": "Bendición de Elune",
+    "esMX": "Bendición de Elune"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour healing is doubled.",
+    "esES": "<b>Pasivo</b>\nTu sanación se duplica.",
+    "esMX": "<b>Pasivo</b>\nTu sanación se duplica."
+   }
+  },
+  {
+   "id": "ULDA_036",
+   "name": "LOCUUUUSTS!!!",
+   "n": 125,
+   "title": {
+    "enUS": "Mother of Sand",
+    "esES": "Madre de la arena",
+    "esMX": "Madre de la arena"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you <b>Overload</b>, summon a 3/1 Dust Devil.",
+    "esES": "<b>Pasivo</b>\nDespués de que apliques <b>Sobrecarga</b>, invoca un Diablo de polvo 3/1.",
+    "esMX": "<b>Pasivo</b>\nDespués de que apliques <b>Sobrecarga</b>, invoca un Diablo de polvo 3/1."
+   }
+  },
+  {
+   "id": "ULDA_503",
+   "name": "Advanced Targeting Monocle",
+   "n": 126,
+   "title": {
+    "enUS": "Finishing Blow",
+    "esES": "Golpe de gracia",
+    "esMX": "Golpe de gracia"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the end of your turn, deal 2 damage to the enemy with the lowest Health.",
+    "esES": "<b>Pasivo</b>\nAl final de tu turno, inflige 2 p. de daño al enemigo con menos salud.",
+    "esMX": "<b>Pasivo</b>\nAl final de tu turno, inflige 2 p. de daño al enemigo con menos salud."
+   }
+  },
+  {
+   "id": "ULDA_603",
+   "name": "Friendly Smith",
+   "n": 127,
+   "title": {
+    "enUS": "Confiscated Goods",
+    "esES": "Bienes confiscados",
+    "esMX": "Bienes confiscados"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play 4 minions, equip a random weapon.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues 4 esbirros, equipa un arma aleatoria.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues 4 esbirros, equipa un arma aleatoria."
+   }
+  },
+  {
+   "id": "ULDA_006",
+   "name": "Book of the Dead",
+   "n": 128,
+   "title": {
+    "enUS": "Together Forever",
+    "esES": "Juntos para siempre",
+    "esMX": "Juntos para siempre"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhen a friendly minion dies, shuffle a copy of it into your deck. When you draw it, draw a card.",
+    "esES": "<b>Pasivo</b>\nCuando un esbirro aliado muere, baraja una copia de él en tu mazo. Cuando la robes, roba una carta.",
+    "esMX": "<b>Pasivo</b>\nCuando un esbirro aliado muere, baraja una copia de él en tu mazo. Cuando la robes, roba una carta."
+   }
+  },
+  {
+   "id": "ULDA_004",
+   "name": "Canopic Jars",
+   "n": 129,
+   "title": {
+    "enUS": "From the Swamp",
+    "esES": "Desde el pantano",
+    "esMX": "Desde el pantano"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever an enemy minion dies, summon a 1/3 Zombie.",
+    "esES": "<b>Pasivo</b>\nSiempre que un esbirro enemigo muera, invoca un zombi 1/3.",
+    "esMX": "<b>Pasivo</b>\nSiempre que un esbirro enemigo muera, invoca un zombi 1/3."
+   }
+  },
+  {
+   "id": "ULDA_118",
+   "name": "Flex-plosion",
+   "n": 130,
+   "title": {
+    "enUS": "Uncontrollable Energy",
+    "esES": "Energía incontrolable",
+    "esMX": "Energía incontrolable"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you cast a spell, deal 1 damage to all enemies.",
+    "esES": "<b>Pasivo</b>\nDespués de que lances un hechizo, inflige 1 p. de daño a todos los enemigos.",
+    "esMX": "<b>Pasivo</b>\nDespués de que lances un hechizo, inflige 1 p. de daño a todos los enemigos."
+   }
+  },
+  {
+   "id": "DALA_708",
+   "name": "Untold Splendor",
+   "n": 131,
+   "title": {
+    "enUS": "Made of Coins",
+    "esES": "Hecho de monedas",
+    "esMX": "Hecho de monedas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever your hero takes damage, add a Coin to your hand.",
+    "esES": "<b>Pasivo</b>\nSiempre que tu héroe reciba daño, añade una moneda a tu mano.",
+    "esMX": "<b>Pasivo</b>\nSiempre que tu héroe reciba daño, agrega una moneda a tu mano."
+   }
+  },
+  {
+   "id": "ULDA_307",
+   "name": "Bauble of Beetles",
+   "n": 132,
+   "title": {
+    "enUS": "Plaguebringer",
+    "esES": "Portador de plagas",
+    "esMX": "Portador de plagas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour spells cost (2) less and have <b>Overload</b>: (1).",
+    "esES": "<b>Pasivo</b>\nTus hechizos cuestan (2) menos y tienen <b>Sobrecarga</b>: (1).",
+    "esMX": "<b>Pasivo</b>\nTus hechizos cuestan (2) menos y tienen <b>Sobrecarga</b>: (1)."
+   }
+  },
+  {
+   "id": "DALA_907",
+   "name": "Recruit a Veteran",
+   "n": 133,
+   "title": {
+    "enUS": "Scarred Veterans",
+    "esES": "Veteranos marcados",
+    "esMX": "Veteranos marcados"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour damaged minions have +2 Attack.",
+    "esES": "<b>Pasivo</b>\nTus esbirros dañados tienen +2 de ataque.",
+    "esMX": "<b>Pasivo</b>\nTus esbirros dañados tienen +2 de ataque."
+   }
+  },
+  {
+   "id": "DALA_906",
+   "name": "Round of Drinks",
+   "n": 134,
+   "title": {
+    "enUS": "Overflowing Chalice",
+    "esES": "Cáliz rebosante",
+    "esMX": "Cáliz rebosante"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the end of your turn, give a random friendly minion +1/+1 for each unspent Mana Crystal.",
+    "esES": "<b>Pasivo</b>\nAl final de tu turno, otorga +1/+1 a un esbirro aliado aleatorio por cada Cristal de maná sin gastar.",
+    "esMX": "<b>Pasivo</b>\nAl final de tu turno, otorga +1/+1 a un esbirro aliado aleatorio por cada Cristal de maná sin gastar."
+   }
+  },
+  {
+   "id": "DALA_914",
+   "name": "The Upper Hand",
+   "n": 135,
+   "title": {
+    "enUS": "Quick Hands",
+    "esES": "Manos rápidas",
+    "esMX": "Manos rápidas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play your 3rd card in a turn (and each 3rd after), draw a card.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues tu 3.ª carta en un turno (y cada 3.ª después), roba una carta.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues tu 3.ª carta en un turno (y cada 3.ª después), roba una carta."
+   }
+  },
+  {
+   "id": "DALA_909",
+   "name": "You're All Fired!",
+   "n": 136,
+   "title": {
+    "enUS": "Desperate Hour",
+    "esES": "Hora desesperada",
+    "esMX": "Hora desesperada"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nOnce per game, when your hero drops below 10 Health, destroy all enemy minions.",
+    "esES": "<b>Pasivo</b>\nUna vez por partida, cuando tu héroe baje de 10 de salud, destruye a todos los esbirros enemigos.",
+    "esMX": "<b>Pasivo</b>\nUna vez por partida, cuando tu héroe baje de 10 de salud, destruye a todos los esbirros enemigos."
+   }
+  },
+  {
+   "id": "ULDA_019",
+   "name": "Pack Mule",
+   "n": 137,
+   "title": {
+    "enUS": "Explorer's Satchel",
+    "esES": "Morral de explorador",
+    "esMX": "Morral de explorador"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhen you <b>Discover</b> a card, also add another of the offered cards to your hand.",
+    "esES": "<b>Pasivo</b>\nCuando <b>descubras</b> una carta, añade también a tu mano otra de las cartas ofrecidas.",
+    "esMX": "<b>Pasivo</b>\nCuando <b>descubras</b> una carta, agrega también a tu mano otra de las cartas ofrecidas."
+   }
+  },
+  {
+   "id": "DALA_721",
+   "name": "Duplatransmogrifier",
+   "n": 138,
+   "title": {
+    "enUS": "Mirror Legion",
+    "esES": "Legión de espejos",
+    "esMX": "Legión de espejos"
+   },
+   "text": {
+    "enUS": "Summon a copy of each friendly minion.",
+    "esES": "Invoca una copia de cada esbirro aliado.",
+    "esMX": "Invoca una copia de cada esbirro aliado."
+   },
+   "active": true
+  },
+  {
+   "id": "ULDA_407",
+   "name": "Tracking Device",
+   "n": 139,
+   "title": {
+    "enUS": "Sharpshooter's Scope",
+    "esES": "Mira de tirador",
+    "esMX": "Mira de tirador"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour Hero Power can target minions.",
+    "esES": "<b>Pasivo</b>\nTu Poder de héroe puede tener esbirros como objetivo.",
+    "esMX": "<b>Pasivo</b>\nTu Poder de héroe puede tener esbirros como objetivo."
+   }
+  },
+  {
+   "id": "DALA_726",
+   "name": "Master Scheme",
+   "n": 140,
+   "title": {
+    "enUS": "Hidden Snares",
+    "esES": "Trampas ocultas",
+    "esMX": "Trampas ocultas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour <b>Secrets</b> cost (1).",
+    "esES": "<b>Pasivo</b>\nTus <b>secretos</b> cuestan (1).",
+    "esMX": "<b>Pasivo</b>\nTus <b>secretos</b> cuestan (1)."
+   }
+  },
+  {
+   "id": "ULDA_012",
+   "name": "Stone Fox Statue",
+   "n": 141,
+   "title": {
+    "enUS": "Scent of Blood",
+    "esES": "Olor a sangre",
+    "esMX": "Olor a sangre"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever an enemy minion dies, deal 1 damage to the enemy hero.",
+    "esES": "<b>Pasivo</b>\nSiempre que un esbirro enemigo muera, inflige 1 p. de daño al héroe enemigo.",
+    "esMX": "<b>Pasivo</b>\nSiempre que un esbirro enemigo muera, inflige 1 p. de daño al héroe enemigo."
+   }
+  },
+  {
+   "id": "ULDA_010",
+   "name": "Scales of Justice",
+   "n": 142,
+   "title": {
+    "enUS": "Searing Grace",
+    "esES": "Gracia abrasadora",
+    "esMX": "Gracia abrasadora"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever you restore Health, deal 2 damage to a random enemy.",
+    "esES": "<b>Pasivo</b>\nSiempre que restaures salud, inflige 2 p. de daño a un enemigo aleatorio.",
+    "esMX": "<b>Pasivo</b>\nSiempre que restaures salud, inflige 2 p. de daño a un enemigo aleatorio."
+   }
+  },
+  {
+   "id": "ULDA_306",
+   "name": "Stolen Titan Secrets",
+   "n": 143,
+   "title": {
+    "enUS": "Stolen Thoughts",
+    "esES": "Pensamientos robados",
+    "esMX": "Pensamientos robados"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the start of your turn, add a copy of a random card in your opponent's deck to your hand.",
+    "esES": "<b>Pasivo</b>\nAl comienzo de tu turno, añade a tu mano una copia de una carta aleatoria del mazo de tu oponente.",
+    "esMX": "<b>Pasivo</b>\nAl comienzo de tu turno, agrega a tu mano una copia de una carta aleatoria del mazo de tu oponente."
+   }
+  },
+  {
+   "id": "DALA_714",
+   "name": "THE... Candles?",
+   "n": 144,
+   "title": {
+    "enUS": "Umbral Pact",
+    "esES": "Pacto umbrío",
+    "esMX": "Pacto umbrío"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first Shadow spell you cast each turn deals 2 damage to the enemy hero and restores 2 Health to yours.",
+    "esES": "<b>Pasivo</b>\nEl primer hechizo de Sombra que lanzas cada turno inflige 2 p. de daño al héroe enemigo y restaura 2 de salud al tuyo.",
+    "esMX": "<b>Pasivo</b>\nEl primer hechizo de Sombra que lanzas cada turno inflige 2 p. de daño al héroe enemigo y restaura 2 de salud al tuyo."
+   }
+  },
+  {
+   "id": "ULDA_406",
+   "name": "Murky's Battle Horn",
+   "n": 145,
+   "title": {
+    "enUS": "Shieldmaster's Rebuke",
+    "esES": "Reprimenda del maestro escudero",
+    "esMX": "Reprimenda del maestro escudero"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever you gain Armor, deal 1 damage to the enemy with the lowest Health.",
+    "esES": "<b>Pasivo</b>\nSiempre que ganes armadura, inflige 1 p. de daño al enemigo con menos salud.",
+    "esMX": "<b>Pasivo</b>\nSiempre que ganes armadura, inflige 1 p. de daño al enemigo con menos salud."
+   }
+  },
+  {
+   "id": "ULDA_502",
+   "name": "Finley's Pith Helmet",
+   "n": 146,
+   "title": {
+    "enUS": "Gatekeeper's Plate",
+    "esES": "Coraza del guardián",
+    "esMX": "Coraza del guardián"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play a <b>Taunt</b> minion, gain 3 Armor.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues un esbirro con <b>Provocar</b>, obtienes 3 de armadura.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues un esbirro con <b>Provocar</b>, obtienes 3 de armadura."
+   }
+  },
+  {
+   "id": "ULDA_038",
+   "name": "Explorer Retraining",
+   "n": 147,
+   "title": {
+    "enUS": "Practiced Moves",
+    "esES": "Movimientos ensayados",
+    "esMX": "Movimientos ensayados"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour <b>Combo</b> cards always have <b>Combo</b> active.",
+    "esES": "<b>Pasivo</b>\nTus cartas con <b>Combo</b> siempre tienen el <b>Combo</b> activo.",
+    "esMX": "<b>Pasivo</b>\nTus cartas con <b>Combo</b> siempre tienen el <b>Combo</b> activo."
+   }
+  },
+  {
+   "id": "DALA_903",
+   "name": "Take a Chance",
+   "n": 148,
+   "title": {
+    "enUS": "Lucky Pouch",
+    "esES": "Bolsita de la suerte",
+    "esMX": "Bolsita de la suerte"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the start of your turn, add a Coin to your hand.",
+    "esES": "<b>Pasivo</b>\nAl comienzo de tu turno, añade una moneda a tu mano.",
+    "esMX": "<b>Pasivo</b>\nAl comienzo de tu turno, agrega una moneda a tu mano."
+   }
+  },
+  {
+   "id": "DALA_717",
+   "name": "Case Study",
+   "n": 149,
+   "title": {
+    "enUS": "Scavenged Grimoire",
+    "esES": "Grimorio rescatado",
+    "esMX": "Grimorio rescatado"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever you discard a card, draw a card.",
+    "esES": "<b>Pasivo</b>\nSiempre que descartes una carta, roba una carta.",
+    "esMX": "<b>Pasivo</b>\nSiempre que descartes una carta, roba una carta."
+   }
+  },
+  {
+   "id": "ULDA_008",
+   "name": "Staff of Scales",
+   "n": 150,
+   "title": {
+    "enUS": "Shared Agony",
+    "esES": "Agonía compartida",
+    "esMX": "Agonía compartida"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nDuring your turn, whenever your hero takes damage, restore half of it <i>(rounded up)</i>.",
+    "esES": "<b>Pasivo</b>\nDurante tu turno, siempre que tu héroe reciba daño, restaura la mitad <i>(redondeado hacia arriba)</i>.",
+    "esMX": "<b>Pasivo</b>\nDurante tu turno, siempre que tu héroe reciba daño, restaura la mitad <i>(redondeado hacia arriba)</i>."
+   }
+  },
+  {
+   "id": "DALA_727",
+   "name": "Sow the Seeds",
+   "n": 151,
+   "title": {
+    "enUS": "Heart of the Grove",
+    "esES": "Corazón de la arboleda",
+    "esMX": "Corazón de la arboleda"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the end of your turn, if you control 4 or more minions, give them +1/+1.",
+    "esES": "<b>Pasivo</b>\nAl final de tu turno, si controlas 4 esbirros o más, otórgales +1/+1.",
+    "esMX": "<b>Pasivo</b>\nAl final de tu turno, si controlas 4 esbirros o más, otórgales +1/+1."
+   }
+  },
+  {
+   "id": "PVPDR_AV_Neutralt8",
+   "name": "Elemental Chaos",
+   "n": 158,
+   "title": {
+    "enUS": "Elemental Momentum",
+    "esES": "Ímpetu elemental",
+    "esMX": "Ímpetu elemental"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nIf you played an Elemental last turn, your first Elemental this turn costs (2) less.",
+    "esES": "<b>Pasivo</b>\nSi jugaste un elemental en el turno anterior, tu primer elemental de este turno cuesta (2) cristales menos.",
+    "esMX": "<b>Pasivo</b>\nSi jugaste un Elemental en el turno anterior, tu primer Elemental de este turno cuesta (2) menos."
+   }
+  },
+  {
+   "id": "PVPDR_AV_Passive31",
+   "name": "Idols of Elune",
+   "n": 159,
+   "title": {
+    "enUS": "Circle of Totems",
+    "esES": "Círculo de tótems",
+    "esMX": "Círculo de tótems"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAt the end of your turn, if you control 2 or more Totems, give your Totems +1/+1.",
+    "esES": "<b>Pasivo</b>\nAl final de tu turno, si controlas 2 tótems o más, otorga +1/+1 a tus tótems.",
+    "esMX": "<b>Pasivo</b>\nAl final de tu turno, si controlas 2 Tótems o más, otorga +1/+1 a tus Tótems."
+   }
+  },
+  {
+   "id": "PVPDR_REV_Passive4",
+   "name": "Brittle Bones",
+   "n": 160,
+   "title": {
+    "enUS": "Restless Bones",
+    "esES": "Huesos inquietos",
+    "esMX": "Huesos inquietos"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first time a friendly Undead dies each turn, summon a 1/1 Skeleton with <b>Taunt</b>. <i>(Renews on your turn.)</i>",
+    "esES": "<b>Pasivo</b>\nLa primera vez que muere un no-muerto aliado cada turno, invoca un esqueleto 1/1 con <b>Provocar</b>. <i>(Se renueva en tu turno).</i>",
+    "esMX": "<b>Pasivo</b>\nLa primera vez que muere un No-muerto aliado en cada turno, invoca un Esqueleto 1/1 con <b>Provocación</b>. <i>(Se renueva en tu turno).</i>"
+   }
+  },
+  {
+   "id": "PVPDR_TSC_Passive3",
+   "name": "Optimized Polarity",
+   "n": 161,
+   "title": {
+    "enUS": "Salvage Kit",
+    "esES": "Kit de chatarrero",
+    "esMX": "Kit de chatarrero"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first time a friendly Mech dies each turn, add a random <b>Spare Part</b> to your hand. <i>(Renews on your turn.)</i>",
+    "esES": "<b>Pasivo</b>\nLa primera vez que muere un robot aliado cada turno, añade una <b>Pieza de repuesto</b> aleatoria a tu mano. <i>(Se renueva en tu turno).</i>",
+    "esMX": "<b>Pasivo</b>\nLa primera vez que muere un Meca aliado en cada turno, agrega una <b>Pieza de repuesto</b> aleatoria a tu mano. <i>(Se renueva en tu turno).</i>"
+   }
+  },
+  {
+   "id": "DALA_716",
+   "name": "Fly-By",
+   "n": 162,
+   "title": {
+    "enUS": "Starship Hangar",
+    "esES": "Hangar de naves",
+    "esMX": "Hangar de naves"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour <b>Starship</b> costs (1) less to launch for each piece in it.",
+    "esES": "<b>Pasivo</b>\nLanzar tu <b>Nave</b> cuesta (1) cristal menos por cada pieza que tenga.",
+    "esMX": "<b>Pasivo</b>\nLanzar tu <b>Nave estelar</b> cuesta (1) menos por cada pieza que tenga."
+   }
+  },
+  {
+   "id": "PVPDR_BAR_Passive04",
+   "name": "Avenging Armaments",
+   "remix": "After you summon a minion, give it Divine Shield.",
+   "n": 163,
+   "title": {
+    "enUS": "Radiant Aegis",
+    "esES": "Égida radiante",
+    "esMX": "Égida radiante"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you summon a minion, give it <b>Divine Shield</b>.",
+    "esES": "<b>Pasivo</b>\nDespués de que invoques a un esbirro, le otorga <b>Escudo divino</b>.",
+    "esMX": "<b>Pasivo</b>\nDespués de que invoques un esbirro, le otorga <b>Escudo divino</b>."
+   }
+  },
+  {
+   "id": "PVPDR_SCH_Passive06",
+   "name": "Trade Secrets",
+   "remix": "After you play a Secret, put another random Secret into play.",
+   "n": 164,
+   "title": {
+    "enUS": "Trade Secrets",
+    "esES": "Secretos del oficio",
+    "esMX": "Secretos del oficio"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play a <b>Secret</b>, put another random <b>Secret</b> into play.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues un <b>Secreto</b>, pone en juego otro <b>Secreto</b> aleatorio.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues un <b>Secreto</b>, pone en juego otro <b>Secreto</b> aleatorio."
+   }
+  },
+  {
+   "id": "PVPDR_BAR_Passive20",
+   "name": "Coldsnap",
+   "remix": "Whenever an enemy is Frozen, deal 2 damage to it.",
+   "n": 165,
+   "title": {
+    "enUS": "Coldsnap",
+    "esES": "Ola de frío",
+    "esMX": "Ola de frío"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever an enemy is <b>Frozen</b>, deal 2 damage to it.",
+    "esES": "<b>Pasivo</b>\nCada vez que un enemigo sea <b>Congelado</b>, le inflige 2 p. de daño.",
+    "esMX": "<b>Pasivo</b>\nCada vez que un enemigo sea <b>Congelado</b>, le inflige 2 de daño."
+   }
+  },
+  {
+   "id": "PVPDR_SCH_Passive28",
+   "name": "Go Big",
+   "remix": "The first spell you cast each turn that costs (5) or more refreshes 3 Mana Crystals.",
+   "n": 166,
+   "title": {
+    "enUS": "Go Big",
+    "esES": "A lo grande",
+    "esMX": "A lo grande"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first spell you cast each turn that costs (5) or more refreshes 3 Mana Crystals.",
+    "esES": "<b>Pasivo</b>\nEl primer hechizo que lanzas cada turno que cueste (5) cristales o más repone 3 cristales de maná.",
+    "esMX": "<b>Pasivo</b>\nEl primer hechizo que lanzas cada turno que cueste (5) o más restaura 3 cristales de maná."
+   }
+  },
+  {
+   "id": "PVPDR_AV_Passive35",
+   "name": "Jade Reflection",
+   "remix": "The first Jade Golem you summon each turn summons another.",
+   "n": 167,
+   "title": {
+    "enUS": "Jade Reflection",
+    "esES": "Reflejo de jade",
+    "esMX": "Reflejo de jade"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first <b>Jade Golem</b> you summon each turn summons another.",
+    "esES": "<b>Pasivo</b>\nEl primer <b>gólem de jade</b> que invocas cada turno invoca otro.",
+    "esMX": "<b>Pasivo</b>\nEl primer <b>gólem de jade</b> que invocas cada turno invoca otro."
+   }
+  },
+  {
+   "id": "PVPDR_AV_Passive08",
+   "name": "Ancient Bark",
+   "remix": "After you summon a minion that costs (7) or more, gain 5 Armor.",
+   "n": 168,
+   "title": {
+    "enUS": "Ancient Bark",
+    "esES": "Corteza ancestral",
+    "esMX": "Corteza ancestral"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you summon a minion that costs (7) or more, gain 5 Armor.",
+    "esES": "<b>Pasivo</b>\nDespués de que invoques un esbirro que cueste (7) cristales o más, obtén 5 p. de armadura.",
+    "esMX": "<b>Pasivo</b>\nDespués de que invoques un esbirro que cueste (7) o más, obtienes 5 de Armadura."
+   }
+  },
+  {
+   "id": "GILA_911",
+   "name": "Rewind",
+   "remix": "Your minions' end of turn effects trigger twice.",
+   "n": 169,
+   "title": {
+    "enUS": "Overtime",
+    "esES": "Horas extra",
+    "esMX": "Horas extra"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour minions' end of turn effects trigger twice.",
+    "esES": "<b>Pasivo</b>\nLos efectos de final de turno de tus esbirros se activan dos veces.",
+    "esMX": "<b>Pasivo</b>\nLos efectos de final de turno de tus esbirros se activan dos veces."
+   }
+  },
+  {
+   "id": "BAR_891t",
+   "name": "Fury (Rank 2)",
+   "remix": "Your hero's attacks also damage the minions next to the target.",
+   "n": 170,
+   "title": {
+    "enUS": "Twin Glaives",
+    "esES": "Gujas gemelas",
+    "esMX": "Gujas gemelas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour hero's attacks also damage the minions next to the target.",
+    "esES": "<b>Pasivo</b>\nLos ataques de tu héroe también dañan a los esbirros adyacentes al objetivo.",
+    "esMX": "<b>Pasivo</b>\nLos ataques de tu héroe también dañan a los esbirros adyacentes al objetivo."
+   }
+  },
+  {
+   "id": "TOY_400t8",
+   "name": "Eye Beam",
+   "remix": "After you play a card with its Outcast active, the card at the other end of your hand costs (1) less.",
+   "n": 171,
+   "title": {
+    "enUS": "Exile's Focus",
+    "esES": "Foco del exiliado",
+    "esMX": "Foco del exiliado"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play a card with its <b>Outcast</b> active, the card at the other end of your hand costs (1) less.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues una carta con su <b>Outcast</b> activo, la carta de la otra punta de tu mano cuesta (1) menos.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues una carta con su <b>Outcast</b> activo, la carta de la otra punta de tu mano cuesta (1) menos."
+   }
+  },
+  {
+   "id": "KARA_07_06heroic",
+   "name": "Demons Loose!",
+   "remix": "The first Demon you play each turn that costs (5) or more costs (2) less.",
+   "n": 172,
+   "title": {
+    "enUS": "Demon Gate",
+    "esES": "Portal demoníaco",
+    "esMX": "Portal demoníaco"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first Demon you play each turn that costs (5) or more costs (2) less.",
+    "esES": "<b>Pasivo</b>\nEl primer demonio que juegues cada turno que cueste (5) o más cuesta (2) menos.",
+    "esMX": "<b>Pasivo</b>\nEl primer demonio que juegues cada turno que cueste (5) o más cuesta (2) menos."
+   }
+  },
+  {
+   "id": "RLK_214t",
+   "name": "Bound Soul",
+   "remix": "Whenever a friendly Deathrattle minion dies, deal 2 damage to a random enemy.",
+   "n": 173,
+   "title": {
+    "enUS": "Soul Cage",
+    "esES": "Jaula de almas",
+    "esMX": "Jaula de almas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nWhenever a friendly <b>Deathrattle</b> minion dies, deal 2 damage to a random enemy.",
+    "esES": "<b>Pasivo</b>\nCada vez que muere un esbirro aliado con <b>Último aliento</b>, inflige 2 p. de daño a un enemigo aleatorio.",
+    "esMX": "<b>Pasivo</b>\nCada vez que muere un esbirro aliado con <b>Estertor</b>, inflige 2 de daño a un enemigo aleatorio."
+   }
+  },
+  {
+   "id": "TOY_400t3",
+   "name": "Twin Slice",
+   "remix": "Minions you summon without playing them from your hand have +1/+1.",
+   "n": 174,
+   "title": {
+    "enUS": "Illidari Banner",
+    "esES": "Estandarte Illidari",
+    "esMX": "Estandarte Illidari"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nMinions you summon without playing them from your hand have +1/+1.",
+    "esES": "<b>Pasivo</b>\nLos esbirros que invocas sin jugarlos de la mano tienen +1/+1.",
+    "esMX": "<b>Pasivo</b>\nLos esbirros que invocas sin jugarlos de la mano tienen +1/+1."
+   }
+  },
+  {
+   "id": "ICCA01_004",
+   "name": "Army of the Dead",
+   "remix": "Your minions leave an extra Corpse.",
+   "n": 175,
+   "title": {
+    "enUS": "Open Graves",
+    "esES": "Tumbas abiertas",
+    "esMX": "Tumbas abiertas"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nYour minions leave an extra <b>Corpse</b>.",
+    "esES": "<b>Pasivo</b>\nTus esbirros dejan un <b>Corpse</b> más.",
+    "esMX": "<b>Pasivo</b>\nTus esbirros dejan un <b>Corpse</b> más."
+   }
+  },
+  {
+   "id": "ICCA01_003",
+   "name": "Blood Tap",
+   "remix": "The first time your hero is healed each turn, give a random friendly minion +2/+2.",
+   "n": 176,
+   "title": {
+    "enUS": "Crimson Vigor",
+    "esES": "Vigor carmesí",
+    "esMX": "Vigor carmesí"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first time your hero is healed each turn, give a random friendly minion +2/+2.",
+    "esES": "<b>Pasivo</b>\nLa primera vez que tu héroe se cura cada turno, otorga +2/+2 a un esbirro aliado aleatorio.",
+    "esMX": "<b>Pasivo</b>\nLa primera vez que tu héroe se cura cada turno, otorga +2/+2 a un esbirro aliado aleatorio."
+   }
+  },
+  {
+   "id": "ICCA08_022",
+   "name": "Fallen Champions",
+   "remix": "The first time a friendly Deathrattle minion dies each turn, draw a card. (Renews on your turn.)",
+   "n": 177,
+   "title": {
+    "enUS": "Grave Whispers",
+    "esES": "Susurros de la tumba",
+    "esMX": "Susurros de la tumba"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nThe first time a friendly <b>Deathrattle</b> minion dies each turn, draw a card. <i>(Renews on your turn.)</i>",
+    "esES": "<b>Pasivo</b>\nLa primera vez que muere un esbirro aliado con <b>Último aliento</b> cada turno, roba una carta. <i>(Se renueva en tu turno).</i>",
+    "esMX": "<b>Pasivo</b>\nLa primera vez que muere un esbirro aliado con <b>Estertor</b> cada turno, roba una carta. <i>(Se renueva en tu turno).</i>"
+   }
+  },
+  {
+   "id": "ICCA08_023",
+   "name": "Necrotic Plague",
+   "remix": "After you play an Undead that costs (5) or more, summon a 2/2 Undead with Taunt.",
+   "n": 178,
+   "title": {
+    "enUS": "Scourge Colossus",
+    "esES": "Coloso de la Plaga",
+    "esMX": "Coloso de la Plaga"
+   },
+   "text": {
+    "enUS": "<b>Passive</b>\nAfter you play an Undead that costs (5) or more, summon a 2/2 Undead with <b>Taunt</b>.",
+    "esES": "<b>Pasivo</b>\nDespués de que juegues un no-muerto que cueste (5) o más, invoca un no-muerto 2/2 con <b>Provocar</b>.",
+    "esMX": "<b>Pasivo</b>\nDespués de que juegues un no-muerto que cueste (5) o más, invoca un no-muerto 2/2 con <b>Provocación</b>."
+   }
+  }
+ ],
+ "bossCards": [
+  {
+   "id": "KARA_04_02hp",
+   "name": "Twister",
+   "hero": "KARA_04_01h",
+   "remix": "20 damage, not 100.",
+   "text": {
+    "enUS": "<b>Hero Power</b>\nDeal 20 damage. Can't be used if Dorothee is alive.",
+    "esES": "<b>Poder de héroe</b>\nInflige 20 p. de daño. No se puede usar si Dorothee está viva.",
+    "esMX": "<b>Poder de héroe</b>\nInflige 20 de daño. No puede usarse si Dorothee está viva."
+   }
+  },
+  {
+   "id": "ULDA_BOSS_60p",
+   "name": "Forbidden Power",
+   "remix": "The damage goes back to 1 after each use.",
+   "text": {
+    "enUS": "[x]<b>Hero Power</b>\nDeal $@ damage to a random\nenemy <i>(upgrades whenever a\nfriendly minion dies,\nresets after use)</i>.",
+    "esES": "[x]<b>Poder de héroe</b>\nInflige $@ p. de daño a un\nenemigo aleatorio <i>(mejora\ncada vez que muere un esbirro\namistoso; se reinicia al usarlo)</i>.",
+    "esMX": "[x]<b>Poder de héroe</b>\nInflige $@ de daño a un\nenemigo aleatorio <i>(mejora\ncada vez que muere un esbirro\naliado; se reinicia al usarlo)</i>."
+   }
+  },
+  {
+   "id": "TRLA_170",
+   "name": "Akali's War Drum",
+   "remix": "Only the first Dragon summoned each turn reduces the Dragons in hand.",
+   "text": {
+    "enUS": "<b>Shrine</b>\nAfter you summon your first Dragon each turn, reduce the Cost of Dragons in your hand by (1).",
+    "esES": "<b>Santuario</b>\nDespués de que invoques a tu primer Dragón de cada turno, reduce en (1) el coste de los Dragones de tu mano.",
+    "esMX": "<b>Santuario</b>\nDespués de que invoques a tu primer Dragón de cada turno, reduce en (1) el costo de los Dragones de tu mano."
+   }
+  },
+  {
+   "id": "DALA_BOSS_53p",
+   "name": "Boogie Woogie",
+   "remix": "The minion comes back with 1 Health.",
+   "text": {
+    "enUS": "<b>Hero Power</b>\nGive a friendly minion \"<b>Deathrattle:</b> Resummon this minion with 1 Health.\"",
+    "esES": "<b>Poder de héroe</b>\nOtorga a un esbirro amistoso: «<b>Último aliento:</b> Vuelve a invocar a este esbirro con 1 p. de salud».",
+    "esMX": "<b>Poder de héroe</b>\nOtorga a un esbirro aliado: \"<b>Estertor:</b> Vuelve a invocar a este esbirro con 1 de Salud\"."
+   }
+  },
+  {
+   "id": "DALA_BOSS_53e",
+   "name": "Boogie Beyond",
+   "remix": "The minion comes back with 1 Health.",
+   "text": {
+    "enUS": "<b>Deathrattle:</b> Resummon this minion with 1 Health.",
+    "esES": "<b>Último aliento:</b> Vuelve a invocar a este esbirro con 1 p. de salud.",
+    "esMX": "<b>Estertor:</b> Vuelve a invocar a este esbirro con 1 de Salud."
+   }
+  },
+  {
+   "id": "ULDA_BOSS_65p",
+   "name": "Ogre-Sized Thief",
+   "remix": "A copy: the card stays in the player's deck.",
+   "text": {
+    "enUS": "<b>Hero Power</b>\nPut a copy of a random card from your opponent's deck into your hand.",
+    "esES": "<b>Poder de héroe</b>\nPon en tu mano una copia de una carta aleatoria del mazo de tu oponente.",
+    "esMX": "<b>Poder de héroe</b>\nPon en tu mano una copia de una carta aleatoria del mazo de tu oponente."
+   }
+  },
+  {
+   "id": "LOOTA_BOSS_30p",
+   "name": "Searing Lash",
+   "remix": "+3 Attack, not +5.",
+   "text": {
+    "enUS": "<b>Hero Power</b>\nDeal 1 damage to a friendly minion and give it +3 Attack.",
+    "esES": "<b>Poder de héroe</b>\nInflige 1 p. de daño a un esbirro amistoso y le otorga +3 p. de ataque.",
+    "esMX": "<b>Poder de héroe</b>\nInflige 1 de daño a un esbirro aliado y le otorga +3 de Ataque."
+   }
+  },
+  {
+   "id": "LOOTA_BOSS_30e",
+   "name": "Whipped into Frenzy",
+   "remix": "+3 Attack, not +5.",
+   "text": {
+    "enUS": "+3 Attack.",
+    "esES": "+3 p. de ataque.",
+    "esMX": "+3 de Ataque."
+   }
+  },
+  {
+   "id": "LOOTA_BOSS_34p",
+   "name": "Devour",
+   "remix": "It eats its own deck, and hits with the Cost of what it ate.",
+   "text": {
+    "enUS": "<b>Hero Power</b>\nRemove the top card of your deck. Deal damage equal to its Cost to a random enemy.",
+    "esES": "<b>Poder de héroe</b>\nRetira la carta superior de tu mazo. Inflige tanto daño como su coste a un enemigo aleatorio.",
+    "esMX": "<b>Poder de héroe</b>\nRetira la primera carta de tu mazo. Inflige daño igual a su costo a un enemigo aleatorio."
+   }
+  }
+ ]
+}

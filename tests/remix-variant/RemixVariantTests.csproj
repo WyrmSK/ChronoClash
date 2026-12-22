@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The remix.8 run variant (remix/README.md, "remix.8"), checked statically: make_remix.py builds it into this project's
+       intermediate folder (never into data/), and the program checks every id, reference and rule of it against the engine.
+       C# 7.3 like the plugin. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework>
+    <LangVersion>7.3</LangVersion><ImplicitUsings>disable</ImplicitUsings><Nullable>disable</Nullable>
+    <EngineSource>true</EngineSource><DefineConstants>$(DefineConstants);ENGINE_SOURCE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../plugin/Runs/*.cs" LinkBase="Runs" />
+    <Compile Include="../../plugin/StableSeed.cs" Link="StableSeed.cs" />
+    <Compile Include="../../plugin/Npc/EncounterSpec.cs" Link="EncounterSpec.cs" />
+    <Compile Include="../../plugin/Npc/World/NpcWorldJson.cs" Link="NpcWorldJson.cs" />
+    <Compile Include="../../plugin/GrindTiers.cs" Link="GrindTiers.cs" />
+    <Compile Include="../../plugin/LadderRules.cs" Link="LadderRules.cs" />
+    <Compile Include="../shared/MiniJSON.cs" Link="MiniJSON.cs" />
+    <ProjectReference Include="../../engine/SabberStoneCore/SabberStoneCore.csproj" />
+    <EmbeddedResource Include="../../data/runs/rewards-v1.json" LogicalName="SoloStone.RunRewards.rewards-v1.json" />
+    <!-- The remix data the variant is built from, for the cross-file checks; read only. -->
+    <None Include="../../data/runs/loot-v1.json" Link="data/runs/loot-v1.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../remix/bosses/*.json" LinkBase="remix/bosses" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../remix/heropowers/*.json" LinkBase="remix/heropowers" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../remix/treasures/*.json" LinkBase="remix/treasures" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../remix/pool/picks/*.json" LinkBase="remix/pool/picks" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Source texts read as data: the withheld list of make_remix.py and the affix names and texts the client shows. -->
+    <None Include="../../remix/tools/make_remix.py" Link="source/make_remix.py" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../remix/tools/make_bosses.py" Link="source/make_bosses.py" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../remix/pool/picks/*.json" Link="source/picks/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../plugin/RunAffixDisplay.cs" Link="source/RunAffixDisplay.cs.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- Set inside a target: IntermediateOutputPath is defined only after the project's own properties (as a project
+       property it was empty, and the variant went to tests/remix-variant/remix8 in the source tree). -->
+  <Target Name="SetRemixVariantPath">
+    <PropertyGroup>
+      <RemixVariant>$([System.IO.Path]::Combine('$(MSBuildProjectDirectory)', '$(IntermediateOutputPath)', 'remix8', 'loot-v1.remix8.json'))</RemixVariant>
+    </PropertyGroup>
+  </Target>
+  <!-- The README's remix.8 command: every boss adventure, every remix.8 option on (relic sets by theme included, the user's
+       decision), plus loot picks, a fixed 100 % affix chance and draft affixes. -->
+
+  <Target Name="BuildRemixVariant" BeforeTargets="CoreCompile" DependsOnTargets="SetRemixVariantPath">
+    <MakeDir Directories="$([System.IO.Path]::GetDirectoryName('$(RemixVariant)'))" />
+    <Exec Command="&quot;$(SoloStonePython)&quot; -X utf8 &quot;$(MSBuildProjectDirectory)/../../remix/tools/make_remix.py&quot; --affixes --legendary-affixes --draft-start --boss-curve full --adventure-files dalaran,icc,kara-loe,monster-hunt,naxx-brm,rastakhan,tombs-of-terror --boss-relics --ascension --boss-affixes --triple-merge --anomalies --anomaly-choose --hero-powers choose --relic-every-round --loot-picks 3 --pick-rounds none --affix-chance 100 --draft-affixes --class-share 0.66 --class-mix 2:1 --other-classes --boss-deck-size 10,14,18,22,26 --boss-affix-floor --boss-deck-upgrade --places --midrange-finals --remix-relics --relic-list --shop --lab --events --events-retired --training --map-rules --map-enhanced --rerolls 3 --rerolls-per-win 1 --boss-golden 3:1,4:2,5:3,6:4,7:5,8:6 --boss-comeback 4:1,6:2 --boss-treasures 4:2,5:3,6:4,7:5,8:6 --boss-mana 1:-1,2:0,7:1 --boss-mana-even --boss-curve-fix 4 --chronos 5:2 --companions 2,5,7:2,5,7 --reinforcements 3:3 --smithy --camp --out &quot;$(RemixVariant)&quot;"
+          StandardOutputImportance="low" />
+  </Target>
+  <Target Name="CopyRemixVariant" AfterTargets="Build" DependsOnTargets="SetRemixVariantPath">
+    <Copy SourceFiles="$(RemixVariant)" DestinationFolder="$(OutDir)variant" />
+  </Target>
+</Project>

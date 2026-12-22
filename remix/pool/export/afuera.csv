@@ -1,0 +1,801 @@
+﻿clase,formato,set,tipo,rareza,costo,ataque,vida,raza,nombre,texto,curada,tags,motivo,id
+DRUID,Standard,1946,MINION,COMMON,1,1,2,Beast,Charred Chameleon,"Battlecry: If you've used your Hero Power this turn, give a friendly minion +1/+2 and Rush.",no,,,FIR_908
+DRUID,Standard,1988,MINION,COMMON,1,1,2,Beast,Spiderling,Your hero has +1 Attack on your turn.,no,,,JAIL_202
+DRUID,Standard,1980,MINION,RARE,2,2,2,,Felwood Treant,"Battlecry: Gain a temporary Mana Crystal. If you spent 4 Mana while holding this, it's ___permanent. ({0} left!)@Battlecry: Gain a temporary Mana Crystal. If you spent 4 Mana while holding this, it's ___permanent. (Ready!)@Battlecry: Gain a temporary Mana Crystal. If you spent 4 Mana while holding this, it's permanent.",no,,"Rampa condicionada y cuerpo débil, relleno",CATA_131
+DRUID,Standard,1946,SPELL,COMMON,2,,,,Horn of Plenty,Discover a Nature spell. It costs (2) less.,no,,,EDR_270
+DRUID,Standard,THE_LOST_CITY,MINION,COMMON,2,0,2,,Longneck Egg,Deathrattle:& Summon a 3/3 Beast. Give your minions +1/+1.,no,,Valor modesto; quedó corta frente a otras de token,DINO_130
+DRUID,Standard,CORE_MODERN,SPELL,RARE,2,,,,Mark of the Wild,Give a minion Taunt and +2/+3. (+2 Attack/+3 Health),no,,"Buff simple, relleno contra el rate actual",CORE_CS2_009
+DRUID,Standard,CORE_MODERN,MINION,COMMON,2,2,3,,Savage Striker,Battlecry: Deal damage to an enemy minion equal to your hero's Attack.,no,,,CORE_TRL_240
+DRUID,Standard,1988,MINION,EPIC,2,1,4,,Spider Rider,"After your hero attacks,& draw a card.",no,,,JAIL_872
+DRUID,Standard,THE_LOST_CITY,SPELL,COMMON,2,,,,Story of Barnabus,"Draw a minion. If it has 5 or more Attack, give it +5 Health and gain_5 Armor.",no,,,TLC_231
+DRUID,Standard,1980,LOCATION,EPIC,2,0,2,,Tranquil Clearing,Give a minion +2 Health and Taunt. It falls asleep until the end of your next turn.,no,,,MEND_044
+DRUID,Standard,1988,SPELL,COMMON,2,,,,Widow's Bite,"Give your hero +1 Attack this turn. Gain 1 Armor. Add ""Widow's Feast"" to your hand.",no,,,JAIL_436
+DRUID,Standard,1988,MINION,LEGENDARY,3,3,3,,Chef Neth'rek,"Start of Game: If your deck only has cards that cost (3) or less, set your Mana to 10 after five turns!",no,,Mazo solo de 3 o menos: imposible en una run,JAIL_860
+DRUID,Standard,TIME_TRAVEL,SPELL,COMMON,3,,,,Contingency,Draw the bottom two cards from your deck.,no,,,TIME_023
+DRUID,Standard,1946,MINION,RARE,3,3,3,,Dreambound Disciple,Battlecry and Deathrattle:& Your next Hero Power costs (0).,no,,,EDR_847
+DRUID,Standard,THE_LOST_CITY,MINION,RARE,3,2,3,,Hatchery Helper,Battlecry:& Give your other minions with 2 or less Attack +1/+1 and Taunt.,no,,,TLC_233
+DRUID,Standard,1980,SPELL,COMMON,3,,,,Heartroot Stones,"Draw a card and gain 3 Armor. If you didn't play a minion last turn, do it again.",no,,,MEND_043
+DRUID,Standard,1988,SPELL,RARE,3,,,,Lethal Recipe,"Draw 2 minions. If you have 10 or more Mana, give them +3/+3.",no,,,JAIL_866
+DRUID,Standard,1946,SPELL,RARE,3,,,,Overheat,Give your minions +1/+1. Discard a random Nature spell to give them +1/+1 more.,no,,,FIR_906
+DRUID,Standard,1994,MINION,COMMON,3,2,3,Beast,Primordial Bear,Battlecry:& Give your hero this minion's Attack this turn.,no,,,BE_855
+DRUID,Standard,1946,MINION,LEGENDARY,5,5,6,,Hamuul Runetotem,"Start of Game: If each spell in your deck is Nature, Imbue your Hero Power. Repeat this  every 3 spells you cast.",no,,"Exige mazo solo de hechizos naturales, imposible",EDR_845
+DRUID,Wild,CORE,HERO,FREE,0,0,30,,Malfurion Stormrage,,no,,"Héroe base sin efecto, no es una carta jugable",HERO_06
+DRUID,Wild,CORE,SPELL,FREE,0,,,,Moonfire,Deal 1 damage. @spelldmg,no,,,CS2_008
+DRUID,Wild,TROLL,SPELL,COMMON,0,,,,Pounce,Give your hero +2_Attack this turn.,no,,,TRL_243
+DRUID,Wild,LOOTAPALOOZA,SPELL,COMMON,1,,,,Barkskin,Give a minion +3 Health. Gain 3 Armor.,no,,,LOOT_047
+DRUID,Wild,CORE,SPELL,FREE,1,,,,Claw,Give your hero +2_Attack this turn. Gain 2 Armor.,no,,,CS2_005
+DRUID,Wild,KARA,MINION,COMMON,1,2,2,Beast,Enchanted Raven,,no,,,KAR_300
+DRUID,Wild,EXPERT1,SPELL,RARE,1,,,,Savagery,Deal damage equal to your hero's Attack to a minion. @spelldmg,no,,,EX1_578
+DRUID,Wild,TROLL,MINION,RARE,1,0,3,Undead,Spirit of the Raptor,"Stealth for 1 turn. After your hero attacks and __kills a minion, draw a card.__",no,,,TRL_223
+DRUID,Wild,GVG,MINION,COMMON,2,2,2,Mech,Anodized Robo Cub,Taunt. Choose One - +1 Attack; or +1 Health.,no,,,GVG_030
+DRUID,Wild,TGT,MINION,COMMON,2,2,1,,Druid of the Saber,Choose One - Transform into a 2/1 with Charge; or a 3/2 with Stealth.,no,,,AT_042
+DRUID,Wild,GANGS,MINION,RARE,3,3,3,,Celestial Dreamer,"Battlecry: If you control a minion with 5 or more Attack, gain +2/+2.",no,,,CFM_617
+DRUID,Wild,ICECROWN,MINION,COMMON,3,1,6,Undead,Crypt Lord,"Taunt After you summon a minion,  gain +1 Health.",no,,,ICC_808
+DRUID,Wild,BRM,MINION,COMMON,3,2,2,,Druid of the Flame,Choose One - Transform into a 5/2 minion; or a 2/5 minion.,no,,,BRM_010
+DRUID,Wild,ICECROWN,SPELL,COMMON,3,,,,Gnash,Give your hero +3_Attack this turn. Gain 3 Armor.,no,,,ICC_079
+DRUID,Wild,CORE,SPELL,FREE,3,,,,Healing Touch,Restore 8 Health.,no,,,CS2_007
+DRUID,Wild,EXPERT1,SPELL,COMMON,3,,,,Mark of Nature,Choose One - Give a minion +4 Attack; or +4 Health and Taunt.,no,,,EX1_155
+DRUID,Wild,EXPERT1,SPELL,RARE,4,,,,Bite,Give your hero +4_Attack this turn. Gain 4 Armor.,no,,,EX1_570
+DRUID,Wild,GILNEAS,MINION,RARE,4,1,6,,Forest Guide,"At the end of your turn, both players draw a card.",no,,,GIL_833
+DRUID,Wild,LOOTAPALOOZA,MINION,COMMON,4,3,6,,Ironwood Golem,Taunt Can only attack if you have 3 or more Armor.,no,,,LOOT_048
+DRUID,Wild,LOE,MINION,RARE,4,4,4,,Jungle Moonkin,Both players have Spell Damage +2.,no,,,LOE_051
+DRUID,Wild,ICECROWN,MINION,RARE,4,2,3,,Strongshell Scavenger,Battlecry: Give your Taunt minions +2/+2.,no,,,ICC_807
+DRUID,Wild,GILNEAS,MINION,RARE,5,4,1,,Bewitched Guardian,Taunt Battlecry: Gain +1 Health _for each card in your hand._,no,,,GIL_507
+DRUID,Wild,DALARAN,MINION,EPIC,5,4,4,Beast,Crystal Stag,"Rush. Battlecry: If you've restored 5 Health this game, summon a copy of this.@ ({0} left!)@ (Ready!)",no,,,DAL_799
+DRUID,Wild,GVG,MINION,COMMON,5,4,4,,Druid of the Fang,"Battlecry: If you have a Beast, transform this minion into a 7/7.",no,,,GVG_080
+DRUID,Wild,HOF,MINION,EPIC,5,2,6,Beast,Gloom Stag,"Taunt Battlecry: If your deck has only odd-Cost cards, gain +2/+2.",no,,"Mazo solo de coste impar, imposible en una run",GIL_130
+DRUID,Wild,ICECROWN,SPELL,COMMON,5,,,,Webweave,Summon two 1/2 Poisonous Spiders.,no,,,ICC_050
+DRUID,Wild,GVG,SPELL,RARE,6,,,,Recycle,Shuffle an enemy minion into your opponent's deck.,no,,,GVG_031
+DRUID,Wild,EXPERT1,MINION,EPIC,7,5,5,,Ancient of War,Choose One - +5 Attack; or +5 Health and Taunt.,no,,"Cuerpo grande sin efecto, superado por Standard",EX1_178
+DRUID,Wild,TROLL,MINION,LEGENDARY,7,4,9,Beast,"Gonk, the Raptor","After your hero attacks and_kills a minion, it may_attack again.",no,,Siete maná que depende del ataque del héroe,TRL_241
+DRUID,Wild,TROLL,MINION,COMMON,7,7,7,Beast,Ironhide Direhorn,Overkill: Summon a 5/5_Ironhide Runt.,no,,,TRL_232
+DRUID,Wild,EXPERT1,SPELL,COMMON,8,,,,Gift of the Wild,Give your minions +2/+2 and Taunt.,no,,,EX1_183
+DRUID,Wild,CORE,MINION,FREE,8,8,8,,Ironbark Protector,Taunt,no,,,CS2_232
+DRUID,Wild,GVG,SPELL,EPIC,9,,,,Tree of Life,Restore all characters to full Health.,no,,,GVG_033
+HUNTER,Standard,CORE_MODERN,SPELL,RARE,1,,,,Arcane Shot,Deal 2 damage.,no,,Dos de daño es relleno hoy,CORE_DS1_185
+HUNTER,Standard,1988,MINION,COMMON,1,1,3,,Black Market Overseer,"Whenever you play a Deathrattle minion, give it Rush.",no,,,JAIL_880
+HUNTER,Standard,1980,SPELL,RARE,1,,,,Earthen Roar,"Set an enemy minion's Health to 1. If you're holding a Dragon, pick another.",no,,Igual que Hunter's Mark; dragones escasos en cazador,CATA_554
+HUNTER,Standard,TIME_TRAVEL,MINION,RARE,1,1,3,,Quel'dorei Fletcher,Your Hero Power costs (0) while your hand has 3 or less cards.,no,,,TIME_606
+HUNTER,Standard,1980,MINION,COMMON,1,2,2,,Reinforcement Rallier,Elusive,no,,,CATA_558
+HUNTER,Standard,1988,WEAPON,RARE,1,1,2,,Smuggled Shovel,Deathrattle:& Draw a spell that didn't start in your deck.,no,,,JAIL_380
+HUNTER,Standard,THE_LOST_CITY,MINION,COMMON,2,2,3,,Dinositter,"At the end of your turn,& reduce the Cost of a random Beast in your hand by (1).",no,,,TLC_822
+HUNTER,Standard,1946,MINION,COMMON,2,2,2,,Exotic Houndmaster,Battlecry: Draw a Beast. Imbue your Hero Power.,no,,,EDR_226
+HUNTER,Standard,CORE_MODERN,WEAPON,COMMON,2,2,2,,Headhunter's Hatchet,"Battlecry: If you control a Beast, gain +1 Durability.",no,,Arma correcta pero relleno,CORE_TRL_111
+HUNTER,Standard,1980,SPELL,RARE,2,,,,Nurturing Nature,Give a friendly Beast +2/+2. Give a random Beast in your hand +2/+2.,no,,,MEND_305
+HUNTER,Standard,TIME_TRAVEL,SPELL,EPIC,2,,,,Precise Shot,"Deal 3 damage. If this is EXACTLY in the center of your hand, deal 5 instead.",no,,Condición de posición torpe; Quick Shot cumple mejor,TIME_600
+HUNTER,Standard,1980,SPELL,COMMON,2,,,,Sylvanas's Triumph,"Deal 3 damage. If you've played another copy of this,  hit all enemies instead.",no,,El barrido pide dos copias; en run rara vez,CATA_557
+HUNTER,Standard,1988,LOCATION,COMMON,2,0,2,,Underbelly Network,"Summon a 2/1 Rat with ""Deathrattle: Draw a card.""",no,,,JAIL_877
+HUNTER,Standard,1994,WEAPON,COMMON,3,2,2,,Flamespitter,"After your hero attacks,& get an 'Overdrive'.",no,,,BE_552
+HUNTER,Standard,1980,MINION,RARE,3,3,3,,Stonetalon Striker,"Taunt (While in hand, play a Dragon to become a 6/6 Dragon!)",no,,,CATA_551
+HUNTER,Standard,1980,MINION,RARE,3,3,2,,Tol'vir Carver,"Battlecry: Choose a  card in your hand.  At the start of your turns,  reduce its Cost by (1).",no,,,CATA_566
+HUNTER,Standard,1994,MINION,COMMON,4,3,3,Mech,Mechacycle,Taunt  Deathrattle:& Summon 4 Mana worth of random Mechs.,no,,Recorte 12/12: Floja,BE_900
+HUNTER,Standard,1980,MINION,COMMON,4,2,2,,Spiritspeaker,Battlecry:& Choose an Animal Companion to_summon.,no,,,MEND_301
+HUNTER,Standard,1980,MINION,EPIC,6,4,4,,Ebonscale Scout,"Battlecry: Deal damage equal to this minion's Attack. (While in hand, play a Dragon to  become an 8/8 Dragon!)",no,,Sin dragones queda un cuatro-cuatro caro,CATA_552
+HUNTER,Standard,1988,MINION,LEGENDARY,6,6,5,Beast,King of the Underbelly,"While building your deck,  pick 3 contraband Beasts.  Battlecry:_Discover one. It costs (3) less.",no,,Contrabando se elige al armar mazo: no existe en run,JAIL_831
+HUNTER,Wild,CORE,HERO,FREE,0,0,30,,Rexxar,,no,,"Héroe base, no es carta de botín",HERO_05
+HUNTER,Wild,TGT,MINION,COMMON,1,2,1,,Brave Archer,"Inspire: If your hand is empty, deal 2 damage to the enemy hero.",no,,,AT_059
+HUNTER,Wild,EXPERT1,SPELL,RARE,1,,,,Flare,All minions lose Stealth. Destroy all enemy Secrets. Draw a card.,no,,Tech contra secretos de humanos,EX1_544
+HUNTER,Wild,TGT,SPELL,COMMON,2,,,,Bear Trap,"Secret: After your hero is attacked, summon a 3/3 Bear with Taunt.",no,,,AT_060
+HUNTER,Wild,GANGS,SPELL,RARE,2,,,,Hidden Cache,"Secret: After your opponent plays a minion, give a random minion in your hand +2/+2.",no,,,CFM_026
+HUNTER,Wild,GILNEAS,MINION,COMMON,2,2,1,Beast,Hunting Mastiff,Echo Rush,no,,,GIL_607t
+HUNTER,Wild,TGT,MINION,COMMON,2,3,2,Beast,King's Elekk,"Battlecry: Reveal a minion in each deck. If yours costs more, draw it.",no,,,AT_058
+HUNTER,Wild,ICECROWN,SPELL,EPIC,2,,,,Toxic Arrow,"Deal 2 damage to a minion. If it survives, give it Poisonous. @spelldmg",no,,,ICC_049
+HUNTER,Wild,GANGS,MINION,RARE,2,3,2,,Trogg Beastrager,Battlecry: Give a random Beast in your hand +1/+1.,no,,,CFM_338
+HUNTER,Wild,OG,MINION,COMMON,3,2,5,Beast,Carrion Grub,,no,,,OG_325
+HUNTER,Wild,GILNEAS,MINION,RARE,3,2,5,,Duskhaven Hunter,"Stealth Each turn this is in your hand, swap its Attack and Health.",no,,,GIL_200
+HUNTER,Wild,TGT,SPELL,RARE,3,,,,Powershot,Deal 2 damage to a minion and the minions next to it. @spelldmg,no,,,AT_056
+HUNTER,Wild,GANGS,MINION,COMMON,3,4,3,,Shaky Zipgunner,Deathrattle: Give a random minion in your hand +2/+2.,no,,,CFM_336
+HUNTER,Wild,TGT,MINION,EPIC,3,4,2,,Stablemaster,Battlecry: Give a friendly Beast Immune this turn.,no,,,AT_057
+HUNTER,Wild,BRM,MINION,RARE,4,4,4,Beast,Core Rager,"Battlecry: If your hand is empty, gain +3/+3.",no,,,BRM_014
+HUNTER,Wild,GILNEAS,MINION,RARE,5,3,7,Dragon,Carrion Drake,"Battlecry: If a minion died this turn, gain Poisonous.",no,,,GIL_905
+HUNTER,Wild,GVG,SPELL,COMMON,5,,,,Cobra Shot,Deal 3 damage to a minion and the enemy hero. @spelldmg,no,,,GVG_073
+HUNTER,Wild,GILNEAS,MINION,COMMON,5,1,3,Beast,Vilebrood Skitterer,Poisonous Rush,no,,,GIL_562
+HUNTER,Wild,EXPERT1,WEAPON,EPIC,7,5,0,,Gladiator's Longbow,Your hero is Immune while attacking.,no,,,DS1_188
+MAGE,Standard,TIME_TRAVEL,SPELL,COMMON,1,,,,Mirror Dimension,"Summon a 0/4 minion with Taunt. If you are holding a Dragon, summon another.",no,,,TIME_006
+MAGE,Standard,1946,SPELL,RARE,1,,,,Spark of Life,Choose One - Discover a Mage spell; or Discover a Druid spell.,no,,,EDR_872
+MAGE,Standard,1980,MINION,COMMON,1,1,2,Dragon,Winterspring Whelp,Battlecry:& Discover a 1-Cost spell from any_class.,no,,"Valor chiquito, hechizos de 1 flojos",CATA_484
+MAGE,Standard,1946,SPELL,RARE,2,,,,Divination,Destroy a friendly Wisp to draw 3 cards.,no,,,EDR_804
+MAGE,Standard,1980,SPELL,COMMON,2,,,,Leyline Nexus,Draw a card. It costs ({0}) less.@Draw {1} cards. They cost ({0}) less.,no,,,MEND_504
+MAGE,Standard,1980,MINION,COMMON,2,2,3,Beast,Mystic Runesaber,Elusive Battlecry: Increase the effects of your Leylines by 1 this game.,no,,,MEND_506
+MAGE,Standard,1980,MINION,RARE,2,1,4,Elemental,Raincaller,"The first time you deal damage with a spell each turn,& gain +2 Attack.",no,,,CATA_487
+MAGE,Standard,1946,MINION,EPIC,2,2,1,,Spirit Gatherer,Battlecry: Get a Wisp. Imbue your Hero Power.,no,,,EDR_871
+MAGE,Standard,1946,SPELL,EPIC,2,,,,Stellar Balance,Get a Moonfire and a Starfire. Give them Spell Damage +1.,no,,,EDR_874
+MAGE,Standard,THE_LOST_CITY,SPELL,RARE,2,,,,Story of the Waygate,Reduce the Cost of cards in your hand that didn't start in your deck by (1).,no,,,TLC_364
+MAGE,Standard,1994,SPELL,EPIC,2,,,,Thaw From Ice,"Assemble a Mage minion. At the end of your turns, reduce its Cost by (1).",no,,,BE_257
+MAGE,Standard,1994,LOCATION,COMMON,3,0,2,,Cosmic Springs,"Draw a card. If it's not a minion, refresh two Mana Crystals.",no,,,BE_251
+MAGE,Standard,1946,SPELL,RARE,3,,,,Scorching Winds,Deal 3 damage. Discard a random Fire spell to deal 3 more.,no,,,FIR_910
+MAGE,Standard,1988,MINION,COMMON,3,3,4,Elemental,Spire Security,"Battlecry: Reveal a spell in your deck. If it costs (5) or more,& deal 5 damage split ___among enemy minions.",no,,,JAIL_379
+MAGE,Standard,1946,SPELL,COMMON,3,,,,Starsurge,Deal @ damage to a minion. (Improved by each friendly minion that died this game.),no,,,EDR_941
+MAGE,Standard,THE_LOST_CITY,SPELL,RARE,3,,,,Storage Scuffle,Deal 3 damage to a minion. Costs (0) if you've Discovered this turn.,no,,,TLC_365
+MAGE,Standard,THE_LOST_CITY,MINION,COMMON,3,2,4,,Vault Breaker,"After you Discover a card, reduce its Cost by (1).",no,,,TLC_483
+MAGE,Standard,1946,MINION,RARE,4,3,6,,Merry Moonkin,"At the end of your turn, gain @ Armor. (Improved by Wisps you control!)",no,,,EDR_940
+MAGE,Standard,TIME_TRAVEL,MINION,LEGENDARY,5,2,8,Dragon,Azure Queen Sindragosa,"Fabled If you control another Dragon, your Arcane spells cost (2) less.",no,,Condición de dragones y cuerpo pasivo,TIME_852
+MAGE,Standard,1946,MINION,LEGENDARY,8,6,8,Undead,Aessina,"Battlecry: If 20 friendly minions have died this game, deal 20 damage split among all enemies.@ ({0} left!)@ (Ready!)",no,,Veinte muertes aliadas casi nunca llegan,EDR_430
+MAGE,Standard,1980,SPELL,COMMON,10,,,,Spellweaver's Brilliance,Summon a 6/6 Dragon. Costs (1) less for each damage you dealt with spells this turn.,no,,Un 6/6 que rara vez sale barato,CATA_452
+MAGE,Wild,CORE,HERO,FREE,0,0,30,,Jaina Proudmoore,,no,,"Héroe básico, no es carta de botín",HERO_08
+MAGE,Wild,CORE,SPELL,FREE,1,,,,Mirror Image,Summon two 0/2 minions with Taunt.,no,,Dos 0/2 no frenan a los jefes,CS2_027
+MAGE,Wild,GILNEAS,SPELL,COMMON,1,,,,Snap Freeze,"Freeze a minion. If it's already Frozen, destroy it.",no,,,GIL_801
+MAGE,Wild,CORE,SPELL,FREE,2,,,,Arcane Explosion,Deal 1 damage to all enemy minions.,no,,,CS2_025
+MAGE,Wild,LOOTAPALOOZA,MINION,COMMON,2,2,2,Beast,Raven Familiar,"Battlecry: Reveal a spell in each deck. If yours costs more, draw it.",no,,,LOOT_170
+MAGE,Wild,OG,SPELL,COMMON,2,,,,Shatter,Destroy a Frozen minion.,no,,,OG_081
+MAGE,Wild,HOF,MINION,COMMON,3,3,3,Beast,Black Cat,"Spell Damage +1  Battlecry: If your deck has only odd-Cost cards, draw a card.",no,,,GIL_838
+MAGE,Wild,ICECROWN,MINION,RARE,3,3,2,Undead,Doomed Apprentice,Your opponent's spells cost (1) more.,no,,,ICC_083
+MAGE,Wild,EXPERT1,SPELL,EPIC,3,,,,Spellbender,"Secret: When an enemy casts a spell on a minion, summon a 1/3 as the new target.",no,,,tt_010
+MAGE,Wild,OG,MINION,COMMON,3,2,2,,Twilight Flamecaller,Battlecry: Deal 1 damage to all enemy minions.,no,,,OG_083
+MAGE,Wild,LOE,MINION,RARE,4,4,4,,Animated Armor,Your hero can only take 1 damage at a time.,no,,,LOE_119
+MAGE,Wild,EXPERT1,SPELL,COMMON,4,,,,Cone of Cold,"Freeze a minion and the minions next to it, and deal 1 damage to them. @spelldmg",no,,,EX1_275
+MAGE,Wild,BOOMSDAY,MINION,COMMON,4,4,3,Elemental,Cosmic Anomaly,Spell Damage +2,no,,Recorte 12/12: Floja,BOT_604
+MAGE,Wild,ICECROWN,MINION,RARE,4,2,6,Undead,Ghastly Conjurer,Battlecry: Add a 'Mirror Image' spell to your hand.,no,,,ICC_069
+MAGE,Wild,TROLL,SPELL,RARE,4,,,,Scorch,Deal 4 damage to a minion. Costs (1) if you played an Elemental last turn. @spelldmg,no,,,TRL_313
+MAGE,Wild,GANGS,MINION,COMMON,5,5,5,,Cryomancer,"Battlecry: If an enemy is Frozen, gain +2/+2.",no,,,CFM_671
+MAGE,Wild,OG,MINION,COMMON,6,5,5,,Faceless Summoner,Battlecry: Summon a random 3-Cost minion.,no,,,OG_207
+PALADIN,Standard,1946,SPELL,RARE,1,,,,Dragonscale Armaments,Draw a spell that started in your deck and one that didn't.,no,,En la run casi siempre roba uno,EDR_251
+PALADIN,Standard,1946,MINION,RARE,2,3,2,,Ashleaf Pixie,"Battlecry: If you're holding a spell that costs (5) or more,& gain Divine Shield and Lifesteal.",no,,,FIR_961
+PALADIN,Standard,1980,LOCATION,COMMON,2,0,2,,Chamber of Aspects,Choose a minion in your hand. Give it +2/+2.,no,,,CATA_477
+PALADIN,Standard,CORE_MODERN,SPELL,COMMON,2,,,,Flash of Light,Restore 4 Health. Draw a card.,no,,"Cantrip de cura, efecto chiquito",CORE_TRL_307
+PALADIN,Standard,1988,SPELL,COMMON,2,,,,Holy Bola!,"Draw a card. If it costs (2) or less, draw another.",no,,,JAIL_377
+PALADIN,Standard,TIME_TRAVEL,LOCATION,EPIC,2,0,3,,Past Gnomeregan,Give a minion +2/+1. Advance to the present!,no,,,TIME_044
+PALADIN,Standard,1994,MINION,RARE,2,3,2,,Sandcrafter,Battlecry: Assemble a minion with an end of your turn effect.,no,,,BE_229
+PALADIN,Standard,1988,MINION,COMMON,2,2,2,,Scarlet Bruiser,"Deathrattle: If your deck has no Neutral cards,& get a random Paladin card. It costs (2) less.",no,,Sin neutrales casi nunca en una run,JAIL_328
+PALADIN,Standard,CORE_MODERN,WEAPON,EPIC,3,2,3,,Coghammer,Battlecry:& Give a random friendly minion Divine Shield and Taunt.,no,,Arma floja comparada con las elegidas,CORE_GVG_059
+PALADIN,Standard,1946,MINION,COMMON,3,3,4,Dragon,Goldpetal Drake,Battlecry and Deathrattle: Imbue your Hero Power.,no,,,EDR_451
+PALADIN,Standard,THE_LOST_CITY,SPELL,COMMON,3,,,,Hatching Ceremony,"At the end of your next turn, give your minions +2/+2.",no,,,DINO_405
+PALADIN,Standard,1994,SPELL,COMMON,3,,,,Humble Judgment,Draw 3 cards. Set the Attack and Health of any minions drawn to 2.,no,,Roba pero arruina tus esbirros,BE_154
+PALADIN,Standard,1994,WEAPON,COMMON,3,4,2,,Lightcaller,Lifesteals for both players.,no,,,BE_000
+PALADIN,Standard,THE_LOST_CITY,SPELL,COMMON,3,,,,Ready the Fleet,Give +1/+2 to a friendly minion and your other minions that share a type with it.,no,,,TLC_441
+PALADIN,Standard,1988,MINION,RARE,3,2,3,,Vigilant Sentry,"Taunt Battlecry: If your deck has no Neutral cards, summon _two Vigilant Sentries.",no,,Sin neutrales casi nunca en una run,JAIL_035
+PALADIN,Standard,1946,MINION,EPIC,4,3,4,Dragon,Dreamwarden,"Taunt. Battlecry: If there is a card in your deck that didn't start there, draw it and gain +2/+2.",no,,,EDR_256
+PALADIN,Standard,TIME_TRAVEL,MINION,RARE,4,3,3,Elemental,Manifested Timeways,"Battlecry: If you control an Aura,& deal 3 damage to all enemies.",no,,,TIME_019
+PALADIN,Standard,1980,MINION,RARE,4,3,4,Dragon,Spearheart Sentry,"At the end of your turn,& get a random Holy spell. Reduce its Cost by (3).",no,,"Motor lento, cuerpo débil para cuatro",CATA_474
+PALADIN,Standard,1988,MINION,LEGENDARY,5,5,6,,Commander Beatrix,"Taunt While building your deck, pick a 2-Cost minion. Ten _copies join your deck!",no,,Efecto de armado de mazo no aplica,JAIL_397
+PALADIN,Standard,TIME_TRAVEL,MINION,RARE,6,4,4,Mech,PMM Infinitizer,Battlecry: Set a friendly minion's Attack and Health to 8. It can't attack heroes this turn.,no,,Seis maná por poco más de buff,TIME_043
+PALADIN,Standard,1988,WEAPON,COMMON,7,3,3,,Truth Seeker,"After your hero attacks, give your Paladin minions +2/+2.",no,,,JAIL_329
+PALADIN,Wild,CORE,HERO,FREE,0,0,30,,Uther Lightbringer,,no,,"Héroe base, no es botín",HERO_04
+PALADIN,Wild,CORE,SPELL,FREE,1,,,,Blessing of Might,Give a minion +3_Attack.,no,,,CS2_087
+PALADIN,Wild,TROLL,WEAPON,COMMON,1,2,0,,Bloodclaw,Battlecry: Deal 5 damage to your hero.,no,,,TRL_543
+PALADIN,Wild,TGT,SPELL,RARE,1,,,,Competitive Spirit,"Secret: When your turn starts, give your minions +1/+1.",no,,,AT_073
+PALADIN,Wild,OG,SPELL,COMMON,1,,,,Divine Strength,Give a minion +1/+2.,no,,,OG_223
+PALADIN,Wild,EXPERT1,SPELL,COMMON,1,,,,Eye for an Eye,"Secret: When your hero takes damage, deal_that much damage to the enemy hero.",no,,,EX1_132
+PALADIN,Wild,CORE,SPELL,FREE,1,,,,Hand of Protection,Give a minion Divine Shield.,no,,,EX1_371
+PALADIN,Wild,GILNEAS,SPELL,EPIC,1,,,,Hidden Wisdom,"Secret: After your opponent plays three cards in a turn, draw 2 cards.",no,,,GIL_903
+PALADIN,Wild,CORE,SPELL,FREE,1,,,,Humility,Change a minion's Attack to 1.,no,,,EX1_360
+PALADIN,Wild,CORE,WEAPON,FREE,1,1,0,,Light's Justice,,no,,,CS2_091
+PALADIN,Wild,GANGS,MINION,EPIC,1,1,2,,Meanstreet Marshal,"Deathrattle: If this minion has 2 or more Attack, draw a card.",no,,,CFM_759
+PALADIN,Wild,DALARAN,SPELL,COMMON,1,,,,Never Surrender!,"Secret: When your opponent casts a spell, give your minions +2_Health.",no,,,DAL_570
+PALADIN,Wild,LOE,SPELL,COMMON,1,,,,Sacred Trial,"Secret: After your opponent has at least 3 minions and plays another, destroy it.",no,,,LOE_027
+PALADIN,Wild,TGT,WEAPON,RARE,2,2,0,,Argent Lance,"Battlecry: Reveal a minion in each deck. If yours costs more, +1 Durability.",no,,,AT_077
+PALADIN,Wild,ICECROWN,SPELL,COMMON,2,,,,Dark Conviction,Set a minion's Attack and Health to 3.,no,,,ICC_039
+PALADIN,Wild,ICECROWN,SPELL,RARE,2,,,,Desperate Stand,"Give a minion ""Deathrattle: Return this to life with 1 Health.""",no,,,ICC_244
+PALADIN,Wild,DALARAN,WEAPON,RARE,2,2,0,,Mysterious Blade,"Battlecry: If you control a Secret, gain +1 Attack.",no,,,DAL_571
+PALADIN,Wild,GILNEAS,SPELL,COMMON,2,,,,Rebuke,Enemy spells cost (5) more next turn.,no,,,GIL_203
+PALADIN,Wild,GVG,SPELL,COMMON,2,,,,Seal of Light,Restore 4 Health to your hero and gain +2 Attack this turn.,no,,,GVG_057
+PALADIN,Wild,LOOTAPALOOZA,MINION,COMMON,3,2,4,Elemental,Benevolent Djinn,"At the end of your turn, restore 3 Health to your_hero.",no,,,LOOT_398
+PALADIN,Wild,HOF,SPELL,RARE,3,,,,Divine Favor,Draw cards until you have as many in hand as your opponent.,no,,,EX1_349
+PALADIN,Wild,GVG,MINION,RARE,3,4,3,,Scarlet Purifier,Battlecry: Deal 2 damage to all minions with Deathrattle.,no,,,GVG_101
+PALADIN,Wild,TROLL,SPELL,COMMON,3,,,,Time Out!,Your hero is Immune until your next turn.,no,,,TRL_302
+PALADIN,Wild,ULDUM,MINION,COMMON,4,4,2,Undead,Ancestral Guardian,Lifesteal Reborn,no,,Relleno: stats y keywords,ULD_207
+PALADIN,Wild,BOOMSDAY,MINION,RARE,4,2,4,Mech,Annoy-o-Module,Magnetic Divine Shield Taunt,no,,Recorte 12/12: Floja,BOT_911
+PALADIN,Wild,ICECROWN,MINION,RARE,4,5,2,Undead,Arrogant Crusader,"Deathrattle: If it's your opponent's turn, summon a 2/2 Ghoul.",no,,,ICC_034
+PALADIN,Wild,TROLL,MINION,RARE,4,4,4,,Zandalari Templar,"Battlecry: If you've restored 10 Health this game, gain +4/+4 and Taunt.@ ({0} left!)@ (Ready!)",no,,,TRL_545
+PALADIN,Wild,TROLL,WEAPON,RARE,5,3,0,,Farraki Battleaxe,Overkill: Give a minion in your hand +2/+2.,no,,,TRL_304
+PALADIN,Wild,GILNEAS,MINION,COMMON,5,3,4,Undead,Ghostly Charger,Divine Shield Rush,no,,,GIL_545
+PALADIN,Wild,TGT,MINION,RARE,5,5,5,,Tuskarr Jouster,"Battlecry: Reveal a minion in each deck. If yours costs more, restore 7 Health to your hero.",no,,,AT_104
+PALADIN,Wild,GANGS,MINION,RARE,7,6,6,,Grimestreet Protector,Taunt Battlecry: Give adjacent _minions Divine Shield.,no,,,CFM_062
+PRIEST,Standard,TIME_TRAVEL,SPELL,RARE,1,,,,Power Word: Barrier,Give a character Divine Shield. Give minions in your hand +2 Health.,no,,,TIME_447
+PRIEST,Standard,1994,MINION,RARE,1,1,2,,Servant of Zuramat,Battlecry: Silence a_minion.,no,,,BE_228
+PRIEST,Standard,TIME_TRAVEL,MINION,COMMON,2,1,4,,Amber Priestess,Taunt Battlecry: Restore Health to a character equal to this minion's Health.,no,,"Correcta, sin impacto real",TIME_431
+PRIEST,Standard,1988,MINION,EPIC,2,3,2,Undead,Enthralled Shade,Deathrattle: Reduce the Cost of cards in your hand that were copied from your opponent by (1).,no,,,JAIL_434
+PRIEST,Standard,1988,SPELL,RARE,2,,,,Follow the Ghosts,Summon a 2/1 Ghost with Reborn. Give a playable card in your hand this effect for a turn.,no,,,CAP_802
+PRIEST,Standard,1988,SPELL,COMMON,2,,,,Holy Embrace,Restore 4 Health. _Get a 'Dark Embrace' _that deals 4 damage.,no,,,JAIL_941
+PRIEST,Standard,1946,MINION,COMMON,2,3,2,Beast,Lunarwing Messenger,Lifesteal Battlecry: Imbue your Hero_Power.,no,,,EDR_449
+PRIEST,Standard,1988,MINION,COMMON,2,2,6,Undead,Specter of Despair,Taunt _Can't attack.,no,,,JAIL_942
+PRIEST,Standard,1946,SPELL,RARE,2,,,,Twilight Influence,Choose One - Destroy a minion with 3 or less Attack; or Summon a random 2-Cost minion.,no,,Flexible pero ambos modos son chicos,EDR_463
+PRIEST,Standard,TIME_TRAVEL,MINION,COMMON,3,2,2,,Disciple of the Dove,Battlecry: Draw a minion.& Give minions in your hand +2 Health.,no,,,TIME_037
+PRIEST,Standard,1988,SPELL,COMMON,3,,,,Haunt,"Give a minion +2/+3, Reborn, and Taunt.",no,,,CAP_801
+PRIEST,Standard,1946,MINION,RARE,3,3,3,,Kaldorei Priestess,Battlecry: Give all enemy minions -2 Attack until your next turn. Imbue your Hero Power.,no,,,EDR_970
+PRIEST,Standard,1946,MINION,COMMON,3,3,3,,Weaver of the Cycle,"Battlecry: If you're holding a spell that costs (5) or more, deal 3 damage.",no,,,EDR_472
+PRIEST,Standard,1980,MINION,EPIC,4,4,5,,Cleansing Cleric,Battlecry: Your healing effects restore 2 more Health this game.,no,,,CATA_216
+PRIEST,Standard,TIME_TRAVEL,MINION,RARE,4,2,3,Elemental,Cleansing Lightspawn,Lifesteal Battlecry: Deal damage to an enemy minion equal ___to this minion's Health.,no,,,TIME_427
+PRIEST,Standard,THE_LOST_CITY,SPELL,COMMON,4,,,,Gravedawn Sunbloom,Draw 2 cards. Kindred: This costs (2) less.,no,,,TLC_816
+PRIEST,Standard,THE_LOST_CITY,MINION,EPIC,6,4,7,Naga,Gladesong Siren,Lifesteal Costs (1) if you've cast a Holy and Shadow spell this turn.,no,,Descuento difícil; sin él es relleno,TLC_819
+PRIEST,Standard,1988,MINION,LEGENDARY,7,7,7,Undead,Azalina Soulsever,"Your starting Health is 40. Your deck is 20 cards, plus 20 copied from your enemy. Battlecry: Draw until your hand is full.",no,,Reescribe el mazo al inicio; arriesgado en una run,JAIL_430
+PRIEST,Wild,CORE,HERO,FREE,0,0,30,,Anduin Wrynn,,no,,,HERO_09
+PRIEST,Wild,DALARAN,SPELL,EPIC,0,,,,Lazul's Scheme,Reduce the Attack of an enemy minion by @ until your next turn. (Upgrades each turn!),no,,,DAL_011
+PRIEST,Wild,1443,MINION,COMMON,1,1,4,,Frazzled Freshman,,no,,Cuerpo vainilla temprano,SCH_137
+PRIEST,Wild,LOOTAPALOOZA,SPELL,COMMON,1,,,,Psionic Probe,Copy a spell in your opponent's deck and add it to your hand.,no,,,LOOT_353
+PRIEST,Wild,CORE,SPELL,FREE,1,,,,Radiance,Restore 5 Health to your hero.,no,,,EX1_192
+PRIEST,Wild,GVG,MINION,EPIC,1,3,1,,Shadowbomber,Battlecry: Deal 3 damage to each hero.,no,,,GVG_009
+PRIEST,Wild,BRM,MINION,COMMON,1,2,1,Dragon,Twilight Whelp,"Battlecry: If you're holding a Dragon, gain +2 Health.",no,,"power creep: 2/1 o 2/3 por uno, sin efecto propio",BRM_004
+PRIEST,Wild,HOF,SPELL,COMMON,2,,,,Mind Blast,Deal 5 damage to the enemy hero. @spelldmg,no,,,DS1_233
+PRIEST,Wild,ICECROWN,MINION,COMMON,3,3,3,Undead,Acolyte of Agony,Lifesteal,no,,,ICC_212
+PRIEST,Wild,NAXX,MINION,COMMON,3,3,4,,Dark Cultist,Deathrattle: Give a random friendly minion +3 Health.,no,,,FP1_023
+PRIEST,Wild,EXPERT1,MINION,COMMON,4,0,5,Elemental,Lightspawn,This minion's Attack is always equal to its Health.,no,,Recorte 12/12: Floja,EX1_335
+PRIEST,Wild,EXPERT1,SPELL,RARE,4,,,,Mass Dispel,Silence all enemy minions. Draw a card.,no,,,EX1_626
+PRIEST,Wild,OG,MINION,COMMON,5,4,5,,Darkshire Alchemist,Battlecry: Restore 5 Health.,no,,,OG_234
+PRIEST,Wild,HOF,MINION,EPIC,5,4,4,Beast,Glitter Moth,"Battlecry: If your deck has only odd-Cost cards, double the Health of your other minions.",no,,,GIL_837
+PRIEST,Wild,GANGS,MINION,COMMON,5,5,5,,Kabal Songstealer,Battlecry: Silence a minion.,no,,,CFM_657
+PRIEST,Wild,OG,SPELL,COMMON,5,,,,Power Word: Tentacles,Give a minion +2/+6.,no,,,OG_094
+PRIEST,Wild,GILNEAS,MINION,COMMON,5,5,8,Elemental,Quartz Elemental,Can't attack while damaged.,no,,,GIL_156
+PRIEST,Wild,ULDUM,MINION,COMMON,5,5,5,,Sandhoof Waterbearer,"At the end of your turn, restore 5 Health to a damaged friendly character.",no,,"Curación chica, poco atractiva",ULD_270
+PRIEST,Wild,OG,MINION,RARE,5,6,5,,Twilight Darkmender,"Battlecry: If your C'Thun  has at least 10 Attack, restore 10 Health to your hero.",no,,,OG_096
+PRIEST,Wild,GVG,MINION,RARE,5,5,5,Mech,Upgraded Repair Bot,Battlecry: Give a friendly Mech +4 Health.,no,,,GVG_083
+PRIEST,Wild,EXPERT1,MINION,COMMON,6,6,6,,Temple Enforcer,Battlecry: Give a friendly minion +3 Health.,no,,,EX1_623
+ROGUE,Standard,1980,MINION,COMMON,1,2,1,Demon,Agent of the Old Ones,Battlecry: Choose a card in your hand to  transform into a Coin.,no,,,CATA_200
+ROGUE,Standard,1946,WEAPON,COMMON,1,1,2,,Cindersword,"Battlecry: If you're holding a minion with a Dark Gift, gain +3 Attack.",no,,,FIR_922
+ROGUE,Standard,1988,SPELL,EPIC,1,,,,Tricks of the Trade,"Deal 1 damage. If a Stealthed minion attacked while holding this, deal 3 instead.",no,,,CAP_006
+ROGUE,Standard,1994,MINION,RARE,2,3,2,,Agent of N'Zoth,Deathrattle: Get a copy of a random different Deathrattle minion in your hand.,no,,,BE_541
+ROGUE,Standard,THE_LOST_CITY,SPELL,RARE,2,,,,Cultist Map,"Discover a card from your deck. If you play it this turn, also pick one of the others.",no,,,TLC_515
+ROGUE,Standard,CORE_MODERN,MINION,COMMON,2,3,2,,Defias Ringleader,Combo:& Summon a 2/1 Defias Bandit.,no,,Tempo correcto pero relleno hoy,CORE_EX1_131
+ROGUE,Standard,1988,MINION,COMMON,2,2,2,,Lotus Bookie,Deathrattle:& Get a Coin.,no,,,JAIL_720
+ROGUE,Standard,1988,MINION,COMMON,2,1,3,,SI:7 Supplier,"Stealth After this attacks,& draw a card.",no,,,CAP_003
+ROGUE,Standard,CORE_MODERN,SPELL,COMMON,2,,,,Shiv,Deal 1 damage. Draw a card.,no,,"Ciclo de un daño, efecto chico",CORE_EX1_278
+ROGUE,Standard,1988,SPELL,RARE,2,,,,Silent Strike,"Give a minion +3 Attack. If it's Stealthed, deal its Attack damage to a random enemy minion.",no,,,CAP_001
+ROGUE,Standard,1946,SPELL,RARE,2,,,,Smoke Bomb,"Discover a Combo, Battlecry, or Stealth minion with a Dark Gift.",no,,,FIR_920
+ROGUE,Standard,THE_LOST_CITY,SPELL,RARE,3,,,,Ambush Predators,Summon a 1/1 Spitter with Stealth and Poisonous. Kindred: Do it again.,no,,,TLC_519
+ROGUE,Standard,1988,WEAPON,COMMON,3,3,2,,Blackpaw's Whip,Costs (1) less for each Coin you're holding.  Deathrattle: Draw a card.,no,,,JAIL_503
+ROGUE,Standard,1980,SPELL,RARE,3,,,,Daze,Return an enemy  minion to its owner's hand. They can't play it next turn.,no,,,CATA_215
+ROGUE,Standard,1988,MINION,RARE,3,2,2,,Lotus Troublemaker,"Battlecry: Deal 1 damage to a random enemy. Shoot @ |4(time, times)! (While in hand or deck play cards for 2 Mana to shoot more!)",no,,,JAIL_470
+ROGUE,Standard,1980,MINION,EPIC,3,4,1,,Maniacal Follower,Stealth Deathrattle: Herald {0}.,no,,,CATA_158
+ROGUE,Standard,1980,MINION,LEGENDARY,5,5,3,,Iso'rath,"Battlecry: Devour 2 random cards from the opponent's hand, then go Dormant for 2 turns. Deathrattle: Return them.",no,,"Disrupción de mano, poco valor en PvE",CATA_481
+ROGUE,Standard,1988,MINION,LEGENDARY,6,6,3,,"Aya, Lotus Kingpin",You always go second. Battlecry: Pick an upgraded counterfeit to replace your __Coins this game. Get 3.,no,,Plan de monedas de mazo construido,JAIL_504
+ROGUE,Standard,1994,MINION,RARE,8,4,5,Beast,Aqir Goliath,Costs (2) less for each Combo card played this turn. Battlecry: Draw a card.,no,,,BE_721
+ROGUE,Wild,CORE,HERO,FREE,0,0,30,,Valeera Sanguinar,,no,,"Héroe básico, no es carta de botín",HERO_03
+ROGUE,Wild,OG,MINION,COMMON,1,1,2,,Bladed Cultist,Combo: Gain +1/+1.,no,,,OG_070
+ROGUE,Wild,LOE,MINION,COMMON,1,2,1,Beast,Pit Snake,Poisonous,no,,,LOE_010
+ROGUE,Wild,CORE,SPELL,FREE,1,,,,Sinister Strike,Deal 3 damage to the_enemy hero. @spelldmg,no,,,CS2_075
+ROGUE,Wild,TGT,MINION,RARE,2,2,2,Undead,Cutpurse,"Whenever this minion attacks a hero, add the Coin to your hand.",no,,,AT_031
+ROGUE,Wild,UNGORO,SPELL,RARE,2,,,,Envenom Weapon,Give your weapon Poisonous.,no,,Se pierde al reequipar la daga,UNG_823
+ROGUE,Wild,GVG,MINION,RARE,2,4,1,Pirate,One-eyed Cheat,"Whenever you summon a Pirate, gain Stealth.",no,,,GVG_025
+ROGUE,Wild,LOOTAPALOOZA,SPELL,COMMON,2,,,,Sudden Betrayal,"Secret: When a minion attacks your hero, instead it attacks one of_its neighbors.",no,,,LOOT_210
+ROGUE,Wild,TGT,MINION,COMMON,2,3,2,Undead,Undercity Valiant,Combo: Deal 1 damage.,no,,,AT_030
+ROGUE,Wild,GVG,WEAPON,EPIC,3,1,0,,Cogmaster's Wrench,Has +2 Attack while you have a Mech.,no,,,GVG_024
+ROGUE,Wild,KARA,MINION,COMMON,3,3,2,,Deadly Fork,Deathrattle: Add a 3/2 weapon to your hand.,no,,,KAR_094
+ROGUE,Wild,EXPERT1,SPELL,RARE,3,,,,Headcrack,Deal 2 damage to the enemy hero. Combo: Return this to your hand next turn. @spelldmg,no,,,EX1_137
+ROGUE,Wild,ULDUM,WEAPON,COMMON,3,2,0,,Hooked Scimitar,Combo: Gain +2 Attack.,no,,"Arma chica, poco impacto",ULD_285
+ROGUE,Wild,GVG,MINION,RARE,3,2,2,Mech,Iron Sensei,"At the end of your turn, give another friendly Mech +2/+2.",no,,,GVG_027
+ROGUE,Wild,ICECROWN,MINION,COMMON,3,2,3,Undead,Plague Scientist,Combo: Give a friendly minion Poisonous.,no,,,ICC_809
+ROGUE,Wild,GANGS,MINION,COMMON,3,5,1,Undead,Shadow Rager,Stealth,no,,,CFM_636
+ROGUE,Wild,TGT,MINION,RARE,3,4,3,,Shady Dealer,"Battlecry: If you have a Pirate, gain +1/+1.",no,,,AT_032
+ROGUE,Wild,CORE,WEAPON,FREE,4,2,0,,Assassin's Blade,,no,,,CS2_080
+ROGUE,Wild,EXPERT1,MINION,RARE,4,4,4,,Master of Disguise,Battlecry: Give a friendly minion Stealth until your next turn.,no,,,NEW1_014
+ROGUE,Wild,CORE,MINION,FREE,4,3,3,Undead,Plaguebringer,Battlecry: Give a friendly minion Poisonous.,no,,,EX1_191
+ROGUE,Wild,GANGS,MINION,RARE,4,4,4,,Shadow Sensei,Battlecry: Give a Stealthed minion +2/+2.,no,,,CFM_694
+ROGUE,Wild,ICECROWN,MINION,COMMON,5,5,5,Undead,Bone Baron,Deathrattle: Add two 1/1 Skeletons to your hand.,no,,,ICC_065
+ROGUE,Wild,GVG,MINION,RARE,5,6,6,,Ogre Ninja,Stealth 50% chance to attack the wrong enemy.,no,,,GVG_088
+ROGUE,Wild,GILNEAS,MINION,RARE,6,5,3,Pirate,Cursed Castaway,Rush Deathrattle: Draw a Combo card from your deck.,no,,,GIL_557
+ROGUE,Wild,GANGS,MINION,EPIC,6,5,5,Pirate,Luckydo Buccaneer,"Battlecry: If your weapon has at least 3 Attack, gain +4/+4.",no,,,CFM_342
+SHAMAN,Standard,TIME_TRAVEL,SPELL,COMMON,0,,,,Static Shock,Deal 1 damage to a minion. Give your hero +1 Attack this turn.,no,,,TIME_218
+SHAMAN,Standard,THE_LOST_CITY,SPELL,RARE,1,,,,Mountain Map,"Discover a minion with a type you haven't played. If you play it this turn, also pick one of the others.",no,,,TLC_464
+SHAMAN,Standard,1946,SPELL,COMMON,2,,,,Aspect's Embrace,Restore 4 Health. Draw a card. Imbue your Hero Power.,no,,,EDR_231
+SHAMAN,Standard,THE_LOST_CITY,MINION,COMMON,2,1,2,Elemental,Cinderfin,Deathrattle:& Summon a 2/1 Sizzling Cinder.,no,,,TLC_225
+SHAMAN,Standard,1946,SPELL,RARE,2,,,,Emerald Bounty,Draw 2 cards. You can't play them for 2 turns.,no,,,EDR_234
+SHAMAN,Standard,TIME_TRAVEL,MINION,RARE,2,1,4,Elemental,Flux Revenant,"Taunt Whenever you would damage this with a Nature spell, it gains +2/+1 instead.",no,,,TIME_214
+SHAMAN,Standard,TIME_TRAVEL,MINION,COMMON,2,2,3,,Primordial Overseer,"Battlecry: If you've cast a Nature spell while holding this,& gain +1/+1 and draw a card.",no,,,TIME_213
+SHAMAN,Standard,1980,SPELL,RARE,2,,,,Ritual of Power,Herald {0}. Get two 1/1 Elementals with Rush.,no,,,CATA_561
+SHAMAN,Standard,1980,MINION,RARE,2,0,2,Elemental,Skywall Sentinel,Taunt Battlecry: Herald {0}.,no,,,CATA_565
+SHAMAN,Standard,1994,SPELL,EPIC,2,,,,Unnatural Cold,Freeze an enemy. Gain 3 Armor. Draw a card.,no,,"Ciclo correcto, sin impacto real",BE_842
+SHAMAN,Standard,THE_LOST_CITY,SPELL,COMMON,3,,,,Flight of the Firehawk,Draw two minions of different minion types. Give them +1/+1.,no,,"Robo correcto, nada más; cupo ajustado",TLC_222
+SHAMAN,Standard,1946,MINION,RARE,3,2,4,Elemental,Living Garden,Battlecry: Imbue your Hero Power. Reduce the Cost of a _minion in your hand by (1).,no,,,EDR_518
+SHAMAN,Standard,1994,SPELL,COMMON,3,,,,Shadow Sculpt,Assemble a minion. It costs (2) less.,no,,,BE_114
+SHAMAN,Standard,THE_LOST_CITY,MINION,RARE,3,2,3,Elemental,Volcanic Thrasher,Battlecry: Draw a Fire spell. Kindred: Give it Spell Damage +2.,no,,,TLC_223
+SHAMAN,Standard,1988,MINION,COMMON,4,3,3,Mech,Hijacked Securitybot,Prepare Battlecry:& Give your other minions +1/+1.,no,,,JAIL_457
+SHAMAN,Standard,THE_LOST_CITY,MINION,COMMON,4,2,5,Elemental,Mechanized Magma,"Whenever you play a Fire spell, gain stats equal to its Cost.",no,,,TLC_224
+SHAMAN,Standard,1994,MINION,EPIC,4,4,5,,Primus of Power,"Taunt. Battlecry: If you've played two different spell schools while holding this, _summon a copy of this.",no,,Bien pero sin impacto; relleno de taunt,BE_171
+SHAMAN,Standard,1988,SPELL,RARE,5,,,,Frostshatter,"Freeze an enemy. Draw 2 cards. (Cast @ |4(spell, spells) to turn into a minion!)",no,,,JAIL_803
+SHAMAN,Standard,1946,MINION,COMMON,6,6,6,,Glowroot Lure,Taunt. Costs (1) less for each time you used your Hero_Power this game.,no,,,EDR_477
+SHAMAN,Standard,1988,MINION,LEGENDARY,6,6,7,,Mug'Zee,"Start of Game: If your deck has no other minions, get Mug's Hero Power. If it has no spells, get Zee's!",no,,"Condición de mazo construido, imposible en run",JAIL_800
+SHAMAN,Standard,1994,SPELL,COMMON,6,,,,Watch Over,Choose two different C'Thun abilities to trigger.,no,,,BE_778
+SHAMAN,Wild,CORE,SPELL,FREE,0,,,,Ancestral Healing,Restore a minion to full Health and give it Taunt.,no,,,CS2_041
+SHAMAN,Wild,CORE,HERO,FREE,0,0,30,,Thrall,,no,,,HERO_02
+SHAMAN,Wild,EXPERT1,MINION,COMMON,1,3,1,Elemental,Dust Devil,Windfury. Overload: (2),no,,,EX1_243
+SHAMAN,Wild,EXPERT1,SPELL,COMMON,1,,,,Earth Shock,"Silence a minion, then deal 1 damage to it. @spelldmg",no,,"Silencio situacional, sin daño útil",EX1_245
+SHAMAN,Wild,CORE,SPELL,FREE,1,,,,Frost Shock,Deal 1 damage to an enemy character and Freeze it. @spelldmg,no,,,CS2_037
+SHAMAN,Wild,OG,SPELL,COMMON,1,,,,Primal Fusion,Give a minion +1/+1 for each of your Totems.,no,,,OG_023
+SHAMAN,Wild,KARA,WEAPON,COMMON,1,1,0,,Spirit Claws,Has +2 Attack while you have Spell Damage.,no,,,KAR_063
+SHAMAN,Wild,ICECROWN,SPELL,EPIC,2,,,,Cryostasis,Give a minion +3/+3 and Freeze it.,no,,,ICC_056
+SHAMAN,Wild,GILNEAS,MINION,COMMON,2,2,2,Murloc,Ghost Light Angler,Echo,no,,,GIL_678
+SHAMAN,Wild,HOF,MINION,RARE,2,2,3,Beast,Murkspark Eel,"Battlecry: If your deck has only even-Cost cards, deal_2 damage.",no,,,GIL_530
+SHAMAN,Wild,CORE,SPELL,FREE,2,,,,Rockbiter Weapon,Give a friendly character +3 Attack this turn.,no,,,CS2_045
+SHAMAN,Wild,EXPERT1,WEAPON,COMMON,2,2,0,,Stormforged Axe,Overload: (1),no,,,EX1_247
+SHAMAN,Wild,GVG,MINION,RARE,2,0,3,Totem,Vitality Totem,"At the end of your turn, restore 4 Health to your hero.",no,,La IA lo mata antes de curar,GVG_039
+SHAMAN,Wild,GVG,MINION,COMMON,2,3,2,Mech,Whirling Zap-o-matic,Windfury,no,,Tempo bueno pero frágil y relleno,GVG_037
+SHAMAN,Wild,ICECROWN,MINION,COMMON,3,2,8,,Drakkari Defender,Taunt Overload: (3),no,,,ICC_081
+SHAMAN,Wild,ICECROWN,WEAPON,RARE,3,1,0,,Ice Breaker,Destroy any Frozen minion damaged by_this.,no,,,ICC_236
+SHAMAN,Wild,GVG,WEAPON,RARE,3,3,0,,Powermace,Deathrattle: Give a random friendly Mech +2/+2.,no,,,GVG_036
+SHAMAN,Wild,ICECROWN,SPELL,RARE,4,,,,Avalanche,Freeze a minion and deal 3 damage to adjacent ones. @spelldmg,no,,,ICC_078
+SHAMAN,Wild,BRM,MINION,COMMON,4,3,6,Elemental,Fireguard Destroyer,Battlecry: Gain 1-4 Attack. Overload: (1),no,,,BRM_012
+SHAMAN,Wild,GANGS,MINION,RARE,4,4,6,,Jinyu Waterspeaker,Battlecry: Restore 6 Health. Overload: (1),no,,,CFM_061
+SHAMAN,Wild,DRAGONS,MINION,COMMON,4,5,7,Dragon,Squallhunter,Spell Damage +2 Overload: (2),no,,Relleno: daño de hechizos grande,DRG_211
+SHAMAN,Wild,CORE,MINION,FREE,4,3,3,,Windspeaker,Battlecry: Give a friendly minion Windfury.,no,,,EX1_587
+SHAMAN,Wild,ICECROWN,MINION,RARE,5,2,7,,Voodoo Hexxer,Taunt Freeze any character damaged by this minion.,no,,,ICC_088
+SHAMAN,Wild,TROLL,SPELL,COMMON,6,,,,Rain of Toads,Summon three 2/4 Toads with Taunt. Overload: (3),no,,,TRL_351
+WARLOCK,Standard,1994,SPELL,EPIC,1,,,,Floating Lessons,Give a minion and a random one in your hand stats equal to double this card's Cost.,no,,,BE_094
+WARLOCK,Standard,1994,SPELL,RARE,1,,,,Ritual of C'Thun,"In @ turns, choose a C'Thun ability to trigger.",no,,,BE_726
+WARLOCK,Standard,1946,MINION,RARE,1,1,1,,Rotheart Dryad,Deathrattle:& Draw a minion that costs (7) or more.,no,,,EDR_485
+WARLOCK,Standard,1994,SPELL,COMMON,2,,,,Darkest Depths,Summon two 0/3 Guards with Taunt. Assemble a minion.,no,,,BE_087
+WARLOCK,Standard,1988,SPELL,COMMON,2,,,,Demonic Confinement,"Make a minion go Dormant for 2 turns. If it’s a friendly Demon, give it +3/+3 instead.",no,,,JAIL_997
+WARLOCK,Standard,1946,SPELL,EPIC,2,,,,Fractured Power,"Destroy one of your Mana Crystals. In 2 turns, gain two.",no,,,EDR_483
+WARLOCK,Standard,CORE_MODERN,MINION,EPIC,2,2,3,Undead,Gnomeferatu,Battlecry:& Remove the top card of your opponent's deck.,no,,Molinar a la IA no hace nada,CORE_ICC_407
+WARLOCK,Standard,1980,MINION,COMMON,2,2,1,,Shadowsworn Disciple,Battlecry: Herald {0}. Deathrattle: Restore 3 Health to your hero.,no,,,CATA_725
+WARLOCK,Standard,1988,MINION,RARE,3,3,1,Undead,Caged Cranium,Taunt Battlecry:& Gain +1 Health __for each card in your hand._,no,,,JAIL_513
+WARLOCK,Standard,1994,MINION,RARE,3,4,4,,Mawman Cultist,ALL spells cost (1) more.,no,,,BE_729
+WARLOCK,Standard,1994,SPELL,EPIC,3,,,,Ritual of Excess,"In @ turns, draw 2 cards. Reduce their Costs by (2).",no,,,BE_005
+WARLOCK,Standard,1988,MINION,EPIC,4,2,6,,Ancient Augur,Battlecry: Look at 3 cards in your opponent's hand _and secretly choose one. __Deathrattle: Discard it.,no,,Disrupción de mano inútil contra la IA,JAIL_303
+WARLOCK,Standard,1988,MINION,COMMON,4,3,5,,Corrupt Constable,"Battlecry: If the enemy deck has any Imp-formants, move one to the top and give it +2/+2.",no,,,CAP_401
+WARLOCK,Standard,TIME_TRAVEL,MINION,RARE,4,4,4,Dragon,Fatebreaker,Lifesteal Battlecry: Cast a Shred of Time from your deck to gain +3/+3.,no,,Sin Shreds en mazo es un 4/4 normal,TIME_028
+WARLOCK,Standard,1988,MINION,LEGENDARY,4,5,4,Undead,Godfrey the Betrayer,Start of Game: Overdrawn cards return to your hand when you have space. They cost (1) less.,no,,,JAIL_509
+WARLOCK,Standard,1946,MINION,RARE,4,3,5,,Overgrown Horror,Taunt Battlecry: Reduce the Cost of minions in your hand with Dark Gifts by (2).,no,,,EDR_654
+WARLOCK,Standard,1980,LOCATION,RARE,4,0,2,,Shrine of Twilight,Herald {0}. Draw a card.,no,,,CATA_492
+WARLOCK,Standard,THE_LOST_CITY,MINION,RARE,5,2,2,,Possessed Animancer,Deathrattle: Summon a random Beast from your deck. Give it Lifesteal.,no,,,DINO_131
+WARLOCK,Standard,TIME_TRAVEL,MINION,COMMON,5,5,5,Dragon,Ruinous Velocidrake,Rush Battlecry: Cast a Shred _of Time from your deck to ___summon a copy of this.,no,,Depende de Shreds; solo es 5/5 rush,TIME_029
+WARLOCK,Standard,1946,MINION,LEGENDARY,7,6,6,,"Wallow, the Wretched","While this is in your hand or deck, it gains a copy of every Dark Gift given to your minions.",no,,"Dark Gifts dispersos, payoff poco fiable",EDR_487
+WARLOCK,Standard,1988,SPELL,COMMON,10,,,,The Unseen Atlas,Draw 3 cards. Costs (1) less for each card in your hand.,no,,Robo caro con mano vacía,JAIL_514
+WARLOCK,Wild,CORE,HERO,FREE,0,0,30,,Gul'dan,,no,,"Es el héroe base, no carta",HERO_07
+WARLOCK,Wild,1525,SPELL,EPIC,1,,,,Altar of Fire,Destroy the top 3 cards of each deck.,no,,Quema cartas propias,BAR_913
+WARLOCK,Wild,EXPERT1,MINION,COMMON,1,0,1,Demon,Blood Imp,"Stealth. At the end of your   turn, give another random  friendly minion +1 Health.",no,,,CS2_059
+WARLOCK,Wild,TROLL,SPELL,RARE,1,,,,Shriek,Discard your lowest Cost card. Deal 2 damage to all minions. @spelldmg,no,,,TRL_245
+WARLOCK,Wild,CORE,MINION,FREE,1,1,3,Demon,Voidwalker,Taunt,no,,,CS2_065
+WARLOCK,Wild,LOE,SPELL,COMMON,2,,,,Curse of Rafaam,"Give your opponent a 'Cursed!' card. While they hold it, they take 2 damage on their turn.",no,,,LOE_007
+WARLOCK,Wild,GILNEAS,SPELL,RARE,2,,,,Curse of Weakness,Echo Give all enemy minions -2_Attack until your next_turn.,no,,,GIL_665
+WARLOCK,Wild,EXPERT1,SPELL,COMMON,2,,,,Demonfire,"Deal 2 damage to a minion. If it’s a friendly Demon, give it +2/+2 instead. @spelldmg",no,,,EX1_596
+WARLOCK,Wild,CORE,MINION,FREE,2,4,3,Demon,Felstalker,Battlecry: Discard a random card.,no,,,EX1_306
+WARLOCK,Wild,DALARAN,SPELL,RARE,2,,,,Plot Twist,Shuffle your hand into your deck. Draw that many cards.,no,,,DAL_602
+WARLOCK,Wild,GVG,MINION,RARE,2,1,4,Demon,Queen of Pain,Lifesteal,no,,,GVG_018
+WARLOCK,Wild,GANGS,SPELL,RARE,3,,,,Bloodfury Potion,"Give a minion +3 Attack. If it's a Demon, also give it +3 Health.",no,,,CFM_611
+WARLOCK,Wild,CORE,SPELL,FREE,3,,,,Drain Life,Deal 2 damage. Restore 2 Health to your hero. @spelldmg,no,,,CS2_061
+WARLOCK,Wild,EXPERT1,MINION,RARE,3,3,5,Demon,Felguard,Taunt Battlecry: Destroy one of your Mana Crystals.,no,,,EX1_301
+WARLOCK,Wild,TROLL,MINION,COMMON,3,2,6,,Reckless Diretroll,Taunt Battlecry: Discard your lowest Cost card.,no,,,TRL_551
+WARLOCK,Wild,GANGS,SPELL,COMMON,4,,,,Blastcrystal Potion,Destroy a minion and one of your Mana Crystals.,no,,,CFM_608
+WARLOCK,Wild,DALARAN,MINION,RARE,4,2,2,,Eager Underling,Deathrattle: Give two random friendly minions +2/+2.,no,,,DAL_563
+WARLOCK,Wild,GVG,MINION,RARE,4,3,5,Mech,Fel Cannon,"At the end of your turn, deal 2 damage to a non-Mech minion.",no,,,GVG_020
+WARLOCK,Wild,GVG,SPELL,EPIC,5,,,,Demonheart,"Deal 5 damage to a minion.  If it's a friendly Demon, give it +5/+5 instead. @spelldmg",no,,,GVG_019
+WARLOCK,Wild,KARA,SPELL,COMMON,5,,,,Kara Kazham!,"Summon a 1/1 Candle, 2/2 Broom, and 3/3 Teapot.",no,,,KAR_025
+WARLOCK,Wild,BOOMSDAY,MINION,EPIC,5,4,5,,Omega Agent,"Battlecry: If you have 10 Mana Crystals, summon _2 copies of this minion.",no,,Solo brilla con diez cristales,BOT_536
+WARLOCK,Wild,UNGORO,MINION,COMMON,5,1,7,Elemental,Tar Lurker,Taunt Has +3 Attack during your opponent's turn.,no,,,UNG_049
+WARLOCK,Wild,GVG,MINION,EPIC,6,9,9,Mech,Anima Golem,"At the end of each turn, destroy this minion if it's your only one.",no,,,GVG_077
+WARLOCK,Wild,CORE,MINION,FREE,6,6,6,Demon,Dread Infernal,Battlecry: Deal 1 damage to ALL other characters.,no,,"Seis maná vainilla, ya superado",CS2_064
+WARLOCK,Wild,TGT,MINION,COMMON,7,6,8,Demon,Fearsome Doomguard,,no,,,AT_020
+WARRIOR,Standard,1988,WEAPON,COMMON,1,1,2,,Ball and Chain,Deathrattle:& Give your damaged minions +1/+2.,no,,,JAIL_376
+WARRIOR,Standard,1988,SPELL,EPIC,1,,,,Scramble for Gear,Gain 2 Armor. Shuffle five Gear spells into your deck that give 2 Armor when drawn.,no,,Diluye un mazo chico con cinco cartas,JAIL_386
+WARRIOR,Standard,1946,MINION,COMMON,2,2,3,,Brood Keeper,"Battlecry: If you're holding a Dragon,& equip a 2/2 Sword.",no,,,EDR_457
+WARRIOR,Standard,1988,SPELL,COMMON,2,,,,Release the Beasts,Give minions in _your hand +1/+1. _Legendary minions _get an extra +2/+1.,no,,,JAIL_387
+WARRIOR,Standard,TIME_TRAVEL,SPELL,RARE,2,,,,Slow Motion,Your opponent's cards cost (1) more next turn.,no,,,TIME_716
+WARRIOR,Standard,1941,MINION,EPIC,3,4,3,Elemental,Baleful Blazer,"Battlecry: If you've played a Fire spell this turn, destroy a minion.",no,,,CATA_EVENT_002
+WARRIOR,Standard,TIME_TRAVEL,MINION,COMMON,3,2,5,Dragon,Dimensional Weaponsmith,Battlecry:& Give all minions and weapons in your hand +2 Attack.,no,,,END_021
+WARRIOR,Standard,1946,MINION,RARE,4,3,6,Beast,Dragon Turtle,"Battlecry: If you're holding a minion with a Dark Gift,& give your hero +3 Attack this turn and 6 Armor.",no,,,FIR_956
+WARRIOR,Standard,1946,MINION,COMMON,4,3,5,,Eggbasher,Battlecry: Deal 1 damage to a minion and give it +4 Attack.,no,,,EDR_468
+WARRIOR,Standard,1988,MINION,COMMON,4,2,7,,Scrappy Defender,Taunt Has +5 Attack if your deck has 25 or more cards.,no,,Un mazo de run casi nunca tiene 25 cartas,JAIL_311
+WARRIOR,Wild,CORE,HERO,FREE,0,0,30,,Garrosh Hellscream,,no,,,HERO_01
+WARRIOR,Wild,UNGORO,SPELL,COMMON,1,,,,Iron Hide,Gain 5 Armor.,no,,,UNG_923
+WARRIOR,Wild,CORE,SPELL,FREE,2,,,,Cleave,Deal 2 damage to two random enemy minions. @spelldmg,no,,,CS2_114
+WARRIOR,Wild,CORE,SPELL,FREE,2,,,,Heroic Strike,Give your hero +4_Attack this turn.,no,,,CS2_105
+WARRIOR,Wild,GANGS,MINION,COMMON,2,0,7,,Public Defender,Taunt,no,,,CFM_300
+WARRIOR,Wild,TGT,MINION,RARE,2,3,2,,Sparring Partner,Taunt Battlecry: Give a minion Taunt.,no,,,AT_069
+WARRIOR,Wild,GANGS,WEAPON,EPIC,3,2,0,,Brass Knuckles,"After your hero attacks, give a random minion in your hand +1/+1.",no,,,CFM_631
+WARRIOR,Wild,LOE,MINION,COMMON,3,3,4,Beast,Fierce Monkey,Taunt,no,,,LOE_022
+WARRIOR,Wild,TGT,WEAPON,RARE,3,3,0,,King's Defender,"Battlecry: If you have a minion with Taunt, gain +1 Durability.",no,,,AT_065
+WARRIOR,Wild,ICECROWN,MINION,RARE,3,4,3,,Mountainfire Armor,"Deathrattle: If it's your opponent's turn, gain 6 Armor.",no,,,ICC_062
+WARRIOR,Wild,GVG,WEAPON,COMMON,3,4,0,,Ogre Warmaul,50% chance to attack the wrong enemy.,no,,,GVG_054
+WARRIOR,Wild,TGT,MINION,COMMON,3,3,3,,Orgrimmar Aspirant,Inspire: Give your weapon +1 Attack.,no,,,AT_066
+WARRIOR,Wild,GILNEAS,MINION,COMMON,3,3,3,,Rabid Worgen,Rush,no,,,GIL_113
+WARRIOR,Wild,EXPERT1,MINION,COMMON,4,3,3,,Arathi Weaponsmith,Battlecry: Equip a 2/2_weapon.,no,,,EX1_398
+WARRIOR,Wild,DALARAN,SPELL,COMMON,4,,,,Dr. Boom's Scheme,Gain @ Armor. (Upgrades each turn!),no,,,DAL_008
+WARRIOR,Wild,CORE,MINION,FREE,4,4,3,,Kor'kron Elite,Charge,no,,,NEW1_011
+WARRIOR,Wild,TGT,MINION,EPIC,4,5,3,,Magnataur Alpha,Also damages the minions next to whomever he attacks.,no,,,AT_067
+WARRIOR,Wild,EXPERT1,SPELL,RARE,4,,,,Mortal Strike,"Deal 4 damage. If you have 12 or less Health, deal 6 instead. @spelldmg",no,,,EX1_408
+WARRIOR,Wild,DALARAN,MINION,EPIC,4,4,5,Mech,Omega Devastator,"Battlecry: If you have 10 Mana Crystals, deal 10 damage to a minion.",no,,Diez cristales llega tarde; cuerpo mediocre antes,DAL_770
+WARRIOR,Wild,CORE,WEAPON,FREE,5,5,0,,Arcanite Reaper,,no,,"relleno: arma 5/2 sin texto, superada por Gorehowl y otras armas del pool",CS2_112
+WARRIOR,Wild,GILNEAS,MINION,RARE,5,2,7,Undead,Festeroot Hulk,"After a friendly minion attacks, gain +1 Attack.",no,,,GIL_655
+WARRIOR,Wild,GVG,MINION,RARE,5,5,5,Mech,Siege Engine,"Whenever you gain Armor, give this minion +1 Attack.",no,,,GVG_086
+WARRIOR,Wild,OG,MINION,RARE,6,6,6,,Ancient Shieldbearer,"Battlecry: If your C'Thun has at least 10 Attack, gain 10 Armor.",no,,,OG_301
+WARRIOR,Wild,GILNEAS,SPELL,EPIC,6,,,,Deadly Arsenal,Reveal a weapon from your deck. Deal its Attack to all minions. @spelldmg,no,,,GIL_537
+WARRIOR,Wild,LOOTAPALOOZA,MINION,COMMON,6,5,9,,Gemstudded Golem,Taunt Can only attack if you have 5 or more Armor.,no,,,LOOT_365
+WARRIOR,Wild,UNGORO,MINION,COMMON,6,6,6,Beast,Ornery Direhorn,Taunt Battlecry: Adapt.,no,,,UNG_925
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,1,1,1,,Abusive Sergeant,Battlecry: Give a minion +2_Attack this turn.,no,,,CORE_CS2_188
+NEUTRAL,Standard,1994,MINION,COMMON,1,1,2,Beast,Bloatray,Poisonous,no,,Recorte 12/12: Floja,BE_193
+NEUTRAL,Standard,1946,MINION,COMMON,1,2,2,,Critter Caretaker,"At the end of your turn,& restore 3 Health to both_heroes.",no,,,EDR_971
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,1,1,1,,Elven Archer,Battlecry: Deal 1 damage.,no,,,CORE_CS2_189
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,1,2,1,Elemental,Glacial Shard,Battlecry: Freeze an_enemy.,no,,,CORE_UNG_205
+NEUTRAL,Standard,1988,MINION,COMMON,1,1,3,,Gullible Guard,Deathrattle: You can say Sorry this game.,no,,,JAIL_703
+NEUTRAL,Standard,1994,MINION,COMMON,1,2,1,Beast,Primordial Wyrm,"After you play a minion,& gain +1 Health.",no,,,BE_255
+NEUTRAL,Standard,THE_LOST_CITY,MINION,COMMON,1,2,1,Elemental,Sizzling Cinder,Deathrattle:& Deal 2 damage randomly split among all enemies.,no,,,TLC_249
+NEUTRAL,Standard,1946,MINION,EPIC,1,3,3,,Slumbering Sprite,"Starts Dormant. After you use your Hero Power, this awakens.",no,,"relleno: 3/3 dormido sin texto propio, solo stats",EDR_469
+NEUTRAL,Standard,CORE_MODERN,MINION,RARE,1,1,2,Pirate,Small-Time Buccaneer,Has +2 Attack while you have a weapon equipped.,no,,,CORE_WON_351
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,1,2,1,Beast,Swamp Leech,Lifesteal,no,,,CORE_GIL_558
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,1,2,1,,Voodoo Doctor,Battlecry: Restore 2_Health.,no,,,CORE_EX1_011
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,1,2,1,,Worgen Infiltrator,Stealth,no,,,CORE_EX1_010
+NEUTRAL,Standard,1946,MINION,COMMON,2,2,2,,Barkshield Sentinel,"Taunt After you use your Hero Power,& gain +2 Health.",no,,,EDR_470
+NEUTRAL,Standard,1946,MINION,COMMON,2,2,3,,Bitterbloom Knight,Battlecry: Imbue your Hero Power.,no,,,EDR_852
+NEUTRAL,Standard,1988,MINION,EPIC,2,3,2,,Captured Archmage,"Deathrattle: If you had 4 other Captured Archmages die this game, cast 'Fireball' at _a random enemy.@ (@/4)",no,,Pide cinco copias; imposible en run,JAIL_974
+NEUTRAL,Standard,THE_LOST_CITY,MINION,COMMON,2,3,5,,Curious Explorer,Deathrattle: Reduce the Cost of a minion in your _opponent's hand by (2).,no,,"relleno: 3/5 cuyo estertor ayuda al rival, nada que construir",TLC_244
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,2,3,2,Dragon,Faerie Dragon,Elusive,no,,,CORE_NEW1_023
+NEUTRAL,Standard,CORE_MODERN,MINION,RARE,2,2,2,Pirate,Fogsail Freebooter,"Battlecry: If you have a weapon equipped, deal_2_damage.",no,,,CS3_022
+NEUTRAL,Standard,THE_LOST_CITY,MINION,RARE,2,1,2,,Holy Eggbearer,Battlecry: Draw a 0-Attack minion.,no,,,DINO_411
+NEUTRAL,Standard,1946,MINION,COMMON,2,3,2,Elemental,Living Flame,Deathrattle: Draw a Fire spell.,no,,,FIR_929
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,2,1,2,Mech,Micro Machine,"At the start of each turn, gain +1 Attack.",no,,,CORE_GVG_103
+NEUTRAL,Standard,1988,MINION,COMMON,2,2,3,Mech,P1CK-P0K3T,"Battlecry: If your deck has 25 or more cards, draw a card.",no,,,JAIL_456
+NEUTRAL,Standard,1946,MINION,COMMON,2,1,4,Dragon,Petal Peddler,"At the end of your turn, give another random _friendly Dragon +1/+1.",no,,,EDR_889
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,2,3,1,Murloc,Redgill Razorjaw,Rush,no,,,CS3_038
+NEUTRAL,Standard,1994,MINION,RARE,2,2,2,Beast,Shadewing,Deathrattle: Reduce the Cost of a random Shadow __spell in your hand by (2).,no,,,BE_993
+NEUTRAL,Standard,1980,MINION,COMMON,2,2,3,,Sheltered Survivor,Battlecry: Choose a card in your hand to shuffle into your deck. Draw a card.,no,,,CATA_721
+NEUTRAL,Standard,CORE_MODERN,MINION,RARE,2,2,3,,Sunfury Protector,Battlecry: Give adjacent minions Taunt.,no,,,CORE_EX1_058
+NEUTRAL,Standard,TIME_TRAVEL,MINION,EPIC,2,3,2,Elemental,Timeless Causality,Battlecry: Reverse the order of your deck.,no,,,TIME_061
+NEUTRAL,Standard,THE_LOST_CITY,MINION,EPIC,2,1,2,,Tortollan Storyteller,"At the end of your turn,& give +1/+1 to each friendly minion of a different type.",no,,,TLC_254
+NEUTRAL,Standard,1946,MINION,COMMON,2,2,2,,Tranquil Treant,Deathrattle:& Both players gain an empty Mana Crystal.,no,,,EDR_861
+NEUTRAL,Standard,1946,MINION,COMMON,2,2,2,,Twisted Treant,Deathrattle: Give a random minion in each player's hand -2 Attack.,no,,,EDR_495
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,2,3,1,Murloc,Yesterloc,"At the end of your turn,& give your other minions +1_Health.",no,,,TIME_428
+NEUTRAL,Standard,1980,MINION,COMMON,3,3,4,,Battlefield Blaster,Battlecry: Choose a spell in your hand to give Spell Damage +1.,no,,,CATA_209
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,3,3,12,Beast,Cyborg Patriarch,Dormant for 3 turns. Taunt,no,,,TIME_046
+NEUTRAL,Standard,1946,MINION,COMMON,3,5,1,,Dream Rager,Elusive,no,,,EDR_598
+NEUTRAL,Standard,1994,MINION,COMMON,3,3,3,Beast,F3TCH3R,Battlecry: Assemble a 4-Cost minion.,no,,,BE_044
+NEUTRAL,Standard,1946,MINION,COMMON,3,2,4,Dragon,Fae Trickster,Deathrattle: Draw a spell that costs (5) or more.,no,,,EDR_571
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,3,3,3,Quilboar,Hench-Clan Thug,"After your hero attacks, give this minion +1/+1.",no,,,CORE_GIL_534
+NEUTRAL,Standard,1994,MINION,COMMON,3,3,3,,Mantid Precursor,"Battlecry: If you have a weapon equipped, gain +1/+1 and Rush.",no,,,BE_169
+NEUTRAL,Standard,THE_LOST_CITY,MINION,COMMON,3,3,3,Beast,Marshland Thresher,"After you cast a spell,& gain Divine Shield.",no,,,TLC_256
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,3,3,3,,Menagerie Mug,Battlecry: Give 3 random friendly minions of different minion types +1/+1.,no,,,CORE_WON_141
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,3,4,3,,Misplaced Pyromancer,"Whenever you Shatter a card, deal 2 damage to all enemy minions.",no,,,TIME_101
+NEUTRAL,Standard,1994,MINION,EPIC,3,2,5,,Mogu Warmaster,"After you play a neutral card,& your next spell costs (1) less this turn.",no,,,BE_008
+NEUTRAL,Standard,1946,MINION,RARE,3,2,3,,Petal Picker,"Battlecry: If you've Imbued your Hero Power twice, draw 2 cards.",no,,,FIR_921
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,3,4,9,Mech,Quantum Destabilizer,This minion takes double damage from all sources.,no,,,TIME_060
+NEUTRAL,Standard,LEGACY,MINION,EPIC,3,4,2,Beast,Raptor Herald,Rewind Battlecry: Discover a Beast with a Dark Gift. Kindred: It costs (1) less.,no,,Duplicado LEGACY; entra la versión 2026,CORE_EDR_004
+NEUTRAL,Standard,THE_LOST_CITY,MINION,COMMON,3,3,3,,Relic Miner,Battlecry: Destroy the top card of your deck. Discover a card of the same Rarity.,no,,,TLC_109
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,3,7,2,Beast,Sandmaw,,no,,,TIME_053
+NEUTRAL,Standard,1941,MINION,EPIC,3,2,3,,Sharp-Eyed Lookout,Battlecry: Draw a card. It costs (1) less this turn. (I know its name!)@Battlecry: Draw a card. It costs (1) less this turn. (It's {5}!),no,,,EDR_950
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,3,4,1,,Temporal Traveler,Deathrattle: Summon a 4/1 Shadow that attacks a random enemy minion.,no,,,TIME_434
+NEUTRAL,Standard,1941,MINION,EPIC,3,2,3,,Tunneling Geomancer,Prepare Spell Damage +1,no,,Recorte 12/12: Floja,CATA_EVENT_401
+NEUTRAL,Standard,1941,SPELL,EPIC,3,,,,Welcome Home!,"Reopen a location. Give it ""Deathrattle: Summon a random 3-Cost minion.""",no,,,TIME_EVENT_997
+NEUTRAL,Standard,THE_LOST_CITY,MINION,RARE,4,4,4,Beast,Ancient Pterrordax,"Battlecry: Choose to gain Stealth until your next turn, Elusive, or Windfury.",no,,,TLC_246
+NEUTRAL,Standard,1994,MINION,RARE,4,3,2,All,Assimilating Ooze,Battlecry:& Summon a copy of this at the end of this turn.,no,,,BE_734
+NEUTRAL,Standard,THE_LOST_CITY,MINION,COMMON,4,5,4,Beast,Crater Gator,"Battlecry: Until the start of your next turn, the enemy hero can't be healed.",no,,,TLC_250
+NEUTRAL,Standard,1946,MINION,COMMON,4,3,5,Elemental,Curious Cumulus,"At the end of your turn,& give your hero Divine Shield.",no,,,EDR_942
+NEUTRAL,Standard,THE_LOST_CITY,MINION,LEGENDARY,4,3,5,,Elise the Navigator,"Battlecry: If your deck started with 10 cards of different Costs, craft a custom location.",no,,Condición de mazo construido imposible,TLC_100
+NEUTRAL,Standard,TIME_TRAVEL,MINION,EPIC,4,4,4,,Futuristic Forefather,Taunt. Battlecry: Look at 3 cards. Guess which one is in your opponent's hand to gain +4 Health.,no,,,TIME_041
+NEUTRAL,Standard,1980,MINION,LEGENDARY,4,5,4,,"Genn, Cursed King","While holding this, if the rest of your hand is all even or all odd, transform into the 6/5 Worgen King.",no,,,CATA_615
+NEUTRAL,Standard,1988,MINION,LEGENDARY,4,4,5,Murloc,Inspector Murloc Holmes,"Battlecry: Investigate a card in the enemy hand. If they play a card with that name _next turn, get 3 Coins.",no,,,JAIL_851
+NEUTRAL,Standard,CORE_MODERN,MINION,RARE,4,3,3,Beast,Lifedrinker,Battlecry: Deal 3 damage to the enemy hero. Restore 3 Health to your hero.,no,,,CORE_GIL_622
+NEUTRAL,Standard,1946,MINION,EPIC,4,4,4,,Resplendent Dreamweaver,"Lifesteal Battlecry: If you've Imbued your Hero Power twice, deal 4 damage to a minion.",no,,Requiere Imbuir dos veces,EDR_860
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,4,3,5,,Sen'jin Shieldmasta,Taunt,no,,,CORE_CS2_179
+NEUTRAL,Standard,1980,MINION,EPIC,4,4,4,,Stickybomb Saboteur,Battlecry: Give your opponent a 2-Cost Sabotage. Cards next to it cost (1) more.,no,,,CATA_186
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,4,3,4,Pirate,Time Skipper,"At the end of each player's turn, give them a Coin.",no,,,TIME_054
+NEUTRAL,Standard,CORE_MODERN,MINION,RARE,4,4,1,Dragon,Twilight Drake,Battlecry: Gain +1 Health for each card in your hand.,no,,Relleno; mano corta en la run,CORE_EX1_043
+NEUTRAL,Standard,THE_LOST_CITY,MINION,COMMON,4,4,7,,Willful Watcher,Taunt Deathrattle: Destroy the _top 3 cards of your deck.,no,,Quema botín de un mazo chico,TLC_621
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,4,4,5,,Wizened Truthseeker,Battlecry: Set the Cost of every card in both player's hands back to their original Costs.,no,,,TIME_057
+NEUTRAL,Standard,1946,MINION,EPIC,5,5,5,,Ancient of Yore,"Dormant for 2 turns. While Dormant, gain 3 Armor and draw a card at the end of your turn.",no,,,EDR_979
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,5,5,1,Mech,Clockwork Rager,"Battlecry: Gain +1 Health for each turn you've taken this game.@ (@ |4(turn, turns))",no,,,TIME_048
+NEUTRAL,Standard,THE_LOST_CITY,MINION,EPIC,5,3,4,All,Crater Experiment,Kindred: Summon a copy of this.,no,,,DINO_435
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,5,5,3,Beast,Devious Coyote,Stealth. Costs (1) less for each time the enemy hero took damage this turn.,no,,,TIME_047
+NEUTRAL,Standard,1980,MINION,RARE,5,4,4,Dragon,Earthen Drake,"At the end of your turn,& deal 4 damage to the enemy hero.",no,,,CATA_999
+NEUTRAL,Standard,1988,MINION,RARE,5,3,4,Beast,Jailbird,"Taunt. When you _Prepare while holding this, reduce this card's Cost by _the same amount.",no,,,JAIL_453
+NEUTRAL,Standard,TIME_TRAVEL,MINION,RARE,5,5,5,Dragon,Omen of the End,"Battlecry: If your deck is empty, destroy the top 5 _cards of the enemy deck.",no,,,END_035
+NEUTRAL,Standard,TIME_TRAVEL,MINION,RARE,5,5,3,Dragon,Soldier of the Bronze,Taunt Battlecry:& Double this minion's Health.,no,,,TIME_720
+NEUTRAL,Standard,TIME_TRAVEL,MINION,RARE,5,3,5,Dragon,Soldier of the Infinite,Rush Battlecry:& Double this minion's Attack.,no,,Correcto pero relleno de cinco maná,TIME_051
+NEUTRAL,Standard,1988,MINION,COMMON,5,5,3,Undead,Solitary Prisoner,Costs (2) if there are no minions on the battlefield.,no,,,JAIL_204
+NEUTRAL,Standard,1946,MINION,RARE,5,1,5,,Sporegnasher,Poisonous Deathrattle: Deal 1 damage to a random enemy minion.,no,,,EDR_110
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,5,5,5,Beast,Stranglethorn Tiger,Stealth,no,,,CORE_EX1_028
+NEUTRAL,Standard,CORE_MODERN,MINION,RARE,5,3,12,Beast,Witchwood Grizzly,Taunt Battlecry: Lose 1 Health for each card in your opponent's hand.,no,,,CORE_GIL_623
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,6,6,7,,Boulderfist Ogre,,no,,,Core_CS2_200
+NEUTRAL,Standard,THE_LOST_CITY,MINION,LEGENDARY,6,5,7,,City Chief Esho,"Battlecry: If every minion in your deck shares a minion type, give your other minions +2/+2 (wherever they are).",no,,,TLC_110
+NEUTRAL,Standard,1941,SPELL,LEGENDARY,6,,,,"Dragon Soul, Shattered",Start of Game: Break into 6 Essences. Adjoining Essences are cast together.,no,,,CATA_EVENT_110
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,6,4,9,Elemental,Sentient Hourglass,"Rush After this minion survives damage,& swap its stats.",no,,,TIME_050
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,6,6,6,Mech,Time Machine,Taunt Deathrattle:& Get a random Rewind card.,no,,,TIME_035
+NEUTRAL,Standard,1980,MINION,LEGENDARY,6,6,6,Elemental,Vyranoth,"Battlecry: If the total Cost of your starting minions was 100, split 100 stats among minions in your deck.",no,,,CATA_213
+NEUTRAL,Standard,1946,MINION,EPIC,6,4,4,,Zaqali Flamemancer,"Battlecry: If every card in your hand is of a different Cost, reduce their Costs by (2).",no,,,FIR_940
+NEUTRAL,Standard,CORE_MODERN,MINION,LEGENDARY,7,8,8,Dragon,Nozdormu the Eternal,"Start of Game: If this is in BOTH players' decks, turns _are only 15 seconds long.",no,,"Efecto nulo en PvE, 8/8 vainilla",CS3_035
+NEUTRAL,Standard,TIME_TRAVEL,MINION,COMMON,7,5,8,Dragon,Prescient Slitherdrake,Elusive Costs (3) less if you're _holding another Dragon.,no,,,END_033
+NEUTRAL,Standard,1946,MINION,RARE,7,2,7,,Scavenging Flytrap,"After a minion dies, gain its Attack.",no,,,EDR_484
+NEUTRAL,Standard,1946,MINION,COMMON,9,7,9,Demon,Scorching Observer,Rush Lifesteal,no,,Nueve maná sin efecto real,EDR_486
+NEUTRAL,Standard,CORE_MODERN,MINION,COMMON,9,6,12,Dragon,Sleepy Dragon,Taunt,no,,,CORE_LOOT_137
+NEUTRAL,Standard,1980,MINION,EPIC,9,6,6,,Survivalist,Has Immune while you control no other minions.,no,,,CATA_613
+NEUTRAL,Standard,THE_LOST_CITY,MINION,COMMON,11,14,28,Beast,Ultragigasaur,,no,,"Once maná vainilla, casi injugable",TLC_248
+NEUTRAL,Wild,1443,MINION,COMMON,0,1,1,Demon,Desk Imp,,no,,Cuerpo vainilla de coste cero,SCH_145
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,0,1,1,Beast,Snowflipper Penguin,,no,,,ICC_023
+NEUTRAL,Wild,GVG,MINION,RARE,0,0,2,Mech,Target Dummy,Taunt,no,,,GVG_093
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,0,1,1,,Wisp,,no,,,CS2_231
+NEUTRAL,Wild,1897,MINION,LEGENDARY,0,0,0,Mech,Zilliax Deluxe 3000,"While building your deck, customize your very own Zilliax Deluxe 3000!",no,,"Bug hunt 12/12: el sustituto le da solo las palabras clave de dos módulos y no sus estadísticas, así que entra 0/0 y muere al llegar",TOY_330
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,1,2,1,Undead,Acherus Veteran,Battlecry: Give a friendly minion +1 Attack.,no,,,ICC_092
+NEUTRAL,Wild,DRAGONS,MINION,COMMON,1,2,2,,Blazing Battlemage,,no,,Vainilla de coste 1,DRG_239
+NEUTRAL,Wild,EXPERT1,MINION,RARE,1,1,2,Pirate,Bloodsail Corsair,Battlecry: Remove 1 Durability from your opponent's weapon.,no,,,NEW1_025
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,1,1,1,Murloc,Deadscale Knight,Lifesteal,no,,,ICC_220
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,1,1,3,Beast,Dire Mole,,no,,,LOOT_258
+NEUTRAL,Wild,UNGORO,MINION,EPIC,1,3,3,Beast,Emerald Hive Queen,Your minions cost (2) more.,no,,,UNG_085
+NEUTRAL,Wild,UNGORO,MINION,COMMON,1,2,1,Beast,Emerald Reaver,Battlecry: Deal 1 damage to each hero.,no,,,UNG_803
+NEUTRAL,Wild,TGT,MINION,COMMON,1,1,2,,Gadgetzan Jouster,"Battlecry: Reveal a minion in each deck. If yours costs more, gain +1/+1.",no,,,AT_133
+NEUTRAL,Wild,CORE,MINION,FREE,1,1,2,,Goldshire Footman,Taunt,no,,,CS1_042
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,RARE,1,2,3,,Gravelsnout Knight,Battlecry: Summon a random 1-Cost minion for_your opponent.,no,,,LOOT_154
+NEUTRAL,Wild,TROLL,MINION,COMMON,1,1,1,Beast,Gurubashi Chicken,Overkill: Gain +5 Attack.,no,,,TRL_506
+NEUTRAL,Wild,TROLL,MINION,COMMON,1,1,1,Beast,Helpless Hatchling,Deathrattle: Reduce the Cost of a Beast in your hand by (1).,no,,,TRL_505
+NEUTRAL,Wild,EXPERT1,MINION,EPIC,1,1,2,Beast,Hungry Crab,Battlecry: Destroy a Murloc and gain +2/+2.,no,,,NEW1_017
+NEUTRAL,Wild,TGT,MINION,RARE,1,2,4,Undead,Injured Kvaldir,Battlecry: Deal 3 damage to this minion.,no,,,AT_105
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,1,2,1,,Leper Gnome,Deathrattle: Deal 2 damage to the enemy_hero.,no,,,EX1_029
+NEUTRAL,Wild,TGT,MINION,COMMON,1,1,2,,Lowly Squire,Inspire: Gain +1 Attack.,no,,,AT_082
+NEUTRAL,Wild,GANGS,MINION,COMMON,1,2,2,Undead,Mistress of Mixtures,Deathrattle: Restore 4 Health to each hero.,no,,,CFM_120
+NEUTRAL,Wild,CORE,MINION,FREE,1,2,1,Murloc,Murloc Raider,,no,,,CS2_168
+NEUTRAL,Wild,TROLL,MINION,COMMON,1,2,3,,Saronite Taskmaster,Deathrattle: Summon a 0/3 Free Agent with Taunt for_your opponent.,no,,,TRL_363
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,1,0,4,,Shieldbearer,Taunt,no,,,EX1_405
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,1,2,1,Pirate,Southsea Deckhand,Has Charge while you have a weapon equipped.,no,,"power creep: 2/1 con carga condicional, cualquier pirata actual rinde más",CS2_146
+NEUTRAL,Wild,CORE,MINION,FREE,1,1,1,Beast,Stonetusk Boar,Charge,no,,,CS2_171
+NEUTRAL,Wild,OG,MINION,COMMON,1,1,1,,Tentacle of N'Zoth,Deathrattle: Deal 1 damage to all minions.,no,,,OG_151
+NEUTRAL,Wild,TGT,MINION,COMMON,1,2,1,,Tournament Attendee,Taunt,no,,,AT_097
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,1,1,1,Undead,Wretched Tiller,"Whenever this minion attacks, deal 2 damage to_the enemy hero.",no,,,ICC_468
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,1,1,1,Beast,Young Dragonhawk,Windfury,no,,,CS2_169
+NEUTRAL,Wild,EXPERT1,MINION,RARE,1,2,1,,Young Priestess,"At the end of your turn, give another random friendly minion +1 Health.",no,,,EX1_004
+NEUTRAL,Wild,OG,MINION,COMMON,1,1,1,,Zealous Initiate,Deathrattle: Give a random friendly minion +1/+1.,no,,,OG_158
+NEUTRAL,Wild,NAXX,MINION,COMMON,1,2,3,Undead,Zombie Chow,Deathrattle: Restore 5 Health to the enemy hero.,no,,,FP1_001
+NEUTRAL,Wild,CORE,MINION,FREE,2,3,2,,Acidic Swamp Ooze,Battlecry: Destroy your opponent's weapon.,no,,"Tech contra armas, casi nunca útil",EX1_066
+NEUTRAL,Wild,EXPERT1,MINION,RARE,2,4,5,,Ancient Watcher,Can't attack.,no,,,EX1_045
+NEUTRAL,Wild,DALARAN,MINION,COMMON,2,2,3,Elemental,Arcane Servant,,no,,,DAL_092
+NEUTRAL,Wild,TGT,MINION,RARE,2,2,4,,Argent Watchman,Can't attack. Inspire: Can attack as normal this turn.,no,,,AT_109
+NEUTRAL,Wild,TROLL,MINION,RARE,2,1,4,,Belligerent Gnome,"Taunt Battlecry: If your opponent has 2 or more minions, gain +1 Attack.",no,,,TRL_514
+NEUTRAL,Wild,OG,MINION,COMMON,2,2,1,Murloc,Bilefin Tidehunter,Battlecry: Summon a 1/1 Ooze with Taunt.,no,,,OG_156
+NEUTRAL,Wild,CORE,MINION,FREE,2,3,2,Beast,Bloodfen Raptor,,no,,,CS2_172
+NEUTRAL,Wild,GANGS,MINION,COMMON,2,2,1,Murloc,Blowgill Sniper,Battlecry: Deal 1 damage.,no,,,CFM_647
+NEUTRAL,Wild,CORE,MINION,FREE,2,2,1,Murloc,Bluegill Warrior,Charge,no,,,CS2_173
+NEUTRAL,Wild,TGT,MINION,COMMON,2,3,2,Undead,Boneguard Lieutenant,Inspire: Gain +1 Health.,no,,,AT_089
+NEUTRAL,Wild,TROLL,MINION,RARE,2,3,3,,Booty Bay Bookie,Battlecry: Give your opponent a Coin.,no,,,TRL_504
+NEUTRAL,Wild,ULDUM,MINION,COMMON,2,2,1,,Bug Collector,Battlecry: Summon a 1/1 Locust with Rush.,no,,Efecto muy chico hoy,ULD_712
+NEUTRAL,Wild,HOF,MINION,EPIC,2,1,1,Beast,Captain's Parrot,Battlecry: Draw a Pirate from your deck.,no,,,NEW1_016
+NEUTRAL,Wild,TROLL,MINION,COMMON,2,2,1,,Cheaty Anklebiter,Lifesteal Battlecry: Deal 1 damage.,no,,,TRL_512
+NEUTRAL,Wild,DALARAN,MINION,COMMON,2,2,3,,Dalaran Librarian,Battlecry: Silence adjacent minions.,no,,,DAL_735
+NEUTRAL,Wild,TROLL,MINION,COMMON,2,0,4,,Dozing Marksman,Has +4 Attack while damaged.,no,,,TRL_406
+NEUTRAL,Wild,OG,MINION,COMMON,2,4,1,Beast,Duskboar,,no,,,OG_326
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,2,2,1,Undead,Fallen Sun Cleric,Battlecry: Give a friendly minion +1/+1.,no,,,ICC_094
+NEUTRAL,Wild,TGT,MINION,COMMON,2,2,3,,Flame Juggler,Battlecry: Deal 1 damage to a random enemy.,no,,,AT_094
+NEUTRAL,Wild,GANGS,MINION,COMMON,2,2,3,,Friendly Bartender,"At the end of your turn, restore 1 Health to your_hero.",no,,,CFM_654
+NEUTRAL,Wild,CORE,MINION,FREE,2,2,2,,Frostwolf Grunt,Taunt,no,,,CS2_121
+NEUTRAL,Wild,GANGS,MINION,COMMON,2,2,2,,Gadgetzan Socialite,Battlecry: Restore 2_Health.,no,,,CFM_659
+NEUTRAL,Wild,GVG,MINION,COMMON,2,2,3,,Gilblin Stalker,Stealth,no,,,GVG_081
+NEUTRAL,Wild,UNGORO,MINION,RARE,2,2,3,Beast,Golakka Crawler,Battlecry: Destroy a Pirate and gain +1/+1.,no,,,UNG_807
+NEUTRAL,Wild,1525,MINION,RARE,2,2,4,Beast,Hecklefang Hyena,Battlecry: Deal 3 damage to your hero.,no,,Se pega a sí mismo,BAR_745
+NEUTRAL,Wild,DALARAN,MINION,COMMON,2,2,1,Beast,Hench-Clan Hogsteed,Rush Deathrattle: Summon a 1/1 Murloc.,no,,,DAL_743
+NEUTRAL,Wild,LOE,MINION,COMMON,2,3,2,Beast,Huge Toad,Deathrattle: Deal 1 damage to a random enemy.,no,,,LOE_046
+NEUTRAL,Wild,CORE,MINION,FREE,2,2,2,,Kobold Geomancer,Spell Damage +1,no,,Recorte 12/12: Floja,CS2_142
+NEUTRAL,Wild,TGT,MINION,COMMON,2,1,2,,Lance Carrier,Battlecry: Give a friendly minion +2 Attack.,no,,,AT_084
+NEUTRAL,Wild,1403,MINION,RARE,2,3,2,,Licensed Adventurer,"Battlecry: If you control a Quest, add a Coin to your hand.",no,,Solo sirve con misiones,YOD_030
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,2,1,1,Undead,Lost Spirit,Deathrattle: Give your minions +1 Attack.,no,,Recorte 12/12: Floja,GIL_513
+NEUTRAL,Wild,EXPERT1,MINION,RARE,2,2,2,,Mana Wraith,ALL minions cost (1) more.,no,,,EX1_616
+NEUTRAL,Wild,EXPERT1,MINION,RARE,2,1,3,,Master Swordsmith,"At the end of your turn, give another random friendly minion +1 Attack.",no,,,NEW1_037
+NEUTRAL,Wild,OG,MINION,LEGENDARY,2,2,4,,"Nat, the Darkfisher","At the start of your opponent's turn, they have a 50% chance to draw an extra card.",no,,,OG_338
+NEUTRAL,Wild,ULDUM,MINION,RARE,2,2,3,,Neferset Ritualist,Battlecry: Restore adjacent minions to full_Health.,no,,Curación chica y muy situacional,ULD_196
+NEUTRAL,Wild,NAXX,MINION,COMMON,2,1,4,Undead,Nerub'ar Weblord,Minions with Battlecry cost (2) more.,no,,,FP1_017
+NEUTRAL,Wild,CORE,MINION,FREE,2,1,1,,Novice Engineer,Battlecry: Draw a card.,no,,,EX1_015
+NEUTRAL,Wild,KARA,MINION,COMMON,2,3,2,,Pompous Thespian,Taunt,no,,,KAR_011
+NEUTRAL,Wild,GVG,MINION,COMMON,2,3,2,Murloc,Puddlestomper,,no,,,GVG_064
+NEUTRAL,Wild,UNGORO,MINION,COMMON,2,2,2,Beast,Ravasaur Runt,"Battlecry: If you control at_least 2 other minions, Adapt.",no,,,UNG_009
+NEUTRAL,Wild,CORE,MINION,FREE,2,2,3,Beast,River Crocolisk,,no,,,CS2_120
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,RARE,2,1,2,Mech,Scorp-o-matic,Battlecry: Destroy a minion with 1 or less Attack.,no,,,LOOT_111
+NEUTRAL,Wild,TROLL,MINION,RARE,2,2,1,,Shieldbreaker,Battlecry: Silence an enemy minion with Taunt.,no,,,TRL_524
+NEUTRAL,Wild,BOOMSDAY,MINION,RARE,2,2,1,Mech,Spark Engine,Battlecry: Add a  1/1 Spark with Rush to_your hand.,no,,Recorte 12/12: Floja,BOT_538
+NEUTRAL,Wild,GVG,MINION,COMMON,2,2,3,,Stonesplinter Trogg,"Whenever your opponent casts a spell, gain +1 Attack.",no,,,GVG_067
+NEUTRAL,Wild,UNGORO,MINION,COMMON,2,1,3,Beast,Stubborn Gastropod,Taunt   Poisonous,no,,,UNG_808
+NEUTRAL,Wild,DALARAN,MINION,COMMON,2,2,3,,Sunreaver Spy,"Battlecry: If you control a Secret, gain +1/+1.",no,,,DAL_086
+NEUTRAL,Wild,ULDUM,MINION,COMMON,2,1,2,Undead,Temple Berserker,Reborn Has +2 Attack while damaged.,no,,"Stats chicos, nada que hacer",ULD_185
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,2,2,3,Undead,Tuskarr Fisherman,Battlecry: Give a friendly minion Spell Damage +1.,no,,,ICC_093
+NEUTRAL,Wild,OG,MINION,COMMON,2,3,1,,Twisted Worgen,Stealth,no,,,OG_247
+NEUTRAL,Wild,ULDUM,MINION,COMMON,2,2,2,Demon,Vilefiend,Lifesteal,no,,Relleno: robo de vida chico,ULD_450
+NEUTRAL,Wild,TROLL,MINION,RARE,2,2,1,,Waterboy,Battlecry: Your next Hero Power this turn costs (0).,no,,,TRL_407
+NEUTRAL,Wild,ULDUM,MINION,LEGENDARY,2,3,2,Elemental,Zephrys the Great,"Battlecry: If your deck has no duplicates, wish for the perfect card.",no,,"Fuera de esta tanda, quedó pendiente",ULD_003
+NEUTRAL,Wild,OG,MINION,COMMON,3,1,5,Undead,Am'gam Rager,,no,,,OG_248
+NEUTRAL,Wild,DALARAN,MINION,RARE,3,5,6,,Arcane Watcher,Can't attack unless you have Spell Damage.,no,,,DAL_434
+NEUTRAL,Wild,TGT,MINION,COMMON,3,2,1,,Argent Horserider,Charge Divine Shield,no,,,AT_087
+NEUTRAL,Wild,GANGS,MINION,COMMON,3,3,1,,Backstreet Leper,Deathrattle: Deal 2 damage to the enemy hero.,no,,,CFM_646
+NEUTRAL,Wild,DRAGONS,MINION,RARE,3,4,3,Beast,Bad Luck Albatross,Deathrattle: Shuffle two 1/1 Albatross into your opponent's deck.,no,,Efecto muy chico hoy,DRG_071
+NEUTRAL,Wild,1466,MINION,COMMON,3,2,4,,Banana Vendor,Battlecry: Add 2 Bananas to each player's hand.,no,,Regala cartas al jefe,DMF_065
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,3,3,2,,Boisterous Bard,Battlecry: Give your other minions +1 Health.,no,,,LOOT_152
+NEUTRAL,Wild,ULDUM,MINION,COMMON,3,3,2,Undead,Candletaker,Reborn,no,,Relleno: stats y renacer,ULD_205
+NEUTRAL,Wild,HOF,MINION,RARE,3,2,2,Murloc,Coldlight Oracle,Battlecry: Each player draws 2 cards.,no,,Le da dos cartas a la IA,EX1_050
+NEUTRAL,Wild,TGT,MINION,RARE,3,2,5,,Coliseum Manager,Inspire: Return this minion to your hand.,no,,,AT_110
+NEUTRAL,Wild,CORE,MINION,FREE,3,1,4,,Dalaran Mage,Spell Damage +1,no,,,EX1_582
+NEUTRAL,Wild,NAXX,MINION,COMMON,3,4,4,,Dancing Swords,Deathrattle: Your opponent draws a card.,no,,,FP1_029
+NEUTRAL,Wild,NAXX,MINION,RARE,3,2,8,Undead,Deathlord,Taunt. Deathrattle: Your opponent puts a minion from their deck into the battlefield.,no,,,FP1_009
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,3,2,4,Undead,Deathspeaker,Battlecry: Give a friendly minion Immune this turn.,no,,,ICC_467
+NEUTRAL,Wild,EXPERT1,MINION,RARE,3,1,4,Mech,Demolisher,"At the start of your turn, deal 2 damage to a random enemy.",no,,Recorte 12/12: Floja,EX1_102
+NEUTRAL,Wild,TGT,MINION,COMMON,3,3,3,,Dragonhawk Rider,Inspire: Gain Windfury this turn.,no,,"Recorte 12/12: Inspire, muy lenta",AT_083
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,3,4,3,,Dragonslayer,Battlecry: Deal 6 damage to a Dragon.,no,,,LOOT_132
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,3,3,3,,Earthen Ring Farseer,Battlecry: Restore 3_Health.,no,,,CS2_117
+NEUTRAL,Wild,EXPERT1,MINION,RARE,3,2,3,Beast,Emperor Cobra,Poisonous,no,,,EX1_170
+NEUTRAL,Wild,DALARAN,MINION,COMMON,3,5,1,,Faceless Rager,Battlecry: Copy a friendly minion's Health.,no,,,DAL_744
+NEUTRAL,Wild,GANGS,MINION,EPIC,3,3,7,,Fel Orc Soulfiend,"At the start of your turn, deal 2 damage to this_minion.",no,,,CFM_609
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,3,2,3,,Flesheating Ghoul,"Whenever a minion dies, gain +1 Attack.",no,,Recorte 12/12: Floja,tt_004
+NEUTRAL,Wild,DALARAN,MINION,COMMON,3,3,4,,Flight Master,Battlecry: Summon a 2/2 Gryphon for each player.,no,,,DAL_747
+NEUTRAL,Wild,GVG,MINION,COMMON,3,1,4,Mech,Flying Machine,Windfury,no,,Recorte 12/12: Floja,GVG_084
+NEUTRAL,Wild,ULDUM,MINION,RARE,3,5,4,Undead,Generous Mummy,Reborn Your opponent's cards cost (1) less.,no,,Abarata las cartas del rival,ULD_214
+NEUTRAL,Wild,UNGORO,MINION,COMMON,3,2,2,Beast,Giant Wasp,Stealth  Poisonous,no,,,UNG_814
+NEUTRAL,Wild,UNGORO,MINION,EPIC,3,3,3,,Gluttonous Ooze,Battlecry: Destroy your opponent's weapon and gain Armor equal to its Attack.,no,,,UNG_946
+NEUTRAL,Wild,GVG,MINION,COMMON,3,1,4,,Gnomeregan Infantry,Charge Taunt,no,,,GVG_098
+NEUTRAL,Wild,GVG,MINION,RARE,3,2,4,,Goblin Sapper,Has +4 Attack while your opponent has 6 or more cards in hand.,no,,,GVG_095
+NEUTRAL,Wild,GANGS,MINION,COMMON,3,2,4,,Grimestreet Smuggler,Battlecry: Give a random minion in your hand +1/+1.,no,,,CFM_853
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,3,2,3,Mech,Harvest Golem,Deathrattle: Summon a 2/1 Damaged Golem.,no,,Recorte 12/12: Floja,EX1_556
+NEUTRAL,Wild,DALARAN,MINION,COMMON,3,3,3,Quilboar,Hench-Clan Sneak,Stealth,no,,,DAL_090
+NEUTRAL,Wild,GANGS,MINION,COMMON,3,4,3,,Hired Gun,Taunt,no,,,CFM_653
+NEUTRAL,Wild,UNGORO,MINION,RARE,3,4,8,,Humongous Razorleaf,Can't attack.,no,,,UNG_844
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,3,4,4,,Hyldnir Frostrider,Battlecry: Freeze your other minions.,no,,,ICC_855
+NEUTRAL,Wild,TGT,MINION,COMMON,3,5,2,Elemental,Ice Rager,,no,,,AT_092
+NEUTRAL,Wild,GVG,MINION,RARE,3,2,4,,Illuminator,"If you control a Secret at the end of your turn, restore 4 Health to your hero.",no,,,GVG_089
+NEUTRAL,Wild,CORE,MINION,FREE,3,2,2,,Ironforge Rifleman,Battlecry: Deal 1 damage.,no,,,CS2_141
+NEUTRAL,Wild,CORE,MINION,FREE,3,3,3,Beast,Ironfur Grizzly,Taunt,no,,,CS2_125
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,3,4,2,Beast,Jungle Panther,Stealth,no,,,EX1_017
+NEUTRAL,Wild,1466,MINION,RARE,3,4,4,,K'thir Ritualist,Taunt Battlecry: Add a random 4-Cost minion to your opponent's hand.,no,,Le da una carta al jefe,DMF_081
+NEUTRAL,Wild,TGT,MINION,RARE,3,4,3,,Light's Champion,Battlecry: Silence a Demon.,no,,,AT_106
+NEUTRAL,Wild,GVG,MINION,RARE,3,2,3,,Lil' Exorcist,Taunt Battlecry: Gain +1/+1 for each enemy Deathrattle minion.,no,,,GVG_097
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,RARE,3,2,4,,Lone Champion,"Battlecry: If you control no other minions, gain Taunt and Divine Shield.",no,,,LOOT_124
+NEUTRAL,Wild,CORE,MINION,FREE,3,5,1,Elemental,Magma Rager,,no,,,CS2_118
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,3,5,4,Dragon,Marsh Drake,Battlecry: Summon a 2/1 Poisonous Drakeslayer for your opponent.,no,,,GIL_683
+NEUTRAL,Wild,TGT,MINION,EPIC,3,4,2,,Master of Ceremonies,"Battlecry: If you have a minion with Spell Damage, gain +2/+2.",no,,,AT_117
+NEUTRAL,Wild,BOOMSDAY,MINION,COMMON,3,2,1,,Microtech Controller,Battlecry: Summon two 1/1 Microbots.,no,,Recorte 12/12: Floja,BOT_535
+NEUTRAL,Wild,ICECROWN,MINION,RARE,3,2,5,Undead,Mindbreaker,Hero Powers are disabled.,no,,"relleno: tech simétrica, apaga también tu poder; ningún paquete le sirve",ICC_902
+NEUTRAL,Wild,GVG,MINION,EPIC,3,3,1,,Mini-Mage,Stealth Spell Damage +1,no,,,GVG_109
+NEUTRAL,Wild,GVG,MINION,COMMON,3,4,4,,Ogre Brute,50% chance to attack the wrong enemy.,no,,,GVG_065
+NEUTRAL,Wild,KARA,MINION,COMMON,3,1,3,Beast,Pantry Spider,Battlecry: Summon a 1/3 Spider.,no,,,KAR_030a
+NEUTRAL,Wild,GILNEAS,MINION,RARE,3,2,4,Undead,Phantom Militia,Echo Taunt,no,,,GIL_207
+NEUTRAL,Wild,UNGORO,MINION,COMMON,3,2,2,Beast,Pterrordax Hatchling,Battlecry: Adapt.,no,,,UNG_001
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,3,2,4,,Pumpkin Peasant,"Lifesteal Each turn this is in your hand, swap its Attack and Health.",no,,,GIL_201
+NEUTRAL,Wild,CORE,MINION,FREE,3,2,3,,Razorfen Hunter,Battlecry: Summon a 1/1_Boar.,no,,,CS2_196
+NEUTRAL,Wild,TGT,MINION,RARE,3,4,3,,Saboteur,Battlecry: Your opponent's Hero Power costs (5) more next turn.,no,,,AT_086
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,3,3,1,,Scarlet Crusader,Divine Shield,no,,,EX1_020
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,3,1,1,,Sewer Crawler,Battlecry: Summon a 2/3_Giant Rat.,no,,,LOOT_069
+NEUTRAL,Wild,CORE,MINION,FREE,3,3,2,,Shattered Sun Cleric,Battlecry: Give a friendly minion +1/+1.,no,,,EX1_019
+NEUTRAL,Wild,TGT,MINION,COMMON,3,2,2,,Silent Knight,Stealth Divine Shield,no,,,AT_095
+NEUTRAL,Wild,OG,MINION,RARE,3,3,5,Beast,Silithid Swarmer,Can only attack if your hero attacked this turn.,no,,,OG_034
+NEUTRAL,Wild,CORE,MINION,FREE,3,1,4,Beast,Silverback Patriarch,Taunt,no,,,CS2_127
+NEUTRAL,Wild,GVG,MINION,COMMON,3,3,4,Mech,Spider Tank,,no,,,GVG_044
+NEUTRAL,Wild,OG,MINION,COMMON,3,2,4,,Squirming Tentacle,Taunt,no,,,OG_327
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,3,1,1,Beast,Stoneskin Basilisk,Divine Shield  Poisonous,no,,,LOOT_125
+NEUTRAL,Wild,NAXX,MINION,COMMON,3,1,4,Undead,Stoneskin Gargoyle,"At the start of your turn, restore this minion to full Health.",no,,,FP1_027
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,3,3,4,,Tanglefur Mystic,Battlecry: Add a random 2-Cost minion to each player's hand.,no,,,GIL_213
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,3,2,3,,Tauren Warrior,Taunt Has +3 Attack while damaged.,no,,,EX1_390
+NEUTRAL,Wild,1414,MINION,COMMON,3,3,7,Demon,Terrorguard Escapee,Battlecry: Summon three 1/1 Huntresses for your_opponent.,no,,Regala tres cuerpos al jefe,BT_159
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,3,2,3,,Thrallmar Farseer,Windfury,no,,,EX1_021
+NEUTRAL,Wild,UNGORO,MINION,COMMON,3,3,3,Beast,Thunder Lizard,"Battlecry: If you played an_Elemental last turn, Adapt.",no,,,UNG_082
+NEUTRAL,Wild,GANGS,MINION,COMMON,3,4,3,,Toxic Sewer Ooze,Battlecry: Remove 1 Durability from your opponent's weapon.,no,,,CFM_655
+NEUTRAL,Wild,OG,MINION,COMMON,3,3,4,,Twilight Elder,"At the end of your turn, give your C'Thun +1/+1 (wherever it is).",no,,,OG_286
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,3,3,1,Undead,Vryghoul,"Deathrattle: If it's your opponent's turn, summon a 2/2 Ghoul.",no,,,ICC_067
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,3,3,3,,Walnut Sprite,Echo,no,,,GIL_680
+NEUTRAL,Wild,CORE,MINION,FREE,3,3,1,,Wolfrider,Charge,no,,,CS2_124
+NEUTRAL,Wild,OG,MINION,COMMON,4,3,5,,Aberrant Berserker,Has +2 Attack while damaged.,no,,,OG_150
+NEUTRAL,Wild,EXPERT1,MINION,RARE,4,2,5,,Ancient Mage,Battlecry: Give adjacent_minions Spell_Damage +1.,no,,Recorte 12/12: Floja,EX1_584
+NEUTRAL,Wild,KARA,MINION,COMMON,4,3,2,,Arcanosmith,Battlecry: Summon a 0/5 minion with Taunt.,no,,,KAR_710
+NEUTRAL,Wild,ULDUM,MINION,COMMON,4,2,5,Undead,Bone Wraith,Taunt Reborn,no,,Relleno: cuerpo con keywords,ULD_275
+NEUTRAL,Wild,GVG,MINION,COMMON,4,3,5,,Burly Rockjaw Trogg,"Whenever your opponent casts a spell, gain +2 Attack.",no,,,GVG_068
+NEUTRAL,Wild,CORE,MINION,FREE,4,4,5,,Chillwind Yeti,,no,,,CS2_182
+NEUTRAL,Wild,OG,MINION,COMMON,4,4,4,,Cult Apothecary,"Battlecry: For each enemy minion, restore 2 Health to your hero.",no,,,OG_295
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,4,5,1,,Cursed Disciple,Deathrattle: Summon a 5/1 Revenant.,no,,,LOOT_233
+NEUTRAL,Wild,OG,MINION,EPIC,4,3,3,,Cyclopian Horror,Taunt. Battlecry: Gain      +1 Health for each enemy minion.,no,,,OG_337
+NEUTRAL,Wild,GANGS,MINION,COMMON,4,3,3,,Daring Reporter,"Whenever your opponent draws a card, gain +1/+1.",no,,,CFM_851
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,4,4,4,,Dark Iron Dwarf,Battlecry: Give a minion +2_Attack this turn.,no,,,EX1_046
+NEUTRAL,Wild,1525,MINION,COMMON,4,5,7,,Darkspear Berserker,Deathrattle: Deal 5 damage to your hero.,no,,Solo desventaja,BAR_027
+NEUTRAL,Wild,ICECROWN,MINION,EPIC,4,3,3,Undead,Deathaxe Punisher,Battlecry: Give a random Lifesteal minion in your hand +2/+2.,no,,,ICC_810
+NEUTRAL,Wild,CORE,MINION,FREE,4,2,4,,Dragonling Mechanic,Battlecry: Summon a 2/1 Mechanical Dragonling.,no,,,EX1_025
+NEUTRAL,Wild,OG,MINION,RARE,4,2,4,,Eater of Secrets,Battlecry: Destroy all enemy Secrets. Gain +1/+1 for each.,no,,,OG_254
+NEUTRAL,Wild,TGT,MINION,COMMON,4,5,4,,Evil Heckler,Taunt,no,,,AT_114
+NEUTRAL,Wild,OG,MINION,COMMON,4,2,2,,Evolved Kobold,Spell Damage +2,no,,,OG_082
+NEUTRAL,Wild,BOOMSDAY,MINION,COMMON,4,3,2,Mech,Explodinator,Battlecry: Summon two 0/2 Goblin Bombs.,no,,Recorte 12/12: Floja,BOT_532
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,4,1,6,Demon,Felsoul Inquisitor,Lifesteal Taunt,no,,,GIL_527
+NEUTRAL,Wild,TGT,MINION,COMMON,4,2,6,,Frigid Snobold,Spell Damage +1,no,,Recorte 12/12: Floja,AT_093
+NEUTRAL,Wild,CORE,MINION,FREE,4,2,4,,Gnomish Inventor,Battlecry: Draw a card.,no,,,CS2_147
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,4,4,4,Elemental,Grave Shambler,"Whenever your weapon is destroyed, gain +1/+1.",no,,,ICC_097
+NEUTRAL,Wild,TROLL,MINION,COMMON,4,3,5,,Half-Time Scavenger,Stealth Overkill: Gain 3 Armor.,no,,,TRL_010
+NEUTRAL,Wild,DRAGONS,MINION,COMMON,4,2,6,Beast,Hippogryph,Rush Taunt,no,,Relleno: cuerpo con keywords,DRG_065
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,4,5,6,Dragon,Hoarding Dragon,Deathrattle: Give your opponent two Coins.,no,,,LOOT_144
+NEUTRAL,Wild,GANGS,MINION,COMMON,4,2,6,,Hozen Healer,Battlecry: Restore a minion to full Health.,no,,,CFM_067
+NEUTRAL,Wild,GANGS,MINION,COMMON,4,3,3,,Kabal Chemist,Battlecry: Add a random Potion to your hand.,no,,Recorte 12/12: Floja,CFM_619
+NEUTRAL,Wild,ICECROWN,MINION,RARE,4,5,5,Undead,Keening Banshee,"Whenever you play a card, remove the top 3 cards of_your deck.",no,,,ICC_911
+NEUTRAL,Wild,GVG,MINION,RARE,4,4,3,,Kezan Mystic,Battlecry: Take control of a random enemy Secret.,no,,,GVG_074
+NEUTRAL,Wild,GVG,MINION,COMMON,4,5,4,Beast,Lost Tallstrider,,no,,,GVG_071
+NEUTRAL,Wild,OG,MINION,RARE,4,1,4,Dragon,Midnight Drake,Battlecry: Gain +1 Attack for each other card in your hand.,no,,,OG_320
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,4,1,7,,Mogu'shan Warden,Taunt,no,,,EX1_396
+NEUTRAL,Wild,GILNEAS,MINION,RARE,4,3,3,Beast,Night Prowler,"Battlecry: If this is the only minion on the battlefield, gain +3/+3.",no,,,GIL_624
+NEUTRAL,Wild,CORE,MINION,FREE,4,2,7,Beast,Oasis Snapjaw,,no,,,CS2_119
+NEUTRAL,Wild,CORE,MINION,FREE,4,4,4,,Ogre Magi,Spell Damage +1,no,,,CS2_197
+NEUTRAL,Wild,OG,MINION,COMMON,4,4,2,,Polluted Hoarder,Deathrattle: Draw a card.,no,,,OG_323
+NEUTRAL,Wild,ICECROWN,MINION,LEGENDARY,4,4,4,Undead,Prince Valanar,"Battlecry: If your deck has no 4-Cost cards, gain Lifesteal and Taunt.",no,,Recorte 12/12: Condición de mazo imposible en una run,ICC_853
+NEUTRAL,Wild,DALARAN,MINION,COMMON,4,2,6,,Proud Defender,Taunt Has +2 Attack while you have no other minions.,no,,,DAL_551
+NEUTRAL,Wild,TGT,MINION,COMMON,4,3,5,,Refreshment Vendor,Battlecry: Restore 4 Health to each hero.,no,,,AT_111
+NEUTRAL,Wild,TROLL,MINION,COMMON,4,3,5,,Regeneratin' Thug,"At the start of your turn, restore 2 Health to this_minion.",no,,,TRL_508
+NEUTRAL,Wild,TROLL,MINION,COMMON,4,3,2,,Rumbletusk Shaker,Deathrattle: Summon a 3/2 Rumbletusk Breaker.,no,,,TRL_531
+NEUTRAL,Wild,EXPERT1,MINION,RARE,4,5,4,,SI:7 Infiltrator,Battlecry: Destroy a random enemy Secret.,no,,,EX1_186
+NEUTRAL,Wild,GILNEAS,MINION,RARE,4,4,4,Beast,Scaleworm,"Battlecry: If you're holding a Dragon, gain +1 Attack and Rush.",no,,,GIL_601
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,4,4,4,,Shroom Brewer,Battlecry: Restore 4_Health.,no,,,LOOT_291
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,4,3,3,,Silvermoon Guardian,Divine Shield,no,,,EX1_023
+NEUTRAL,Wild,DALARAN,MINION,COMMON,4,5,6,Elemental,Soldier of Fortune,"Whenever this minion attacks, give your opponent a Coin.",no,,,DAL_771
+NEUTRAL,Wild,UNGORO,MINION,COMMON,4,2,6,Beast,Stegodon,Taunt,no,,,UNG_810
+NEUTRAL,Wild,CORE,MINION,FREE,4,2,5,,Stormwind Knight,Charge,no,,,CS2_131
+NEUTRAL,Wild,ULDUM,MINION,RARE,4,6,5,,Sunstruck Henchman,"At the start of your turn, this has a 50% chance to_fall asleep.",no,,"Cuerpo que se duerme, puro relleno",ULD_180
+NEUTRAL,Wild,GANGS,MINION,COMMON,4,4,4,Quilboar,Tanaris Hogchopper,"Battlecry: If your opponent's hand is empty, gain Charge.",no,,,CFM_809
+NEUTRAL,Wild,TGT,MINION,COMMON,4,1,8,,Tournament Medic,Inspire: Restore 2 Health to your hero.,no,,"Recorte 12/12: Inspire, muy lenta",AT_091
+NEUTRAL,Wild,DALARAN,MINION,COMMON,4,3,2,,Traveling Healer,Divine Shield Battlecry: Restore 3 Health.,no,,,DAL_078
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,4,0,9,Mech,Unpowered Steambot,Taunt,no,,,GIL_809
+NEUTRAL,Wild,DALARAN,MINION,COMMON,4,1,6,,Violet Spellsword,Battlecry: Gain +1 Attack for each spell in your hand.,no,,,DAL_095
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,4,1,1,Undead,Wicked Skeleton,Battlecry: Gain +1/+1 for_each minion that died_this turn.,no,,,ICC_904
+NEUTRAL,Wild,GANGS,MINION,COMMON,4,6,5,,Worgen Greaser,,no,,,CFM_665
+NEUTRAL,Wild,LOE,MINION,COMMON,5,4,4,,Anubisath Sentinel,Deathrattle: Give a random friendly minion +3/+3.,no,,,LOE_061
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,5,4,4,Beast,Bloodworm,Lifesteal,no,,,ICC_905
+NEUTRAL,Wild,CORE,MINION,FREE,5,5,4,,Booty Bay Bodyguard,Taunt,no,,,CS2_187
+NEUTRAL,Wild,GILNEAS,MINION,RARE,5,4,6,,Chief Inspector,Battlecry: Destroy all enemy Secrets.,no,,,GIL_648
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,5,5,5,,Corrosive Sludge,Battlecry: Destroy your opponent's weapon.,no,,,LOOT_122
+NEUTRAL,Wild,OG,MINION,RARE,5,6,6,Mech,Corrupted Healbot,Deathrattle: Restore 8 Health to the enemy hero.,no,,,OG_147
+NEUTRAL,Wild,DALARAN,MINION,COMMON,5,5,4,,Dalaran Crusader,Divine Shield,no,,,DAL_085
+NEUTRAL,Wild,CORE,MINION,FREE,5,4,5,,Darkscale Healer,Battlecry: Restore 2 Health to all friendly characters.,no,,,DS1_055
+NEUTRAL,Wild,ULDUM,MINION,COMMON,5,3,3,,Faceless Lurker,Taunt Battlecry: Double this minion's Health.,no,,Relleno: cuerpo con Provocar,ULD_189
+NEUTRAL,Wild,GVG,MINION,EPIC,5,8,8,Mech,Fel Reaver,"Whenever your opponent plays a card, remove the top 3 cards of your deck.",no,,Se muele el mazo chico de la run,GVG_016
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,5,3,6,,Fen Creeper,Taunt,no,,,CS1_069
+NEUTRAL,Wild,TROLL,MINION,COMMON,5,1,1,,Former Champ,Battlecry: Summon a 5/5_Hotshot.,no,,,TRL_151
+NEUTRAL,Wild,GANGS,MINION,COMMON,5,3,5,,Grook Fu Master,Windfury,no,,,CFM_666
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,5,2,4,,Guild Recruiter,Battlecry: Recruit a minion that costs (4) or less.,no,,,LOOT_375
+NEUTRAL,Wild,EXPERT1,MINION,LEGENDARY,5,5,4,,Harrison Jones,Battlecry: Destroy your opponent's weapon and draw cards equal to its Durability.,no,,Depende de que el jefe tenga arma,EX1_558
+NEUTRAL,Wild,GVG,MINION,LEGENDARY,5,6,3,,Hemet Nesingwary,Battlecry: Destroy a Beast.,no,,,GVG_120
+NEUTRAL,Wild,ULDUM,MINION,EPIC,5,8,8,Mech,Mortuary Machine,"After your opponent plays a minion, give it Reborn.",no,,Le regala renacer al rival,ULD_702
+NEUTRAL,Wild,UNGORO,MINION,COMMON,5,4,7,Beast,Nesting Roc,"Battlecry: If you control at_least 2 other minions, gain Taunt.",no,,,UNG_801
+NEUTRAL,Wild,CORE,MINION,FREE,5,4,4,,Nightblade,Battlecry: Deal 3 damage to the enemy hero.,no,,,EX1_593
+NEUTRAL,Wild,TGT,MINION,COMMON,5,5,6,,Pit Fighter,,no,,,AT_101
+NEUTRAL,Wild,OG,MINION,COMMON,5,3,4,Mech,Psych-o-Tron,Taunt Divine Shield,no,,,OG_145
+NEUTRAL,Wild,BOOMSDAY,MINION,COMMON,5,2,6,Mech,Rusty Recycler,Taunt Lifesteal,no,,Recorte 12/12: Floja,BOT_050
+NEUTRAL,Wild,GVG,MINION,COMMON,5,7,4,Pirate,Salty Dog,,no,,,GVG_070
+NEUTRAL,Wild,GANGS,MINION,RARE,5,4,5,,Second-Rate Bruiser,Taunt Costs (2) less if your opponent has at least three minions.,no,,,CFM_652
+NEUTRAL,Wild,TROLL,MINION,COMMON,5,3,4,,Sightless Ranger,Rush Overkill: Summon two 1/1_Bats.,no,,,TRL_020
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,5,4,4,,Silver Hand Knight,Battlecry: Summon a 2/2_Squire.,no,,,CS2_151
+NEUTRAL,Wild,GANGS,MINION,RARE,5,5,5,Quilboar,Spiked Hogrider,"Battlecry: If an enemy minion has Taunt, gain_Charge.",no,,,CFM_688
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,5,4,6,,Spiteful Smith,Your weapon has +2 Attack while this is damaged.,no,,,CS2_221
+NEUTRAL,Wild,EXPERT1,MINION,RARE,5,3,5,Beast,Stampeding Kodo,Battlecry: Destroy a random enemy minion with 2 or less Attack.,no,,,NEW1_041
+NEUTRAL,Wild,CORE,MINION,FREE,5,4,2,,Stormpike Commando,Battlecry: Deal 2 damage.,no,,,CS2_150
+NEUTRAL,Wild,GANGS,MINION,COMMON,5,4,6,,Streetwise Investigator,Battlecry: Enemy minions lose Stealth.,no,,,CFM_656
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,5,5,4,Undead,Sunborne Val'kyr,Battlecry: Give adjacent minions +2 Health.,no,,,ICC_028
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,COMMON,5,1,5,,Trogg Gloomeater,Taunt Poisonous,no,,,LOOT_315
+NEUTRAL,Wild,OG,MINION,EPIC,5,0,7,,Validated Doomsayer,"At the start of your turn, set this minion's Attack to 7.",no,,,OG_200
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,5,2,5,Undead,Venomancer,Poisonous,no,,,ICC_032
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,5,7,6,,Venture Co. Mercenary,Your minions cost (3) more.,no,,,CS2_227
+NEUTRAL,Wild,ULDUM,MINION,COMMON,5,4,2,Undead,Wasteland Assassin,Stealth Reborn,no,,Relleno: sigilo y renacer,ULD_274
+NEUTRAL,Wild,GANGS,MINION,COMMON,6,3,8,,Ancient of Blossoms,Taunt,no,,,CFM_854
+NEUTRAL,Wild,CORE,MINION,FREE,6,4,7,,Archmage,Spell Damage +1,no,,,CS2_155
+NEUTRAL,Wild,GANGS,MINION,COMMON,6,1,1,,Big-Time Racketeer,Battlecry: Summon a 6/6_Ogre.,no,,,CFM_648
+NEUTRAL,Wild,GANGS,MINION,EPIC,6,5,7,,Defias Cleaner,Battlecry: Silence a minion with Deathrattle.,no,,,CFM_855
+NEUTRAL,Wild,BRM,MINION,COMMON,6,6,6,Dragon,Drakonid Crusher,"Battlecry: If your opponent has 15 or less Health, gain +3/+3.",no,,,BRM_024
+NEUTRAL,Wild,GANGS,MINION,EPIC,6,4,4,,Fight Promoter,"Battlecry: If you control a minion with 6 or more _Health, draw two cards.",no,,,CFM_328
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,6,5,5,Elemental,Frost Elemental,Battlecry: Freeze a_character.,no,,,EX1_283
+NEUTRAL,Wild,HOF,MINION,LEGENDARY,6,6,5,,Genn Greymane,"Start of Game: If your deck has only even- Cost cards, your starting Hero Power costs (1).",no,,Mazo solo pares: imposible con botín,GIL_692
+NEUTRAL,Wild,DRAGONS,MINION,COMMON,6,4,5,Mech,Gyrocopter,Rush Windfury,no,,Relleno: stats y keywords,DRG_061
+NEUTRAL,Wild,UNGORO,MINION,LEGENDARY,6,6,6,,"Hemet, Jungle Hunter",Battlecry: Destroy all cards in your deck that cost (3)_or less.,no,,Destruye la parte barata del mazo,UNG_840
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,RARE,6,4,10,,Hungry Ettin,Taunt Battlecry: Summon a random 2-Cost minion for your opponent.,no,,,LOOT_383
+NEUTRAL,Wild,GANGS,MINION,EPIC,6,6,6,Quilboar,Leatherclad Hogleader,"Battlecry: If your opponent has 6 or more cards in hand, gain Charge.",no,,,CFM_810
+NEUTRAL,Wild,CORE,MINION,FREE,6,6,5,,Lord of the Arena,Taunt,no,,,CS2_162
+NEUTRAL,Wild,TGT,MINION,RARE,6,5,6,,Master Jouster,"Battlecry: Reveal a minion in each deck. If yours costs more, gain Taunt and Divine Shield.",no,,,AT_112
+NEUTRAL,Wild,BOOMSDAY,MINION,RARE,6,2,2,Mech,Mechanical Whelp,Deathrattle: Summon a 7/7 Mechanical Dragon.,no,,Recorte 12/12: Floja,BOT_066
+NEUTRAL,Wild,GVG,MINION,LEGENDARY,6,7,6,,Mogor the Ogre,All minions have a 50% chance to attack the wrong enemy.,no,,,GVG_112
+NEUTRAL,Wild,ICECROWN,MINION,EPIC,6,5,5,,Nerubian Unraveler,Spells cost (2) more.,no,,,ICC_706
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,6,5,4,,Priestess of Elune,Battlecry: Restore 4 Health to your hero.,no,,,EX1_583
+NEUTRAL,Wild,CORE,MINION,FREE,6,5,2,,Reckless Rocketeer,Charge,no,,,CS2_213
+NEUTRAL,Wild,UNGORO,MINION,COMMON,6,8,2,Beast,Sabretooth Stalker,Stealth,no,,,UNG_812
+NEUTRAL,Wild,ICECROWN,MINION,EPIC,6,4,6,Undead,Skulking Geist,Battlecry: Destroy all 1-Cost spells in both hands and decks.,no,,,ICC_701
+NEUTRAL,Wild,ICECROWN,MINION,COMMON,6,4,4,,Spellweaver,Spell Damage +2,no,,Recorte 12/12: Floja,ICC_856
+NEUTRAL,Wild,LOOTAPALOOZA,MINION,EPIC,6,4,4,,Spiteful Summoner,Battlecry: Reveal a spell from your deck. Summon  a random minion with the same Cost.,no,,,LOOT_539
+NEUTRAL,Wild,EXPERT1,MINION,RARE,6,4,5,,Sunwalker,Taunt Divine Shield,no,,"power creep: solo Provocar y Escudo divino por seis, sin efecto",EX1_032
+NEUTRAL,Wild,DALARAN,MINION,COMMON,6,4,7,,Violet Warden,Taunt Spell Damage +1,no,,,DAL_096
+NEUTRAL,Wild,BRM,MINION,COMMON,6,6,4,Dragon,Volcanic Drake,Costs (1) less for each minion that died this turn.,no,,,BRM_025
+NEUTRAL,Wild,GANGS,MINION,EPIC,6,5,5,Mech,Wind-up Burglebot,"Whenever this attacks a minion and survives, draw_a card.",no,,,CFM_025
+NEUTRAL,Wild,EXPERT1,MINION,COMMON,6,4,5,,Windfury Harpy,Windfury,no,,,EX1_033
+NEUTRAL,Wild,TROLL,MINION,COMMON,7,5,7,Beast,Amani War Bear,Rush Taunt,no,,,TRL_550
+NEUTRAL,Wild,EXPERT1,MINION,EPIC,7,5,5,,Barrens Stablehand,Battlecry: Summon a random Beast.,no,,Recorte 12/12: Floja,EX1_188
+NEUTRAL,Wild,OG,MINION,COMMON,7,6,8,,Bog Creeper,Taunt,no,,,OG_153
+NEUTRAL,Wild,TGT,MINION,COMMON,7,5,9,Beast,Captured Jormungar,,no,,,AT_102
+NEUTRAL,Wild,CORE,MINION,FREE,7,9,5,Beast,Core Hound,,no,,,CS2_201
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,7,2,8,,Darkmire Moonkin,Spell Damage +2,no,,,GIL_121
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,7,5,9,,Furious Ettin,Taunt,no,,,GIL_120
+NEUTRAL,Wild,OG,MINION,COMMON,7,5,5,Beast,Grotesque Dragonhawk,Windfury,no,,,OG_152
+NEUTRAL,Wild,TROLL,MINION,COMMON,7,2,7,,Rabble Bouncer,Taunt Costs (1) less for each enemy minion.,no,,,TRL_515
+NEUTRAL,Wild,EXPERT1,MINION,RARE,7,7,5,,Ravenholdt Assassin,Stealth,no,,,CS2_161
+NEUTRAL,Wild,UNGORO,MINION,COMMON,7,4,8,Elemental,Stormwatcher,Windfury,no,,,UNG_813
+NEUTRAL,Wild,CORE,MINION,FREE,7,7,7,,War Golem,,no,,,CS2_186
+NEUTRAL,Wild,ULDUM,MINION,COMMON,7,3,9,Beast,Wasteland Scorpid,Poisonous,no,,"Cuerpo caro con veneno, lento",ULD_194
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,7,3,11,Undead,Wyrmguard,"Battlecry: If you're holding a Dragon, gain +1 Attack and Taunt.",no,,,GIL_526
+NEUTRAL,Wild,GILNEAS,MINION,COMMON,8,8,8,,Deranged Doctor,Deathrattle: Restore 8 Health to your hero.,no,,,GIL_118
+NEUTRAL,Wild,OG,MINION,COMMON,8,6,10,,Eldritch Horror,,no,,,OG_142
+NEUTRAL,Wild,GVG,MINION,COMMON,8,7,7,Mech,Force-Tank MAX,Divine Shield,no,,,GVG_079
+NEUTRAL,Wild,GILNEAS,MINION,RARE,8,3,8,,Gilnean Royal Guard,"Divine Shield, Rush Each turn this is in your hand, swap its Attack and Health.",no,,,GIL_202
+NEUTRAL,Wild,OG,MINION,LEGENDARY,8,6,7,,The Boogeymonster,"Whenever this attacks and kills a minion, gain +2/+2.",no,,,OG_300
+NEUTRAL,Wild,HOF,MINION,LEGENDARY,9,7,8,Beast,Baku the Mooneater,"Start of Game: If your deck has only odd- Cost cards, upgrade your Hero Power.",no,,Mazo solo impares: imposible con botín,GIL_826
+NEUTRAL,Wild,DALARAN,MINION,COMMON,9,9,9,,Burly Shovelfist,Rush,no,,,DAL_760
+NEUTRAL,Wild,UNGORO,MINION,COMMON,9,6,12,Beast,Giant Mastodon,Taunt,no,,,UNG_071
+NEUTRAL,Wild,EXPERT1,MINION,LEGENDARY,9,8,8,Dragon,Nozdormu,Players only have 15 seconds to take their_turns.,no,,,EX1_560
+NEUTRAL,Wild,OG,MINION,COMMON,10,10,10,,Faceless Behemoth,,no,,,OG_141
+NEUTRAL,Wild,ULDUM,MINION,COMMON,10,10,10,,Living Monument,Taunt,no,,"Grandote vainilla, superado hace rato",ULD_193
+NEUTRAL,Wild,BOOMSDAY,MINION,LEGENDARY,10,10,10,Mech,Mecha'thun,"Deathrattle: If you have no cards in your deck, hand, and battlefield, destroy the enemy hero.",no,,Condición de victoria casi inalcanzable,BOT_424
+NEUTRAL,Wild,UNGORO,MINION,COMMON,10,7,14,Beast,Ultrasaur,,no,,,UNG_806

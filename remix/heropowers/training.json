@@ -1,0 +1,17 @@
+{
+ "schemaVersion": 1,
+ "note": "Hero Powers the map's training offers (remix 9.3), the same three every run: the Dalaran, Uldum and Monster Hunt ones plus four boss powers (Priest, Shaman, Warlock), none from a hero card nor an upgraded basic one. Shown in this order. Burning Wit and Chomp cost (2) and \"Relicologist\" (1) in the remix (AdventureHeroPowers.cs); the others cost what the client prints.",
+ "byClass": {
+  "DRUID": ["DALA_Druid_HP2", "ULDA_Elise_HP2", "ULDA_Elise_HP3"],
+  "HUNTER": ["DALA_Hunter_HP2", "GILA_400p", "ULDA_Brann_HP1"],
+  "MAGE": ["DALA_Mage_HP1", "ULDA_Reno_HP2", "ULDA_Reno_HP3"],
+  "PALADIN": ["DALA_Paladin_HP1", "ULDA_Finley_HP1", "DALA_Paladin_HP2"],
+  "PRIEST": ["DALA_Priest_HP1", "ULDA_BOSS_27p", "GILA_BOSS_40p"],
+  "ROGUE": ["DALA_Rogue_HP1", "GILA_500p2", "DALA_Rogue_HP2"],
+  "SHAMAN": ["DALA_Shaman_HP2", "ULDA_Finley_HP2", "ULDA_BOSS_66p"],
+  "WARLOCK": ["DALA_Warlock_HP1", "DALA_Warlock_HP2", "ULDA_BOSS_18p"],
+  "WARRIOR": ["DALA_Warrior_HP1", "DALA_Warrior_HP2", "ULDA_Brann_HP2"],
+  "DEMONHUNTER": ["JAIL_EVENT_101hp", "ULDA_BOSS_49p", "DALA_BOSS_53px"],
+  "DEATHKNIGHT": ["DALA_Mage_HP2", "DALA_BOSS_01px", "ICCA08_002p"]
+ }
+}

@@ -1,0 +1,652 @@
+{
+ "about": "Jefes de las misiones de Knights of the Frozen Throne (ICCA, La Ciudadela de Corona de Hielo) para la run del remix (remix.9, R9; remix/bosses/icc.md). Mismo formato que naxx-brm-bosses.json. 'core' son las cartas propias de la aventura (ya están en 'deck'); el resto del mazo lo arma remix/tools/naxx_brm_decks.py --name icc con la curva de 'deckRules' desde 'pool'. Solo la primera forma de cada jefe.",
+ "baseHealth": {
+  "1": 10,
+  "2": 20,
+  "3": 20,
+  "4": 35,
+  "5": 35,
+  "6": 50,
+  "7": 50
+ },
+ "deckRules": {
+  "size": 30,
+  "maxCopies": 2,
+  "maxLegendaryCopies": 1,
+  "curve": {
+   "1": 2,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "preferShare": 0.5,
+  "aboutCurve": "Cada mazo sigue esta curva (cartas por coste; 10 incluye lo que cuesta más). Cada hueco se llena con una carta del pool de ese coste, después de ±1 y ±2. Hasta 'preferShare' del mazo sale de cartas que tienen un tag de 'prefer' o la raza 'race'; el resto, de cualquier carta del pool. Sembrado por id del jefe: el mismo mazo cada vez que se genera."
+ },
+ "tagNames": {
+  "208": "Freeze",
+  "217": "Deathrattle",
+  "219": "Secret",
+  "685": "Lifesteal"
+ },
+ "bosses": [
+  {
+   "id": "the-lich-king",
+   "hero": "ICCA08_001",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/The_Lich_King_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "priest-resurrection",
+    "warlock-sacrifice"
+   ],
+   "prefer": [
+    "217"
+   ],
+   "why": "Solo la primera forma: The Scourge invoca un Ghoul 2/2 por 2 de maná cada turno, y la Val'kyr del núcleo se lleva un esbirro tuyo. Sin Frostmourne ni hechizos de desafío.",
+   "core": [
+    {
+     "id": "ICCA08_017",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "BOT_031",
+     "count": 1
+    },
+    {
+     "id": "BOT_445",
+     "count": 1
+    },
+    {
+     "id": "DAL_413",
+     "count": 1
+    },
+    {
+     "id": "FP1_007",
+     "count": 1
+    },
+    {
+     "id": "FP1_024",
+     "count": 1
+    },
+    {
+     "id": "TRL_503",
+     "count": 1
+    },
+    {
+     "id": "EX1_304",
+     "count": 1
+    },
+    {
+     "id": "ICCA08_017",
+     "count": 1
+    },
+    {
+     "id": "LOOT_534",
+     "count": 1
+    },
+    {
+     "id": "UNG_076",
+     "count": 1
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "ICC_025",
+     "count": 1
+    },
+    {
+     "id": "OG_272",
+     "count": 1
+    },
+    {
+     "id": "DAL_039",
+     "count": 1
+    },
+    {
+     "id": "DAL_749",
+     "count": 1
+    },
+    {
+     "id": "LOOT_161",
+     "count": 1
+    },
+    {
+     "id": "UNG_830",
+     "count": 1
+    },
+    {
+     "id": "CFM_902",
+     "count": 1
+    },
+    {
+     "id": "DAL_088",
+     "count": 1
+    },
+    {
+     "id": "ICC_900",
+     "count": 1
+    },
+    {
+     "id": "LOE_089",
+     "count": 1
+    },
+    {
+     "id": "DAL_775",
+     "count": 2
+    },
+    {
+     "id": "LOOT_184",
+     "count": 2
+    },
+    {
+     "id": "LOOT_507",
+     "count": 1
+    },
+    {
+     "id": "TRL_257",
+     "count": 1
+    },
+    {
+     "id": "LOOT_153",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "professor-putricide",
+   "hero": "ICCA07_001",
+   "rounds": [
+    2,
+    3
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Professor_Putricide_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-lost-secrets",
+    "mage-unique"
+   ],
+   "prefer": [
+    "219"
+   ],
+   "why": "Primera fase: Mad Science deja los Secretos a 0 para los dos. Mazo de secretos de mago y dos Growing Ooze que crecen cada turno.",
+   "core": [
+    {
+     "id": "ICCA07_004",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "ICCA07_004",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 1
+    },
+    {
+     "id": "GVG_001",
+     "count": 1
+    },
+    {
+     "id": "AT_002",
+     "count": 2
+    },
+    {
+     "id": "CFM_620",
+     "count": 2
+    },
+    {
+     "id": "EX1_295",
+     "count": 2
+    },
+    {
+     "id": "EX1_594",
+     "count": 2
+    },
+    {
+     "id": "FP1_018",
+     "count": 1
+    },
+    {
+     "id": "ICC_082",
+     "count": 2
+    },
+    {
+     "id": "ICC_252",
+     "count": 1
+    },
+    {
+     "id": "TRL_315",
+     "count": 1
+    },
+    {
+     "id": "TRL_400",
+     "count": 2
+    },
+    {
+     "id": "UNG_024",
+     "count": 2
+    },
+    {
+     "id": "GVG_005",
+     "count": 1
+    },
+    {
+     "id": "OG_085",
+     "count": 2
+    },
+    {
+     "id": "UNG_021",
+     "count": 1
+    },
+    {
+     "id": "GIL_640",
+     "count": 1
+    },
+    {
+     "id": "GIL_549",
+     "count": 1
+    },
+    {
+     "id": "TRL_316",
+     "count": 1
+    },
+    {
+     "id": "DAL_578",
+     "count": 1
+    },
+    {
+     "id": "LOOT_535",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "lady-deathwhisper",
+   "hero": "ICCA10_009",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Lady_Deathwhisper_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "priest-domination",
+    "priest-discipline"
+   ],
+   "why": "Whisper of Death (0) deja todos tus esbirros a 1 de vida cada turno: cualquier daño los termina. Sin la armadura ni Valithria.",
+   "core": [],
+   "deck": [
+    {
+     "id": "GIL_142",
+     "count": 1
+    },
+    {
+     "id": "UNG_032",
+     "count": 1
+    },
+    {
+     "id": "AT_116",
+     "count": 1
+    },
+    {
+     "id": "CS2_236",
+     "count": 1
+    },
+    {
+     "id": "OG_281",
+     "count": 1
+    },
+    {
+     "id": "TRL_097",
+     "count": 1
+    },
+    {
+     "id": "AT_129",
+     "count": 1
+    },
+    {
+     "id": "BRM_033",
+     "count": 1
+    },
+    {
+     "id": "LOOT_278",
+     "count": 1
+    },
+    {
+     "id": "TRL_527",
+     "count": 1
+    },
+    {
+     "id": "BRM_020",
+     "count": 1
+    },
+    {
+     "id": "CFM_063",
+     "count": 1
+    },
+    {
+     "id": "LOOT_136",
+     "count": 1
+    },
+    {
+     "id": "OG_174",
+     "count": 1
+    },
+    {
+     "id": "BOT_280",
+     "count": 2
+    },
+    {
+     "id": "LOOT_167",
+     "count": 2
+    },
+    {
+     "id": "GIL_840",
+     "count": 1
+    },
+    {
+     "id": "ICC_849",
+     "count": 2
+    },
+    {
+     "id": "OG_316",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_222",
+     "count": 1
+    },
+    {
+     "id": "GIL_198",
+     "count": 1
+    },
+    {
+     "id": "ICC_215",
+     "count": 1
+    },
+    {
+     "id": "ICC_705",
+     "count": 1
+    },
+    {
+     "id": "LOOT_541",
+     "count": 1
+    },
+    {
+     "id": "TRL_259",
+     "count": 1
+    },
+    {
+     "id": "CS1_113",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "blood-queen-lanathel",
+   "hero": "ICCA05_001",
+   "rounds": [
+    4,
+    5
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Blood-Queen_Lana%27thel_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "warlock-blood",
+    "priest-holy"
+   ],
+   "prefer": [
+    "685"
+   ],
+   "why": "Vampiric Leech (2): 3 de daño con Robo de vida. Dos Sleeping Acolyte 0/10 como muro. Sin la mordida al jugador.",
+   "core": [
+    {
+     "id": "ICCA05_003",
+     "count": 2
+    }
+   ],
+   "deck": [
+    {
+     "id": "ICCA05_003",
+     "count": 2
+    },
+    {
+     "id": "GIL_143",
+     "count": 2
+    },
+    {
+     "id": "GIL_661",
+     "count": 1
+    },
+    {
+     "id": "GVG_072",
+     "count": 1
+    },
+    {
+     "id": "ICC_802",
+     "count": 2
+    },
+    {
+     "id": "TRL_570",
+     "count": 1
+    },
+    {
+     "id": "EX1_597",
+     "count": 1
+    },
+    {
+     "id": "GIL_508",
+     "count": 2
+    },
+    {
+     "id": "LOOT_388",
+     "count": 1
+    },
+    {
+     "id": "GIL_693",
+     "count": 1
+    },
+    {
+     "id": "ICC_031",
+     "count": 2
+    },
+    {
+     "id": "LOE_110",
+     "count": 1
+    },
+    {
+     "id": "LOOT_043",
+     "count": 2
+    },
+    {
+     "id": "TRL_252",
+     "count": 1
+    },
+    {
+     "id": "UNG_832",
+     "count": 1
+    },
+    {
+     "id": "BOT_050",
+     "count": 2
+    },
+    {
+     "id": "BOT_548",
+     "count": 1
+    },
+    {
+     "id": "EX1_624",
+     "count": 1
+    },
+    {
+     "id": "CFM_751",
+     "count": 2
+    },
+    {
+     "id": "DAL_550",
+     "count": 2
+    },
+    {
+     "id": "GIL_190",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "sindragosa",
+   "hero": "ICCA04_001",
+   "rounds": [
+    6,
+    7
+   ],
+   "source": "https://hearthstone.wiki.gg/wiki/Sindragosa_(boss)",
+   "sourceChecked": true,
+   "pool": [
+    "mage-frost",
+    "mage-unique"
+   ],
+   "prefer": [
+    "208"
+   ],
+   "why": "A 20 y a 10 de vida convierte todos tus esbirros en Bloques de Hielo (0/7, intocables, ocupan lugar); después Ice Claw (2) pega 2. Unchained Magic castiga la mano llena de hechizos.",
+   "core": [
+    {
+     "id": "ICCA04_002",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "CS2_031",
+     "count": 2
+    },
+    {
+     "id": "ICCA04_002",
+     "count": 1
+    },
+    {
+     "id": "BOT_531",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_024",
+     "count": 2
+    },
+    {
+     "id": "DAL_603",
+     "count": 1
+    },
+    {
+     "id": "GVG_002",
+     "count": 2
+    },
+    {
+     "id": "CFM_065",
+     "count": 1
+    },
+    {
+     "id": "CS2_026",
+     "count": 2
+    },
+    {
+     "id": "TRL_315",
+     "count": 1
+    },
+    {
+     "id": "CS2_033",
+     "count": 2
+    },
+    {
+     "id": "DAL_576",
+     "count": 1
+    },
+    {
+     "id": "EX1_274",
+     "count": 1
+    },
+    {
+     "id": "GVG_005",
+     "count": 1
+    },
+    {
+     "id": "GIL_640",
+     "count": 2
+    },
+    {
+     "id": "TRL_317",
+     "count": 1
+    },
+    {
+     "id": "BOT_601",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_028",
+     "count": 2
+    },
+    {
+     "id": "LOOT_108",
+     "count": 1
+    },
+    {
+     "id": "CFM_623",
+     "count": 1
+    },
+    {
+     "id": "OG_120",
+     "count": 1
+    },
+    {
+     "id": "LOOT_535",
+     "count": 1
+    },
+    {
+     "id": "EX1_279",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "hero": "ICCA06_001",
+   "name": "Lord Marrowgar",
+   "why": "Implementado en el motor (con prueba), fuera de la run: Skeletal Reconstruction (0) lo cura entero cada turno, así que hay que matarlo en un turno; con mazos de botín no se puede."
+  },
+  {
+   "hero": "ICCA09_002",
+   "name": "Deathbringer Saurfang",
+   "why": "Implementado en el motor (con prueba), fuera de la run: Blood Rune solo deja que lo dañen armas, y muchas clases no tienen armas en sus paquetes."
+  },
+  {
+   "hero": "ICCA10_001",
+   "name": "Valithria Dreamwalker",
+   "why": "No es un jefe: es un esbirro del lado del jugador que hay que curar (la pelea es de Lady Deathwhisper)."
+  },
+  {
+   "hero": "ICCA01_001",
+   "name": "The Lich King (prólogo)",
+   "why": "A Fateful Encounter es una pelea guionada con manos fijas, hecha para perder."
+  },
+  {
+   "hero": "ICCA07_001h2/h3, ICCA04_010p/011p",
+   "name": "fases",
+   "why": "Las fases de armadura de Putricide y la de Frostmourne del Rey Exánime no están; Sindragosa sí cambia de poder."
+  }
+ ]
+}

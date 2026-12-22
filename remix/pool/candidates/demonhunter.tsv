@@ -1,0 +1,126 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+CORE_BT_351	std	CORE_MODERN	MINION	COMMON	1	1	2	Demon	Battlefiend	After your hero attacks,& gain +1 Attack.
+CORE_BT_480	std	CORE_MODERN	MINION	COMMON	1	1	1		Crimson Sigil Runner	Outcast:& Draw a card.
+TLC_900	std	THE_LOST_CITY	SPELL	COMMON	1				Hive Map	Discover a Fel spell. If you play it this turn, also pick one of the others.
+CORE_YOP_001	std	CORE_MODERN	SPELL	COMMON	1				Illidari Studies	Discover an Outcast card. Your next one costs (1) less.
+CATA_528	std	1980	SPELL	COMMON	1				Sigil of the Seas	At the start of your next turn,& summon a 3/3 Naga with Taunt.~GAMEPLAY_ASPROXY_CATA_528
+TIME_444	std	TIME_TRAVEL	WEAPON	COMMON	1	2	2		Time-Lost Glaive	Deathrattle:& Get a random Demon from the past.
+TLC_631	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Unleash the Colossus	Quest: Deal exactly 2 damage to an enemy on your turn, 12 times. Reward: Gorishi Colossus.
+JAIL_732	std	1988	SPELL	RARE	1				Void Soul	Summon a random @-Cost Demon. Improve your future Void Souls.
+BE_566	std	1994	MINION	COMMON	1	3	3	Beast	Wormriddled Wriggler	Battlecry: Choose a card in your hand to shuffle into your deck. It costs (1) less.
+TIME_020	std	TIME_TRAVEL	MINION	LEGENDARY	2	12	12		Broxigar	Fabled, Charge Start of Game: Disappear. Kill all 4 Demons from Argus to reappear in hand.
+CATA_526	std	1980	SPELL	RARE	2				Broxigar's Last Stand	Deal 1 damage to all minions. Draw a card for each that died.
+CORE_BT_035	std	CORE_MODERN	SPELL	COMMON	2				Chaos Strike	Give your hero +2_Attack this turn. Draw a card.
+JAIL_892	std	1988	SPELL	EPIC	2				Cosmic Manifestations	Deal 2 damage. Shuffle a random Demon Hunter spell into your deck. Outcast: Do it again.
+JAIL_206	std	1988	SPELL	COMMON	2				Dark Bribe	Draw 3 cards. Pick one to give to your opponent.
+CATA_530	std	1980	SPELL	EPIC	2				Fel Infusion	Herald {0}. Your hero has  Lifesteal this turn.
+FIR_904	std	1946	MINION	RARE	2	2	3	Elemental	Felfire Blaze	After you cast a Fel spell,& destroy this and deal 2 damage to all enemies.
+TLC_901	std	THE_LOST_CITY	SPELL	EPIC	2				Fumigate	Deal 3 damage to a minion and all others of the same minion type.
+EDR_840	std	1946	SPELL	COMMON	2				Grim Harvest	Draw a card. Summon a random Dormant Dreadseed.
+BE_877	std	1994	SPELL	COMMON	2				Hungering Cavern	Lifesteal. Deal 2 damage. If a friendly minion died this turn, this costs (0).
+TLC_902	std	THE_LOST_CITY	SPELL	RARE	2				Infestation	Get two 1-Cost Gorishi Stingers. Each one deals 2 damage and summons a 2/1 Grub with Rush.
+EDR_882	std	1946	SPELL	RARE	2				Jumpscare!	Discover a Demon that costs (5) or more with a Dark Gift. Shuffle the other two into your deck.
+CORE_BT_321	std	CORE_MODERN	MINION	COMMON	2	2	2		Netherwalker	Battlecry:& Discover a Demon.
+FIR_902	std	1946	SPELL	EPIC	2				Sigil of Cinder	At the start of your next turn,& deal 6 damage randomly split among all enemies.
+JAIL_EVENT_101	std	1941	SPELL	EPIC	2				Soul Immolation	Your Hero Power becomes 'Collapsing Star'. If it already is, increase its damage by 1.
+CORE_BT_491	std	CORE_MODERN	SPELL	COMMON	2				Spectral Sight	Draw a card. Outcast: Draw another.
+JAIL_891	std	1988	SPELL	RARE	2				Void Blast	Deal 3 damage to a minion. If it dies, get a Void Soul.
+CORE_BT_921	std	CORE_MODERN	WEAPON	COMMON	3	2	2		Aldrachi Warblades	Lifesteal
+CATA_525	std	1980	MINION	COMMON	3	3	1	Naga	Armored Bloodletter	Rush Battlecry: Herald {0}.
+BE_262	std	1994	MINION	COMMON	3	3	4		Attentive Tender	Battlecry: Assemble a 1-Cost minion.
+BE_264	std	1994	MINION	RARE	3	3	2	Beast	Blind Harrower	Outcast and Deathrattle:& Get a random Outcast card.
+CORE_BT_801	std	CORE_MODERN	SPELL	EPIC	3				Eye Beam	Lifesteal. Deal 3 damage to a minion. Outcast: This costs (1).
+CORE_WC_701	std	CORE_MODERN	MINION	COMMON	3	3	2	Beast	Felrattler	Rush Deathrattle:& Deal 1 damage to all enemy minions.
+TLC_840	std	THE_LOST_CITY	MINION	COMMON	3	2	4	Beast	Gorishi Tunneler	Stealth After this attacks,& deal 2 damage to the enemy hero.
+JAIL_734	std	1988	MINION	EPIC	3	2	2		Hellraiser	Battlecry: Discover a card in your deck. If it's empty, gain +4/+4 instead.
+TLC_833	std	THE_LOST_CITY	WEAPON	RARE	3	2	2		Insect Claw	After your hero attacks,& summon a 2/1 Grub with Rush.
+TIME_449	std	TIME_TRAVEL	SPELL	RARE	3				Lasting Legacy	Give your hero +4 Attack this turn. If your deck has no minions, give any in hand +4 Attack.
+CATA_697	std	1980	MINION	EPIC	3	3	4	Naga	Malevolent Mutant	Battlecry: Choose a Fel spell in your hand. Get a copy of it.
+CATA_527	std	1980	LOCATION	LEGENDARY	3	0	5		Nespirah, Enthralled	Deal 1 damage. After you cast a Fel spell, reopen. Deathrattle: Summon Nespirah, Unshackled.
+EDR_890	std	1946	MINION	COMMON	3	4	2	Dragon	Nightmare Dragonkin	Deathrattle:& Reduce the Cost of the right-most card in your hand by (2).
+DINO_137	std	THE_LOST_CITY	MINION	COMMON	3	4	2		Skittish Saucier	Battlecry: Reduce the Cost of adjacent cards in your hand by (1).
+TIME_448	std	TIME_TRAVEL	SPELL	COMMON	3				Solitude	Discover 2 minions. If your deck has no minions, reduce the Cost of any in your hand by (2).
+JAIL_733	std	1988	MINION	RARE	3	3	4	Naga	Vicious Voidscale	Taunt Deathrattle:& Get a Void Soul.
+EDR_820	std	1946	SPELL	EPIC	3				Wyvern's Slumber	Choose One - Summon two Dormant Dreadseeds; or Deal 2 damage to all minions.
+TIME_441	std	TIME_TRAVEL	SPELL	COMMON	4				Aeon Rend	Rewind Deal 4 damage to two random enemies.
+TLC_633	std	THE_LOST_CITY	MINION	RARE	4	5	3		Bugsquasher	Battlecry: Deal 6 damage to an enemy minion with a minion type.
+EDR_842	std	1946	WEAPON	COMMON	4	2	3		Defiled Spear	After your hero attacks an  enemy, deal your hero's Attack damage to another random enemy.
+EDR_841	std	1946	MINION	RARE	4	4	4		Dreadsoul Corrupter	Battlecry and Deathrattle:& Summon a random Dormant Dreadseed.
+CORE_TTN_843	std	CORE_MODERN	MINION	COMMON	4	3	5	Demon	Eredar Deceptor	Whenever you draw a card,& summon a 1/1 Demon with Rush.
+DINO_136	std	THE_LOST_CITY	SPELL	COMMON	4				Horn of Feasting	Summon three 2/1 Raptors with Rush. Outcast: Give them Immune while attacking this turn.
+TIME_443	std	TIME_TRAVEL	SPELL	RARE	4				Hounds of Fury	Summon two 3/2 Demons. If your deck has no minions, they attack the lowest Health enemy.
+JAIL_719	std	1988	MINION	LEGENDARY	4	7	7		Irida Sinseeker	Lifesteal. Battlecry: Send your deck to the Void, except 1 card. At the start of your turns, get two cards from the Void.
+CORE_BT_187	std	CORE_MODERN	MINION	LEGENDARY	4	3	5		Kayn Sunfury	Charge All friendly attacks ignore_Taunt.
+CORE_BT_416	std	CORE_MODERN	MINION	RARE	4	4	4		Raging Felscreamer	Battlecry:& The next Demon you play costs (2) less.
+BE_230	std	1994	MINION	LEGENDARY	4	4	4	Beast	Ravitz	Your left-most minion has Rush. Your right-most minion is Immune while attacking.
+FIR_952	std	1946	MINION	COMMON	4	4	4		Scorchreaver	Battlecry: Discover a Fel spell.& Reduce the Cost of Fel spells in your hand by (1).
+BE_873	std	1994	SPELL	RARE	4				Sigil of Hatching	At the start of your next turn,& summon three 3/1 Shredclaws with Rush.~GAMEPLAY_ASPROXY_BE_873
+JAIL_730	std	1988	WEAPON	COMMON	4	3	3		Stardust Scythe	After your hero attacks,& get a Void Soul.
+TIME_442	std	TIME_TRAVEL	MINION	EPIC	4	2	6		Timeway Warden	Battlecry: Imprison an enemy minion. It goes Dormant for 10,000 turns. ___Deathrattle: Awaken it.
+EDR_493	std	1946	MINION	LEGENDARY	5	5	5	Beast	Alara'shi	Battlecry: Transform minions in your hand into random Demons. (They keep their __original stats and Cost.)
+BE_565	std	1994	MINION	LEGENDARY	5	3	5	Beast	Broodqueen Sha'kar	Battlecry: If 5 friendly  minions died this turn, your Rush minions have Charge this game. ({0} left!)@Battlecry: If 5 friendly  minions died this turn, your Rush minions have Charge this game. (Ready)@Battlecry: If 5 friendly  minions died this turn, your Rush minions have Charge this game.
+END_006	std	TIME_TRAVEL	MINION	LEGENDARY	5	3	5	Dragon	Chronikar	Battlecry: Give your hero +3_Attack this turn, next turn, and the turn after.
+TIME_021	std	TIME_TRAVEL	MINION	EPIC	5	5	4		Doomsday Prepper	Outcast:& Your hero is Immune until your next turn.
+CATA_533	std	1980	SPELL	RARE	5				Flash Flood	Deal 5 damage to your opponent's left _and right-most minions. Outcast: Do it again.
+TLC_630	std	THE_LOST_CITY	MINION	EPIC	5	2	7	Beast	Gorishi Wasp	Rush. Whenever this takes damage,& get a 1-Cost Gorishi Stinger.
+EDR_891	std	1946	MINION	RARE	5	5	3	Demon	Ravenous Felhunter	Deathrattle: Resurrect a friendly Deathrattle minion that costs (4) or less. Summon a copy of it.
+TLC_903	std	THE_LOST_CITY	MINION	COMMON	5	5	2	Beast	Silithid Queen	Rush Kindred:& Give your hero +5 Attack this turn.
+BE_771	std	1994	WEAPON	EPIC	5	1	2		Tentacle Lash	After your hero attacks, reduce the Cost of C'Thun by (1). Choose a C'Thun ability to trigger.
+BE_564	std	1994	MINION	RARE	5	7	5	Beast	Terror of the Wastes	Battlecry: If a friendly minion died this turn, attack a random enemy.
+CORE_BT_510	std	CORE_MODERN	MINION	EPIC	5	3	6	Demon	Wrathspike Brute	Taunt After this is attacked,&  deal 1 damage to all enemies.
+DINO_138	std	THE_LOST_CITY	MINION	RARE	6	6	5	Beast	Diabolus Rex	Kindred:& Deal 6 damage to your opponent's left and right-most minions.
+BE_265	std	1994	SPELL	EPIC	6				Encircle	Summon five 3/1 Shredclaws with Rush. Summon a random 1-Cost minion for your opponent.
+CATA_529	std	1980	MINION	RARE	6	5	5	Naga	Ravenous Felfisher	Costs (1) less for each Fel spell you've cast this game.
+TIME_446	std	TIME_TRAVEL	LOCATION	LEGENDARY	6	0	3		The Eternal Hold	Discover any Demon that costs (5) or more. If your deck has no minions, your next one costs (1).
+JAIL_721	std	1988	MINION	LEGENDARY	6	3	3		Tras'tath, Soul Parasite	Prepare, Rush After you summon a _Demon, gain its stats.
+EDR_892	std	1946	MINION	EPIC	7	7	5	Demon	Ferocious Felbat	Deathrattle: Resurrect a different friendly Deathrattle minion that costs (5) or more. Summon a copy of it.
+CORE_TTN_866	std	CORE_MODERN	MINION	EPIC	7	4	10	Demon	Mythical Terror	Lifesteal At the end of your turn,&  force all enemy minions to attack this.
+CORE_BT_493	std	CORE_MODERN	MINION	RARE	7	6	7	Demon	Priestess of Fury	At the end of your turn,& deal 6 damage randomly split among all enemies.
+TSC_219	std	1658	MINION	LEGENDARY	7	3	6	Demon	Xhilag of the Abyss	Colossal +4 At the start of your turn, increase the damage of Xhilag's Stalks by 1.
+CATA_151	std	1980	MINION	LEGENDARY	8	8	8	Naga	Azshara, Ocean Lord	Colossal +2 Your hero has Windfury.
+TLC_841	std	THE_LOST_CITY	MINION	LEGENDARY	8	7	7		Entomologist Toru	Battlecry: Put each minion  in your hand into 0/1 Jars _that cost (1). Break them __to release the minions!
+CS3_020	std	CORE_MODERN	MINION	RARE	8	8	8	Demon	Illidari Inquisitor	Rush. After your hero attacks an enemy, this attacks it too.
+TIME_022	std	TIME_TRAVEL	MINION	RARE	8	7	9	Beast	Perennial Serpent	Rush Costs (4) less if a minion is Dormant.
+CATA_699	std	1980	MINION	COMMON	9	8	8	Beast	Dread Leviathan	Taunt. Battlecry: Choose an enemy minion to steal 3 _Health from, three times.
+CORE_CATA_001	std	CORE_MODERN	MINION	LEGENDARY	9	9	8	Demon	Tichondrius	Your hero is Immune. Battlecry:& Your next Demon this turn costs (0).
+JAIL_890	std	1988	MINION	COMMON	10	6	12	Demon	Captive Nathrezim	Prepare, Taunt ALL minions cost (2) more.
+EDR_421	std	1946	MINION	LEGENDARY	10	6	12	Beast	Omen	Rush, Windfury Deathrattle: Deal @ damage to all enemies. (Improves after this attacks!)
+BT_752	wild	1463	SPELL	COMMON	0				Blur	Your hero can't take damage this turn.
+BT_490	wild	1463	SPELL	COMMON	1				Consume Magic	Silence an enemy_minion. Outcast: Draw a card.
+SCH_600	wild	1443	SPELL	RARE	1				Demon Companion	Summon a random Demon Companion.
+BT_427	wild	1463	SPELL	RARE	1				Feast of Souls	Draw a card for each friendly minion that died this turn.@ (@)
+BT_753	wild	1463	SPELL	COMMON	1				Mana Burn	Your opponent has 2 fewer Mana Crystals next turn.
+BAR_330	wild	1525	WEAPON	RARE	1	1	2		Tuskpiercer	Deathrattle: Draw a Deathrattle minion.
+BT_175	wild	1463	SPELL	COMMON	1				Twin Slice	Give your hero +2 Attack this turn. Add 'Second Slice' to your hand.
+BT_407	wild	1463	MINION	COMMON	1	2	1	Demon	Ur'zul Horror	Deathrattle: Add a 2/1 Lost Soul to your hand.
+AV_118	wild	1626	MINION	COMMON	2	2	2		Battleworn Vanguard	After your hero attacks, summon two 1/1 Felwings.
+BT_354	wild	1463	SPELL	RARE	2				Blade Dance	Deal damage equal to your hero's Attack to 3 random enemy minions.
+BT_496	wild	1414	MINION	RARE	2	3	2	Murloc	Furious Felfin	Battlecry: If your hero attacked this turn, gain +1 Attack and Rush.
+BT_514	wild	1414	SPELL	COMMON	2				Immolation Aura	Deal 1 damage to all minions twice.
+BAR_325	wild	1525	MINION	COMMON	2	3	2	Beast	Razorboar	Deathrattle: Summon a Deathrattle minion that costs (3) or less from your hand.
+BT_922	wild	1463	WEAPON	COMMON	2	1	2		Umberwing	Battlecry: Summon two 1/1 Felwings.
+AV_261	wild	1626	MINION	COMMON	3	1	6		Flag Runner	Whenever a friendly minion dies, gain +1 Attack.
+BAR_326	wild	1525	MINION	RARE	3	3	3	Quilboar	Razorfen Beastmaster	Deathrattle: Summon a Deathrattle minion that costs (4) or less from your hand.
+BAR_327	wild	1525	SPELL	COMMON	3				Vile Call	Summon two 2/2 Demons with Lifesteal.
+BT_355	wild	1463	MINION	EPIC	3	3	3	Naga	Wrathscale Naga	After a friendly minion dies, deal 3 damage to a_random enemy.
+BT_937	wild	1463	MINION	LEGENDARY	4	4	2		Altruis the Outcast	After you play the left- or right-most card in your hand, deal 1 damage to all enemies.
+BT_423	wild	1414	MINION	COMMON	4	3	5		Ashtongue Battlelord	Taunt Lifesteal
+AV_269	wild	1626	SPELL	RARE	4				Flanking Maneuver	Summon a 4/2 Demon with Rush. If it dies this turn, summon another.
+BT_814	wild	1463	MINION	RARE	4	5	3		Illidari Felblade	Rush Outcast: Gain Immune this_turn.
+BAR_333	wild	1525	MINION	LEGENDARY	4	3	4		Kurtrus Ashfallen	Battlecry: Attack the left and right-most enemy minions. Outcast: Immune this turn.
+BT_429	wild	1414	SPELL	LEGENDARY	4				Metamorphosis	Swap your Hero Power to "Deal 5 damage." After 2 uses, swap it back.
+BT_488	wild	1463	SPELL	RARE	4				Soul Split	Choose a friendly Demon. Summon a copy of it.
+BAR_328	wild	1525	MINION	EPIC	4	4	4	Undead	Vengeful Spirit	Outcast: Draw 2 Deathrattle minions.
+BT_173	wild	1463	SPELL	COMMON	5				Command the Illidari	Summon six 1/1_Illidari with Rush.
+BT_934	wild	1414	MINION	RARE	5	10	6	Demon	Imprisoned Antaen	Dormant for 2 turns. When this awakens, deal 10 damage randomly split among all enemies.
+BT_430	wild	1414	WEAPON	EPIC	5	3	3		Warglaives of Azzinoth	After attacking a minion, your hero may attack again.
+BT_509	wild	1414	MINION	COMMON	6	8	3		Fel Summoner	Deathrattle: Summon a random Demon from your_hand.
+BT_601	wild	1414	SPELL	RARE	6				Skull of Gul'dan	Draw 3 cards. Outcast: Reduce their Cost by (3).
+BAR_329	wild	1525	MINION	LEGENDARY	7	3	6	Quilboar	Death Speaker Blackthorn	Battlecry: Summon 3 Deathrattle minions that cost (5) or less from your deck.
+SCH_357	wild	1443	SPELL	COMMON	7				Fel Guardians	Summon three 1/2 Demons with Taunt. Costs (1) less whenever a_friendly minion dies.
+BT_271	wild	1463	WEAPON	EPIC	7	5	3		Flamereaper	Also damages the minions next to whomever your hero_attacks.
+BT_761	wild	1414	MINION	RARE	8	9	5	Naga	Coilfang Warlord	Rush Deathrattle: Summon a  5/9 Warlord with Taunt.
+BT_487	wild	1463	MINION	RARE	8	5	10	Demon	Hulking Overfiend	Rush. After this attacks and kills a minion, it may_attack again.
+BT_481	wild	1463	MINION	LEGENDARY	9	8	8	Dragon	Nethrandamus	Battlecry: Summon two random @-Cost minions. (Upgrades each time a friendly minion dies!)
+BT_486	wild	1414	MINION	EPIC	9	7	9	Demon	Pit Commander	Taunt At the end of your turn, summon a Demon from your deck.
+AV_265	wild	1626	MINION	EPIC	13	8	8	Demon	Ur'zul Giant	Costs (1) less for each friendly minion that died this game.

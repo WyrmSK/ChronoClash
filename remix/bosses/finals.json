@@ -1,0 +1,980 @@
+{
+ "about": "Finales de mitad de curva (remix 8.10, make_remix.py --midrange-finals). Saca de la run a cuatro finales de Kobolds (drop) y deja en la ronda 8, y solo ahí, a seis jefes de las otras aventuras y a Azari (de vuelta el 20/12, con el poder de la 9.2 y mazo nuevo), con mazos nuevos de intercambio: controlar la mesa y pegarle a la cara. Los mazos los escribe remix/tools/finals.py --decks (semilla fija por jefe, pools de la variante); no se tocan a mano. Necesita sus archivos de aventura (--adventure-files con icc, naxx-brm, kara-loe, tombs-of-terror y rastakhan).",
+ "health": 100,
+ "aboutHealth": "Vida de cada final en la ronda 8 con la curva completa (--boss-curve full). Con la curva media o sin curva se escala igual que los demás jefes de la ronda 8 (bosses.json, healthCurve).",
+ "deckUpgrade": "keep",
+ "aboutDeckUpgrade": "Con --boss-deck-upgrade, los finales quedan fuera de la mejora del mazo (bossDeckUpgrade.keep): la mejora cambia relleno barato por cartas más caras y los volvería lentos. Su mazo ya es el de la ronda 8. El piso de afijos y el maná del jefe se aplican como a cualquier jefe.",
+ "drop": [
+  "king-togwaggle",
+  "the-darkness",
+  "vustrasz-the-ancient",
+  "xol-the-unscathed"
+ ],
+ "deckRules": {
+  "size": 30,
+  "maxCopies": 2,
+  "maxLegendaryCopies": 1,
+  "maxCost": 7,
+  "curve": {
+   "1": 3,
+   "2": 6,
+   "3": 6,
+   "4": 6,
+   "5": 4,
+   "6": 3,
+   "7": 2
+  },
+  "spells": 8,
+  "weapons": 2,
+  "preferShare": 0.5,
+  "aboutCurve": "Curva baja y media (cartas por coste, 7 incluye lo que cuesta más hasta maxCost). Los huecos de hechizo prefieren daño a un enemigo (burnText, sin burnDeny: quemar o sacar un esbirro); los de esbirro, el tema del jefe (prefer, race) hasta preferShare del mazo.",
+  "deny": "Fuera de los mazos: barridas de mesa (daño, destruir, congelar o devolver a todos los esbirros), curar o armadura (restore, armor, lifesteal), robar mazo al rival (mill), tomar el control de esbirros, congelar y las cartas que cambian el poder de héroe. denyText son trozos del texto de la carta, en minúsculas.",
+  "denyText": [
+   "all minions",
+   "all other minions",
+   "all enemy minions",
+   "all enemies",
+   "all characters",
+   "all other characters",
+   "restore",
+   "armor",
+   "lifesteal",
+   "take control",
+   "gain control",
+   "your opponent draws",
+   "both players draw",
+   "opponent's deck",
+   "freeze",
+   "frozen",
+   "return all",
+   "discard",
+   "destroy all"
+  ],
+  "burnText": [
+   "deal ",
+   "damage",
+   "destroy a",
+   "destroy an",
+   "destroy the"
+  ],
+  "burnDeny": [
+   "friendly",
+   "your hero",
+   "your minions"
+  ]
+ },
+ "bosses": [
+  {
+   "id": "the-lich-king",
+   "pool": [
+    "hunter-deathrattle",
+    "priest-resurrection",
+    "warlock-sacrifice"
+   ],
+   "prefer": [
+    "217"
+   ],
+   "race": 11,
+   "keep": [
+    {
+     "id": "ICCA08_017",
+     "count": 1
+    }
+   ],
+   "relics": [
+    "GILA_805",
+    "ULDA_005"
+   ],
+   "why": "No-muertos y estertores que vuelven: lo que matás deja algo o lo trae de vuelta, The Scourge suma un Ghoul 2/2 por turno y la Val'kyr se lleva un esbirro tuyo.",
+   "deck": [
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "CORE_EX1_096",
+     "count": 2
+    },
+    {
+     "id": "DAL_030",
+     "count": 1
+    },
+    {
+     "id": "FP1_002",
+     "count": 2
+    },
+    {
+     "id": "ULD_266",
+     "count": 2
+    },
+    {
+     "id": "ICCA08_017",
+     "count": 1
+    },
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "ULD_250",
+     "count": 2
+    },
+    {
+     "id": "UNG_037",
+     "count": 2
+    },
+    {
+     "id": "ICC_026",
+     "count": 2
+    },
+    {
+     "id": "ICC_213",
+     "count": 1
+    },
+    {
+     "id": "OG_249",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "ICC_098",
+     "count": 1
+    },
+    {
+     "id": "ICC_257",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_110",
+     "count": 1
+    },
+    {
+     "id": "GIL_805",
+     "count": 1
+    },
+    {
+     "id": "ICC_900",
+     "count": 1
+    },
+    {
+     "id": "LOE_089",
+     "count": 1
+    },
+    {
+     "id": "LOOT_507",
+     "count": 1
+    }
+   ],
+   "spells": 6,
+   "curated": true,
+   "archetype": "priest-resurreccion",
+   "core": [
+    {
+     "id": "ICCA08_017",
+     "count": 1
+    },
+    {
+     "id": "BOT_509",
+     "count": 2
+    },
+    {
+     "id": "LOOT_534",
+     "count": 2
+    },
+    {
+     "id": "ULD_266",
+     "count": 2
+    },
+    {
+     "id": "DAL_039",
+     "count": 2
+    },
+    {
+     "id": "ICC_257",
+     "count": 1
+    },
+    {
+     "id": "ICC_213",
+     "count": 1
+    },
+    {
+     "id": "GIL_805",
+     "count": 1
+    },
+    {
+     "id": "LOOT_507",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "ragnaros-the-firelord",
+   "pool": [
+    "mage-fire",
+    "mage-elementals",
+    "warlock-destruction"
+   ],
+   "race": 18,
+   "spells": 10,
+   "relics": [
+    "GILA_805",
+    "LOOTA_846"
+   ],
+   "why": "Un elemental por turno: cada uno despierta al siguiente (Gyreworm, Steam Surger, Blazecaller) y DIE, INSECT! pega 8 al azar cada turno. Mesa con Provocar y fuego que limpia.",
+   "deck": [
+    {
+     "id": "CORE_UNG_809",
+     "count": 2
+    },
+    {
+     "id": "LOOT_117",
+     "count": 2
+    },
+    {
+     "id": "UNG_018",
+     "count": 2
+    },
+    {
+     "id": "DMF_100",
+     "count": 2
+    },
+    {
+     "id": "CORE_UNG_928",
+     "count": 2
+    },
+    {
+     "id": "DMF_062",
+     "count": 2
+    },
+    {
+     "id": "LOE_002",
+     "count": 1
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "CORE_UNG_084",
+     "count": 2
+    },
+    {
+     "id": "DMF_190",
+     "count": 1
+    },
+    {
+     "id": "UNG_021",
+     "count": 2
+    },
+    {
+     "id": "UNG_070",
+     "count": 2
+    },
+    {
+     "id": "DAL_548",
+     "count": 1
+    },
+    {
+     "id": "DMF_101",
+     "count": 1
+    },
+    {
+     "id": "GIL_645",
+     "count": 2
+    },
+    {
+     "id": "UNG_816",
+     "count": 2
+    },
+    {
+     "id": "UNG_847",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "mage-elementales",
+   "core": [
+    {
+     "id": "DMF_062",
+     "count": 2
+    },
+    {
+     "id": "UNG_021",
+     "count": 2
+    },
+    {
+     "id": "UNG_070",
+     "count": 2
+    },
+    {
+     "id": "CORE_UNG_084",
+     "count": 2
+    },
+    {
+     "id": "CORE_CS2_029",
+     "count": 2
+    },
+    {
+     "id": "GIL_645",
+     "count": 2
+    },
+    {
+     "id": "UNG_816",
+     "count": 2
+    },
+    {
+     "id": "UNG_847",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "nefarian",
+   "pool": [
+    "priest-dragon-priest",
+    "mage-fire",
+    "warlock-destruction"
+   ],
+   "race": 24,
+   "keep": [
+    {
+     "id": "BRMA17_7",
+     "count": 2
+    }
+   ],
+   "relics": [
+    "GILA_805",
+    "LOOTA_846"
+   ],
+   "why": "Dragones en mano y en mesa: cada uno activa al siguiente (Twilight Guardian, Book Wyrm, Crowd Roaster) y Bone Minions suma dos 2/1 por turno detrás de Chromatic Prototype.",
+   "deck": [
+    {
+     "id": "CATA_556",
+     "count": 2
+    },
+    {
+     "id": "AT_116",
+     "count": 2
+    },
+    {
+     "id": "BRMA17_7",
+     "count": 2
+    },
+    {
+     "id": "CORE_KAR_062",
+     "count": 2
+    },
+    {
+     "id": "TRL_523",
+     "count": 1
+    },
+    {
+     "id": "BRM_033",
+     "count": 2
+    },
+    {
+     "id": "DRG_081",
+     "count": 2
+    },
+    {
+     "id": "LOOT_528",
+     "count": 2
+    },
+    {
+     "id": "AT_017",
+     "count": 2
+    },
+    {
+     "id": "DRG_054",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "CFM_806",
+     "count": 1
+    },
+    {
+     "id": "ICC_027",
+     "count": 1
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "OG_271",
+     "count": 1
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "priest-dragones",
+   "core": [
+    {
+     "id": "BRMA17_7",
+     "count": 2
+    },
+    {
+     "id": "LOOT_528",
+     "count": 2
+    },
+    {
+     "id": "AT_017",
+     "count": 2
+    },
+    {
+     "id": "ICC_029",
+     "count": 2
+    },
+    {
+     "id": "EX1_284",
+     "count": 2
+    },
+    {
+     "id": "KAR_033",
+     "count": 2
+    },
+    {
+     "id": "TRL_569",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "prince-malchezaar",
+   "pool": [
+    "warlock-dire-demons",
+    "warlock-destruction",
+    "warlock-swarm"
+   ],
+   "race": 15,
+   "keep": [
+    {
+     "id": "KARA_13_11",
+     "count": 2
+    }
+   ],
+   "relics": [
+    "GILA_805",
+    "LOOTA_804"
+   ],
+   "why": "Demonios que se pagan con su vida: Legion pone un Abyssal 6/6 por turno, Siegebreaker los afila y Shadow Bolt Volley pega 4 a tres enemigos.",
+   "deck": [
+    {
+     "id": "CORE_EX1_302",
+     "count": 1
+    },
+    {
+     "id": "CORE_EX1_319",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "BOT_443",
+     "count": 1
+    },
+    {
+     "id": "CORE_LOOT_013",
+     "count": 1
+    },
+    {
+     "id": "DMF_114",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "CS2_057",
+     "count": 2
+    },
+    {
+     "id": "DMF_113",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    },
+    {
+     "id": "KARA_13_11",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "SCH_343",
+     "count": 2
+    },
+    {
+     "id": "DMF_533",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    }
+   ],
+   "curated": true,
+   "archetype": "warlock-demonios",
+   "core": [
+    {
+     "id": "KARA_13_11",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "LOOT_306",
+     "count": 2
+    },
+    {
+     "id": "SCH_343",
+     "count": 2
+    },
+    {
+     "id": "LOOT_420",
+     "count": 1
+    },
+    {
+     "id": "DMF_533",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "general-husam",
+   "pool": [
+    "warrior-charge",
+    "warrior-pirates",
+    "warrior-weapons"
+   ],
+   "prefer": [
+    "197"
+   ],
+   "relics": [
+    "LOOTA_828",
+    "GILA_805"
+   ],
+   "why": "Su poder ya da Embestir a todos: el mazo trae bichos sin Embestir a los que les conviene pegar (Veneno, Exceso, daño a los vecinos, cuerpos enormes).",
+   "deck": [
+    {
+     "id": "CORE_CS2_108",
+     "count": 1
+    },
+    {
+     "id": "TRL_327",
+     "count": 1
+    },
+    {
+     "id": "BAR_024",
+     "count": 2
+    },
+    {
+     "id": "EX1_392",
+     "count": 1
+    },
+    {
+     "id": "RLK_117",
+     "count": 2
+    },
+    {
+     "id": "WW_376",
+     "count": 2
+    },
+    {
+     "id": "CS2_106",
+     "count": 2
+    },
+    {
+     "id": "EX1_007",
+     "count": 2
+    },
+    {
+     "id": "EX1_412",
+     "count": 2
+    },
+    {
+     "id": "SCH_317",
+     "count": 2
+    },
+    {
+     "id": "EX1_595",
+     "count": 1
+    },
+    {
+     "id": "TRL_015",
+     "count": 2
+    },
+    {
+     "id": "CORE_SCH_605",
+     "count": 2
+    },
+    {
+     "id": "TRL_521",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 1
+    },
+    {
+     "id": "FP1_010",
+     "count": 1
+    },
+    {
+     "id": "TRL_232",
+     "count": 1
+    },
+    {
+     "id": "GVG_113",
+     "count": 1
+    }
+   ],
+   "spells": 4,
+   "curated": true,
+   "archetype": "warrior-golpe",
+   "core": [
+    {
+     "id": "TRL_327",
+     "count": 1
+    },
+    {
+     "id": "SCH_317",
+     "count": 2
+    },
+    {
+     "id": "UNG_079",
+     "count": 2
+    },
+    {
+     "id": "UNG_087",
+     "count": 1
+    },
+    {
+     "id": "CORE_SCH_605",
+     "count": 2
+    },
+    {
+     "id": "WW_376",
+     "count": 2
+    },
+    {
+     "id": "TRL_015",
+     "count": 2
+    },
+    {
+     "id": "TRL_521",
+     "count": 2
+    },
+    {
+     "id": "EX1_007",
+     "count": 2
+    },
+    {
+     "id": "FP1_010",
+     "count": 1
+    },
+    {
+     "id": "GVG_113",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "captain-hooktusk-pirates-mark",
+   "pool": [
+    "rogue-outlaws",
+    "rogue-adrenaline-rush",
+    "rogue-death-dealer"
+   ],
+   "race": 23,
+   "spells": 11,
+   "relics": [
+    "LOOTA_818"
+   ],
+   "why": "Pirate's Mark: cada hechizo que lanza se lanza otra vez, sobre el mismo objetivo. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Arsenal pirata, Siempre con un arma en la mano, y piratas que la afilan.",
+   "deck": [
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "LOOT_033",
+     "count": 2
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "GIL_902",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "TRL_124",
+     "count": 2
+    },
+    {
+     "id": "TSC_085",
+     "count": 2
+    },
+    {
+     "id": "CFM_651",
+     "count": 1
+    },
+    {
+     "id": "DAL_416",
+     "count": 1
+    },
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "DAL_366",
+     "count": 1
+    },
+    {
+     "id": "OG_161",
+     "count": 1
+    },
+    {
+     "id": "TSC_932",
+     "count": 2
+    },
+    {
+     "id": "AT_070",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    }
+   ],
+   "curated": true,
+   "archetype": "rogue-armas",
+   "core": [
+    {
+     "id": "AT_029",
+     "count": 2
+    },
+    {
+     "id": "ICC_850",
+     "count": 2
+    },
+    {
+     "id": "AT_070",
+     "count": 1
+    },
+    {
+     "id": "NEW1_024",
+     "count": 1
+    },
+    {
+     "id": "TRL_126",
+     "count": 1
+    },
+    {
+     "id": "TRL_071",
+     "count": 2
+    },
+    {
+     "id": "NX2_006",
+     "count": 2
+    },
+    {
+     "id": "OG_267",
+     "count": 2
+    },
+    {
+     "id": "CS2_077",
+     "count": 2
+    },
+    {
+     "id": "LOOT_033",
+     "count": 2
+    },
+    {
+     "id": "OG_161",
+     "count": 1
+    },
+    {
+     "id": "BRM_008",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "azari-the-devourer",
+   "pool": [
+    "warlock-dire-demons"
+   ],
+   "race": 15,
+   "relics": [
+    "LOOTA_803",
+    "GILA_805"
+   ],
+   "curated": true,
+   "archetype": "warlock-festin",
+   "why": "Devour se come cada turno la carta de arriba de su mazo y le pega su costo a un enemigo al azar: demonios caros, que sirven jugados (Voidcaller y Scepter of Summoning los bajan antes) o comidos. Su mazo se le acaba el doble de rápido.",
+   "core": [
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "AT_020",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    },
+    {
+     "id": "LOOT_368",
+     "count": 1
+    },
+    {
+     "id": "GVG_021",
+     "count": 1
+    }
+   ],
+   "deck": [
+    {
+     "id": "CORE_EX1_319",
+     "count": 2
+    },
+    {
+     "id": "LOOT_014",
+     "count": 2
+    },
+    {
+     "id": "AT_026",
+     "count": 2
+    },
+    {
+     "id": "BOT_443",
+     "count": 2
+    },
+    {
+     "id": "BRM_006",
+     "count": 2
+    },
+    {
+     "id": "CS2_057",
+     "count": 2
+    },
+    {
+     "id": "EX1_317",
+     "count": 2
+    },
+    {
+     "id": "CFM_610",
+     "count": 2
+    },
+    {
+     "id": "EX1_313",
+     "count": 2
+    },
+    {
+     "id": "FP1_022",
+     "count": 2
+    },
+    {
+     "id": "EX1_320",
+     "count": 2
+    },
+    {
+     "id": "CFM_663",
+     "count": 2
+    },
+    {
+     "id": "AT_020",
+     "count": 2
+    },
+    {
+     "id": "EX1_185",
+     "count": 2
+    },
+    {
+     "id": "GVG_021",
+     "count": 1
+    },
+    {
+     "id": "LOOT_368",
+     "count": 1
+    }
+   ]
+  }
+ ]
+}

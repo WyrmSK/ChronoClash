@@ -1,0 +1,5121 @@
+{
+  "class": "NEUTRAL",
+  "picks": [
+    {
+      "id": "CFM_637",
+      "name": "Patches the Pirate",
+      "format": "wild",
+      "tags": [
+        "pirate",
+        "aggro"
+      ],
+      "why": "Cuerpo gratis que sale del mazo"
+    },
+    {
+      "id": "OG_123",
+      "name": "Shifter Zerus",
+      "format": "wild",
+      "tags": [
+        "evolve",
+        "generate",
+        "bomb",
+        "chaos"
+      ],
+      "why": "Lotería de esbirros, siempre sorprende"
+    },
+    {
+      "id": "LOE_076",
+      "name": "Sir Finley Mrrgglton",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "hero-power",
+        "discover"
+      ],
+      "why": "Elegís un poder de héroe mejor"
+    },
+    {
+      "id": "NEW1_019",
+      "name": "Knife Juggler",
+      "format": "wild",
+      "tags": [
+        "token",
+        "aggro",
+        "chaos"
+      ],
+      "why": "Limpia tokens y pega con cada invocación"
+    },
+    {
+      "id": "DAL_400",
+      "name": "EVIL Cable Rat",
+      "format": "wild",
+      "tags": [
+        "battlecry",
+        "generate",
+        "chaos"
+      ],
+      "why": "Lacayo extra, dos cartas en una"
+    },
+    {
+      "id": "GVG_076",
+      "name": "Explosive Sheep",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "aoe",
+        "deathrattle"
+      ],
+      "why": "Mini limpieza barata contra tokens"
+    },
+    {
+      "id": "FP1_002",
+      "name": "Haunted Creeper",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "token",
+        "beast"
+      ],
+      "why": "Dos-drop pegajoso que aguanta trades"
+    },
+    {
+      "id": "UNG_818",
+      "name": "Volatile Elemental",
+      "format": "wild",
+      "tags": [
+        "removal",
+        "deathrattle",
+        "elemental",
+        "chaos"
+      ],
+      "why": "Tempo con remoción al morir"
+    },
+    {
+      "id": "FP1_024",
+      "name": "Unstable Ghoul",
+      "format": "wild",
+      "tags": [
+        "aoe",
+        "enrage",
+        "taunt",
+        "deathrattle"
+      ],
+      "why": "Frena aggro de jefes con tokens"
+    },
+    {
+      "id": "LOE_077",
+      "name": "Brann Bronzebeard",
+      "format": "wild",
+      "tags": [
+        "battlecry",
+        "combo"
+      ],
+      "why": "Duplica gritos de batalla, combos épicos"
+    },
+    {
+      "id": "OG_162",
+      "name": "Disciple of C'Thun",
+      "format": "wild",
+      "tags": [
+        "cthun",
+        "removal",
+        "tempo"
+      ],
+      "why": "Dos de daño y alimenta C'Thun"
+    },
+    {
+      "id": "UNG_083",
+      "name": "Devilsaur Egg",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "taunt"
+      ],
+      "why": "Huevo que explota en 5/5"
+    },
+    {
+      "id": "EX1_597",
+      "name": "Imp Master",
+      "format": "wild",
+      "tags": [
+        "token",
+        "end-of-turn",
+        "self-damage",
+        "demon"
+      ],
+      "why": "Fábrica de diablillos cada turno"
+    },
+    {
+      "id": "CS2_203",
+      "name": "Ironbeak Owl",
+      "format": "wild",
+      "tags": [
+        "removal"
+      ],
+      "why": "Silencio barato contra amenazas buffeadas"
+    },
+    {
+      "id": "BOT_606",
+      "name": "Kaboom Bot",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "deathrattle",
+        "removal",
+        "chaos"
+      ],
+      "why": "Remoción garantizada al morir"
+    },
+    {
+      "id": "BOT_700",
+      "name": "SN1P-SN4P",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "deathrattle",
+        "token"
+      ],
+      "why": "Eco y magnético, valor enorme"
+    },
+    {
+      "id": "LOOT_516",
+      "name": "Zola the Gorgon",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "naga"
+      ],
+      "why": "Copia dorada de tu mejor esbirro"
+    },
+    {
+      "id": "DAL_558",
+      "name": "Archmage Vargoth",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "end-of-turn",
+        "combo",
+        "chaos"
+      ],
+      "why": "Cada hechizo se lanza dos veces"
+    },
+    {
+      "id": "FP1_031",
+      "name": "Baron Rivendare",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "combo"
+      ],
+      "why": "Estertores dobles, sinergia enorme"
+    },
+    {
+      "id": "EX1_093",
+      "name": "Defender of Argus",
+      "format": "wild",
+      "tags": [
+        "taunt",
+        "buff"
+      ],
+      "why": "Convierte el tablero en muralla"
+    },
+    {
+      "id": "LOE_079",
+      "name": "Elise Starseeker",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "big"
+      ],
+      "why": "Mano llena de legendarias"
+    },
+    {
+      "id": "TRL_096",
+      "name": "Griftah",
+      "format": "wild",
+      "tags": [
+        "discover",
+        "generate",
+        "chaos"
+      ],
+      "why": "Buen cuerpo y descubrimiento doble"
+    },
+    {
+      "id": "DAL_087",
+      "name": "Hench-Clan Hag",
+      "format": "wild",
+      "tags": [
+        "token"
+      ],
+      "why": "Tres cuerpos con todas las razas"
+    },
+    {
+      "id": "GVG_096",
+      "name": "Piloted Shredder",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "mech",
+        "tempo",
+        "chaos"
+      ],
+      "why": "Cuatro-drop pegajoso clásico"
+    },
+    {
+      "id": "BOT_312",
+      "name": "Replicating Menace",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "deathrattle",
+        "token"
+      ],
+      "why": "Tres microbots al morir"
+    },
+    {
+      "id": "NEW1_026",
+      "name": "Violet Teacher",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "token"
+      ],
+      "why": "Cada hechizo deja un aprendiz"
+    },
+    {
+      "id": "BOT_401",
+      "name": "Weaponized Piñata",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "generate",
+        "mech",
+        "chaos"
+      ],
+      "why": "Legendaria aleatoria gratis al morir"
+    },
+    {
+      "id": "EX1_097",
+      "name": "Abomination",
+      "format": "wild",
+      "tags": [
+        "aoe",
+        "taunt",
+        "deathrattle"
+      ],
+      "why": "Provocación que limpia al morir"
+    },
+    {
+      "id": "GVG_069",
+      "name": "Antique Healbot",
+      "format": "wild",
+      "tags": [
+        "heal",
+        "mech"
+      ],
+      "why": "Ocho de vida contra jefes largos"
+    },
+    {
+      "id": "EX1_284",
+      "name": "Azure Drake",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "spell-damage",
+        "draw"
+      ],
+      "why": "Roba y potencia hechizos"
+    },
+    {
+      "id": "DAL_546",
+      "name": "Barista Lynchen",
+      "format": "wild",
+      "tags": [
+        "battlecry",
+        "generate"
+      ],
+      "why": "Recarga tus gritos de batalla"
+    },
+    {
+      "id": "KAR_114",
+      "name": "Barnes",
+      "format": "wild",
+      "tags": [
+        "big",
+        "combo",
+        "chaos"
+      ],
+      "why": "Copia gratis de tu mejor esbirro"
+    },
+    {
+      "id": "GVG_099",
+      "name": "Bomb Lobber",
+      "format": "wild",
+      "tags": [
+        "removal",
+        "tempo",
+        "chaos"
+      ],
+      "why": "Cuatro de daño con cuerpo"
+    },
+    {
+      "id": "CFM_667",
+      "name": "Bomb Squad",
+      "format": "wild",
+      "tags": [
+        "removal"
+      ],
+      "why": "Cinco de daño dirigido"
+    },
+    {
+      "id": "LOOT_161",
+      "name": "Carnivorous Cube",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "combo"
+      ],
+      "why": "Duplica tu mejor esbirro"
+    },
+    {
+      "id": "ICC_029",
+      "name": "Cobalt Scalebane",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "buff",
+        "end-of-turn"
+      ],
+      "why": "Cinco cinco que reparte ataque"
+    },
+    {
+      "id": "GIL_620",
+      "name": "Dollmaster Dorian",
+      "format": "wild",
+      "tags": [
+        "token",
+        "draw"
+      ],
+      "why": "Cada robo trae un clon"
+    },
+    {
+      "id": "EX1_564",
+      "name": "Faceless Manipulator",
+      "format": "wild",
+      "tags": [
+        "combo",
+        "big"
+      ],
+      "why": "Copia la bomba del jefe"
+    },
+    {
+      "id": "LOOT_167",
+      "name": "Fungalmancer",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "tempo"
+      ],
+      "why": "Más dos más dos a vecinos"
+    },
+    {
+      "id": "BOT_270",
+      "name": "Giggling Inventor",
+      "format": "wild",
+      "tags": [
+        "taunt",
+        "divine-shield",
+        "token"
+      ],
+      "why": "Dos murallas con escudo divino"
+    },
+    {
+      "id": "AT_132",
+      "name": "Justicar Trueheart",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "armor",
+        "battlecry"
+      ],
+      "why": "Mejora el poder para siempre"
+    },
+    {
+      "id": "KAR_096",
+      "name": "Prince Malchezaar",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "big",
+        "chaos"
+      ],
+      "why": "Cinco legendarias extra cada pelea"
+    },
+    {
+      "id": "UNG_900",
+      "name": "Spiritsinger Umbra",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "combo"
+      ],
+      "why": "Dispara estertores al invocar"
+    },
+    {
+      "id": "BOT_548",
+      "name": "Zilliax",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "taunt",
+        "lifesteal"
+      ],
+      "why": "Todo en uno, cura y defiende"
+    },
+    {
+      "id": "BOT_539",
+      "name": "Arcane Dynamo",
+      "format": "wild",
+      "tags": [
+        "discover",
+        "spell"
+      ],
+      "why": "Descubre un hechizo grande"
+    },
+    {
+      "id": "EX1_067",
+      "name": "Argent Commander",
+      "format": "wild",
+      "tags": [
+        "divine-shield",
+        "charge",
+        "removal"
+      ],
+      "why": "Cargar con escudo, intercambia doble"
+    },
+    {
+      "id": "BRM_028",
+      "name": "Emperor Thaurissan",
+      "format": "wild",
+      "tags": [
+        "cost-reduction",
+        "combo",
+        "ramp"
+      ],
+      "why": "Abarata toda la mano"
+    },
+    {
+      "id": "EX1_095",
+      "name": "Gadgetzan Auctioneer",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "draw",
+        "combo"
+      ],
+      "why": "Motor de robo con hechizos"
+    },
+    {
+      "id": "EX1_112",
+      "name": "Gelbin Mekkatorque",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "generate",
+        "chaos"
+      ],
+      "why": "Inventos locos y memorables"
+    },
+    {
+      "id": "NEW1_040",
+      "name": "Hogger",
+      "format": "wild",
+      "tags": [
+        "token",
+        "taunt"
+      ],
+      "why": "Gnoll con provocación cada turno"
+    },
+    {
+      "id": "KAR_041",
+      "name": "Moat Lurker",
+      "format": "wild",
+      "tags": [
+        "removal"
+      ],
+      "why": "Destruye cualquier esbirro"
+    },
+    {
+      "id": "GIL_124",
+      "name": "Mossy Horror",
+      "format": "wild",
+      "tags": [
+        "aoe",
+        "removal"
+      ],
+      "why": "Borra todos los tokens chicos"
+    },
+    {
+      "id": "GVG_105",
+      "name": "Piloted Sky Golem",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "mech",
+        "chaos"
+      ],
+      "why": "Seis-drop que deja otro cuerpo"
+    },
+    {
+      "id": "LOE_011",
+      "name": "Reno Jackson",
+      "format": "wild",
+      "tags": [
+        "heal",
+        "bomb"
+      ],
+      "why": "Curación total, salva partidas"
+    },
+    {
+      "id": "EX1_016",
+      "name": "Sylvanas Windrunner",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "removal",
+        "chaos"
+      ],
+      "why": "Roba un esbirro al morir"
+    },
+    {
+      "id": "GIL_198",
+      "name": "Azalina Soulthief",
+      "format": "wild",
+      "tags": [
+        "steal",
+        "generate",
+        "combo",
+        "chaos"
+      ],
+      "why": "Te quedás con la mano del jefe"
+    },
+    {
+      "id": "EX1_249",
+      "name": "Baron Geddon",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "aoe",
+        "end-of-turn"
+      ],
+      "why": "Quema el tablero cada turno"
+    },
+    {
+      "id": "ICC_705",
+      "name": "Bonemare",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "taunt"
+      ],
+      "why": "Más cuatro y provocación, swing"
+    },
+    {
+      "id": "LOOT_149",
+      "name": "Corridor Creeper",
+      "format": "wild",
+      "tags": [
+        "tempo",
+        "beast"
+      ],
+      "why": "Cinco cinco casi gratis"
+    },
+    {
+      "id": "GVG_110",
+      "name": "Dr. Boom",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "bomb",
+        "chaos"
+      ],
+      "why": "Siete siete con bombas"
+    },
+    {
+      "id": "OG_318",
+      "name": "Hogger, Doom of Elwynn",
+      "format": "wild",
+      "tags": [
+        "token",
+        "enrage",
+        "self-damage",
+        "taunt"
+      ],
+      "why": "Genera gnolls con cada golpe"
+    },
+    {
+      "id": "DAL_775",
+      "name": "Tunnel Blaster",
+      "format": "wild",
+      "tags": [
+        "aoe",
+        "taunt",
+        "deathrattle"
+      ],
+      "why": "Muralla que limpia al morir"
+    },
+    {
+      "id": "BRM_031",
+      "name": "Chromaggus",
+      "format": "wild",
+      "tags": [
+        "draw",
+        "dragon",
+        "big"
+      ],
+      "why": "Duplica cada carta robada"
+    },
+    {
+      "id": "TRL_537",
+      "name": "Da Undatakah",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "combo"
+      ],
+      "why": "Junta tres estertores en uno"
+    },
+    {
+      "id": "LOOT_414",
+      "name": "Grand Archivist",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "big",
+        "chaos"
+      ],
+      "why": "Hechizos gratis cada turno"
+    },
+    {
+      "id": "FP1_013",
+      "name": "Kel'Thuzad",
+      "format": "wild",
+      "tags": [
+        "resurrect",
+        "big",
+        "combo"
+      ],
+      "why": "Revive todo lo que muere"
+    },
+    {
+      "id": "EX1_298",
+      "name": "Ragnaros the Firelord",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "end-of-turn",
+        "removal",
+        "chaos"
+      ],
+      "why": "Ocho de daño por turno"
+    },
+    {
+      "id": "UNG_088",
+      "name": "Tortollan Primalist",
+      "format": "wild",
+      "tags": [
+        "discover",
+        "spell",
+        "chaos"
+      ],
+      "why": "Descubre y lanza hechizo gratis"
+    },
+    {
+      "id": "LOOT_153",
+      "name": "Violet Wurm",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "token",
+        "beast"
+      ],
+      "why": "Siete gusanos al morir"
+    },
+    {
+      "id": "EX1_561",
+      "name": "Alexstrasza",
+      "format": "wild",
+      "tags": [
+        "bomb",
+        "dragon"
+      ],
+      "why": "Deja al jefe en quince"
+    },
+    {
+      "id": "LOE_092",
+      "name": "Arch-Thief Rafaam",
+      "format": "wild",
+      "tags": [
+        "discover",
+        "bomb"
+      ],
+      "why": "Artefactos que ganan partidas"
+    },
+    {
+      "id": "EX1_563",
+      "name": "Malygos",
+      "format": "wild",
+      "tags": [
+        "spell-damage",
+        "spell",
+        "burn",
+        "dragon"
+      ],
+      "why": "Más cinco de daño mágico"
+    },
+    {
+      "id": "BRM_030",
+      "name": "Nefarian",
+      "format": "wild",
+      "tags": [
+        "steal",
+        "generate",
+        "dragon",
+        "chaos"
+      ],
+      "why": "Ocho ocho y dos hechizos"
+    },
+    {
+      "id": "AT_103",
+      "name": "North Sea Kraken",
+      "format": "wild",
+      "tags": [
+        "removal",
+        "big",
+        "beast"
+      ],
+      "why": "Cuerpo grande con cuatro daño"
+    },
+    {
+      "id": "EX1_562",
+      "name": "Onyxia",
+      "format": "wild",
+      "tags": [
+        "token",
+        "dragon",
+        "big"
+      ],
+      "why": "Llena el tablero de dragoncitos"
+    },
+    {
+      "id": "TRL_542",
+      "name": "Oondasta",
+      "format": "wild",
+      "tags": [
+        "rush",
+        "beast",
+        "big"
+      ],
+      "why": "Fuerza bruta que trae bestias"
+    },
+    {
+      "id": "OG_280",
+      "name": "C'Thun",
+      "format": "wild",
+      "tags": [
+        "cthun",
+        "bomb",
+        "removal",
+        "chaos"
+      ],
+      "why": "Lluvia de daño aleatorio"
+    },
+    {
+      "id": "NEW1_030",
+      "name": "Deathwing",
+      "format": "wild",
+      "tags": [
+        "aoe",
+        "bomb",
+        "dragon",
+        "chaos"
+      ],
+      "why": "Limpieza total con doce doce"
+    },
+    {
+      "id": "OG_133",
+      "name": "N'Zoth, the Corruptor",
+      "format": "wild",
+      "tags": [
+        "resurrect",
+        "deathrattle",
+        "bomb"
+      ],
+      "why": "Revive todos tus estertores"
+    },
+    {
+      "id": "EX1_586",
+      "name": "Sea Giant",
+      "format": "wild",
+      "tags": [
+        "big",
+        "tempo"
+      ],
+      "why": "Barato contra tableros llenos"
+    },
+    {
+      "id": "OG_042",
+      "name": "Y'Shaarj, Rage Unbound",
+      "format": "wild",
+      "tags": [
+        "big",
+        "bomb"
+      ],
+      "why": "Saca esbirros del mazo gratis"
+    },
+    {
+      "id": "EX1_105",
+      "name": "Mountain Giant",
+      "format": "wild",
+      "tags": [
+        "big",
+        "tempo"
+      ],
+      "why": "Ocho ocho barato temprano"
+    },
+    {
+      "id": "EX1_048",
+      "name": "Spellbreaker",
+      "format": "wild",
+      "tags": [
+        "removal"
+      ],
+      "why": "Silencio con cuerpo decente"
+    },
+    {
+      "id": "UNG_002",
+      "name": "Volcanosaur",
+      "format": "wild",
+      "tags": [
+        "beast",
+        "big"
+      ],
+      "why": "Doble adaptación, cuerpo enorme"
+    },
+    {
+      "id": "EX1_044",
+      "name": "Questing Adventurer",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "scaling",
+        "combo"
+      ],
+      "why": "Crece con cada carta jugada, payoff Miracle",
+      "pass": 2
+    },
+    {
+      "id": "BRM_019",
+      "name": "Grim Patron",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "self-damage",
+        "token",
+        "scaling"
+      ],
+      "why": "Se multiplica con daño propio, motor Warrior",
+      "pass": 2
+    },
+    {
+      "id": "DAL_773",
+      "name": "Magic Carpet",
+      "format": "wild",
+      "tags": [
+        "token",
+        "rush",
+        "aggro"
+      ],
+      "why": "Convierte esbirros de 1 en Rush",
+      "pass": 2
+    },
+    {
+      "id": "GVG_006",
+      "name": "Mechwarper",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "cost-reduction"
+      ],
+      "why": "Abarata toda la mano de mecas",
+      "pass": 2
+    },
+    {
+      "id": "ICC_912",
+      "name": "Corpsetaker",
+      "format": "wild",
+      "tags": [
+        "divine-shield",
+        "taunt",
+        "lifesteal",
+        "battlecry"
+      ],
+      "why": "Copia palabras clave del mazo armado",
+      "pass": 2
+    },
+    {
+      "id": "KAR_711",
+      "name": "Arcane Giant",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "big"
+      ],
+      "why": "Gigante gratis tras muchos hechizos",
+      "pass": 2
+    },
+    {
+      "id": "DAL_774",
+      "name": "Exotic Mountseller",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "beast",
+        "token",
+        "chaos"
+      ],
+      "why": "Cada hechizo invoca una bestia",
+      "pass": 2
+    },
+    {
+      "id": "LOE_053",
+      "name": "Djinni of Zephyrs",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "spell",
+        "elemental"
+      ],
+      "why": "Duplica tus hechizos de buff",
+      "pass": 2
+    },
+    {
+      "id": "FP1_007",
+      "name": "Nerubian Egg",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "sacrifice",
+        "buff"
+      ],
+      "why": "Blanco ideal para buffs y sacrificio",
+      "pass": 2
+    },
+    {
+      "id": "EX1_595",
+      "name": "Cult Master",
+      "format": "wild",
+      "tags": [
+        "sacrifice",
+        "draw",
+        "token"
+      ],
+      "why": "Robo por cada esbirro propio muerto",
+      "pass": 2
+    },
+    {
+      "id": "ICC_901",
+      "name": "Drakkari Enchanter",
+      "format": "wild",
+      "tags": [
+        "end-of-turn",
+        "totem",
+        "combo"
+      ],
+      "why": "Duplica efectos de final de turno",
+      "pass": 2
+    },
+    {
+      "id": "CFM_715",
+      "name": "Jade Spirit",
+      "format": "wild",
+      "tags": [
+        "jade",
+        "battlecry",
+        "elemental"
+      ],
+      "why": "Golem jade extra para Druid",
+      "pass": 2
+    },
+    {
+      "id": "CFM_902",
+      "name": "Aya Blackpaw",
+      "format": "wild",
+      "tags": [
+        "jade",
+        "deathrattle"
+      ],
+      "why": "Dos golems jade en un cuerpo",
+      "pass": 2
+    },
+    {
+      "id": "EX1_590",
+      "name": "Blood Knight",
+      "format": "wild",
+      "tags": [
+        "divine-shield",
+        "buff",
+        "scaling"
+      ],
+      "why": "Payoff de escudos divinos propios",
+      "pass": 2
+    },
+    {
+      "id": "TRL_520",
+      "name": "Murloc Tastyfin",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "draw",
+        "deathrattle"
+      ],
+      "why": "Recarga dos murlocs del mazo",
+      "pass": 2
+    },
+    {
+      "id": "UNG_089",
+      "name": "Gentle Megasaur",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "buff",
+        "beast"
+      ],
+      "why": "Adapta a todos tus murlocs",
+      "pass": 2
+    },
+    {
+      "id": "UNG_073",
+      "name": "Rockpool Hunter",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "buff"
+      ],
+      "why": "Murloc barato que buffea murlocs",
+      "pass": 2
+    },
+    {
+      "id": "EX1_399",
+      "name": "Gurubashi Berserker",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "scaling",
+        "taunt"
+      ],
+      "why": "Escala con cada golpe recibido",
+      "pass": 2
+    },
+    {
+      "id": "EX1_049",
+      "name": "Youthful Brewmaster",
+      "format": "wild",
+      "tags": [
+        "bounce",
+        "battlecry"
+      ],
+      "why": "Reutiliza gritos de batalla, motor Bounce",
+      "pass": 2
+    },
+    {
+      "id": "CFM_668",
+      "name": "Doppelgangster",
+      "format": "wild",
+      "tags": [
+        "evolve",
+        "battlecry",
+        "token"
+      ],
+      "why": "Tres cuerpos que evolucionar juntos",
+      "pass": 2
+    },
+    {
+      "id": "FP1_004",
+      "name": "Mad Scientist",
+      "format": "wild",
+      "tags": [
+        "secret",
+        "deathrattle"
+      ],
+      "why": "Pone un secreto gratis del mazo",
+      "pass": 2
+    },
+    {
+      "id": "UNG_816",
+      "name": "Servant of Kalimos",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "discover"
+      ],
+      "why": "Encadena elementales y descubre más",
+      "pass": 2
+    },
+    {
+      "id": "ICC_913",
+      "name": "Tainted Zealot",
+      "format": "wild",
+      "tags": [
+        "spell-damage",
+        "divine-shield"
+      ],
+      "why": "Daño de hechizo con escudo divino",
+      "pass": 2
+    },
+    {
+      "id": "BOT_445",
+      "name": "Mecharoo",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "deathrattle",
+        "token"
+      ],
+      "why": "Mech de uno con dos cuerpos",
+      "pass": 2
+    },
+    {
+      "id": "EX1_057",
+      "name": "Ancient Brewmaster",
+      "format": "wild",
+      "tags": [
+        "bounce",
+        "battlecry"
+      ],
+      "why": "Rebota tus gritos de batalla",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOE_110",
+      "name": "Ancient Shade",
+      "format": "wild",
+      "tags": [
+        "self-damage",
+        "shuffle"
+      ],
+      "why": "7/4 barato con maldición propia",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_517",
+      "name": "Arena Fanatic",
+      "format": "wild",
+      "tags": [
+        "buff"
+      ],
+      "why": "Engorda toda la mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_525",
+      "name": "Arena Treasure Chest",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "draw",
+        "sacrifice"
+      ],
+      "why": "Cofre para sacrificar y robar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_108",
+      "name": "Armored Warhorse",
+      "format": "wild",
+      "tags": [
+        "beast",
+        "chaos"
+      ],
+      "why": "Justa al azar por Carga",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_658",
+      "name": "Backroom Bouncer",
+      "format": "wild",
+      "tags": [
+        "sacrifice",
+        "scaling"
+      ],
+      "why": "Crece con cada muerte aliada",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_322",
+      "name": "Blackwater Pirate",
+      "format": "wild",
+      "tags": [
+        "weapon",
+        "pirate",
+        "cost-reduction"
+      ],
+      "why": "Armas baratísimas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_121",
+      "name": "Crowd Favorite",
+      "format": "wild",
+      "tags": [
+        "battlecry",
+        "scaling"
+      ],
+      "why": "Crece con cada grito",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOE_107",
+      "name": "Eerie Statue",
+      "format": "wild",
+      "tags": [
+        "big"
+      ],
+      "why": "7/7 que solo pelea solo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_107",
+      "name": "Enhance-o Mechano",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "buff",
+        "chaos"
+      ],
+      "why": "Palabras clave al azar al tablero",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_174",
+      "name": "Faceless Shambler",
+      "format": "wild",
+      "tags": [
+        "taunt",
+        "buff"
+      ],
+      "why": "Copia las stats de tu mejor bicho",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_808",
+      "name": "Genzo, the Shark",
+      "format": "wild",
+      "tags": [
+        "draw",
+        "chaos"
+      ],
+      "why": "Ambos rellenan la mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_122",
+      "name": "Gormok the Impaler",
+      "format": "wild",
+      "tags": [
+        "token",
+        "removal"
+      ],
+      "why": "Premia el tablero lleno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_026",
+      "name": "Grim Necromancer",
+      "format": "wild",
+      "tags": [
+        "token",
+        "undead"
+      ],
+      "why": "Esqueletos para el enjambre",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_555",
+      "name": "Harbinger Celestia",
+      "format": "wild",
+      "tags": [
+        "stealth",
+        "chaos"
+      ],
+      "why": "Se vuelve lo que juega el rival",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_058",
+      "name": "Hecklebot",
+      "format": "wild",
+      "tags": [
+        "taunt",
+        "chaos"
+      ],
+      "why": "El rival invoca de su mazo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BRM_026",
+      "name": "Hungry Dragon",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "chaos"
+      ],
+      "why": "Dragón grande, regalito al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_533",
+      "name": "Ice Cream Peddler",
+      "format": "wild",
+      "tags": [
+        "freeze",
+        "armor"
+      ],
+      "why": "Congelar da ocho de armadura",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_094",
+      "name": "Jeeves",
+      "format": "wild",
+      "tags": [
+        "draw",
+        "mech"
+      ],
+      "why": "Mano siempre llena",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_063",
+      "name": "Kooky Chemist",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "combo"
+      ],
+      "why": "Intercambia ataque y vida",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_125",
+      "name": "Mad Hatter",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "chaos"
+      ],
+      "why": "Sombreros repartidos al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_085",
+      "name": "Maiden of the Lake",
+      "format": "wild",
+      "tags": [
+        "hero-power"
+      ],
+      "why": "Poder de héroe a uno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_812",
+      "name": "Meat Wagon",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "mech"
+      ],
+      "why": "Saca bichos del mazo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_078",
+      "name": "Mechanical Yeti",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "generate",
+        "chaos"
+      ],
+      "why": "Repuestos aleatorios para ambos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_031",
+      "name": "Night Howler",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "self-damage"
+      ],
+      "why": "Se enfurece con cada golpe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_062",
+      "name": "Old Murk-Eye",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "charge"
+      ],
+      "why": "Jefe múrloc con Carga",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_296",
+      "name": "Omega Defender",
+      "format": "wild",
+      "tags": [
+        "ramp",
+        "taunt"
+      ],
+      "why": "A diez maná pega diez",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_018",
+      "name": "Phantom Freebooter",
+      "format": "wild",
+      "tags": [
+        "weapon",
+        "pirate"
+      ],
+      "why": "Copia las stats del arma",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_267",
+      "name": "Piloted Reaper",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "deathrattle",
+        "chaos"
+      ],
+      "why": "Suelta un bicho barato al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_582",
+      "name": "Portal Keeper",
+      "format": "wild",
+      "tags": [
+        "shuffle",
+        "demon",
+        "token"
+      ],
+      "why": "Portales que invocan demonios",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_025",
+      "name": "Rattling Rascal",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "undead"
+      ],
+      "why": "Esqueleto gigante, regalo envenenado",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_581",
+      "name": "Sandbinder",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "draw"
+      ],
+      "why": "Busca elementales del mazo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_136",
+      "name": "Sneaky Devil",
+      "format": "wild",
+      "tags": [
+        "stealth",
+        "demon",
+        "buff"
+      ],
+      "why": "Diablillo oculto que potencia",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_528",
+      "name": "Swift Messenger",
+      "format": "wild",
+      "tags": [
+        "rush"
+      ],
+      "why": "Intercambia stats en la mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_015",
+      "name": "Ticket Scalper",
+      "format": "wild",
+      "tags": [
+        "pirate",
+        "draw"
+      ],
+      "why": "Sobrematar roba dos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_099",
+      "name": "Ticking Abomination",
+      "format": "wild",
+      "tags": [
+        "sacrifice",
+        "deathrattle",
+        "self-damage"
+      ],
+      "why": "Bomba propia para combos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_070",
+      "name": "Tol'vir Stoneshaper",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "taunt",
+        "divine-shield"
+      ],
+      "why": "Premio elemental de cadena",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOE_047",
+      "name": "Tomb Spider",
+      "format": "wild",
+      "tags": [
+        "beast",
+        "discover"
+      ],
+      "why": "Descubre una bestia",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_272",
+      "name": "Twilight Summoner",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "sacrifice"
+      ],
+      "why": "Uno por uno que trae 5/5",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_130",
+      "name": "Arcane Tyrant",
+      "format": "wild",
+      "tags": [
+        "big",
+        "elemental"
+      ],
+      "why": "Gratis tras un hechizo grande",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_521",
+      "name": "Arena Patron",
+      "format": "wild",
+      "tags": [
+        "token"
+      ],
+      "why": "Se clona al sobrematar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "KAR_037",
+      "name": "Avian Watcher",
+      "format": "wild",
+      "tags": [
+        "secret",
+        "taunt"
+      ],
+      "why": "Premia tener secretos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_548",
+      "name": "Azerite Elemental",
+      "format": "wild",
+      "tags": [
+        "spell-damage",
+        "elemental"
+      ],
+      "why": "Daño de hechizo que crece",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_087",
+      "name": "Bittertide Hydra",
+      "format": "wild",
+      "tags": [
+        "self-damage",
+        "beast"
+      ],
+      "why": "8/8 que duele usar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_119",
+      "name": "Blingtron 3000",
+      "format": "wild",
+      "tags": [
+        "weapon",
+        "chaos"
+      ],
+      "why": "Armas al azar para todos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_669",
+      "name": "Burgly Bully",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "combo"
+      ],
+      "why": "Monedas por cada hechizo rival",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "NEW1_024",
+      "name": "Captain Greenskin",
+      "format": "wild",
+      "tags": [
+        "weapon",
+        "pirate"
+      ],
+      "why": "Capitán que mejora tu arma",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_646",
+      "name": "Clockwork Automaton",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "mech"
+      ],
+      "why": "Duplica el poder de héroe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_257",
+      "name": "Corpse Raiser",
+      "format": "wild",
+      "tags": [
+        "resurrect",
+        "deathrattle"
+      ],
+      "why": "Da resurrección a un aliado",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_102",
+      "name": "Darkspeaker",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "combo"
+      ],
+      "why": "Intercambio de stats loco",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_526",
+      "name": "Dragonmaw Scorcher",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "aoe"
+      ],
+      "why": "Barrido chico con dragón",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "FP1_015",
+      "name": "Feugen",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "combo"
+      ],
+      "why": "Mitad de Thaddius, combo memorable",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "FP1_014",
+      "name": "Stalagg",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "combo"
+      ],
+      "why": "Mitad de Thaddius, combo memorable",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CS2_226",
+      "name": "Frostwolf Warlord",
+      "format": "wild",
+      "tags": [
+        "token",
+        "buff"
+      ],
+      "why": "Crece con el tablero",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_079",
+      "name": "Frozen Crusher",
+      "format": "wild",
+      "tags": [
+        "freeze",
+        "big"
+      ],
+      "why": "8/8 por cinco que se congela",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_150",
+      "name": "Furbolg Mossbinder",
+      "format": "wild",
+      "tags": [
+        "evolve",
+        "elemental"
+      ],
+      "why": "Transforma un aliado en 6/6",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_131",
+      "name": "Green Jelly",
+      "format": "wild",
+      "tags": [
+        "token",
+        "taunt"
+      ],
+      "why": "Fábrica de mocos con provocar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_280",
+      "name": "Holomancer",
+      "format": "wild",
+      "tags": [
+        "token",
+        "steal"
+      ],
+      "why": "Copia los bichos rivales",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_106",
+      "name": "Junkbot",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "scaling"
+      ],
+      "why": "Crece cuando mueren mecas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_119",
+      "name": "Kvaldir Raider",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "scaling"
+      ],
+      "why": "Crece con el poder de héroe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_116",
+      "name": "Leeroy Jenkins",
+      "format": "wild",
+      "tags": [
+        "charge"
+      ],
+      "why": "Leeroy: icónico, puro flavor",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_544",
+      "name": "Loose Specimen",
+      "format": "wild",
+      "tags": [
+        "self-damage",
+        "beast",
+        "chaos"
+      ],
+      "why": "Daño al azar a los tuyos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_090",
+      "name": "Madder Bomber",
+      "format": "wild",
+      "tags": [
+        "aoe",
+        "chaos"
+      ],
+      "why": "Seis de daño al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "KAR_702",
+      "name": "Menagerie Magician",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "beast",
+        "murloc",
+        "dragon"
+      ],
+      "why": "Premia tribus mezcladas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_111",
+      "name": "Mimiron's Head",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "bomb"
+      ],
+      "why": "Arma el robot gigante V-07",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_090",
+      "name": "Mukla's Champion",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "buff",
+        "beast"
+      ],
+      "why": "Buffea con el poder",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_127",
+      "name": "Nexus-Champion Saraad",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "generate",
+        "chaos"
+      ],
+      "why": "Hechizos aleatorios por poder",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_113",
+      "name": "Recruiter",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "token"
+      ],
+      "why": "Escuderos con el poder",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_749",
+      "name": "Recurring Villain",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "buff"
+      ],
+      "why": "Revive si lo buffeás",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_060",
+      "name": "Red Mana Wyrm",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "scaling"
+      ],
+      "why": "Crece con cada hechizo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_511",
+      "name": "Seaforium Bomber",
+      "format": "wild",
+      "tags": [
+        "shuffle",
+        "burn"
+      ],
+      "why": "Bomba escondida en mazo rival",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_019",
+      "name": "Skelemancer",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "undead"
+      ],
+      "why": "8/8 si muere en turno rival",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOE_086",
+      "name": "Summoning Stone",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "token",
+        "chaos"
+      ],
+      "why": "Cada hechizo invoca al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_539",
+      "name": "Sunreaver Warmage",
+      "format": "wild",
+      "tags": [
+        "big",
+        "removal"
+      ],
+      "why": "Premia guardar hechizos grandes",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_098",
+      "name": "Tomb Lurker",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "generate"
+      ],
+      "why": "Recupera estertores muertos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_290",
+      "name": "Ancient Harbinger",
+      "format": "wild",
+      "tags": [
+        "big",
+        "draw"
+      ],
+      "why": "Trae gigantes de diez",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_847",
+      "name": "Blazecaller",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "removal"
+      ],
+      "why": "Cinco de daño en cadena",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_124",
+      "name": "Bolf Ramshield",
+      "format": "wild",
+      "tags": [
+        "taunt"
+      ],
+      "why": "Recibe el daño de tu héroe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_027",
+      "name": "Bone Drake",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "generate",
+        "deathrattle"
+      ],
+      "why": "Deja un dragón al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "KAR_033",
+      "name": "Book Wyrm",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "removal"
+      ],
+      "why": "Dragón que destruye",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_161",
+      "name": "Corrupted Seer",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "aoe"
+      ],
+      "why": "Barrido que perdona múrlocs",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_448",
+      "name": "Damaged Stegotron",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "taunt",
+        "mech"
+      ],
+      "why": "Llega dañado para enfurecer",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_566",
+      "name": "Eccentric Scribe",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "token"
+      ],
+      "why": "Cuatro pergaminos vengativos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_096",
+      "name": "Furnacefire Colossus",
+      "format": "wild",
+      "tags": [
+        "weapon",
+        "big"
+      ],
+      "why": "Se come tus armas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_117",
+      "name": "Gazlowe",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "generate",
+        "chaos"
+      ],
+      "why": "Mecas al azar por hechizos baratos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_118",
+      "name": "Grand Crusader",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "chaos"
+      ],
+      "why": "Carta de paladín al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_099",
+      "name": "Kodorider",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "token"
+      ],
+      "why": "Kodos con el poder",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_751",
+      "name": "Mad Summoner",
+      "format": "wild",
+      "tags": [
+        "token",
+        "demon",
+        "chaos"
+      ],
+      "why": "Llena ambos tableros de diablillos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_107",
+      "name": "Missile Launcher",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "aoe",
+        "end-of-turn"
+      ],
+      "why": "Misiles a todos cada turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_088",
+      "name": "Mogor's Champion",
+      "format": "wild",
+      "tags": [
+        "chaos"
+      ],
+      "why": "Ataca al enemigo equivocado",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_564",
+      "name": "Mojomaster Zihi",
+      "format": "wild",
+      "tags": [
+        "ramp"
+      ],
+      "why": "Pone a todos en cinco maná",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_122",
+      "name": "Mukla, Tyrant of the Vale",
+      "format": "wild",
+      "tags": [
+        "beast",
+        "buff"
+      ],
+      "why": "Bananas para buffear",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_900",
+      "name": "Necrotic Geist",
+      "format": "wild",
+      "tags": [
+        "token",
+        "sacrifice",
+        "undead"
+      ],
+      "why": "Ghouls por cada muerte",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_565",
+      "name": "Portal Overfiend",
+      "format": "wild",
+      "tags": [
+        "shuffle",
+        "demon",
+        "token"
+      ],
+      "why": "Portales que invocan demonios",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_271",
+      "name": "Scaled Nightmare",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "scaling"
+      ],
+      "why": "Duplica su ataque cada turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_098",
+      "name": "Sideshow Spelleater",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "steal"
+      ],
+      "why": "Roba el poder del jefe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_102",
+      "name": "Spark Drill",
+      "format": "wild",
+      "tags": [
+        "rush",
+        "mech",
+        "deathrattle"
+      ],
+      "why": "Chispas con embestida",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_128",
+      "name": "The Skeleton Knight",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "bounce"
+      ],
+      "why": "Justa para volver a la mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_115",
+      "name": "Toshley",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "generate",
+        "chaos"
+      ],
+      "why": "Repuestos aleatorios dos veces",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_538",
+      "name": "Unseen Saboteur",
+      "format": "wild",
+      "tags": [
+        "chaos"
+      ],
+      "why": "El rival lanza hechizo al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOE_089",
+      "name": "Wobbling Runts",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "token"
+      ],
+      "why": "Tres runts al morir",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_806",
+      "name": "Wrathion",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "draw"
+      ],
+      "why": "Roba hasta no-dragón",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_554",
+      "name": "Chef Nomi",
+      "format": "wild",
+      "tags": [
+        "bomb",
+        "token"
+      ],
+      "why": "Mazo vacío: seis 6/6",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_578",
+      "name": "Countess Ashmore",
+      "format": "wild",
+      "tags": [
+        "draw",
+        "deathrattle"
+      ],
+      "why": "Roba tres palabras clave",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_569",
+      "name": "Crowd Roaster",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "removal"
+      ],
+      "why": "Siete de daño con dragón",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_685",
+      "name": "Don Han'Cho",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "bomb"
+      ],
+      "why": "+5/+5 a un bicho en mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_190",
+      "name": "High Inquisitor Whitemane",
+      "format": "wild",
+      "tags": [
+        "resurrect",
+        "sacrifice"
+      ],
+      "why": "Revive lo muerto este turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_528",
+      "name": "Linecracker",
+      "format": "wild",
+      "tags": [
+        "big",
+        "scaling"
+      ],
+      "why": "Duplica ataque al sobrematar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_184",
+      "name": "Silver Vanguard",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "big"
+      ],
+      "why": "Recluta un ocho de coste",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_070",
+      "name": "Skycap'n Kragg",
+      "format": "wild",
+      "tags": [
+        "pirate",
+        "charge"
+      ],
+      "why": "Capitán pirata con carga",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_552",
+      "name": "Star Aligner",
+      "format": "wild",
+      "tags": [
+        "bomb",
+        "aoe"
+      ],
+      "why": "Tres bichos de siete vida",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_118",
+      "name": "Troggzor the Earthinator",
+      "format": "wild",
+      "tags": [
+        "token"
+      ],
+      "why": "Trogs por hechizos rivales",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_550",
+      "name": "Underbelly Ooze",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "self-damage"
+      ],
+      "why": "Se clona al sobrevivir",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_117",
+      "name": "Worgen Abomination",
+      "format": "wild",
+      "tags": [
+        "aoe",
+        "end-of-turn"
+      ],
+      "why": "Remata a los dañados",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_187",
+      "name": "Arcane Devourer",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "elemental"
+      ],
+      "why": "Crece con cada hechizo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_736",
+      "name": "Archivist Elysiana",
+      "format": "wild",
+      "tags": [
+        "discover",
+        "chaos"
+      ],
+      "why": "Reemplaza tu mazo entero",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_592",
+      "name": "Batterhead",
+      "format": "wild",
+      "tags": [
+        "rush"
+      ],
+      "why": "Encadena ataques al matar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_119",
+      "name": "Cauldron Elemental",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "buff"
+      ],
+      "why": "Potencia a los elementales",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_113",
+      "name": "Foe Reaper 4000",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "aoe"
+      ],
+      "why": "Golpe que parte vecinos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "NEW1_038",
+      "name": "Gruul",
+      "format": "wild",
+      "tags": [
+        "big",
+        "scaling"
+      ],
+      "why": "Crece cada turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_560",
+      "name": "Heroic Innkeeper",
+      "format": "wild",
+      "tags": [
+        "token",
+        "taunt",
+        "buff"
+      ],
+      "why": "Crece con el tablero",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_752",
+      "name": "Jepetto Joybuzz",
+      "format": "wild",
+      "tags": [
+        "cost-reduction",
+        "draw"
+      ],
+      "why": "Dos bichos a uno de coste",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_541",
+      "name": "King Togwaggle",
+      "format": "wild",
+      "tags": [
+        "steal",
+        "chaos"
+      ],
+      "why": "Intercambia mazos con el jefe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_357",
+      "name": "Marin the Fox",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "chaos"
+      ],
+      "why": "Cofre con botín legendario",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "KAR_097",
+      "name": "Medivh, the Guardian",
+      "format": "wild",
+      "tags": [
+        "weapon",
+        "spell",
+        "chaos"
+      ],
+      "why": "Bastón que invoca al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOE_038",
+      "name": "Naga Sea Witch",
+      "format": "wild",
+      "tags": [
+        "cost-reduction",
+        "big",
+        "naga"
+      ],
+      "why": "Todas tus cartas cuestan cinco",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_907",
+      "name": "Ozruk",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "taunt"
+      ],
+      "why": "Muro elemental enorme",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_616",
+      "name": "Splitting Festeroot",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "token"
+      ],
+      "why": "Se divide al morir",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_173",
+      "name": "Blood of The Ancient One",
+      "format": "wild",
+      "tags": [
+        "big",
+        "combo"
+      ],
+      "why": "Dos se funden en Ancient One",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_540",
+      "name": "Dragonhatcher",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "end-of-turn"
+      ],
+      "why": "Recluta dragones cada turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_125",
+      "name": "Icehowl",
+      "format": "wild",
+      "tags": [
+        "charge",
+        "removal"
+      ],
+      "why": "Carga que solo limpia bichos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BRM_027",
+      "name": "Majordomo Executus",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "hero-power"
+      ],
+      "why": "Te convierte en Ragnaros",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_521",
+      "name": "Master Oakheart",
+      "format": "wild",
+      "tags": [
+        "big"
+      ],
+      "why": "Recluta tres de golpe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_116",
+      "name": "Mekgineer Thermaplugg",
+      "format": "wild",
+      "tags": [
+        "token",
+        "mech"
+      ],
+      "why": "Gnomos por cada muerte rival",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_553",
+      "name": "Big Bad Archmage",
+      "format": "wild",
+      "tags": [
+        "big",
+        "chaos",
+        "end-of-turn"
+      ],
+      "why": "Seis de coste al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_317",
+      "name": "Deathwing, Dragonlord",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "deathrattle",
+        "bomb"
+      ],
+      "why": "Suelta todos tus dragones",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_120",
+      "name": "Frost Giant",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "big"
+      ],
+      "why": "Gigante del poder de héroe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_541",
+      "name": "Hakkar, the Soulflayer",
+      "format": "wild",
+      "tags": [
+        "shuffle",
+        "chaos",
+        "self-damage"
+      ],
+      "why": "Sangre corrupta que se multiplica",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_009",
+      "name": "Angry Chicken",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "self-damage"
+      ],
+      "why": "Pollo 1/1 que pega 6 herido",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BRM_022",
+      "name": "Dragon Egg",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "token",
+        "self-damage"
+      ],
+      "why": "Huevo que escupe dragoncitos al dañarse",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_447",
+      "name": "Crystallizer",
+      "format": "wild",
+      "tags": [
+        "self-damage",
+        "armor"
+      ],
+      "why": "Te pegás para ganar armadura",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_516",
+      "name": "Gurubashi Offering",
+      "format": "wild",
+      "tags": [
+        "armor"
+      ],
+      "why": "Ofrenda rara: ocho de armadura",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_218",
+      "name": "Feral Gibberer",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "aggro"
+      ],
+      "why": "Se copia infinitamente al pegar cara",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_001",
+      "name": "Lightwarden",
+      "format": "wild",
+      "tags": [
+        "heal",
+        "scaling"
+      ],
+      "why": "Crece con cada curación del tablero",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_080",
+      "name": "Secretkeeper",
+      "format": "wild",
+      "tags": [
+        "secret",
+        "scaling"
+      ],
+      "why": "Crece con cada secreto jugado",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_816",
+      "name": "Swamp Dragon Egg",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "generate",
+        "chaos"
+      ],
+      "why": "Dragón al azar al morir",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_095",
+      "name": "Weasel Tunneler",
+      "format": "wild",
+      "tags": [
+        "shuffle",
+        "deathrattle"
+      ],
+      "why": "Comadreja que se mete en mazo rival",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_508",
+      "name": "Grimscale Oracle",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "buff"
+      ],
+      "why": "Señor múrloc barato para enjambres",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "DAL_077",
+      "name": "Toxfin",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "removal"
+      ],
+      "why": "Múrloc venenoso, combo con cargas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_082",
+      "name": "Clockwork Gnome",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "generate",
+        "chaos"
+      ],
+      "why": "Repuesto aleatorio al morir",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_393",
+      "name": "Amani Berserker",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "self-damage"
+      ],
+      "why": "Clásico de enfurecer para guerrero",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_412",
+      "name": "Raging Worgen",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "self-damage"
+      ],
+      "why": "Viento furioso herido, combo de meme",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_815",
+      "name": "Baleful Banker",
+      "format": "wild",
+      "tags": [
+        "shuffle",
+        "battlecry"
+      ],
+      "why": "Baraja copia de tu mejor esbirro",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "FP1_003",
+      "name": "Echoing Ooze",
+      "format": "wild",
+      "tags": [
+        "token",
+        "battlecry"
+      ],
+      "why": "Se clona con sus buffs incluidos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_523",
+      "name": "Firetree Witchdoctor",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "discover"
+      ],
+      "why": "Descubre hechizo con dragón en mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_080",
+      "name": "Garrison Commander",
+      "format": "wild",
+      "tags": [
+        "hero-power"
+      ],
+      "why": "Poder de héroe dos veces por turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOE_029",
+      "name": "Jeweled Scarab",
+      "format": "wild",
+      "tags": [
+        "discover"
+      ],
+      "why": "Descubrimiento barato de coste 3",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_055",
+      "name": "Mana Addict",
+      "format": "wild",
+      "tags": [
+        "spell",
+        "scaling"
+      ],
+      "why": "Explota con cadenas de hechizos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_557",
+      "name": "Nat Pagle",
+      "format": "wild",
+      "tags": [
+        "draw",
+        "chaos"
+      ],
+      "why": "Moneda al aire por carta extra",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_076",
+      "name": "Pint-Sized Summoner",
+      "format": "wild",
+      "tags": [
+        "cost-reduction",
+        "token"
+      ],
+      "why": "Abarata el primer esbirro cada turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_937",
+      "name": "Primalfin Lookout",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "discover"
+      ],
+      "why": "Descubre múrlocs para el enjambre",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_108",
+      "name": "Recombobulator",
+      "format": "wild",
+      "tags": [
+        "evolve",
+        "chaos"
+      ],
+      "why": "Transforma un esbirro al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_503",
+      "name": "Scarab Egg",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "token",
+        "sacrifice"
+      ],
+      "why": "Huevo que suelta tres escarabajos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_057",
+      "name": "Serpent Ward",
+      "format": "wild",
+      "tags": [
+        "totem",
+        "burn",
+        "end-of-turn"
+      ],
+      "why": "Tótem que quema la cara",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_507",
+      "name": "Sharkfin Fan",
+      "format": "wild",
+      "tags": [
+        "pirate",
+        "weapon",
+        "token"
+      ],
+      "why": "Piratas por cada ataque del héroe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_075",
+      "name": "Ship's Cannon",
+      "format": "wild",
+      "tags": [
+        "pirate",
+        "burn",
+        "chaos"
+      ],
+      "why": "Cañonazo aleatorio por cada pirata",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_570",
+      "name": "Soup Vendor",
+      "format": "wild",
+      "tags": [
+        "heal",
+        "draw"
+      ],
+      "why": "Roba cartas con curaciones grandes",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_529",
+      "name": "Spellshifter",
+      "format": "wild",
+      "tags": [
+        "spell-damage",
+        "spell"
+      ],
+      "why": "Intercambia ataque y vida en mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_312",
+      "name": "Spellzerker",
+      "format": "wild",
+      "tags": [
+        "spell-damage",
+        "enrage"
+      ],
+      "why": "Daño de hechizo +2 herido",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_006",
+      "name": "Alarm-o-Bot",
+      "format": "wild",
+      "tags": [
+        "big",
+        "chaos"
+      ],
+      "why": "Trampolín aleatorio para bichos gigantes",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_807",
+      "name": "Auctionmaster Beardo",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "spell"
+      ],
+      "why": "Hechizos recargan el poder de héroe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_559",
+      "name": "Augmented Elekk",
+      "format": "wild",
+      "tags": [
+        "shuffle",
+        "combo"
+      ],
+      "why": "Duplica todo lo que barajás",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_509",
+      "name": "Banana Buffoon",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "generate"
+      ],
+      "why": "Bananas para engordar esbirros",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_561",
+      "name": "Blackwald Pixie",
+      "format": "wild",
+      "tags": [
+        "hero-power"
+      ],
+      "why": "Recarga el poder de héroe",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_064",
+      "name": "Blubber Baron",
+      "format": "wild",
+      "tags": [
+        "battlecry",
+        "scaling"
+      ],
+      "why": "Engorda en mano con gritos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_113",
+      "name": "Bright-Eyed Scout",
+      "format": "wild",
+      "tags": [
+        "draw",
+        "chaos",
+        "cost-reduction"
+      ],
+      "why": "Roba y fija coste 5, ruleta",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_527",
+      "name": "Drakkari Trickster",
+      "format": "wild",
+      "tags": [
+        "steal",
+        "chaos"
+      ],
+      "why": "Robás una carta del mazo rival",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_131",
+      "name": "Eydis Darkbane",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "chaos"
+      ],
+      "why": "Cada hechizo sobre ella dispara daño",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "AT_129",
+      "name": "Fjola Lightbane",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "divine-shield"
+      ],
+      "why": "Escudo divino con cada hechizo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_092",
+      "name": "Gnomish Experimenter",
+      "format": "wild",
+      "tags": [
+        "draw",
+        "chaos"
+      ],
+      "why": "Roba y quizás convierte en pollo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_700",
+      "name": "Happy Ghoul",
+      "format": "wild",
+      "tags": [
+        "heal",
+        "cost-reduction"
+      ],
+      "why": "Gratis si te curaste este turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GVG_104",
+      "name": "Hobgoblin",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "token"
+      ],
+      "why": "Convierte esbirros 1 ataque en 3/3",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CS2_181",
+      "name": "Injured Blademaster",
+      "format": "wild",
+      "tags": [
+        "enrage",
+        "heal",
+        "self-damage"
+      ],
+      "why": "Herido a propósito, combo con curas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_347",
+      "name": "Kobold Apprentice",
+      "format": "wild",
+      "tags": [
+        "spell-damage",
+        "chaos",
+        "burn"
+      ],
+      "why": "Daño repartido al azar",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_530",
+      "name": "Masked Contender",
+      "format": "wild",
+      "tags": [
+        "secret"
+      ],
+      "why": "Lanza un secreto gratis del mazo",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "KAR_044",
+      "name": "Moroes",
+      "format": "wild",
+      "tags": [
+        "token",
+        "end-of-turn",
+        "stealth"
+      ],
+      "why": "Fábrica sigilosa de mayordomos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "TRL_546",
+      "name": "Ornery Tortoise",
+      "format": "wild",
+      "tags": [
+        "self-damage"
+      ],
+      "why": "Cuerpo grande a cambio de vida",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_212",
+      "name": "Ravencaller",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "chaos"
+      ],
+      "why": "Dos esbirros aleatorios de coste 1",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_389",
+      "name": "Rummaging Kobold",
+      "format": "wild",
+      "tags": [
+        "weapon"
+      ],
+      "why": "Recupera tu mejor arma rota",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_341",
+      "name": "Sergeant Sally",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "aoe",
+        "deathrattle"
+      ],
+      "why": "Buffeala y explota en limpieza",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "ICC_702",
+      "name": "Shallow Gravedigger",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "generate",
+        "chaos"
+      ],
+      "why": "Último aliento aleatorio a la mano",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_394",
+      "name": "Shrieking Shroom",
+      "format": "wild",
+      "tags": [
+        "token",
+        "end-of-turn",
+        "chaos"
+      ],
+      "why": "Esbirro aleatorio cada turno",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_256",
+      "name": "Spawn of N'Zoth",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "buff",
+        "token"
+      ],
+      "why": "Buff de tablero al morir",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_843",
+      "name": "The Voraxx",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "token",
+        "spell"
+      ],
+      "why": "Duplica tus buffs en plantas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_083",
+      "name": "Tinkmaster Overspark",
+      "format": "wild",
+      "tags": [
+        "chaos",
+        "removal"
+      ],
+      "why": "Ardilla o diablosaurio, pura ruleta",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "UNG_075",
+      "name": "Vicious Fledgling",
+      "format": "wild",
+      "tags": [
+        "beast",
+        "buff",
+        "evolve"
+      ],
+      "why": "Se adapta cada vez que pega cara",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "KAR_712",
+      "name": "Violet Illusionist",
+      "format": "wild",
+      "tags": [
+        "weapon"
+      ],
+      "why": "Héroe inmune para pegar con armas",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "LOOT_529",
+      "name": "Void Ripper",
+      "format": "wild",
+      "tags": [
+        "demon",
+        "chaos"
+      ],
+      "why": "Invierte ataque y vida de todos",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_614",
+      "name": "Voodoo Doll",
+      "format": "wild",
+      "tags": [
+        "removal",
+        "deathrattle",
+        "sacrifice"
+      ],
+      "why": "Muñeca maldita que mata al morir",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "EX1_008",
+      "name": "Argent Squire",
+      "format": "wild",
+      "tags": [
+        "divine-shield"
+      ],
+      "why": "Pieza de escudo divino (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "GVG_013",
+      "name": "Cogmaster",
+      "format": "wild",
+      "tags": [
+        "buff"
+      ],
+      "why": "Pieza de potenciar (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BOT_079",
+      "name": "Faithful Lumi",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "buff",
+        "battlecry"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BOT_031",
+      "name": "Goblin Bomb",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "deathrattle",
+        "removal"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "DAL_544",
+      "name": "Potion Vendor",
+      "format": "wild",
+      "tags": [
+        "heal",
+        "token",
+        "battlecry"
+      ],
+      "why": "Pieza de curación (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "KAR_029",
+      "name": "Runic Egg",
+      "format": "wild",
+      "tags": [
+        "deathrattle",
+        "draw"
+      ],
+      "why": "Pieza de estertores (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BOT_020",
+      "name": "Skaterbot",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "rush"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "LOOT_117",
+      "name": "Wax Elemental",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "divine-shield",
+        "taunt"
+      ],
+      "why": "Pieza de elemental (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "DAL_748",
+      "name": "Mana Reservoir",
+      "format": "wild",
+      "tags": [
+        "elemental",
+        "spell-damage"
+      ],
+      "why": "Pieza de elemental (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "ICC_851",
+      "name": "Prince Keleseth",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "scaling",
+        "undead",
+        "aoe"
+      ],
+      "why": "Pieza de potenciar (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "DAL_089",
+      "name": "Spellbook Binder",
+      "format": "wild",
+      "tags": [
+        "spell-damage",
+        "draw",
+        "battlecry"
+      ],
+      "why": "Pieza de daño de hechizo (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "GIL_143",
+      "name": "Vicious Scalehide",
+      "format": "wild",
+      "tags": [
+        "beast",
+        "rush",
+        "lifesteal"
+      ],
+      "why": "Pieza de beast (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BRM_033",
+      "name": "Blackwing Technician",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "battlecry"
+      ],
+      "why": "Pieza de potenciar (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BOT_021",
+      "name": "Bronze Gatekeeper",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "taunt"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "UNG_076",
+      "name": "Eggnapper",
+      "format": "wild",
+      "tags": [
+        "token",
+        "deathrattle"
+      ],
+      "why": "Pieza de fichas (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "AT_115",
+      "name": "Fencing Coach",
+      "format": "wild",
+      "tags": [
+        "hero-power",
+        "cost-reduction",
+        "battlecry"
+      ],
+      "why": "Pieza de poder de héroe (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "LOOT_388",
+      "name": "Fungal Enchanter",
+      "format": "wild",
+      "tags": [
+        "heal",
+        "token",
+        "battlecry"
+      ],
+      "why": "Pieza de curación (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "ICC_852",
+      "name": "Prince Taldaram",
+      "format": "wild",
+      "tags": [
+        "chaos",
+        "battlecry",
+        "undead",
+        "generate"
+      ],
+      "why": "Pieza de caos (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "GVG_102",
+      "name": "Tinkertown Technician",
+      "format": "wild",
+      "tags": [
+        "buff",
+        "battlecry"
+      ],
+      "why": "Pieza de potenciar (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "KAR_095",
+      "name": "Zoobot",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "chaos",
+        "buff",
+        "battlecry"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BRM_020",
+      "name": "Dragonkin Sorcerer",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "buff",
+        "scaling"
+      ],
+      "why": "Pieza de dragon (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "LOOT_118",
+      "name": "Ebon Dragonsmith",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "weapon",
+        "cost-reduction",
+        "chaos"
+      ],
+      "why": "Pieza de dragon (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "OG_249",
+      "name": "Infested Tauren",
+      "format": "wild",
+      "tags": [
+        "token",
+        "deathrattle",
+        "taunt"
+      ],
+      "why": "Pieza de fichas (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "CFM_651",
+      "name": "Naga Corsair",
+      "format": "wild",
+      "tags": [
+        "pirate",
+        "weapon",
+        "buff",
+        "battlecry"
+      ],
+      "why": "Pieza de pirate (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "AT_017",
+      "name": "Twilight Guardian",
+      "format": "wild",
+      "tags": [
+        "dragon",
+        "taunt",
+        "buff",
+        "battlecry"
+      ],
+      "why": "Pieza de dragon (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "FP1_016",
+      "name": "Wailing Soul",
+      "format": "wild",
+      "tags": [
+        "combo",
+        "undead",
+        "battlecry"
+      ],
+      "why": "Pieza de combo (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "GIL_584",
+      "name": "Witchwood Piper",
+      "format": "wild",
+      "tags": [
+        "demon",
+        "draw",
+        "battlecry"
+      ],
+      "why": "Pieza de demon (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "AT_096",
+      "name": "Clockwork Knight",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "buff",
+        "battlecry"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BOT_563",
+      "name": "Wargear",
+      "format": "wild",
+      "tags": [
+        "mech"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "OG_138",
+      "name": "Nerubian Prophet",
+      "format": "wild",
+      "tags": [
+        "undead",
+        "end-of-turn"
+      ],
+      "why": "Pieza de undead (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "DAL_088",
+      "name": "Safeguard",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "deathrattle",
+        "taunt",
+        "token"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "BRM_029",
+      "name": "Rend Blackhand",
+      "format": "wild",
+      "tags": [
+        "battlecry"
+      ],
+      "why": "Pieza de gritos de batalla (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "TRL_513",
+      "name": "Mosh'Ogg Enforcer",
+      "format": "wild",
+      "tags": [
+        "divine-shield",
+        "taunt"
+      ],
+      "why": "Pieza de escudo divino (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "GVG_121",
+      "name": "Clockwork Giant",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "scaling"
+      ],
+      "why": "Pieza de mech (cotejo ChatGPT)",
+      "pass": 2,
+      "source": "chatgpt"
+    },
+    {
+      "id": "LOEA10_3",
+      "name": "Murloc Tinyfin",
+      "format": "wild",
+      "tags": [
+        "murloc",
+        "token"
+      ],
+      "why": "Múrloc de 0: cuenta para Unite the Murlocs",
+      "pass": 2,
+      "source": "quests"
+    },
+    {
+      "id": "FP1_005",
+      "name": "Shade of Naxxramas",
+      "format": "wild",
+      "tags": [
+        "stealth",
+        "scaling",
+        "undead"
+      ],
+      "why": "Crece escondido cada turno",
+      "pass": 2,
+      "source": "thief"
+    },
+    { "id": "FP1_030", "name": "Loatheb", "format": "wild", "tags": ["tempo", "spell"], "why": "5/5 que traba los hechizos rivales" },
+    { "id": "GIL_682", "name": "Muck Hunter", "format": "wild", "tags": ["rush", "big"], "why": "5/8 con Rush, regala dos Mucklings" },
+    { "id": "NEW1_029", "name": "Millhouse Manastorm", "format": "wild", "tags": ["tempo", "combo"], "why": "Hechizos rivales gratis, juego explosivo" },
+    { "id": "FP1_010", "name": "Maexxna", "format": "wild", "tags": ["removal", "big"], "why": "Veneno que mata cualquier cosa" },
+    {
+      "id": "CFM_852",
+      "name": "Lotus Agents",
+      "format": "wild",
+      "tags": [
+        "discover"
+      ],
+      "why": "Cuerpo sólido y carta descubierta"
+    },
+    {
+      "id": "CFM_321",
+      "name": "Grimestreet Informant",
+      "format": "wild",
+      "tags": [
+        "discover",
+        "generate"
+      ],
+      "why": "Descubre cartas de otras clases",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "CFM_649",
+      "name": "Kabal Courier",
+      "format": "wild",
+      "tags": [
+        "discover",
+        "generate"
+      ],
+      "why": "Descubre cartas de otras clases",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "GIL_819",
+      "name": "Witch's Cauldron",
+      "format": "wild",
+      "tags": [
+        "generate",
+        "chaos"
+      ],
+      "why": "Hechizos de chamán aleatorios por muerte",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "BOT_907",
+      "name": "Galvanizer",
+      "format": "wild",
+      "tags": [
+        "mech",
+        "cost-reduction",
+        "battlecry"
+      ],
+      "why": "Mecas más baratos desde turno dos",
+      "pass": 2
+    },
+    {
+      "id": "OG_281",
+      "name": "Beckoner of Evil",
+      "format": "wild",
+      "tags": [
+        "cthun",
+        "battlecry",
+        "buff"
+      ],
+      "why": "Seguidor barato que agranda C'Thun",
+      "pass": 2
+    },
+    {
+      "id": "OG_131",
+      "name": "Twin Emperor Vek'lor",
+      "format": "wild",
+      "tags": [
+        "cthun",
+        "taunt"
+      ],
+      "why": "Emperadores gemelos de C'Thun",
+      "pass": 2,
+      "source": "diversion"
+    },
+    {
+      "id": "OG_255",
+      "name": "Doomcaller",
+      "format": "wild",
+      "tags": [
+        "cthun"
+      ],
+      "why": "Engorda a C'Thun",
+      "pass": 2,
+      "source": "diversion"
+    },
+    { "id": "ULD_157", "name": "Questing Explorer", "format": "wild", "tags": ["draw"], "why": "Robo extra si llevás Quest" },
+    { "id": "ULD_174", "name": "Serpent Egg", "format": "wild", "tags": ["deathrattle"], "why": "Huevo que se vuelve serpiente" },
+    { "id": "ULD_177", "name": "Octosari", "format": "wild", "tags": ["draw", "deathrattle", "big", "beast"], "why": "Ocho cartas de golpe" },
+    { "id": "ULD_179", "name": "Phalanx Commander", "format": "wild", "tags": ["taunt", "buff"], "why": "Tus Provocar pegan de verdad" },
+    { "id": "ULD_182", "name": "Spitting Camel", "format": "wild", "tags": ["beast", "chaos"], "why": "Escupe a tus propios esbirros" },
+    { "id": "ULD_183", "name": "Anubisath Warbringer", "format": "wild", "tags": ["deathrattle", "buff", "big"], "why": "Infla toda la mano" },
+    { "id": "ULD_184", "name": "Kobold Sandtrooper", "format": "wild", "tags": ["deathrattle", "burn", "aggro"], "why": "Daño a la cara al morir" },
+    { "id": "ULD_188", "name": "Golden Scarab", "format": "wild", "tags": ["discover", "battlecry", "beast"], "why": "Descubrís cualquier carta de coste 4" },
+    { "id": "ULD_190", "name": "Pit Crocolisk", "format": "wild", "tags": ["battlecry", "removal", "big"], "why": "Cañonazo con cuerpo grande" },
+    { "id": "ULD_197", "name": "Quicksand Elemental", "format": "wild", "tags": ["battlecry", "tempo", "elemental"], "why": "Desarma el ataque rival un turno" },
+    { "id": "ULD_198", "name": "Conjured Mirage", "format": "wild", "tags": ["taunt", "chaos"], "why": "Muro que vuelve al mazo" },
+    { "id": "ULD_208", "name": "Khartut Defender", "format": "wild", "tags": ["taunt", "heal", "undead"], "why": "Muro que revive y cura" },
+    { "id": "ULD_215", "name": "Wrapped Golem", "format": "wild", "tags": ["token", "undead"], "why": "Fabrica escarabajos cada turno" },
+    { "id": "ULD_250", "name": "Infested Goblin", "format": "wild", "tags": ["deathrattle", "taunt", "token"], "why": "Escarabajos gratis en la mano" },
+    { "id": "ULD_282", "name": "Jar Dealer", "format": "wild", "tags": ["deathrattle", "generate"], "why": "Regalito de coste 1" },
+    { "id": "ULD_289", "name": "Fishflinger", "format": "wild", "tags": ["murloc", "generate", "chaos"], "why": "Murlocs para los dos bandos" },
+    { "id": "ULD_290", "name": "History Buff", "format": "wild", "tags": ["buff"], "why": "Mano que crece sola" },
+    { "id": "ULD_703", "name": "Desert Obelisk", "format": "wild", "tags": ["bomb", "chaos"], "why": "Tres obeliscos y llueve fuego" },
+    { "id": "ULD_719", "name": "Desert Hare", "format": "wild", "tags": ["token", "beast", "battlecry"], "why": "Tres liebres por una carta" },
+    { "id": "ULD_721", "name": "Colossus of the Moon", "format": "wild", "tags": ["big", "divine-shield", "undead"], "why": "Coloso que aguanta dos vidas" },
+    { "id": "DRG_049", "name": "Tasty Flyfish", "format": "wild", "tags": ["deathrattle", "buff", "murloc"], "why": "Alimenta a un dragón en mano" },
+    { "id": "DRG_054", "name": "Big Ol' Whelp", "format": "wild", "tags": ["draw", "dragon", "battlecry"], "why": "Dragón que roba carta" },
+    { "id": "DRG_055", "name": "Hoard Pillager", "format": "wild", "tags": ["weapon", "pirate", "battlecry"], "why": "Recuperás un arma rota" },
+    { "id": "DRG_056", "name": "Parachute Brigand", "format": "wild", "tags": ["pirate", "aggro", "token"], "why": "Pirata gratis desde la mano" },
+    { "id": "DRG_057", "name": "Hot Air Balloon", "format": "wild", "tags": ["mech", "aggro"], "why": "Globo que engorda solo" },
+    { "id": "DRG_058", "name": "Wing Commander", "format": "wild", "tags": ["dragon", "buff"], "why": "Pega más con dragones en mano" },
+    { "id": "DRG_059", "name": "Goboglide Tech", "format": "wild", "tags": ["mech", "rush", "battlecry"], "why": "Atropella si hay otro Mech" },
+    { "id": "DRG_060", "name": "Fire Hawk", "format": "wild", "tags": ["battlecry", "buff", "elemental"], "why": "Crece con la mano rival" },
+    { "id": "DRG_062", "name": "Wyrmrest Purifier", "format": "wild", "tags": ["generate", "chaos"], "why": "Cambia neutrales por cartas de clase" },
+    { "id": "DRG_063", "name": "Dragonmaw Poacher", "format": "wild", "tags": ["battlecry", "rush", "big"], "why": "Cazadragones enorme" },
+    { "id": "DRG_064", "name": "Zul'Drak Ritualist", "format": "wild", "tags": ["chaos", "taunt"], "why": "Cuerpazo que regala esbirros" },
+    { "id": "DRG_067", "name": "Troll Batrider", "format": "wild", "tags": ["battlecry", "removal"], "why": "Bombazo a un esbirro rival" },
+    { "id": "DRG_068", "name": "Living Dragonbreath", "format": "wild", "tags": ["freeze", "elemental"], "why": "Nada te puede congelar" },
+    { "id": "DRG_069", "name": "Platebreaker", "format": "wild", "tags": ["armor", "battlecry"], "why": "Deja al rival sin armadura" },
+    { "id": "DRG_070", "name": "Dragon Breeder", "format": "wild", "tags": ["dragon", "generate", "battlecry"], "why": "Cría otro dragón" },
+    { "id": "DRG_072", "name": "Skyfin", "format": "wild", "tags": ["murloc", "dragon", "token"], "why": "Murlocs si tenés dragón" },
+    { "id": "DRG_074", "name": "Camouflaged Dirigible", "format": "wild", "tags": ["mech", "stealth"], "why": "Tus Mechs desaparecen un turno" },
+    { "id": "DRG_075", "name": "Cobalt Spellkin", "format": "wild", "tags": ["generate", "dragon", "spell"], "why": "Dos hechizos baratos de clase" },
+    { "id": "DRG_076", "name": "Faceless Corruptor", "format": "wild", "tags": ["rush", "combo", "battlecry"], "why": "Clonás con Embestir" },
+    { "id": "DRG_077", "name": "Utgarde Grapplesniper", "format": "wild", "tags": ["dragon", "draw", "chaos"], "why": "Robo con premio para dragones" },
+    { "id": "DRG_078", "name": "Depth Charge", "format": "wild", "tags": ["aoe", "chaos"], "why": "Bomba que explota cada turno" },
+    { "id": "DRG_081", "name": "Scalerider", "format": "wild", "tags": ["dragon", "burn", "battlecry"], "why": "Disparo de dragón" },
+    { "id": "DRG_084", "name": "Tentacled Menace", "format": "wild", "tags": ["draw", "chaos"], "why": "Intercambian costes al robar" },
+    { "id": "DRG_086", "name": "Chromatic Egg", "format": "wild", "tags": ["dragon", "discover", "deathrattle"], "why": "Huevo con dragón sorpresa" },
+    { "id": "DRG_088", "name": "Dread Raven", "format": "wild", "tags": ["beast", "buff"], "why": "Cuervos que se potencian" },
+    { "id": "DRG_091", "name": "Shu'ma", "format": "wild", "tags": ["token", "big"], "why": "Tablero lleno cada turno" },
+    { "id": "DRG_092", "name": "Transmogrifier", "format": "wild", "tags": ["chaos", "generate"], "why": "Cada robo es una leyenda" },
+    { "id": "DRG_213", "name": "Twin Tyrant", "format": "wild", "tags": ["removal", "dragon", "big"], "why": "Dos cabezas, dos golpes" },
+    { "id": "DRG_257", "name": "Frizz Kindleroost", "format": "wild", "tags": ["dragon", "ramp", "battlecry"], "why": "Dragones más baratos" },
+    { "id": "DRG_402", "name": "Sathrovarr", "format": "wild", "tags": ["combo", "generate", "battlecry"], "why": "Triplica tu mejor esbirro" },
+    { "id": "ULD_209", "name": "Vulpera Scoundrel", "format": "wild", "tags": ["discover", "generate", "spell"], "why": "Hechizo a elección o sorpresa" },
+    { "id": "ULD_229", "name": "Mischief Maker", "format": "wild", "tags": ["chaos", "combo"], "why": "Intercambia la próxima carta" },
+    { "id": "ULD_304", "name": "King Phaoris", "format": "wild", "tags": ["big", "spell", "bomb"], "why": "Ejército según tus hechizos" },
+    { "id": "ULD_705", "name": "Mogu Cultist", "format": "wild", "tags": ["token", "bomb"], "why": "Siete cultistas invocan a Ra" },
+    { "id": "ULD_706", "name": "Blatant Decoy", "format": "wild", "tags": ["deathrattle", "chaos"], "why": "Saca un esbirro de cada mano" },
+    { "id": "ULD_727", "name": "Body Wrapper", "format": "wild", "tags": ["deathrattle", "generate"], "why": "Recuperás un caído" },
+    { "id": "BT_008", "name": "Rustsworn Initiate", "format": "wild", "tags": ["deathrattle", "token"], "why": "Cuerpo que deja otro diablillo" },
+    { "id": "BT_010", "name": "Felfin Navigator", "format": "wild", "tags": ["murloc", "buff"], "why": "Buff para la mesa murloc" },
+    { "id": "BT_126", "name": "Teron Gorefiend", "format": "wild", "tags": ["deathrattle", "buff", "sacrifice"], "why": "Se come tu mesa y vuelve mejor" },
+    { "id": "BT_155", "name": "Scrapyard Colossus", "format": "wild", "tags": ["taunt", "deathrattle", "big"], "why": "Muralla que deja otra muralla" },
+    { "id": "BT_160", "name": "Rustsworn Cultist", "format": "wild", "tags": ["deathrattle", "token", "buff"], "why": "Toda la mesa deja demonios" },
+    { "id": "BT_190", "name": "Replicat-o-tron", "format": "wild", "tags": ["end-of-turn", "combo", "chaos"], "why": "Copia al vecino cada turno" },
+    { "id": "BT_255", "name": "Kael'thas Sunstrider", "format": "wild", "tags": ["cost-reduction", "spell", "combo"], "why": "Cada tercer hechizo casi gratis" },
+    { "id": "BT_714", "name": "Frozen Shadoweaver", "format": "wild", "tags": ["freeze", "battlecry"], "why": "Congela al que molesta" },
+    { "id": "BT_715", "name": "Bonechewer Brawler", "format": "wild", "tags": ["enrage", "taunt"], "why": "Provocar que crece al golpearlo" },
+    { "id": "BT_716", "name": "Bonechewer Vanguard", "format": "wild", "tags": ["enrage"], "why": "Se enoja y pega más" },
+    { "id": "BT_717", "name": "Burrowing Scorpid", "format": "wild", "tags": ["battlecry", "removal", "stealth"], "why": "Remata y queda escondido" },
+    { "id": "BT_720", "name": "Ruststeed Raider", "format": "wild", "tags": ["rush"], "why": "Carga de cuatro temprana" },
+    { "id": "BT_721", "name": "Blistering Rot", "format": "wild", "tags": ["end-of-turn", "token"], "why": "Se multiplica solo" },
+    { "id": "BT_722", "name": "Guardian Augmerchant", "format": "wild", "tags": ["battlecry", "divine-shield", "self-damage"], "why": "Escudo a cambio de un pinchazo" },
+    { "id": "BT_723", "name": "Rocket Augmerchant", "format": "wild", "tags": ["battlecry", "rush", "self-damage"], "why": "Da Rush y activa enfurecer" },
+    { "id": "BT_724", "name": "Ethereal Augmerchant", "format": "wild", "tags": ["battlecry", "spell-damage", "self-damage"], "why": "Daño de hechizos barato" },
+    { "id": "BT_726", "name": "Dragonmaw Sky Stalker", "format": "wild", "tags": ["deathrattle", "dragon", "rush"], "why": "Deja un jinete con Rush" },
+    { "id": "BT_727", "name": "Soulbound Ashtongue", "format": "wild", "tags": ["self-damage"], "why": "Motor de autodaño fuerte" },
+    { "id": "BT_728", "name": "Disguised Wanderer", "format": "wild", "tags": ["deathrattle", "demon"], "why": "Sorpresa de nueve de ataque" },
+    { "id": "BT_729", "name": "Waste Warden", "format": "wild", "tags": ["battlecry", "aoe", "removal"], "why": "Borra una tribu entera" },
+    { "id": "BT_730", "name": "Overconfident Orc", "format": "wild", "tags": ["aggro"], "why": "Gran pegada de una gota" },
+    { "id": "BT_731", "name": "Infectious Sporeling", "format": "wild", "tags": ["chaos", "removal"], "why": "Convierte lo que muerde en esporas" },
+    { "id": "BT_732", "name": "Scavenging Shivarra", "format": "wild", "tags": ["battlecry", "aoe", "demon"], "why": "Seis de daño repartido" },
+    { "id": "BT_733", "name": "Mo'arg Artificer", "format": "wild", "tags": ["spell-damage", "combo", "demon"], "why": "Tus hechizos duelen el doble" },
+    { "id": "BT_734", "name": "Supreme Abyssal", "format": "wild", "tags": ["big", "demon"], "why": "Doce de vida por ocho" },
+    { "id": "BT_735", "name": "Al'ar", "format": "wild", "tags": ["deathrattle", "resurrect"], "why": "Fénix que vuelve siempre" },
+    { "id": "BT_737", "name": "Maiev Shadowsong", "format": "wild", "tags": ["battlecry", "removal"], "why": "Encierra la amenaza del jefe" },
+    { "id": "BT_850", "name": "Magtheridon", "format": "wild", "tags": ["big", "demon", "bomb"], "why": "Limpia la mesa al despertar" },
+    { "id": "SCH_142", "name": "Voracious Reader", "format": "wild", "tags": ["draw", "end-of-turn"], "why": "Nunca te quedás sin cartas" },
+    { "id": "SCH_143", "name": "Divine Rager", "format": "wild", "tags": ["divine-shield", "elemental"], "why": "Pega fuerte con escudo" },
+    { "id": "SCH_146", "name": "Robes of Protection", "format": "wild", "tags": ["buff"], "why": "Tu mesa no se puede apuntar" },
+    { "id": "SCH_157", "name": "Enchanted Cauldron", "format": "wild", "tags": ["spell", "chaos"], "why": "Hechizo al azar gratis" },
+    { "id": "SCH_160", "name": "Wandmaker", "format": "wild", "tags": ["generate", "spell", "battlecry"], "why": "Hechizo barato de tu clase" },
+    { "id": "SCH_162", "name": "Vectus", "format": "wild", "tags": ["deathrattle", "token"], "why": "Cachorros con tus Estertores" },
+    { "id": "SCH_182", "name": "Speaker Gidra", "format": "wild", "tags": ["rush", "buff", "spell"], "why": "Crece con tu hechizo grande" },
+    { "id": "SCH_230", "name": "Onyx Magescribe", "format": "wild", "tags": ["generate", "spell", "dragon"], "why": "Dos hechizos extra" },
+    { "id": "SCH_231", "name": "Intrepid Initiate", "format": "wild", "tags": ["spell", "buff"], "why": "Gota que crece rápido" },
+    { "id": "SCH_232", "name": "Crimson Hothead", "format": "wild", "tags": ["spell", "taunt", "dragon"], "why": "Cuerpo que se hace muro" },
+    { "id": "SCH_235", "name": "Devolving Missiles", "format": "wild", "tags": ["removal", "chaos", "spell"], "why": "Devoluciona la mesa enemiga" },
+    { "id": "SCH_245", "name": "Steward of Scrolls", "format": "wild", "tags": ["discover", "spell-damage"], "why": "Cuerpo, daño y hechizo" },
+    { "id": "SCH_248", "name": "Pen Flinger", "format": "wild", "tags": ["battlecry", "combo", "bounce"], "why": "Pinchazo que vuelve siempre" },
+    { "id": "SCH_273", "name": "Ras Frostwhisper", "format": "wild", "tags": ["end-of-turn", "spell-damage", "aoe"], "why": "Lluvia de daño cada turno" },
+    { "id": "SCH_283", "name": "Manafeeder Panthara", "format": "wild", "tags": ["draw", "hero-power", "beast"], "why": "Roba si usaste tu poder" },
+    { "id": "SCH_311", "name": "Animated Broomstick", "format": "wild", "tags": ["rush", "token"], "why": "Da Rush a toda la mesa" },
+    { "id": "SCH_312", "name": "Tour Guide", "format": "wild", "tags": ["hero-power", "cost-reduction"], "why": "Poder gratis una vez" },
+    { "id": "SCH_313", "name": "Wretched Tutor", "format": "wild", "tags": ["aoe", "spell"], "why": "Barre al lanzar un hechizo" },
+    { "id": "SCH_350", "name": "Wand Thief", "format": "wild", "tags": ["discover", "spell", "combo"], "why": "Hechizo de mago en combo" },
+    { "id": "SCH_352", "name": "Potion of Illusion", "format": "wild", "tags": ["generate", "combo", "deathrattle"], "why": "Copia toda tu mesa barata" },
+    { "id": "SCH_425", "name": "Doctor Krastinov", "format": "wild", "tags": ["weapon", "rush"], "why": "Afila tu arma al atacar" },
+    { "id": "SCH_509", "name": "Brain Freeze", "format": "wild", "tags": ["freeze", "combo", "removal"], "why": "Congela y remata" },
+    { "id": "SCH_521", "name": "Coerce", "format": "wild", "tags": ["removal", "combo"], "why": "Destrucción condicional barata" },
+    { "id": "SCH_522", "name": "Steeldancer", "format": "wild", "tags": ["weapon", "battlecry", "chaos"], "why": "Esbirro según tu arma" },
+    { "id": "SCH_530", "name": "Sorcerous Substitute", "format": "wild", "tags": ["spell-damage", "token", "big"], "why": "Doble cuerpo grande" },
+    { "id": "SCH_537", "name": "Trick Totem", "format": "wild", "tags": ["totem", "spell", "chaos", "end-of-turn"], "why": "Hechizos al azar cada turno" },
+    { "id": "SCH_623", "name": "Cutting Class", "format": "wild", "tags": ["draw", "weapon", "cost-reduction"], "why": "Robo barato con arma" },
+    { "id": "SCH_707", "name": "Fishy Flyer", "format": "wild", "tags": ["rush", "murloc", "deathrattle"], "why": "Vuelve como fantasma" },
+    { "id": "SCH_708", "name": "Sneaky Delinquent", "format": "wild", "tags": ["stealth", "deathrattle", "aggro"], "why": "Dos golpes desde Sigilo" },
+    { "id": "SCH_709", "name": "Smug Senior", "format": "wild", "tags": ["taunt", "deathrattle", "big"], "why": "Muro que vuelve" },
+    { "id": "SCH_710", "name": "Ogremancer", "format": "wild", "tags": ["taunt", "token"], "why": "Castiga cada hechizo rival" },
+    { "id": "SCH_711", "name": "Plagued Protodrake", "format": "wild", "tags": ["deathrattle", "dragon", "big"], "why": "Deja un grande al morir" },
+    { "id": "SCH_714", "name": "Educated Elekk", "format": "wild", "tags": ["deathrattle", "shuffle", "spell"], "why": "Recupera todos los hechizos" },
+    { "id": "SCH_270", "name": "Primordial Studies", "format": "wild", "tags": ["discover", "spell-damage", "cost-reduction"], "why": "Daño de hechizos a elección" },
+    { "id": "YOD_006", "name": "Escaped Manasaber", "format": "wild", "tags": ["beast", "stealth", "ramp"], "why": "Maná extra al atacar" },
+    { "id": "YOD_028", "name": "Skydiving Instructor", "format": "wild", "tags": ["token", "battlecry"], "why": "Saca una gota del mazo" },
+    { "id": "YOD_029", "name": "Hailbringer", "format": "wild", "tags": ["elemental", "freeze"], "why": "Cuerpo y dos congeladores" },
+    { "id": "YOD_032", "name": "Frenzied Felwing", "format": "wild", "tags": ["demon", "cost-reduction"], "why": "Se abarata al pegar" },
+    { "id": "YOD_033", "name": "Boompistol Bully", "format": "wild", "tags": ["battlecry", "control"], "why": "Traba los gritos del jefe" },
+    { "id": "YOD_035", "name": "Grand Lackey Erkh", "format": "wild", "tags": ["generate", "token"], "why": "Motor de lacayos" },
+    { "id": "YOD_038", "name": "Sky Gen'ral Kragg", "format": "wild", "tags": ["pirate", "taunt"], "why": "Loro con misión" },
+    { "id": "DMF_002", "name": "N'Zoth, God of the Deep", "format": "wild", "tags": ["resurrect", "big"], "why": "Recupera una de cada tipo" },
+    { "id": "DMF_044", "name": "Rock Rager", "format": "wild", "tags": ["elemental", "aggro"], "why": "Gota agresiva" },
+    { "id": "DMF_062", "name": "Gyreworm", "format": "wild", "tags": ["elemental", "battlecry"], "why": "Daño tras un elemental" },
+    { "id": "DMF_066", "name": "Knife Vendor", "format": "wild", "tags": ["aggro", "self-damage"], "why": "Daño a los dos héroes" },
+    { "id": "DMF_069", "name": "Claw Machine", "format": "wild", "tags": ["mech", "draw", "rush"], "why": "Roba y engorda" },
+    { "id": "DMF_070", "name": "Darkmoon Rabbit", "format": "wild", "tags": ["rush", "poisonous", "beast"], "why": "Limpia tres de un golpe" },
+    { "id": "DMF_073", "name": "Darkmoon Dirigible", "format": "wild", "tags": ["mech", "divine-shield", "corrupt"], "why": "Rush si se corrompe" },
+    { "id": "DMF_078", "name": "Strongman", "format": "wild", "tags": ["taunt", "corrupt"], "why": "Muro gratis al corromperse" },
+    { "id": "DMF_080", "name": "Fleethoof Pearltusk", "format": "wild", "tags": ["rush", "beast", "corrupt"], "why": "Cinco u ocho con Rush" },
+    { "id": "DMF_082", "name": "Darkmoon Statue", "format": "wild", "tags": ["buff", "corrupt"], "why": "Bandera para tu mesa" },
+    { "id": "DMF_091", "name": "Wriggling Horror", "format": "wild", "tags": ["buff", "battlecry"], "why": "Engorda vecinos" },
+    { "id": "DMF_124", "name": "Horrendous Growth", "format": "wild", "tags": ["corrupt", "scaling"], "why": "Crece sin límite" },
+    { "id": "DMF_125", "name": "Safety Inspector", "format": "wild", "tags": ["draw", "shuffle"], "why": "Limpia la mano y roba" },
+    { "id": "DMF_163", "name": "Carnival Clown", "format": "wild", "tags": ["corrupt", "token", "taunt"], "why": "Llena la mesa" },
+    { "id": "DMF_174", "name": "Circus Medic", "format": "wild", "tags": ["heal", "corrupt"], "why": "Cura o daño" },
+    { "id": "DMF_189", "name": "Costumed Entertainer", "format": "wild", "tags": ["buff", "handbuff"], "why": "Engorda uno de la mano" },
+    { "id": "DMF_190", "name": "Fantastic Firebird", "format": "wild", "tags": ["elemental", "windfury"], "why": "Pega dos veces" },
+    { "id": "DMF_191", "name": "Showstopper", "format": "wild", "tags": ["silence", "deathrattle"], "why": "Apaga todo al morir" },
+    { "id": "DMF_202", "name": "Derailed Coaster", "format": "wild", "tags": ["token", "rush"], "why": "Riders por tu mano" },
+    { "id": "YOP_003", "name": "Luckysoul Hoarder", "format": "wild", "tags": ["shuffle", "corrupt"], "why": "Fragmentos de alma" },
+    { "id": "YOP_005", "name": "Barricade", "format": "wild", "tags": ["taunt", "token", "spell"], "why": "Guardias con Provocar" },
+    { "id": "YOP_006", "name": "Hysteria", "format": "wild", "tags": ["removal", "chaos"], "why": "Un enemigo se vuelve loco" },
+    { "id": "YOP_009", "name": "Rally!", "format": "wild", "tags": ["resurrect", "spell"], "why": "Recupera uno dos tres" },
+    { "id": "YOP_015", "name": "Nitroboost Poison", "format": "wild", "tags": ["buff", "weapon", "corrupt"], "why": "Ataque a esbirro y arma" },
+    { "id": "YOP_021", "name": "Imprisoned Phoenix", "format": "wild", "tags": ["spell-damage", "elemental"], "why": "Daño de hechizos tras dormir" },
+    { "id": "YOP_029", "name": "Resizing Pouch", "format": "wild", "tags": ["discover"], "why": "Descubre por maná libre" },
+    { "id": "YOP_030", "name": "Felfire Deadeye", "format": "wild", "tags": ["hero-power", "cost-reduction"], "why": "Poder más barato" },
+    { "id": "YOP_031", "name": "Crabrider", "format": "wild", "tags": ["murloc", "rush", "windfury"], "why": "Dos ataques al entrar" },
+    { "id": "YOP_032", "name": "Armor Vendor", "format": "wild", "tags": ["armor", "aggro"], "why": "Armadura a ambos" },
+    { "id": "YOP_035", "name": "Moonfang", "format": "wild", "tags": ["beast", "big"], "why": "Aguanta golpes de a uno" },
+    { "id": "BAR_020", "name": "Razormane Raider", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_021", "name": "Gold Road Grunt", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_022", "name": "Peon", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_024", "name": "Oasis Thrasher", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_025", "name": "Sunwell Initiate", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_026", "name": "Death's Head Cultist", "format": "wild", "tags": ["deathrattle"], "why": "Valor al morir" },
+    { "id": "BAR_042", "name": "Primordial Protector", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_060", "name": "Hog Rancher", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_061", "name": "Ratchet Privateer", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_062", "name": "Lushwater Murcenary", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_063", "name": "Lushwater Scout", "format": "wild", "tags": ["battlecry"], "why": "Cuerpo con efecto" },
+    { "id": "BAR_064", "name": "Talented Arcanist", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_065", "name": "Venomous Scorpid", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_069", "name": "Injured Marauder", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_070", "name": "Gruntled Patron", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_071", "name": "Taurajo Brave", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_072", "name": "Burning Blade Acolyte", "format": "wild", "tags": ["deathrattle"], "why": "Valor al morir" },
+    { "id": "BAR_073", "name": "Barrens Blacksmith", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_074", "name": "Far Watch Post", "format": "wild", "tags": ["taunt"], "why": "Torre que castiga al jefe" },
+    { "id": "BAR_075", "name": "Crossroads Watch Post", "format": "wild", "tags": ["taunt"], "why": "Torre que castiga al jefe" },
+    { "id": "BAR_076", "name": "Mor'shan Watch Post", "format": "wild", "tags": ["taunt"], "why": "Torre que castiga al jefe" },
+    { "id": "BAR_077", "name": "Kargal Battlescar", "format": "wild", "tags": ["taunt"], "why": "Torre que castiga al jefe" },
+    { "id": "BAR_078", "name": "Blademaster Samuro", "format": "wild", "tags": ["frenzy"], "why": "Se activa al sobrevivir daño" },
+    { "id": "BAR_082", "name": "Barrens Trapper", "format": "wild", "tags": ["deathrattle"], "why": "Valor al morir" },
+    { "id": "BAR_430", "name": "Horde Operative", "format": "wild", "tags": ["secret"], "why": "Secreto útil" },
+    { "id": "BAR_743", "name": "Toad of the Wilds", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_854", "name": "Kindling Elemental", "format": "wild", "tags": ["battlecry"], "why": "Buen grito de batalla" },
+    { "id": "BAR_890", "name": "Crossroads Gossiper", "format": "wild", "tags": ["secret"], "why": "Secreto útil" },
+    { "id": "WC_027", "name": "Devouring Ectoplasm", "format": "wild", "tags": ["battlecry"], "why": "Mini-set de Wailing Caverns" },
+    { "id": "WC_028", "name": "Meeting Stone", "format": "wild", "tags": ["battlecry"], "why": "Mini-set de Wailing Caverns" },
+    { "id": "WC_029", "name": "Selfless Sidekick", "format": "wild", "tags": ["battlecry"], "why": "Mini-set de Wailing Caverns" },
+    { "id": "WC_030", "name": "Mutanus the Devourer", "format": "wild", "tags": ["battlecry"], "why": "Mini-set de Wailing Caverns" },
+    { "id": "SW_006", "name": "Stubborn Suspect", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_036", "name": "Two-Faced Investor", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_054", "name": "Stormwind Guard", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_055", "name": "Impatient Shopkeep", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_056", "name": "Spice Bread Baker", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_057", "name": "Package Runner", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_059", "name": "Deeprun Engineer", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_060", "name": "Florist", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_061", "name": "Guild Trader", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_062", "name": "Goldshire Gnoll", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_063", "name": "Battleground Battlemaster", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_064", "name": "Northshire Farmer", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_065", "name": "Pandaren Importer", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_067", "name": "Stockades Guard", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_069", "name": "Enthusiastic Banker", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_070", "name": "Mailbox Dancer", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_071", "name": "Lion's Guard", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_073", "name": "Cheesemonger", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_074", "name": "Nobleman", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_076", "name": "City Architect", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_080", "name": "Cornelius Roame", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_081", "name": "Varian, King of Stormwind", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_306", "name": "Encumbered Pack Mule", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_307", "name": "Traveling Merchant", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_319", "name": "Peasant", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "SW_418", "name": "SI:7 Skulker", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "DED_006", "name": "Mr. Smite", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "DED_521", "name": "Maddest Bomber", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "DED_523", "name": "Golakka Glutton", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "DED_524", "name": "Multicaster", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind / Deadmines" },
+    { "id": "AV_100", "name": "Drek'Thar", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_101", "name": "Herald of Lokholar", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_102", "name": "Popsicooler", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_112", "name": "Snowblind Harpy", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_121", "name": "Gnome Private", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_122", "name": "Corporal", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_124", "name": "Direwolf Commander", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_126", "name": "Bunker Sergeant", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_127", "name": "Ice Revenant", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_128", "name": "Frozen Mammoth", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_129", "name": "Blood Guard", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_130", "name": "Legionnaire", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_131", "name": "Knight-Captain", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_132", "name": "Troll Centurion", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_133", "name": "Icehoof Protector", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_134", "name": "Frostwolf Warmaster", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_135", "name": "Stormpike Marshal", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_136", "name": "Kobold Taskmaster", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_137", "name": "Irondeep Trogg", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_138", "name": "Grimtotem Bounty Hunter", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_143", "name": "Korrak the Bloodrager", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_215", "name": "Frantic Hippogryph", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_219", "name": "Ram Commander", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_222", "name": "Spammy Arcanist", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_223", "name": "Vanndar Stormpike", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_238", "name": "Gankster", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_309", "name": "Piggyback Imp", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_401", "name": "Stormpike Quartermaster", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "AV_704", "name": "Humongous Owl", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "ONY_002", "name": "Gear Grubber", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "ONY_003", "name": "Whelp Bonker", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "ONY_004", "name": "Raid Boss Onyxia", "format": "wild", "tags": ["battlecry"], "why": "Alterac Valley / Onyxia" },
+    { "id": "TSC_001", "name": "Naval Mine", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_002", "name": "Pufferfist", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_007", "name": "Gangplank Diver", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_013", "name": "Slimescale Diver", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_017", "name": "Baba Naga", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_034", "name": "Gorloc Ravager", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_053", "name": "Rainbow Glowscale", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_064", "name": "Slithering Deathscale", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_065", "name": "Helmet Hermit", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_632", "name": "Click-Clocker", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_638", "name": "Piranha Swarmer", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_640", "name": "Reefwalker", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_645", "name": "Stormcoil Mothership", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_646", "name": "Seascout Operator", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_647", "name": "Pelican Diver", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_649", "name": "Ini Stormcoil", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_823", "name": "Murkwater Scribe", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_826", "name": "Crushclaw Enforcer", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_827", "name": "Vicious Slitherspear", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_829", "name": "Naga Giant", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_908", "name": "Sir Finley, Sea Guide", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_909", "name": "Tuskarrrr Trawler", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_911", "name": "Excavation Specialist", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_919", "name": "Azsharan Sentinel", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_926", "name": "Smothering Starfish", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_928", "name": "Security Automaton", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_935", "name": "Selfish Shellfish", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_938", "name": "Treasure Guard", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TSC_960", "name": "Twin-fin Fin Twin", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TID_710", "name": "Snapdragon", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "TID_713", "name": "Bubbler", "format": "wild", "tags": ["battlecry"], "why": "Sunken City" },
+    { "id": "REV_012", "name": "Bog Beast", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_013", "name": "Stoneborn Accuser", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_014", "name": "Red Herring", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_015", "name": "Masked Reveler", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_016", "name": "Crooked Cook", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_017", "name": "Insatiable Devourer", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_019", "name": "Famished Fool", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_020", "name": "Dinner Performer", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_338", "name": "Dredger Staff", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_351", "name": "Roosting Gargoyle", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_370", "name": "Party Crasher", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_375", "name": "Stoneborn General", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_378", "name": "Forensic Duster", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_837", "name": "Muck Plumber", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_839", "name": "Sinstone Totem", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_841", "name": "Anonymous Informant", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_900", "name": "Scuttlebutt Ghoul", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_906", "name": "Sire Denathrius", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_916", "name": "Creepy Painting", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_945", "name": "Sketchy Stranger", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_956", "name": "Priest of the Deceased", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "MAW_004", "name": "Soul Seeker", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "MAW_033", "name": "Sylvanas, the Accused", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "MAW_034", "name": "The Jailer", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "RLK_070", "name": "Infected Peasant", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_104", "name": "Street Sweeper", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_123", "name": "Bone Flinger", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_220", "name": "Tenacious San'layn", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_221", "name": "Crystal Broker", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_518", "name": "Silvermoon Sentinel", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_590", "name": "The Sunwell", "format": "wild", "tags": ["spell"], "why": "March of the Lich King" },
+    { "id": "RLK_592", "name": "Invincible", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_593", "name": "Lor'themar Theron", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_653", "name": "Infectious Ghoul", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_830", "name": "Flesh Behemoth", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_834", "name": "Nerubian Vizier", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_867", "name": "Vrykul Necrolyte", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_926", "name": "Bloodied Knight", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_950", "name": "Translocation Instructor", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_951", "name": "Coroner", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_955", "name": "Silvermoon Armorer", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_970", "name": "Hawkstrider Rancher", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "JAM_034", "name": "Speaker Stomper", "format": "wild", "tags": ["battlecry"], "why": "Audiopocalypse" },
+    { "id": "JAM_035", "name": "Grimtotem Buzzkill", "format": "wild", "tags": ["battlecry"], "why": "Audiopocalypse" },
+    { "id": "JAM_036", "name": "Magatha, Bane of Music", "format": "wild", "tags": ["battlecry"], "why": "Audiopocalypse" },
+    { "id": "TTN_083", "name": "Son of Hodir", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_479", "name": "Flame Revenant", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_700", "name": "Containment Unit", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_710", "name": "Ancient Totem", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_711", "name": "Saronite Tol'vir", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_712", "name": "Sharp-Eyed Seeker", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_713", "name": "Angry Helhound", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_714", "name": "Runefueled Golem", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_715", "name": "Time-Lost Protodrake", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_716", "name": "Flame Behemoth", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_723", "name": "Tram Operator", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_733", "name": "Relentless Worg", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_734", "name": "Mecha-Leaper", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_742", "name": "Celestial Projectionist", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_754", "name": "Ravenous Kraken", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_812", "name": "Victorious Vrykul", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_832", "name": "Trogg Exile", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_859", "name": "Fate Splitter", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_860", "name": "Drone Deconstructor", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_931", "name": "Imposing Anubisath", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "YOG_411", "name": "Prison Breaker", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "YOG_515", "name": "Eye of Chaos", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "WW_001", "name": "Kobold Miner", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_002", "name": "Burrow Buster", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_025", "name": "Azerite Giant", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_300", "name": "Trapdoor Spider", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_331", "name": "Miracle Salesman", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_332", "name": "Snake Oil Seller", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_333", "name": "Howdyfin", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_351", "name": "Cattle Rustler", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_360", "name": "Azerite Chain Gang", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_376", "name": "Cactus Rager", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_383", "name": "Dryscale Deputy", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_391", "name": "Gold Panner", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_397", "name": "Dang-Blasted Elemental", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_398", "name": "Gaslight Gatekeeper", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_399", "name": "High Noon Duelist", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_423", "name": "Saloon Brewmaster", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_428", "name": "Eroded Sediment", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_431", "name": "Gattlesnake", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_433", "name": "Linedance Partner", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_435", "name": "Bunny Stomper", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_440", "name": "Thunderbringer", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_827", "name": "Whelp Wrangler", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_900", "name": "Horseshoe Slinger", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_901", "name": "Greedy Partner", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WW_906", "name": "Rowdy Partner", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "DEEP_034", "name": "Shale Spider", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "DEEP_035", "name": "Iridescent Gyreworm", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "DEEP_036", "name": "Therazane", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "DEEP_037", "name": "Maruut Stonebinder", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "TOY_000", "name": "Tar Slime", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_006", "name": "Scarab Keychain", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_390", "name": "Clearance Promoter", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_391", "name": "Caricature Artist", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_517", "name": "Plucky Paintfin", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_518", "name": "Treasure Distributor", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_530", "name": "Playhouse Giant", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_646", "name": "Messmaker", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_670", "name": "Giggling Toymaker", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_820", "name": "Forgotten Animatronic", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_878", "name": "Cosplay Contestant", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_891", "name": "Workshop Janitor", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_894", "name": "Origami Frog", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_895", "name": "Origami Crane", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "VAC_327", "name": "Cryopractor", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_430", "name": "Bloodsail Recruiter", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_463", "name": "Concierge", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_934", "name": "Beached Whale", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_937", "name": "Sailboat Captain", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_938", "name": "Hozen Roughhouser", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_947", "name": "Wave Pool Thrasher", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "AV_125", "name": "Tower Sergeant", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "AV_139", "name": "Abominable Lieutenant", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "ONY_001", "name": "Onyxian Warder", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "DMF_520", "name": "Parade Leader", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "DMF_532", "name": "Circus Amalgam", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "ETC_088", "name": "Ghost Writer", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "ETC_099", "name": "Concert Promo-Drake", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "ETC_349", "name": "Unpopular Has-Been", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "BAR_744", "name": "Spirit Healer", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "REV_845", "name": "Volatile Skeleton", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "WW_434", "name": "Sunspot Dragon", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "DEEP_006", "name": "Stone Drake", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "NX2_050", "name": "Mistake", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "NX2_051", "name": "Darkfallen Shadow", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_029", "name": "Shatterskin Gargoyle", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_113", "name": "Brittleskin Zombie", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_117", "name": "Incorporeal Corporal", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_119", "name": "Drakkari Embalmer", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_219", "name": "Sunfury Clergy", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_824", "name": "Arms Dealer", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_831", "name": "Plaguespreader", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_833", "name": "Foul Egg", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_900", "name": "Scourge Rager", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_914", "name": "Umbral Geist", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_915", "name": "Amber Whelp", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "RLK_957", "name": "Wailing Banshee", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "GDB_132", "name": "Relentless Wrathguard", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_310", "name": "Ethereal Oracle", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_311", "name": "Deep Space Curator", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_320", "name": "Eredar Brute", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_322", "name": "Lightfused Manasaber", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_330", "name": "Ur'zul Rager", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_331", "name": "Splitting Spacerock", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_463", "name": "Troubled Mechanic", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_722", "name": "Crimson Commander", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_723", "name": "Hologram Operator", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_862", "name": "Galactic Crusader", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "VAC_438", "name": "Travel Agent", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_446", "name": "A. F. Kay", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_447", "name": "Dread Deserter", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_521", "name": "Bumbling Bellhop", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "TOY_531", "name": "Li'Na, Shop Manager", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "MIS_314", "name": "Building-Block Golem", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "DRG_082", "name": "Kobold Stickyfinger", "format": "wild", "tags": ["battlecry"], "why": "Roba el arma del jefe" },
+    { "id": "DRG_401", "name": "Grizzled Wizard", "format": "wild", "tags": ["battlecry", "chaos"], "why": "Cambio de poderes" },
+    { "id": "DMF_188", "name": "Y'Shaarj, the Defiler", "format": "wild", "tags": ["battlecry"], "why": "Payoff de Corrupt" },
+    { "id": "DMF_254", "name": "C'Thun, the Shattered", "format": "wild", "tags": ["battlecry", "chaos"], "why": "C'Thun en cuatro piezas" },
+    { "id": "DMF_074", "name": "Silas Darkmoon", "format": "wild", "tags": ["battlecry", "chaos"], "why": "Rota la mesa" },
+    { "id": "DRG_089", "name": "Dragonqueen Alexstrasza", "format": "wild", "tags": ["battlecry", "dragon"], "why": "Dragonqueen, con texto 37.0" },
+    { "id": "GDB_720", "name": "Starlight Wanderer", "format": "wild", "tags": ["battlecry", "draenei"], "why": "Cadena de Draenei" },
+    { "id": "GDB_861", "name": "Stranded Spaceman", "format": "wild", "tags": ["battlecry", "draenei"], "why": "Cadena de Draenei" },
+    { "id": "GDB_450", "name": "Ace Wayfinder", "format": "wild", "tags": ["battlecry", "draenei"], "why": "Cadena de Draenei" },
+    { "id": "GDB_461", "name": "Astral Vigilant", "format": "wild", "tags": ["battlecry", "draenei"], "why": "Cadena de Draenei" },
+    { "id": "GDB_435", "name": "Moonstone Mauler", "format": "wild", "tags": ["asteroid"], "why": "Asteroides en el mazo" },
+    { "id": "DRG_050", "name": "Devoted Maniac", "format": "wild", "tags": ["invoke"], "why": "Invocar a Galakrond" },
+    { "id": "DRG_099", "name": "Kronx Dragonhoof", "format": "wild", "tags": ["invoke"], "why": "Invocar a Galakrond" },
+    { "id": "DRG_242", "name": "Shield of Galakrond", "format": "wild", "tags": ["invoke"], "why": "Invocar a Galakrond" },
+    { "id": "VAC_531", "name": "Bayfin Bodybuilder", "format": "wild", "tags": ["spell"], "why": "Perils in Paradise" },
+    { "id": "VAC_532", "name": "Coconut Cannoneer", "format": "wild", "tags": ["spell"], "why": "Perils in Paradise" },
+    { "id": "TOY_814", "name": "Bucket of Soldiers", "format": "wild", "tags": ["spell"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_897", "name": "Floppy Hydra", "format": "wild", "tags": ["spell"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_943", "name": "Rumble Enthusiast", "format": "wild", "tags": ["spell"], "why": "Whizbang's Workshop" },
+    { "id": "GDB_333", "name": "Space Pirate", "format": "wild", "tags": ["spell"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_343", "name": "Perplexing Anomaly", "format": "wild", "tags": ["spell"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_863", "name": "Lunar Trailblazer", "format": "wild", "tags": ["spell"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_874", "name": "Astrobiologist", "format": "wild", "tags": ["spell"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_877", "name": "Escape Pod", "format": "wild", "tags": ["spell"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_878", "name": "Braingill", "format": "wild", "tags": ["spell"], "why": "The Great Dark Beyond" },
+    { "id": "SW_400", "name": "Entrapped Sorceress", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "REV_960", "name": "Ashen Elemental", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "TTN_731", "name": "Careless Mechanist", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "WW_420", "name": "Ogre-Gang Ace", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "MIS_026", "name": "Puppetmaster Dorian", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "MIS_308", "name": "Explodineer", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "SCH_428", "name": "Lorekeeper Polkelt", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "AV_256", "name": "Reflecto Engineer", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "VAC_461", "name": "Drink Server", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "VAC_441", "name": "Package Dealer", "format": "wild", "tags": ["spell"], "why": "Cartas rezagadas" },
+    { "id": "TTN_039", "name": "Watcher of the Sun", "format": "wild", "tags": ["spell"], "why": "Forjar" },
+    { "id": "TTN_042", "name": "Cyclopian Crusher", "format": "wild", "tags": ["spell"], "why": "Forjar" },
+    { "id": "TTN_076", "name": "Mechagnome Guide", "format": "wild", "tags": ["spell"], "why": "Forjar" },
+    { "id": "TTN_458", "name": "XB-488 Disposalbot", "format": "wild", "tags": ["spell"], "why": "Forjar" },
+    { "id": "TTN_724", "name": "Storm Giant", "format": "wild", "tags": ["spell"], "why": "Forjar" },
+    { "id": "TTN_729", "name": "Melted Maker", "format": "wild", "tags": ["spell"], "why": "Forjar" },
+    { "id": "WW_003", "name": "Bounty Board", "format": "wild", "tags": ["spell"], "why": "Excavar" },
+    { "id": "MIS_025", "name": "The Replicator-inator", "format": "wild", "tags": ["spell"], "why": "Cambiar de tamaño" },
+    { "id": "TOY_307", "name": "Sweetened Snowflurry", "format": "wild", "tags": ["spell"], "why": "Cambiar de tamaño" },
+    { "id": "TOY_312", "name": "Nostalgic Gnome", "format": "wild", "tags": ["spell"], "why": "Cambiar de tamaño" },
+    { "id": "TOY_340", "name": "Nostalgic Initiate", "format": "wild", "tags": ["spell"], "why": "Cambiar de tamaño" },
+    { "id": "TOY_341", "name": "Nostalgic Clown", "format": "wild", "tags": ["spell"], "why": "Cambiar de tamaño" },
+    { "id": "TOY_601", "name": "Factory Assemblybot", "format": "wild", "tags": ["spell"], "why": "Cambiar de tamaño" },
+    { "id": "GDB_100", "name": "Arkonite Defense Crystal", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_101", "name": "Dimensional Core", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_120", "name": "The Exodar", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_130", "name": "Crystal Welder", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "GDB_340", "name": "Star Vulpera", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "WW_044", "name": "Tram Mechanic", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "WW_418", "name": "Ogre-Gang Outlaw", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "WW_419", "name": "Ogre-Gang Rider", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "WW_421", "name": "Kingpin Pud", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "DMF_068", "name": "Optimistic Ogre", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "GDB_142", "name": "The Ceaseless Expanse", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "GDB_341", "name": "Red Giant", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "TOY_100", "name": "Gnomelia, S.A.F.E. Pilot", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "TOY_102", "name": "Footman", "format": "wild", "tags": ["battlecry"], "why": "Contadores y ganchos" },
+    { "id": "VAC_421", "name": "Snoozin' Zookeeper", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_439", "name": "Seaside Giant", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_440", "name": "Customs Enforcer", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_442", "name": "Lamplighter", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_924", "name": "Weapons Attendant", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_946", "name": "Terrible Chef", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_956", "name": "XB-931 Housekeeper", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "WORK_041", "name": "Busy Peon", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "WORK_042", "name": "Carnivorous Cubicle", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "WORK_043", "name": "Travelmaster Dungar", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "GDB_860", "name": "Starscale Constellar", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "TOY_103", "name": "Warsong Grunt", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_703", "name": "Colifero the Artist", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_893", "name": "Nesting Golem", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_960", "name": "Joymancer Jepetto", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "REV_021", "name": "Kael'thas Sinstrider", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_957", "name": "Murlocula", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "RLK_952", "name": "Enchanter", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_591", "name": "Bonelord Frostwhisper", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "ETC_098", "name": "Worgen Roadie", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_107", "name": "Rowdy Fan", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_108", "name": "Obsessive Fan", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_109", "name": "Annoying Fan", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_409", "name": "The One-Amalgam Band", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_422", "name": "Metrognome", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BAR_080", "name": "Shadow Hunter Vol'jin", "format": "wild", "tags": ["battlecry"], "why": "Forged in the Barrens" },
+    { "id": "BAR_081", "name": "Southsea Scoundrel", "format": "wild", "tags": ["battlecry"], "why": "Forged in the Barrens" },
+    { "id": "AV_123", "name": "Sneaky Scout", "format": "wild", "tags": ["battlecry"], "why": "Fractured in Alterac Valley" },
+    { "id": "TSC_020", "name": "Barbaric Sorceress", "format": "wild", "tags": ["battlecry"], "why": "Voyage to the Sunken City" },
+    { "id": "DMF_079", "name": "Inconspicuous Rider", "format": "wild", "tags": ["battlecry"], "why": "Darkmoon Faire" },
+    { "id": "NX2_032", "name": "Lost Exarch", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "NX2_034", "name": "Rivendare, Warrider", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "VAC_321", "name": "Incindius", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_955", "name": "Gorgonzormu", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "TOY_509", "name": "Wind-Up Musician", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_520", "name": "Observer of Mysteries", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "GDB_143", "name": "Nexus-Prince Shaffar", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "DED_525", "name": "Goliath, Sneed's Masterpiece", "format": "wild", "tags": ["battlecry"], "why": "The Deadmines" },
+    { "id": "WW_379", "name": "Flint Firearm", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "WORK_040", "name": "Clumsy Steward", "format": "wild", "tags": ["battlecry"], "why": "The Traveling Travel Agency" },
+    { "id": "MIS_916", "name": "Pro Gamer", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "GDB_129", "name": "Doommaiden", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "SCH_351", "name": "Jandice Barov", "format": "wild", "tags": ["battlecry"], "why": "Scholomance Academy" },
+    { "id": "YOP_018", "name": "Keywarden Ivory", "format": "wild", "tags": ["battlecry"], "why": "Darkmoon Races" },
+    { "id": "VAC_958", "name": "Adaptive Amalgam", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "TSC_067", "name": "Ambassador Faelin", "format": "wild", "tags": ["battlecry"], "why": "Voyage to the Sunken City" },
+    { "id": "TOY_054", "name": "Card Grader", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "VAC_304", "name": "Tidepool Pupil", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_444", "name": "Overplanner", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "RLK_222", "name": "Astalor Bloodsworn", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "VAC_935", "name": "Carry-On Grub", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "SW_075", "name": "Elwynn Boar", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind" },
+    { "id": "SW_078", "name": "Lady Prestor", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind" },
+    { "id": "BAR_721", "name": "Mankrik", "format": "wild", "tags": ["battlecry"], "why": "Forged in the Barrens" },
+    { "id": "SW_077", "name": "Stockades Prisoner", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind" },
+    { "id": "WC_035", "name": "Archdruid Naralex", "format": "wild", "tags": ["battlecry"], "why": "Forged in the Barrens" },
+    { "id": "SC_013", "name": "Grunty", "format": "wild", "tags": ["battlecry"], "why": "Heroes of StarCraft" },
+    { "id": "TTN_924", "name": "Razorscale", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "YOP_012", "name": "Deathwarden", "format": "wild", "tags": ["battlecry"], "why": "Darkmoon Races" },
+    { "id": "SCH_224", "name": "Headmaster Kel'Thuzad", "format": "wild", "tags": ["battlecry"], "why": "Scholomance Academy" },
+    { "id": "DMF_004", "name": "Yogg-Saron, Master of Fate", "format": "wild", "tags": ["battlecry"], "why": "Darkmoon Faire" },
+    { "id": "JAM_033", "name": "Remixed Musician", "format": "wild", "tags": ["trigger"], "why": "Festival of Legends" },
+    { "id": "TSC_052", "name": "School Teacher", "format": "wild", "tags": ["battlecry"], "why": "Voyage to the Sunken City" },
+    { "id": "TTN_741", "name": "Disguised K'thir", "format": "wild", "tags": ["trigger"], "why": "TITANS" },
+    { "id": "TTN_090", "name": "Prison of Yogg-Saron", "format": "wild", "tags": ["location"], "why": "TITANS" },
+    { "id": "TOY_528", "name": "Sing-Along Buddy", "format": "wild", "tags": ["trigger"], "why": "Whizbang's Workshop" },
+    { "id": "TOY_866", "name": "Corridor Sleeper", "format": "wild", "tags": ["trigger"], "why": "Whizbang's Workshop" },
+    { "id": "VAC_936", "name": "Octo-masseuse", "format": "wild", "tags": ["trigger"], "why": "Perils in Paradise" },
+    { "id": "VAC_406", "name": "Sleepy Resident", "format": "wild", "tags": ["deathrattle"], "why": "Perils in Paradise" },
+    { "id": "VAC_529", "name": "Scrapbooking Student", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "SCH_259", "name": "Sphere of Sapience", "format": "wild", "tags": ["trigger"], "why": "Scholomance Academy" },
+    { "id": "GDB_131", "name": "Velen, Leader of the Exiled", "format": "wild", "tags": ["deathrattle"], "why": "The Great Dark Beyond" },
+    { "id": "TSC_032", "name": "Blademaster Okani", "format": "wild", "tags": ["battlecry"], "why": "Voyage to the Sunken City" },
+    { "id": "TID_744", "name": "Coilfang Constrictor", "format": "wild", "tags": ["battlecry"], "why": "Voyage to the Sunken City" },
+    { "id": "REV_022", "name": "Murloc Holmes", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_238", "name": "Theotar, the Mad Duke", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "TTN_330", "name": "Kologarn", "format": "wild", "tags": ["trigger"], "why": "TITANS" },
+    { "id": "TTN_717", "name": "Algalon the Observer", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "BAR_079", "name": "Kazakus, Golem Shaper", "format": "wild", "tags": ["battlecry"], "why": "Forged in the Barrens" },
+    { "id": "TSC_641", "name": "Queen Azshara", "format": "wild", "tags": ["battlecry"], "why": "Voyage to the Sunken City" },
+    { "id": "YOG_516", "name": "Yogg-Saron, Unleashed", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "WORK_027", "name": "Dreamplanner Zephrys", "format": "wild", "tags": ["battlecry"], "why": "The Traveling Travel Agency" },
+    { "id": "YOP_024", "name": "Guidance", "format": "wild", "tags": ["battlecry"], "why": "Darkmoon Races" },
+    { "id": "VAC_432", "name": "Resort Valet", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_702", "name": "Marin the Manager", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "VAC_959", "name": "Griftah, Trusted Vendor", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "SW_045", "name": "Auctioneer Jaxon", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind" },
+    { "id": "SW_079", "name": "Flightmaster Dungar", "format": "wild", "tags": ["battlecry"], "why": "United in Stormwind" },
+    { "id": "ONY_005", "name": "Kazakusan", "format": "wild", "tags": ["battlecry"], "why": "Fractured in Alterac Valley" },
+    { "id": "REV_018", "name": "Prince Renathal", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_377", "name": "Invitation Courier", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "REV_843", "name": "Sinfueled Golem", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "MAW_031", "name": "Afterlife Attendant", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "MAW_032", "name": "Tight-Lipped Witness", "format": "wild", "tags": ["battlecry"], "why": "Castle Nathria" },
+    { "id": "RLK_218", "name": "Silvermoon Arcanist", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "RLK_677", "name": "Sanctum Spellbender", "format": "wild", "tags": ["battlecry"], "why": "March of the Lich King" },
+    { "id": "NX2_033", "name": "Thaddius, Monstrosity", "format": "wild", "tags": ["battlecry"], "why": "Return to Naxxramas" },
+    { "id": "ETC_080", "name": "E.T.C., Band Manager", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_087", "name": "Audio Amplifier", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_113", "name": "Photographer Fizzle", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "JAM_037", "name": "Elite Tauren Champion", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "TTN_718", "name": "Starlight Whelp", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_732", "name": "Invent-o-matic", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "TTN_751", "name": "Ignis, the Eternal Flame", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "YOG_530", "name": "Cho'gall, Twilight Chieftain", "format": "wild", "tags": ["battlecry"], "why": "TITANS" },
+    { "id": "WW_359", "name": "Sheriff Barrelbrim", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "TOY_700", "name": "Splendiferous Whizbang", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "VAC_523", "name": "Mixologist", "format": "wild", "tags": ["battlecry"], "why": "Perils in Paradise" },
+    { "id": "GDB_145", "name": "Kil'jaeden", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "SCH_199", "name": "Transfer Student", "format": "wild", "tags": ["battlecry"], "why": "Scholomance Academy" },
+    { "id": "BOT_914", "name": "Whizbang the Wonderful", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "DRG_066", "name": "Evasive Chimaera", "format": "wild", "tags": ["battlecry"], "why": "Descent of Dragons" },
+    { "id": "DRG_073", "name": "Evasive Feywing", "format": "wild", "tags": ["battlecry"], "why": "Descent of Dragons" },
+    { "id": "DRG_310", "name": "Evasive Drakonid", "format": "wild", "tags": ["battlecry"], "why": "Descent of Dragons" },
+    { "id": "TOY_101", "name": "Night Elf Huntress", "format": "wild", "tags": ["battlecry"], "why": "Whizbang's Workshop" },
+    { "id": "ULD_309", "name": "Dwarven Archaeologist", "format": "wild", "tags": ["battlecry"], "why": "Saviors of Uldum" },
+    { "id": "ETC_102", "name": "Air Guitarist", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_104", "name": "Crowd Surfer", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_106", "name": "Frequency Oscillator", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "TOY_386", "name": "Giftwrapped Whelp", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "AV_142t", "name": "Ivus, the Forest Lord", "format": "wild", "tags": ["battlecry"], "why": "Fractured in Alterac Valley" },
+    { "id": "TSC_069", "name": "Amalgam of the Deep", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "ETC_325", "name": "Audio Medic", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BOT_414", "name": "Cloakscale Chemist", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "ETC_103", "name": "Hipster", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_418", "name": "Instrument Tech", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_350", "name": "Party Animal", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_742", "name": "Rolling Stone", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_105", "name": "Stereo Totem", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BOT_083", "name": "Toxicologist", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "BOT_098", "name": "Unpowered Mauler", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "BOT_309", "name": "Upgradeable Framebot", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "BOT_431", "name": "Whirliglider", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "BOT_413", "name": "Brainstormer", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "ETC_101", "name": "Cowbell Soloist", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BOT_550", "name": "Electrowright", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "ETC_542", "name": "Festival Security", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_420", "name": "Outfit Tailor", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_326", "name": "Paparazzi", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BOT_308", "name": "Spring Rocket", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "ETC_089", "name": "Static Waveform", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_543", "name": "Candleraiser", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BOT_562", "name": "Coppertail Imposter", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "ETC_110", "name": "Cover Artist", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "REV_901", "name": "Dispossessed Soul", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "ETC_336", "name": "Freebird", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_425", "name": "Pozzik, Audio Engineer", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_540", "name": "Pyrotechnician", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BOT_603", "name": "Steel Rager", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "BOT_540", "name": "E.M.P. Operative", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "GDB_321", "name": "Mutating Lifeform", "format": "wild", "tags": ["battlecry"], "why": "The Great Dark Beyond" },
+    { "id": "REV_251", "name": "Sinrunner", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "BOT_573", "name": "Subject 9", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "TOY_896", "name": "Origami Dragon", "format": "wild", "tags": ["battlecry"], "why": "Cartas que faltaban" },
+    { "id": "ETC_541", "name": "Tony, King of Piracy", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "ETC_419", "name": "Mish-Mash Mosher", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "BOT_534", "name": "Bull Dozer", "format": "wild", "tags": ["battlecry"], "why": "The Boomsday Project" },
+    { "id": "ETC_086", "name": "Amplified Elekk", "format": "wild", "tags": ["battlecry"], "why": "Festival of Legends" },
+    { "id": "AV_141t", "name": "Lokholar the Ice Lord", "format": "wild", "tags": ["battlecry"], "why": "Fractured in Alterac Valley" },
+    { "id": "WW_0700", "name": "Reno, Lone Ranger", "format": "wild", "tags": ["battlecry"], "why": "Showdown in the Badlands" },
+    { "id": "CORE_DRG_403", "name": "Blowtorch Saboteur", "format": "wild", "tags": ["battlecry"], "why": "Descent of Dragons" },
+    { "id": "CORE_DRG_079", "name": "Evasive Wyrm", "format": "wild", "tags": ["battlecry"], "why": "Descent of Dragons" },
+    { "id": "CORE_BT_156", "name": "Imprisoned Vilefiend", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_DMF_067", "name": "Prize Vendor", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_ETC_111", "name": "Merch Seller", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_REV_023", "name": "Demolition Renovator", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_REV_946", "name": "Steamcleaner", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_SCH_605", "name": "Lake Thresher", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_SCH_713", "name": "Cult Neophyte", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_SW_068", "name": "Mo'arg Forgefiend", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" },
+    { "id": "CORE_SW_072", "name": "Rustrot Viper", "format": "wild", "tags": ["battlecry"], "why": "Cartas rezagadas" }
+  ],
+  "notableCuts": [
+    {
+      "id": "FP1_030",
+      "name": "Loatheb",
+      "why": "Tech contra hechizos; la IA no lo sufre"
+    },
+    {
+      "id": "NEW1_029",
+      "name": "Millhouse Manastorm",
+      "why": "Le regala hechizos gratis al jefe"
+    },
+    {
+      "id": "EX1_050",
+      "name": "Coldlight Oracle",
+      "why": "Le da dos cartas a la IA"
+    },
+    {
+      "id": "GIL_692",
+      "name": "Genn Greymane",
+      "why": "Mazo solo pares: imposible con botín"
+    },
+    {
+      "id": "GIL_826",
+      "name": "Baku the Mooneater",
+      "why": "Mazo solo impares: imposible con botín"
+    },
+    {
+      "id": "BOT_424",
+      "name": "Mecha'thun",
+      "why": "Condición de victoria casi inalcanzable"
+    },
+    {
+      "id": "GVG_016",
+      "name": "Fel Reaver",
+      "why": "Se muele el mazo chico de la run"
+    },
+    {
+      "id": "EX1_558",
+      "name": "Harrison Jones",
+      "why": "Depende de que el jefe tenga arma"
+    },
+    {
+      "id": "EX1_066",
+      "name": "Acidic Swamp Ooze",
+      "why": "Tech contra armas, casi nunca útil"
+    },
+    {
+      "id": "UNG_840",
+      "name": "Hemet, Jungle Hunter",
+      "why": "Destruye la parte barata del mazo"
+    },
+    {
+      "id": "EX1_032",
+      "name": "Sunwalker",
+      "why": "power creep: solo Provocar y Escudo divino por seis, sin efecto"
+    },
+    {
+      "id": "ICC_902",
+      "name": "Mindbreaker",
+      "why": "relleno: tech simétrica, apaga también tu poder; ningún paquete le sirve"
+    },
+    {
+      "id": "CS2_146",
+      "name": "Southsea Deckhand",
+      "why": "power creep: 2/1 con carga condicional, cualquier pirata actual rinde más"
+    },
+    {
+      "id": "BOT_535",
+      "name": "Microtech Controller",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "BOT_532",
+      "name": "Explodinator",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "CFM_619",
+      "name": "Kabal Chemist",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "BOT_066",
+      "name": "Mechanical Whelp",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "EX1_188",
+      "name": "Barrens Stablehand",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "EX1_102",
+      "name": "Demolisher",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "CS2_142",
+      "name": "Kobold Geomancer",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "GIL_513",
+      "name": "Lost Spirit",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "BOT_538",
+      "name": "Spark Engine",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "AT_083",
+      "name": "Dragonhawk Rider",
+      "why": "Recorte 12/12: Inspire, muy lenta"
+    },
+    {
+      "id": "tt_004",
+      "name": "Flesheating Ghoul",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "GVG_084",
+      "name": "Flying Machine",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "EX1_556",
+      "name": "Harvest Golem",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "EX1_584",
+      "name": "Ancient Mage",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "AT_093",
+      "name": "Frigid Snobold",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "ICC_853",
+      "name": "Prince Valanar",
+      "why": "Recorte 12/12: Condición de mazo imposible en una run"
+    },
+    {
+      "id": "AT_091",
+      "name": "Tournament Medic",
+      "why": "Recorte 12/12: Inspire, muy lenta"
+    },
+    {
+      "id": "BOT_050",
+      "name": "Rusty Recycler",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "ICC_856",
+      "name": "Spellweaver",
+      "why": "Recorte 12/12: Floja"
+    },
+    {
+      "id": "ULD_180",
+      "name": "Sunstruck Henchman",
+      "why": "Cuerpo que se duerme, puro relleno"
+    },
+    {
+      "id": "ULD_185",
+      "name": "Temple Berserker",
+      "why": "Stats chicos, nada que hacer"
+    },
+    {
+      "id": "ULD_189",
+      "name": "Faceless Lurker",
+      "why": "Relleno: cuerpo con Provocar"
+    },
+    {
+      "id": "ULD_193",
+      "name": "Living Monument",
+      "why": "Grandote vainilla, superado hace rato"
+    },
+    {
+      "id": "ULD_194",
+      "name": "Wasteland Scorpid",
+      "why": "Cuerpo caro con veneno, lento"
+    },
+    {
+      "id": "ULD_196",
+      "name": "Neferset Ritualist",
+      "why": "Curación chica y muy situacional"
+    },
+    {
+      "id": "ULD_205",
+      "name": "Candletaker",
+      "why": "Relleno: stats y renacer"
+    },
+    {
+      "id": "ULD_214",
+      "name": "Generous Mummy",
+      "why": "Abarata las cartas del rival"
+    },
+    {
+      "id": "ULD_274",
+      "name": "Wasteland Assassin",
+      "why": "Relleno: sigilo y renacer"
+    },
+    {
+      "id": "ULD_275",
+      "name": "Bone Wraith",
+      "why": "Relleno: cuerpo con keywords"
+    },
+    {
+      "id": "ULD_450",
+      "name": "Vilefiend",
+      "why": "Relleno: robo de vida chico"
+    },
+    {
+      "id": "ULD_702",
+      "name": "Mortuary Machine",
+      "why": "Le regala renacer al rival"
+    },
+    {
+      "id": "ULD_712",
+      "name": "Bug Collector",
+      "why": "Efecto muy chico hoy"
+    },
+    {
+      "id": "ULD_003",
+      "name": "Zephrys the Great",
+      "why": "Fuera de esta tanda, quedó pendiente"
+    },
+    {
+      "id": "DRG_061",
+      "name": "Gyrocopter",
+      "why": "Relleno: stats y keywords"
+    },
+    {
+      "id": "DRG_065",
+      "name": "Hippogryph",
+      "why": "Relleno: cuerpo con keywords"
+    },
+    {
+      "id": "DRG_071",
+      "name": "Bad Luck Albatross",
+      "why": "Efecto muy chico hoy"
+    },
+    {
+      "id": "DRG_239",
+      "name": "Blazing Battlemage",
+      "why": "Vainilla de coste 1"
+    },
+    {
+      "id": "BT_159",
+      "name": "Terrorguard Escapee",
+      "why": "Regala tres cuerpos al jefe"
+    },
+    {
+      "id": "SCH_145",
+      "name": "Desk Imp",
+      "why": "Cuerpo vainilla de coste cero"
+    },
+    {
+      "id": "YOD_030",
+      "name": "Licensed Adventurer",
+      "why": "Solo sirve con misiones"
+    },
+    {
+      "id": "DMF_065",
+      "name": "Banana Vendor",
+      "why": "Regala cartas al jefe"
+    },
+    {
+      "id": "DMF_081",
+      "name": "K'thir Ritualist",
+      "why": "Le da una carta al jefe"
+    },
+    {
+      "id": "BAR_027",
+      "name": "Darkspear Berserker",
+      "why": "Solo desventaja"
+    },
+    {
+      "id": "BAR_745",
+      "name": "Hecklefang Hyena",
+      "why": "Se pega a sí mismo"
+    },
+    {
+      "id": "TOY_330",
+      "name": "Zilliax Deluxe 3000",
+      "why": "Bug hunt 12/12: el sustituto le da solo las palabras clave de dos módulos y no sus estadísticas, así que entra 0/0 y muere al llegar"
+    }
+  ]
+}

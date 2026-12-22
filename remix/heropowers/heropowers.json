@@ -1,0 +1,19 @@
+{
+ "schemaVersion": 1,
+ "note": "Alternative player hero powers the engine implements (remix/heropowers/inventory.md). The run gives one to the player through GameConfig.Player1HeroPowerCard. byClass: the hero's class (each Death Knight power under its own class, by the user's decision: a run offers only its class's powers); any: offered to every class (empty); basic: the class's own power, one more option (choosing it keeps the hero's).",
+ "byClass": {
+  "DRUID": ["DALA_Druid_HP1", "DALA_Druid_HP2", "ULDA_Elise_HP2", "ULDA_Elise_HP3", "ICC_832p", "AT_132_DRUID"],
+  "HUNTER": ["DALA_Hunter_HP1", "DALA_Hunter_HP2", "ULDA_Brann_HP1", "GILA_400p", "ICC_828p", "AT_132_HUNTER"],
+  "MAGE": ["DALA_Mage_HP1", "DALA_Mage_HP2", "ULDA_Reno_HP2", "ULDA_Reno_HP3", "ICC_833h", "AT_132_MAGE"],
+  "PALADIN": ["DALA_Paladin_HP1", "DALA_Paladin_HP2", "ULDA_Finley_HP1", "ULDA_Finley_HP3", "ICC_829p", "AT_132_PALADIN"],
+  "PRIEST": ["DALA_Priest_HP1", "DALA_Priest_HP2", "ICC_830p", "AT_132_PRIEST"],
+  "ROGUE": ["DALA_Rogue_HP1", "DALA_Rogue_HP2", "ULDA_Reno_HP1", "GILA_500p2", "ICC_827p", "AT_132_ROGUE"],
+  "SHAMAN": ["DALA_Shaman_HP1", "DALA_Shaman_HP2", "ULDA_Finley_HP2", "AT_132_SHAMAN"],
+  "WARLOCK": ["DALA_Warlock_HP1", "DALA_Warlock_HP2", "ICC_831p", "AT_132_WARLOCK"],
+  "WARRIOR": ["DALA_Warrior_HP1", "DALA_Warrior_HP2", "ULDA_Brann_HP2", "ICC_834h", "AT_132_WARRIOR"],
+  "DEMONHUNTER": ["JAIL_EVENT_101hp", "ULDA_BOSS_49p", "DALA_BOSS_53px", "HERO_10bp2", "KARA_08_02", "DALA_BOSS_53p"],
+  "DEATHKNIGHT": ["DALA_Mage_HP2", "DALA_BOSS_01px", "ICCA08_002p", "HERO_11bp2"]
+ },
+ "basic": {"DRUID": "CS2_017", "HUNTER": "DS1h_292", "MAGE": "CS2_034", "PALADIN": "CS2_101", "PRIEST": "CS1h_001", "ROGUE": "CS2_083b", "SHAMAN": "CS2_049", "WARLOCK": "CS2_056", "WARRIOR": "CS2_102", "DEMONHUNTER": "HERO_10bp", "DEATHKNIGHT": "HERO_11bp"},
+ "any": []
+}

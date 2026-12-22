@@ -1,0 +1,11 @@
+{
+ "about": "Niveles de dificultad (Ascension). Spec: remix/bosses/ascension.md. Cada nivel suma su modificador a los de los niveles anteriores. Desde remix 8.72 son 6: de los 10 de antes, los cuatro que ya no hacían nada se fueron; \"was\" es el número que tenía cada uno, para leer una partida de antes. make_bosses.py --ascension lo escribe en la raíz de la variante como \"ascension\". bossAffixes suma puntos al presupuesto de afijos de jefe desde fromRound (boss-affixes.json).",
+ "levels": [
+  {"level": 1, "was": 3, "bossRelicRounds": [6, 7]},
+  {"level": 2, "was": 5, "dropRewards": [{"round": 3, "reward": "activeTreasure"}]},
+  {"level": 3, "was": 6, "bossHealthPercent": 25},
+  {"level": 4, "was": 7, "bossRelicRounds": [5]},
+  {"level": 5, "was": 8, "finalBossRelics": 2},
+  {"level": 6, "was": 9, "bossStartingManaBonus": {"fromRound": 4, "mana": 1}}
+ ]
+}

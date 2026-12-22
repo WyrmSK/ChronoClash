@@ -1,0 +1,3 @@
+I 10:00:01.0000000 [Asset] loaded test bundle
+W 10:00:02.0000000 [Asset] Asset 'TestCard_Fx.prefab' is missing from asset bundles
+W 10:00:03.0000000 [Asset] Asset 'TestCard_Fx.prefab' is missing from asset bundles

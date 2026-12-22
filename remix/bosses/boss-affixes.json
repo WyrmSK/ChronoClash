@@ -1,0 +1,42 @@
+{
+ "about": "Afijos en el mazo del jefe (remix/bosses/README.md, 'Afijos de jefe'). Mismo sistema que los del jugador (remix/DISENO.md, Afijos; el bloque 'affixes' de la definición). Cada jefe gasta un presupuesto de puntos por ronda: sortea un rango que le alcance, con los pesos de la franja de la ronda, y lo pone en una carta de su mazo (todas sus copias), hasta que no le alcanza para nada que entre. Así un jefe sale con muchos afijos chicos y otro con pocos grandes, con el mismo poder total. Sembrado por semilla de la run y jefe; nada se guarda. make_bosses.py --boss-affixes lo escribe en la raíz como 'bossAffixes' y lo tira RunBossAffixRules (plugin/Runs/RunRemixOptions.cs).",
+ "points": {
+  "about": "Lo que cuesta una entrada de cada rango. 'legendary' es el rango solo de jefes (una carta del núcleo con los tres afijos de 'legendary.tiers').",
+  "common": 1,
+  "rare": 2,
+  "epic": 4,
+  "legendary": 8
+ },
+ "budget": {
+  "about": "Puntos por ronda. Tienen que estar todas las rondas de 1 a N, sin huecos, y N al menos las rondas de la run: para la run de 16 peleas se agregan las rondas 9 a 16 acá, sin tocar código. Una ronda de más no molesta a una run más corta.",
+  "1": 2,
+  "2": 3,
+  "3": 8,
+  "4": 12,
+  "5": 22,
+  "6": 30,
+  "7": 38,
+  "8": 46
+ },
+ "weights": {
+  "about": "Pesos del sorteo de rango, por franja: la clave es la ronda en la que empieza la franja, y vale hasta la siguiente (la última, para todas las rondas que siguen). En cada paso se sortea entre los rangos con peso que el resto del presupuesto puede pagar y que todavía entran en alguna carta. Cuanto más tarde la ronda, más peso tienen los rangos caros. Un rango sin peso en una franja no sale en ella.",
+  "1": {"common": 4, "rare": 1},
+  "3": {"common": 3, "rare": 3, "epic": 1},
+  "5": {"common": 2, "rare": 3, "epic": 2, "legendary": 1},
+  "7": {"common": 1, "rare": 2, "epic": 3, "legendary": 2}
+ },
+ "legendary": {
+  "about": "Rango solo de jefes: una carta del núcleo con tres afijos (uno épico y dos raros), el tope de una carta. Es la carta que el jugador tiene que responder. Cuesta sus 8 puntos solo si la carta toma los tres; si no, se prueba con otra carta del núcleo.",
+  "tiers": ["epic", "rare", "rare"]
+ },
+ "targets": {
+  "about": "Qué cartas reciben afijo: legendary y epic van al núcleo del jefe (sus cartas propias; sin núcleo, sus esbirros de mayor a menor coste); rare y common, a cualquier carta del mazo. Nunca dos entradas en la misma carta, salvo la legendaria, que es una entrada con tres afijos. Cada afijo tiene que valer para su carta (el mismo CanTake que los del jugador).",
+  "legendary": "core",
+  "epic": "core",
+  "rare": "deck",
+  "common": "deck"
+ },
+ "ascension": {
+  "about": "Lo usan los niveles de ascension.json (campo bossAffixes: {fromRound, points}), que suman puntos al presupuesto desde esa ronda. Ascension 1: +2 puntos desde la ronda 4 (lo que antes era un raro más). Ascension 10, mientras no existan las anomalías: +4 puntos desde la ronda 6 (antes, un épico más). Los niveles se suman: en Ascension 10 sin anomalías, la ronda 6 tiene 30 + 2 + 4 = 36 puntos."
+ }
+}

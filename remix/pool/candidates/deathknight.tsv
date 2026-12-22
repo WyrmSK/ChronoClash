@@ -1,0 +1,131 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+RLK_503	std	CORE_MODERN	MINION	COMMON	1	1	3	Undead	Body Bagger	Battlecry: Gain a Corpse.
+TIME_613	std	TIME_TRAVEL	MINION	COMMON	1	2	1		Cryofrozen Champion	Deathrattle:& Get a random Legendary minion. Reduce its Cost by (1).
+TLC_435	std	THE_LOST_CITY	SPELL	COMMON	1				Crypt Map	Discover a Frost Rune card. If you play it this turn, also pick one of the others.
+JAIL_442	std	1988	MINION	EPIC	1	5	1		Disguised Doctor	Can be played on either side. Deathrattle: Shuffle 4 Blights into your deck that deal 2 damage when drawn.
+EDR_816	std	1946	MINION	COMMON	1	1	2	Beast	Monstrous Mosquito	At the end of your turn,& give your other minions +1_Attack.
+EDR_813	std	1946	SPELL	RARE	1				Morbid Swarm	Choose One - Summon two 1/1 Ants; or Spend 2 Corpses to deal 4_damage to a minion.
+TLC_433	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Reanimate the Terror	Quest: Spend 15 Corpses. Reward: Tyrax, Bone Terror.
+EDR_811	std	1946	SPELL	COMMON	1				Rite of Atrocity	Discover an Undead. Spend 2 Corpses to give it a Dark Gift.
+RLK_958	std	CORE_MODERN	MINION	COMMON	1	1	2	Undead	Skeletal Sidekick	Battlecry: Give a friendly Undead +2 Attack.
+DINO_417	std	THE_LOST_CITY	SPELL	COMMON	1				Soulrest Ceremony	Give your minions +1 Attack and Rush. They die at the end of your turn.
+RLK_061	std	CORE_MODERN	MINION	COMMON	2	2	2		Battlefield Necromancer	At the end of your turn,& raise a Corpse as a 1/3 __Risen Footman with Taunt.__
+CATA_464	std	1980	MINION	RARE	2	3	1	Dragon	Blackwing Experiment	Deathrattle:& Get a 2-Cost spell that deals this minion's Attack damage.
+CORE_RLK_712	std	CORE_MODERN	SPELL	RARE	2				Blood Tap	Give all minions in your hand +1/+1. Spend 2 Corpses to give them +1/+1 more.
+JAIL_445	std	1988	SPELL	COMMON	2				Bone Flurry	Deal 3 damage randomly split among enemies.  If a friendly minion died this turn, deal 3 more.
+CATA_467	std	1980	WEAPON	COMMON	2	2	2		Command Claw	After your hero attacks, give a random friendly minion +2 Attack.
+JAIL_450	std	1988	WEAPON	COMMON	2	1	3		Corpse Cannon	After your hero attacks,& summon a 1/1 Frail Ghoul.
+CORE_CATA_009	std	CORE_MODERN	SPELL	COMMON	2				Death's Advance	Freeze a character. Discover a spell.
+CORE_RLK_083	std	CORE_MODERN	MINION	RARE	2	2	3	Elemental	Deathchiller	After you cast a spell,& deal 1 damage to two random enemies.
+JAIL_441	std	1988	SPELL	RARE	2				Drink Blood	Lifesteal Deal 3 damage to a minion. Refresh your Hero Power.
+RLK_025	std	CORE_MODERN	SPELL	COMMON	2				Frost Strike	Deal 3 damage to a minion. If it dies, Discover a Frost Rune card.
+BE_285	std	1994	MINION	COMMON	2	3	3		Grafted Knight	Lifesteal
+EDR_812	std	1946	WEAPON	EPIC	2	2	2		Grotesque Runeblade	Battlecry: If the last card you played had an Unholy rune, gain +1 Attack. Repeat for ____Blood and +1 Durability.
+RLK_511	std	CORE_MODERN	MINION	COMMON	2	3	2	Undead	Harbinger of Winter	Deathrattle:& Draw a Frost spell.
+CORE_RLK_066	std	CORE_MODERN	MINION	RARE	2	2	3		Hematurge	Battlecry: Spend a Corpse to& Discover a Blood Rune card.~GAMEPLAY_ASPROXY_CORE_RLK_066
+EDR_814	std	1946	SPELL	COMMON	2				Infested Breath	Deal 2 damage. Summon a 0/2 Leech.
+BE_325	std	1994	SPELL	COMMON	2				Malicious Presence	Destroy a minion. Restore the minion's Health to its owner.
+CORE_RLK_116	std	CORE_MODERN	MINION	COMMON	2	2	3		Necrotic Mortician	Battlecry: If a friendly Undead died after your last turn, Discover an Unholy Rune card.
+CORE_EDR_002	std	CORE_MODERN	SPELL	RARE	2				Poison Breath	Give a friendly Undead Poisonous.
+BE_298	std	1994	MINION	RARE	2	2	2		Scion of Insight	Battlecry: Discover a Blood, Frost or Unholy card. Gain Lifesteal, Reborn or Rush based on your choice.
+TIME_611	std	TIME_TRAVEL	SPELL	COMMON	2				Timestop	Deal 3 damage. Freeze two random enemy minions.
+CORE_RLK_121	std	CORE_MODERN	MINION	COMMON	3	2	4		Acolyte of Death	After a friendly Undead dies,& draw a card.
+RLK_048	std	CORE_MODERN	SPELL	RARE	3				Anti-Magic Shell	Give your minions +1/+1 and Elusive.
+CORE_RLK_087	std	CORE_MODERN	SPELL	COMMON	3				Asphyxiate	Destroy the highest Attack enemy minion.
+JAIL_451	std	1988	SPELL	RARE	3				Blood Clone	Discover a 5-Cost minion. Spend 5 Corpses to summon a copy of it.
+TIME_612	std	TIME_TRAVEL	SPELL	COMMON	3				Blood Draw	Discover a spell. This costs Health instead of Mana.
+RLK_708	std	CORE_MODERN	MINION	COMMON	3	2	2	Undead	Chillfallen Baron	Battlecry and Deathrattle:& Draw a card.
+CORE_WW_374	std	CORE_MODERN	SPELL	EPIC	3				Corpse Farm	Spend up to 8 Corpses to summon a random minion of that Cost.
+EDR_815	std	1946	MINION	RARE	3	0	5	Undead	Corpse Flower	After your opponent summons a minion, spend 2 Corpses to deal 3 damage to it.
+FIR_900	std	1946	SPELL	COMMON	3				Cremate	Discover a minion with a Dark Gift. It costs (2) less.
+CORE_ETC_523	std	CORE_MODERN	MINION	RARE	3	3	4	Undead	Death Metal Knight	Taunt Costs Health instead of Mana if your hero was healed this turn.
+CORE_EDR_003	std	CORE_MODERN	MINION	LEGENDARY	3	2	4	Undead	Falric	You gain twice as many Corpses as normal. Battlecry:& Draw a card that spends Corpses.
+END_003	std	TIME_TRAVEL	SPELL	RARE	3				Finality	Draw an Undead. Imbue your Hero Power twice.
+BE_571	std	1994	SPELL	RARE	3				Fleshshape	Assemble a Deathrattle minion. Give all minions  in your hand +2/+2.
+CATA_161	std	1980	MINION	EPIC	3	3	3	Beast	Gruesome Nightmare	Battlecry: Give a minion in your hand or battlefield Attack equal to this minion's Attack.
+TIME_614	std	TIME_TRAVEL	MINION	RARE	3	3	4	Undead	Liferender	Battlecry: If your hero's Health changed this turn, deal 6 damage to an enemy minion.
+TLC_434	std	THE_LOST_CITY	SPELL	RARE	3				Paleomancy	Discover an Undead. Spend 5 Corpses to keep all 3 instead.
+TLC_443	std	THE_LOST_CITY	MINION	COMMON	3	1	1		Reluctant Wrangler	Reborn Deathrattle:& Summon a 2/2 Undead Beast with Taunt.
+TLC_EVENT_402	std	1941	WEAPON	LEGENDARY	3	1	6		Staff of the Endbringer	Deathrattle:& Destroy all minions.
+BE_284	std	1994	SPELL	COMMON	3				The Cold Dark Void	Deal 4 damage to a minion and 2 damage to its neighbors.
+BE_780	std	1994	LOCATION	EPIC	3	0	3		Uldir Quarantine	Locked until you play a card from each Rune. Summon a random 5-Cost minion.
+JAIL_446	std	1988	MINION	LEGENDARY	4	4	5	Undead	Blood Doctor Thal'ena	Battlecry:& Get a second Hero Power that costs Corpses.
+BE_283	std	1994	MINION	EPIC	4	4	4		Bloodfiend	Battlecry: Spend up to 4 Corpses. Deal 1 damage to all other minions for each.
+CATA_469	std	1980	MINION	EPIC	4	2	5	Dragon	Chromatic Broodmother	Rush __Whenever this attacks,& refresh Mana Crystals equal ___to this minion's Attack.
+TIME_617	std	TIME_TRAVEL	MINION	EPIC	4	8	7	Undead	Chronochiller	You no longer draw a card at the start of your turn.
+CORE_CATA_007	std	CORE_MODERN	SPELL	RARE	4				Consumption	Deal 3 damage to two random enemy minions. Draw a card for each that dies.
+TLC_440	std	THE_LOST_CITY	SPELL	RARE	4				Cryosleep	Deal 4 damage and draw a card. Kindred: Draw another.
+RLK_024	std	CORE_MODERN	SPELL	COMMON	4				Death Strike	Lifesteal Deal 6 damage to a minion.
+TLC_432	std	THE_LOST_CITY	MINION	RARE	4	3	4	Undead	Dread Raptor	Battlecry: Draw a Deathrattle minion that costs (3) or less. Kindred: It costs (0).
+RLK_707	std	CORE_MODERN	SPELL	EPIC	4				Grave Strength	Give your minions +1 Attack. Spend 5 Corpses to give them +3 instead.
+TIME_618	std	TIME_TRAVEL	MINION	LEGENDARY	4	5	3	Undead	Husk, Eternal Reaper	Battlecry: Give your hero "Deathrattle: Spend up to 20 Corpses to resurrect with that much Health."
+CORE_RLK_745	std	CORE_MODERN	MINION	COMMON	4	2	4	Undead	Malignant Horror	Reborn At the end of your turn, spend 4 Corpses to summon a copy of this minion.
+TIME_616	std	TIME_TRAVEL	SPELL	RARE	4				Memoriam Manifest	Summon the highest Cost friendly Undead that died this game.
+CORE_RLK_062	std	CORE_MODERN	MINION	COMMON	4	1	3	Undead	Nerubian Swarmguard	Taunt Battlecry: Summon two copies of this minion.
+CATA_780	std	1980	MINION	COMMON	4	3	5		Obsessive Technician	Lifesteal Battlecry: Herald {0}.
+RLK_709	std	CORE_MODERN	SPELL	COMMON	4				Remorseless Winter	Deal 2 damage to all enemies. Draw a card.
+TIME_619	std	TIME_TRAVEL	MINION	LEGENDARY	4	4	5	Undead	Talanji of the Graves	Fabled. Battlecry: Draw Bwonsamdi (or resurrect him if he has died). Choose a Boon to give him.
+RLK_223	std	CORE_MODERN	MINION	LEGENDARY	4	3	3	Undead	Thassarian	Reborn Battlecry and Deathrattle:& Deal 2 damage to a random enemy.
+CORE_RLK_118	std	CORE_MODERN	SPELL	RARE	4				Tomb Guardians	Summon two 2/2 Zombies with Taunt. Spend 4 Corpses to give them Reborn.
+JAIL_440	std	1988	MINION	EPIC	4	2	7	Undead	Tower of Ghouls	After this minion takes damage,& summon two 1/1 Frail Ghouls.
+CATA_470	std	1980	MINION	LEGENDARY	4	4	4	Undead	Victor Nefarius	Battlecry: Craft a custom Undead Dragon. If you're  holding a Dragon, reduce the Creation's Cost by (3).
+TLC_439	std	THE_LOST_CITY	SPELL	EPIC	4				Wave of Tar	Deal 2 damage to all enemy minions. Enemy minions cost (2) more next turn.
+RLK_060	std	CORE_MODERN	SPELL	COMMON	5				Army of the Dead	Raise up to 5 Corpses as 2/2 Risen Ghouls with Rush.
+BE_EVENT_100	std	1941	SPELL	EPIC	5				Arrival of the Old Gods	Draw 2 minions. Refresh 5 Mana Crystals. You can only play minions for the rest of the turn.
+JAIL_454	std	1988	SPELL	COMMON	5				Emergency Surgery	Choose an enemy minion.  Summon four 3/1 Undead with Lifesteal that attack it.
+FIR_901	std	1946	MINION	RARE	5	4	4	Dragon	Frostburn Matriarch	Battlecry: If you're holding a minion with a Dark Gift,& summon two 4/4 Dragons with Taunt.
+DINO_416	std	THE_LOST_CITY	MINION	RARE	5	5	4	Beast	Hollow Direhorn	Rush After a friendly minion dies,& spend 3 Corpses to gain Reborn.
+TLC_436	std	THE_LOST_CITY	MINION	EPIC	5	4	3	Undead	Reanimated Pterrordax	Rush, Lifesteal Costs Corpses instead of Mana.
+EDR_817	std	1946	SPELL	RARE	5				Sanguine Infestation	Draw 2 cards. Summon two 0/2 Leeches.
+JAIL_444	std	1988	MINION	RARE	5	5	3		Sawbones	Prepare. Battlecry: Destroy all your other minions. Draw a card and refresh a Mana ___for each one destroyed.
+CATA_471	std	1980	SPELL	RARE	5				Talanji's Last Stand	Give your minions "Deathrattle: Summon a random 4-Cost minion."
+BE_749	std	1994	MINION	RARE	5	5	3		Xel'noth Behemoth	Deathrattle: Summon two random 1-Cost minions.& Give your minions +3 Attack.
+TLC_401	std	THE_LOST_CITY	MINION	COMMON	6	6	3	Undead	Bonechill Stegodon	Deathrattle: Deal 6 damage to three random enemies.
+RLK_067	std	CORE_MODERN	WEAPON	COMMON	6	5	2		Corrupted Ashbringer	Lifesteal
+CATA_156	std	1980	SPELL	COMMON	6				Experimental Animation	Herald {0}. Deal 4 damage to all enemy minions.
+CORE_RLK_086	std	CORE_MODERN	WEAPON	LEGENDARY	6	4	3		Frostmourne	Deathrattle: Summon every minion killed by this weapon.
+RLK_720	std	CORE_MODERN	MINION	COMMON	6	5	6	Undead	Gnome Muncher	Taunt, Lifesteal At the end of your turn,& attack the lowest Health enemy.
+EDR_810	std	1946	MINION	EPIC	6	3	5	Undead	Hideous Husk	Your Leeches steal 1 more Health from their victims. Battlecry: Summon two 0/2 Leeches.
+CORE_RLK_505	std	CORE_MODERN	MINION	RARE	6	5	5	Undead	Marrow Manipulator	Battlecry: Spend up to 5 Corpses. Deal 2 damage to a random enemy for each.
+TIME_610	std	TIME_TRAVEL	SPELL	RARE	6				Shadows of Yesterday	Rewind Summon four 3/2 Shades. They each gain two random Bonus Effects.
+JAIL_443	std	1988	MINION	LEGENDARY	6	8	8	Undead	The Living Plague	Charge. Instead of damaging heroes, this shuffles that many Blights into their deck that deal _2 damage when drawn.
+CORE_RLK_706	std	CORE_MODERN	MINION	LEGENDARY	7	7	7	Undead	Alexandros Mograine	Battlecry: For the rest of the game, deal 3 damage to your opponent at the end of your turns.
+BE_781	std	1994	MINION	LEGENDARY	7	9	6	Beast	Fetid Devourer	While in your hand, this transforms after you play a card with a rune.
+NX2_037	std	1776	MINION	LEGENDARY	7	6	6	Dragon	Frost Queen Sindragosa	Colossal +2 After an enemy minion is Frozen, destroy it.
+CORE_RLK_063	std	CORE_MODERN	SPELL	EPIC	7				Frostwyrm's Fury	Deal 5 damage. Freeze all enemy minions. Summon a 5/5 Frostwyrm.
+EDR_818	std	1946	MINION	LEGENDARY	7	7	7	Undead	Nythendra	Taunt. Deathrattle: Split into 1/1 Beetles. At the start of your turn, reform with any remaining.
+DINO_415	std	THE_LOST_CITY	SPELL	RARE	7				Story of Umbra	Discover a Deathrattle minion that costs (5) or more. Summon it and trigger its Deathrattle.
+CORE_RLK_506	std	CORE_MODERN	MINION	RARE	8	8	8	Undead	Boneguard Commander	Taunt Battlecry: Raise up to 6 Corpses as 1/3 Risen Footmen with Taunt.
+CATA_465	std	1980	SPELL	RARE	8				Chow Down	Summon five 5/4 Undead Drakes. Spend 8 Corpses to give them Rush.
+TIME_615	std	TIME_TRAVEL	SPELL	EPIC	8				Forgotten Millennium	Fill your hand with random Undead. They cost Health instead of Mana this turn.
+BE_287	std	1994	MINION	LEGENDARY	8	8	1		G'huun	Battlecry: Steal @ Health split among the lowest Health enemies. Improved by Blood Runes you've played.
+TLC_810	std	THE_LOST_CITY	MINION	LEGENDARY	8	8	6		High Cultist Herenn	Battlecry: Summon two Deathrattle minions from your deck. They fight!
+FIR_951	std	1946	MINION	LEGENDARY	8	5	5	Elemental	Volcoross	Rush, Taunt Battlecry: Choose to spend 10, 20, or 30 Corpses to gain that many stats.
+CATA_155	std	1980	MINION	LEGENDARY	9	3	6	Dragon	Arisen Onyxia	Colossal +2. When your hero would lose Health on your turn, gain that much max Health instead.
+EDR_819	std	1946	MINION	LEGENDARY	9	6	14	Beast	Ursoc	Battlecry: Attack ALL other minions. Deathrattle: Resurrect any this killed.
+RLK_042	wild	1869	SPELL	COMMON	0				Horn of Winter	Refresh 2 Mana Crystals.
+RLK_516	wild	1869	WEAPON	COMMON	1	2	2		Bone Breaker	After your hero attacks a minion, deal 2 damage to the enemy hero.
+RLK_034	wild	1810	SPELL	COMMON	1				Heart Strike	Deal 3 damage to _a minion. If it dies, gain a Corpse.
+RLK_038	wild	1869	SPELL	COMMON	1				Icy Touch	Deal 2 damage to an enemy and Freeze it.
+RLK_039	wild	1810	SPELL	RARE	1				Plagued Grain	Gain 4 Corpses. Shuffle four Crates into your deck that summon a 2/2 Undead when drawn.
+JAM_006	wild	1809	SPELL	RARE	2				Cold Feet	Enemy minions cost (5) more next turn.
+RLK_057	wild	1869	SPELL	COMMON	2				Dark Transformation	Transform an Undead into a 4/5 Undead Monstrosity with Rush.
+JAM_008	wild	1809	SPELL	RARE	2				Dead Air	Destroy your Undead. Resummon them.
+RLK_018	wild	1869	SPELL	COMMON	2				Plague Strike	Deal 3 damage to a minion. If it dies, summon a 2/2 Zombie with Rush.
+RLK_051	wild	1776	SPELL	RARE	2				Vampiric Blood	Give your hero +5 Health. Spend 3 Corpses to gain 5 more and draw a card.
+RLK_711	wild	1869	MINION	RARE	2	3	2	Beast	Vicious Bloodworm	Battlecry: Give a minion in your hand Attack equal to this minion's Attack.
+NX2_036	wild	1776	LOCATION	RARE	3	0	3		Construct Quarter	Destroy a friendly minion to summon a 4/5 Undead with Rush.
+RLK_705	wild	1810	SPELL	RARE	3				Graveyard Shift	Summon two 1/1 Zombies with Reborn.
+RLK_015	wild	1869	SPELL	COMMON	3				Howling Blast	Deal 3 damage to an enemy and Freeze it. Deal 1 damage to all other enemies.
+RLK_012	wild	1776	WEAPON	COMMON	3	3	2		Soulbreaker	After your hero attacks and kills a minion, gain 2 Corpses.
+JAM_007	wild	1809	MINION	COMMON	4	3	1	Undead	Cool Ghoul	Divine Shield Reborn
+JAM_005	wild	1809	MINION	RARE	4	3	4	Undead	Yelling Yodeler	Battlecry: Trigger a friendly minion's Deathrattle twice.
+RLK_730	wild	1869	SPELL	EPIC	5				Blood Boil	Lifesteal Infect all enemy minions. At the end of your turns, they take 2 damage.
+RLK_504	wild	1869	MINION	RARE	5	4	4	Undead	Corpse Bride	Battlecry: Spend up to 10 _Corpses to summon a Risen_ Groom with Taunt and that _much Attack and Health.
+RLK_035	wild	1776	SPELL	RARE	5				Corpse Explosion	Detonate a Corpse to deal 1 damage to all minions. If any are still alive, repeat this.
+RLK_077	wild	1810	MINION	COMMON	5	3	3		Possessifier	Battlecry: Summon two 1/1 Fighters with Rush and Reborn.
+RLK_752	wild	1810	MINION	RARE	5	4	3	Undead	Rime Sculptor	Battlecry: Summon two 2/1 Rime Elementals with "Deathrattle: Deal 2 damage to a random enemy."
+RLK_071	wild	1810	MINION	LEGENDARY	7	4	6	Undead	Patchwerk	Battlecry: Destroy a random minion in your opponent's _hand, deck, and battlefield._
+ETC_526	wild	1809	MINION	LEGENDARY	8	5	1	Undead	Cage Head	Deathrattle: Summon a 9/9 Blight Boar with Charge and Taunt.
+RLK_741	wild	1776	MINION	EPIC	8	5	5	Undead	Soulstealer	Battlecry: Destroy all other minions. Gain 1 Corpse for each enemy destroyed.
+RLK_122	wild	1869	SPELL	LEGENDARY	9				The Scourge	Fill your board with random Undead.

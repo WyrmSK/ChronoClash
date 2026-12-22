@@ -1,0 +1,476 @@
+{
+ "schemaVersion": 1,
+ "about": "Tesoros pasivos de otras aventuras que el motor implementa (engine/.../Adventures/DungeonRun/*Treasures.cs; los de Duels, PVPDR_*, en DuelsPassives.cs, cartas definidas en código por RemixCodeCards). remix/tools/extra_passives.py los suma a treasures.passive; ver remix/treasures/passives-inventory.md.",
+ "passive": [
+  {
+   "id": "DALA_728",
+   "adventure": "Dalaran Heist",
+   "name": "Recycling"
+  },
+  {
+   "id": "DALA_731",
+   "adventure": "Dalaran Heist",
+   "name": "Rocket Backpacks"
+  },
+  {
+   "id": "DALA_733",
+   "adventure": "Dalaran Heist",
+   "name": "Emerald Goggles"
+  },
+  {
+   "id": "DALA_736",
+   "adventure": "Dalaran Heist",
+   "name": "Stargazing"
+  },
+  {
+   "id": "DALA_737",
+   "adventure": "Dalaran Heist",
+   "name": "Resourcefulness"
+  },
+  {
+   "id": "DALA_738",
+   "adventure": "Dalaran Heist",
+   "name": "A Prince's Ring"
+  },
+  {
+   "id": "DALA_739",
+   "adventure": "Dalaran Heist",
+   "name": "Book of Wonders"
+  },
+  {
+   "id": "DALA_741",
+   "adventure": "Dalaran Heist",
+   "name": "Togwaggle's Dice"
+  },
+  {
+   "id": "DALA_743",
+   "adventure": "Dalaran Heist",
+   "name": "Dr. Boom's Remote"
+  },
+  {
+   "id": "DALA_744",
+   "adventure": "Dalaran Heist",
+   "name": "Hagatha's Embrace"
+  },
+  {
+   "id": "DALA_745",
+   "adventure": "Dalaran Heist",
+   "name": "The Hand of Rafaam"
+  },
+  {
+   "id": "DALA_746",
+   "adventure": "Dalaran Heist",
+   "name": "Elixir of Vigor"
+  },
+  {
+   "id": "DALA_747",
+   "adventure": "Dalaran Heist",
+   "name": "Elixir of Vim"
+  },
+  {
+   "id": "DALA_748",
+   "adventure": "Dalaran Heist",
+   "name": "Elixir of Vile"
+  },
+  {
+   "id": "GILA_415",
+   "adventure": "Monster Hunt",
+   "name": "Lunar Signet"
+  },
+  {
+   "id": "GILA_506",
+   "adventure": "Monster Hunt",
+   "name": "First Aid Kit"
+  },
+  {
+   "id": "GILA_511",
+   "adventure": "Monster Hunt",
+   "name": "Sticky Fingers"
+  },
+  {
+   "id": "GILA_513",
+   "adventure": "Monster Hunt",
+   "name": "Cult of the Wolf"
+  },
+  {
+   "id": "GILA_607",
+   "adventure": "Monster Hunt",
+   "name": "Pillage the Fallen"
+  },
+  {
+   "id": "GILA_805",
+   "adventure": "Monster Hunt",
+   "name": "Entrenchment"
+  },
+  {
+   "id": "GILA_813",
+   "adventure": "Monster Hunt",
+   "name": "Expedite"
+  },
+  {
+   "id": "GILA_814",
+   "adventure": "Monster Hunt",
+   "name": "Caltrops"
+  },
+  {
+   "id": "GILA_913",
+   "adventure": "Monster Hunt",
+   "name": "Double Time"
+  },
+  {
+   "id": "ULDA_005",
+   "adventure": "Tombs of Terror",
+   "name": "Mummy Magic"
+  },
+  {
+   "id": "ULDA_007",
+   "adventure": "Tombs of Terror",
+   "name": "Crook and Flail"
+  },
+  {
+   "id": "ULDA_009",
+   "adventure": "Tombs of Terror",
+   "name": "Unlocked Potential"
+  },
+  {
+   "id": "ULDA_014",
+   "adventure": "Tombs of Terror",
+   "name": "Disks of Legend"
+  },
+  {
+   "id": "ULDA_042",
+   "adventure": "Tombs of Terror",
+   "name": "Darklight Torch"
+  },
+  {
+   "id": "ULDA_045",
+   "adventure": "Tombs of Terror",
+   "name": "Primordial Bulwark"
+  },
+  {
+   "id": "ULDA_046",
+   "adventure": "Tombs of Terror",
+   "name": "Band of Bees"
+  },
+  {
+   "id": "ULDA_101",
+   "adventure": "Tombs of Terror",
+   "name": "Band of Scarabs"
+  },
+  {
+   "id": "ULDA_103",
+   "adventure": "Tombs of Terror",
+   "name": "Alchemist's Stone"
+  },
+  {
+   "id": "ULDA_116",
+   "adventure": "Tombs of Terror",
+   "name": "Ever-Changing Elixir"
+  },
+  {
+   "id": "ULDA_117",
+   "adventure": "Tombs of Terror",
+   "name": "Scroll of Nonsense"
+  },
+  {
+   "id": "ULDA_208",
+   "adventure": "Tombs of Terror",
+   "name": "Titanic Ring"
+  },
+  {
+   "id": "ULDA_508",
+   "adventure": "Tombs of Terror",
+   "name": "Robes of Diminishing"
+  },
+  {
+   "id": "PVPDR_SCH_Passive11",
+   "adventure": "Duels",
+   "name": "Rocket Backpacks"
+  },
+  {
+   "id": "PVPDR_SCH_Passive39",
+   "adventure": "Duels",
+   "name": "The Floor is Lava"
+  },
+  {
+   "id": "PVPDR_SCH_Passive23",
+   "adventure": "Duels",
+   "name": "Fireshaper"
+  },
+  {
+   "id": "PVPDR_SCH_Passive14",
+   "adventure": "Duels",
+   "name": "Crystal Gem"
+  },
+  {
+   "id": "PVPDR_AV_Passive04",
+   "adventure": "Duels",
+   "name": "Shadowcasting 101"
+  },
+  {
+   "id": "PVPDR_AV_Passive23",
+   "adventure": "Duels",
+   "name": "Bronze Signet"
+  },
+  {
+   "id": "PVPDR_AV_Passive30",
+   "adventure": "Duels",
+   "name": "Ring of Refreshment"
+  },
+  {
+   "id": "PVPDR_SW_Passive_03",
+   "adventure": "Duels",
+   "name": "Greedy Gains"
+  },
+  {
+   "id": "PVPDR_SW_Passive_04",
+   "adventure": "Duels",
+   "name": "Meek Mastery"
+  },
+  {
+   "id": "PVPDR_BAR_Passive11",
+   "adventure": "Duels",
+   "name": "Special Delivery"
+  },
+  {
+   "id": "PVPDR_BAR_Passive06",
+   "adventure": "Duels",
+   "name": "Hold the Line"
+  },
+  {
+   "id": "PVPDR_REV_Passive2",
+   "adventure": "Duels",
+   "name": "Ring of Haste"
+  },
+  {
+   "id": "PVPDR_SCH_Passive19",
+   "adventure": "Duels",
+   "name": "Cannibalism"
+  },
+  {
+   "id": "PVPDR_TSC_Passive5",
+   "adventure": "Duels",
+   "name": "Cookie's Ladle"
+  },
+  {
+   "id": "PVPDR_SCH_Passive17",
+   "adventure": "Duels",
+   "name": "Recycling"
+  },
+  {
+   "id": "PVPDR_SCH_Passive10",
+   "adventure": "Duels",
+   "name": "Lunar Band"
+  },
+  {
+   "id": "PVPDR_SCH_Passive07",
+   "adventure": "Duels",
+   "name": "Robes of Shrinking"
+  },
+  {
+   "id": "PVPDR_SCH_Passive09",
+   "adventure": "Duels",
+   "name": "Robe of the Apprentice"
+  },
+  {
+   "id": "PVPDR_SW_Passive20",
+   "adventure": "Duels",
+   "name": "Ever-Changing Elixir"
+  },
+  {
+   "id": "PVPDR_DMF_Passive02",
+   "adventure": "Duels",
+   "name": "Sticky Fingers"
+  },
+  {
+   "id": "PVPDR_AV_Passive03",
+   "adventure": "Duels",
+   "name": "Ring of Phaseshifting"
+  },
+  {
+   "id": "PVPDR_AV_Passive27",
+   "adventure": "Duels",
+   "name": "Battle Stance"
+  },
+  {
+   "id": "PVPDR_AV_Passive34",
+   "adventure": "Duels",
+   "name": "Sunstrider's Crown"
+  },
+  {
+   "id": "PVPDR_AV_Passive37",
+   "adventure": "Duels",
+   "name": "Small Backpacks"
+  },
+  {
+   "id": "PVPDR_SCH_Passive05",
+   "adventure": "Duels",
+   "name": "Rhonin's Scrying Orb"
+  },
+  {
+   "id": "PVPDR_SCH_Passive08",
+   "adventure": "Duels",
+   "name": "Small Pouches"
+  },
+  {
+   "id": "PVPDR_SCH_Passive12",
+   "adventure": "Duels",
+   "name": "Emerald Goggles"
+  },
+  {
+   "id": "PVPDR_SCH_Passive18",
+   "adventure": "Duels",
+   "name": "All Shall Serve"
+  },
+  {
+   "id": "PVPDR_SCH_Passive20",
+   "adventure": "Duels",
+   "name": "Dragon Affinity"
+  },
+  {
+   "id": "PVPDR_SCH_Passive21",
+   "adventure": "Duels",
+   "name": "Dragonblood"
+  },
+  {
+   "id": "PVPDR_SCH_Passive32",
+   "adventure": "Duels",
+   "name": "Sandy Surprise"
+  },
+  {
+   "id": "PVPDR_SCH_Passive34",
+   "adventure": "Duels",
+   "name": "Staking A Claim"
+  },
+  {
+   "id": "PVPDR_SCH_Passive36",
+   "adventure": "Duels",
+   "name": "Starving"
+  },
+  {
+   "id": "PVPDR_BAR_Passive01",
+   "adventure": "Duels",
+   "name": "Rally the Troops"
+  },
+  {
+   "id": "PVPDR_BAR_Passive02",
+   "adventure": "Duels",
+   "name": "All Together Now"
+  },
+  {
+   "id": "PVPDR_BAR_Passive03",
+   "adventure": "Duels",
+   "name": "Righteous Reserves"
+  },
+  {
+   "id": "PVPDR_BAR_Passive05",
+   "adventure": "Duels",
+   "name": "Endurance Training"
+  },
+  {
+   "id": "PVPDR_BAR_Passive09",
+   "adventure": "Duels",
+   "name": "Conduit of the Storms"
+  },
+  {
+   "id": "PVPDR_SW_Passive21",
+   "adventure": "Duels",
+   "name": "Hagatha's Embrace"
+  },
+  {
+   "id": "PVPDR_SW_Passive_02",
+   "adventure": "Duels",
+   "name": "Inspiring Presence"
+  },
+  {
+   "id": "PVPDR_DMF_Passive01",
+   "adventure": "Duels",
+   "name": "Grommash's Armguards"
+  },
+  {
+   "id": "PVPDR_TSC_Passive2",
+   "adventure": "Duels",
+   "name": "Coil Casting"
+  },
+  {
+   "id": "PVPDR_TSC_Passive4",
+   "adventure": "Duels",
+   "name": "Beckoning Bicorn"
+  },
+  {
+   "id": "PVPDR_AV_Passive19",
+   "adventure": "Duels",
+   "name": "Mulch Madness"
+  },
+  {
+   "id": "PVPDR_AV_Passive13",
+   "adventure": "Duels",
+   "name": "Unstable Magic"
+  },
+  {
+   "id": "PVPDR_AV_Passive16",
+   "adventure": "Duels",
+   "name": "Flames of the Kirin Tor"
+  },
+  {
+   "id": "PVPDR_AV_Passive20",
+   "adventure": "Duels",
+   "name": "Iron Roots"
+  },
+  {
+   "id": "PVPDR_BAR_Passive14",
+   "adventure": "Duels",
+   "name": "Mending Pools"
+  },
+  {
+   "id": "PVPDR_BAR_Passive15",
+   "adventure": "Duels",
+   "name": "Spreading Saplings"
+  },
+  {
+   "id": "PVPDR_BAR_Passive16",
+   "adventure": "Duels",
+   "name": "Arcanite Crystal"
+  },
+  {
+   "id": "PVPDR_BAR_Passive17",
+   "adventure": "Duels",
+   "name": "Arcane Flux"
+  },
+  {
+   "id": "PVPDR_BAR_Passive18",
+   "adventure": "Duels",
+   "name": "Corrupted Felstone"
+  },
+  {
+   "id": "PVPDR_BAR_Passive19",
+   "adventure": "Duels",
+   "name": "Wither the Weak"
+  },
+  {
+   "id": "PVPDR_BAR_Passive22",
+   "adventure": "Duels",
+   "name": "Firekeeper's Idol"
+  },
+  {
+   "id": "PVPDR_BAR_Passive23",
+   "adventure": "Duels",
+   "name": "Flame Waves"
+  },
+  {
+   "id": "PVPDR_BAR_Passive24",
+   "adventure": "Duels",
+   "name": "Invigorating Light"
+  },
+  {
+   "id": "PVPDR_BAR_Passive25",
+   "adventure": "Duels",
+   "name": "Divine Illumination"
+  },
+  {
+   "id": "PVPDR_BAR_Passive27",
+   "adventure": "Duels",
+   "name": "Staff of Pain"
+  }
+ ]
+}

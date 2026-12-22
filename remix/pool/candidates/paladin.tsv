@@ -1,0 +1,417 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+TLC_426	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Dive the Golakka Depths	Repeatable Quest: Summon 6 Murlocs. Reward: Murlocs you summon gain +1/+1.
+EDR_251	std	1946	SPELL	RARE	1				Dragonscale Armaments	Draw a spell that started in your deck and one that didn't.
+CATA_621	std	1980	SPELL	RARE	1				Gelbin's Triumph	Get a random Paladin Aura. It lasts an additional turn.
+BE_142	std	1994	SPELL	RARE	1				March to War	All numbers on this card equal your remaining Mana. Summon a @/@ Soldier with Divine Shield.
+CORE_ICC_038	std	CORE_MODERN	MINION	COMMON	1	1	1		Righteous Protector	Taunt Divine Shield
+FIR_914	std	1946	SPELL	COMMON	1				Smoldering Strength	Give a friendly minion +{0}/+{0}. (Upgrades each turn, but discards after {1}!)@Give a friendly minion +{0}/+{0}. (Discards this turn!)
+TLC_442	std	THE_LOST_CITY	SPELL	COMMON	1				Submerged Map	Discover a Murloc. If you play it this turn, also pick one of the others.
+EDR_264	std	1946	SPELL	RARE	2				Aegis of Light	Summon a random 2-Cost minion and give it Taunt. Imbue your Hero Power.
+CORE_EX1_362	std	CORE_MODERN	MINION	COMMON	2	3	2		Argent Protector	Battlecry: Give a friendly minion Divine Shield.
+FIR_961	std	1946	MINION	RARE	2	3	2		Ashleaf Pixie	Battlecry: If you're holding a spell that costs (5) or more,& gain Divine Shield and Lifesteal.
+CORE_ONY_022	std	CORE_MODERN	MINION	RARE	2	1	3		Battle Vicar	Battlecry:& Discover a Holy spell.
+MEND_800	std	1980	MINION	RARE	2	2	1		Brash Battlemaster	Rush  Deathrattle:& Give your Silver Hand Recruits +1 Attack this game.
+CATA_477	std	1980	LOCATION	COMMON	2	0	2		Chamber of Aspects	Choose a minion in your hand. Give it +2/+2.
+MEND_802	std	1980	SPELL	COMMON	2				Convalescence	Summon two {0} Silver Hand Recruits with Divine Shield.
+CORE_EX1_619	std	CORE_MODERN	SPELL	RARE	2				Equality	Change the Health of ALL minions to 1.
+DINO_404	std	THE_LOST_CITY	MINION	COMMON	2	3	2	Murloc	Firegill	Kindred:& Give your other minions Rush.
+CORE_TRL_307	std	CORE_MODERN	SPELL	COMMON	2				Flash of Light	Restore 4 Health. Draw a card.
+CORE_CFM_753	std	CORE_MODERN	MINION	COMMON	2	2	2		Grimestreet Outfitter	Battlecry:& Give all minions in your hand +1/+1.
+CORE_BT_292	std	CORE_MODERN	SPELL	COMMON	2				Hand of A'dal	Give a minion +2/+1. Draw a card.
+TIME_015	std	TIME_TRAVEL	MINION	COMMON	2	2	1	Mech	Hardlight Protector	Divine Shield Battlecry: Restore 3 Health to your hero and give them Divine Shield.
+JAIL_377	std	1988	SPELL	COMMON	2				Holy Bola!	Draw a card. If it costs (2) or less, draw another.
+CATA_472	std	1980	WEAPON	COMMON	2	2	2		Inspiring Maul	Deathrattle: Trigger a random friendly minion's end of turn effect.
+EDR_252	std	1946	SPELL	EPIC	2				Mark of Ursol	Choose a minion. If it's an enemy, set its stats to 1/1. If it's friendly, set its stats to 3/3 instead.
+TIME_044	std	TIME_TRAVEL	LOCATION	EPIC	2	0	3		Past Gnomeregan	Give a minion +2/+1. Advance to the present!
+TTN_851	std	CORE_MODERN	SPELL	COMMON	2				Resistance Aura	Your opponent's spells cost (1) more. Lasts @ enemy turns.
+BE_229	std	1994	MINION	RARE	2	3	2		Sandcrafter	Battlecry: Assemble a minion with an end of your turn effect.
+JAIL_328	std	1988	MINION	COMMON	2	2	2		Scarlet Bruiser	Deathrattle: If your deck has no Neutral cards,& get a random Paladin card. It costs (2) less.
+YOD_010	std	1403	MINION	COMMON	2	2	2	Mech	Shotbot	Reborn
+TLC_444	std	THE_LOST_CITY	SPELL	RARE	2				Story of Galvadon	Give a minion three random Bonus Effects.
+BE_153	std	1994	SPELL	RARE	2				Sun's Reckoning	Deal 1 damage to all enemy minions. Shuffle 'Final Reckoning' into your deck.
+BE_152	std	1994	MINION	COMMON	2	2	3		Sundancer	At the end of your turn,& get a 2-Cost Blessing that gives +2/+3.
+TIME_706	std	TIME_TRAVEL	MINION	LEGENDARY	2	2	3	Murloc	The Fins Beyond Time	Battlecry: Replace your hand with your starting hand. Swap back at the end of your turn.
+TLC_438	std	THE_LOST_CITY	MINION	RARE	2	1	2	Murloc	Violet Treasuregill	Battlecry: Cast a random spell from your deck that costs (2) or less (targets this if possible).
+MEND_805	std	1980	SPELL	EPIC	3				Charity	Get copies of all friendly minions that died this turn. Give them +3/+3.
+CORE_GVG_059	std	CORE_MODERN	WEAPON	EPIC	3	2	3		Coghammer	Battlecry:& Give a random friendly minion Divine Shield and Taunt.
+CORE_CS2_093	std	CORE_MODERN	SPELL	COMMON	3				Consecration	Deal 2 damage to all enemies.
+EDR_451	std	1946	MINION	COMMON	3	3	4	Dragon	Goldpetal Drake	Battlecry and Deathrattle: Imbue your Hero Power.
+CORE_CS2_094	std	CORE_MODERN	SPELL	COMMON	3				Hammer of Wrath	Deal 3 damage. Draw a card.
+END_012	std	TIME_TRAVEL	WEAPON	RARE	3	4	2		Hand of Infinity	Can't attack heroes. Battlecry: Set this weapon's Attack to INFINITY this turn!
+DINO_405	std	THE_LOST_CITY	SPELL	COMMON	3				Hatching Ceremony	At the end of your next turn, give your minions +2/+2.
+TLC_428	std	THE_LOST_CITY	MINION	COMMON	3	2	4	Murloc	Hot Spring Glider	Battlecry: Your next Murloc costs (1) less. Kindred: And gains Divine Shield.
+BE_154	std	1994	SPELL	COMMON	3				Humble Judgment	Draw 3 cards. Set the Attack and Health of any minions drawn to 2.
+BE_000	std	1994	WEAPON	COMMON	3	4	2		Lightcaller	Lifesteals for both players.
+TIME_018	std	TIME_TRAVEL	SPELL	EPIC	3				Mend the Timeline	Rewind Get 2 random Holy spells. Restore Health to your hero equal to their Costs.
+CORE_GVG_061	std	CORE_MODERN	SPELL	RARE	3				Muster for Battle	Summon three {0} Silver Hand Recruits. Equip a 1/4 Weapon.
+TIME_016	std	TIME_TRAVEL	SPELL	RARE	3				Neon Innovation	Discover a Paladin Mech from the past. Give it +5/+5.
+BE_146	std	1994	SPELL	EPIC	3				Oathbinder's Aura	After you cast a Holy spell, summon a Soldier with stats equal to its Cost and Divine Shield. Lasts 3 turns.
+TLC_441	std	THE_LOST_CITY	SPELL	COMMON	3				Ready the Fleet	Give +1/+2 to a friendly minion and your other minions that share a type with it.
+JAIL_327	std	1988	SPELL	RARE	3				Reinforcement Aura	At the end of your turn, summon a minion from your deck that costs (2) or less. Lasts @ turns.
+MEND_801	std	1980	MINION	EPIC	3	3	1		Resilient Savior	Divine Shield After this loses Divine Shield,& give your Silver Hand Recruits +1 Health this game.
+CATA_480	std	1980	SPELL	RARE	3				Sandfury Aura	Your minions' end of turn effects trigger twice. Lasts @ turns.
+CORE_KAR_077	std	CORE_MODERN	SPELL	COMMON	3				Silvermoon Portal	Give a minion +2/+2. Summon a random 2-Cost minion.
+JAIL_035	std	1988	MINION	RARE	3	2	3		Vigilant Sentry	Taunt Battlecry: If your deck has no Neutral cards, summon _two Vigilant Sentries.
+TSC_059	std	1658	MINION	COMMON	4	4	4	Mech	Bubblebot	Battlecry: Give your other Mechs Divine Shield and Taunt.
+TLC_430	std	THE_LOST_CITY	MINION	EPIC	4	2	5	Beast	Creature of the Sacred Cave	At the end of your turn, recast a random Holy spell you cast this turn (targets this if possible).
+JAIL_330	std	1988	MINION	EPIC	4	3	3		Dalaran Champion	Divine Shield, Taunt After this gains stats, gain an extra +1/+1 (wherever this is).
+EDR_256	std	1946	MINION	EPIC	4	3	4	Dragon	Dreamwarden	Taunt. Battlecry: If there is a card in your deck that didn't start there, draw it and gain +2/+2.
+CATA_479	std	1980	SPELL	EPIC	4				Flight Maneuvers	Shatter. Summon two 4/2 Drakes. Give your minions +1 Attack and Divine Shield.@Summon two 4/2 Drakes. Give your minions +1 Attack and Divine Shield.
+NX2_022	std	1776	MINION	RARE	4	3	5	Dragon	Goldwing	Rush Battlecry: If you're holding a Mech, gain Windfury.
+TLC_241	std	THE_LOST_CITY	MINION	LEGENDARY	4	2	7		Ido of the Threshfleet	While this is alive, you get a 2-Cost Holy spell that gives a minion +2/+2 and Divine Shield.
+CORE_KAR_057	std	CORE_MODERN	MINION	RARE	4	4	4		Ivory Knight	Battlecry: Discover a spell. Restore Health to your hero equal to its Cost.
+EDR_257	std	1946	MINION	COMMON	4	3	3		Lightmender	Taunt. Choose One - +3 Attack and Divine Shield; _or +3 Health and Lifesteal.
+TIME_019	std	TIME_TRAVEL	MINION	RARE	4	3	3	Elemental	Manifested Timeways	Battlecry: If you control an Aura,& deal 3 damage to all enemies.
+CATA_474	std	1980	MINION	RARE	4	3	4	Dragon	Spearheart Sentry	At the end of your turn,& get a random Holy spell. Reduce its Cost by (3).
+TIME_017	std	TIME_TRAVEL	MINION	COMMON	4	2	1	Mech	Tankgineer	Divine Shield Deathrattle: Summon a 7/7 Tank with Divine Shield.
+MEND_900	std	1980	SPELL	RARE	4				Teamwork	Summon and get four {0} Silver Hand Recruits.
+EDR_253	std	1946	WEAPON	RARE	4	4	2		Ursine Maul	After your hero attacks,& draw a card.
+CORE_BAR_878	std	CORE_MODERN	MINION	EPIC	4	3	5		Veteran Warmedic	After you cast a Holy spell,&  summon a 2/2 Medic with Lifesteal.
+MEND_804	std	1980	MINION	LEGENDARY	5	5	6		Arator the Redeemer	Battlecry: Double the stats of all friendly Silver Hand Recruits and give them Taunt.
+CATA_478	std	1980	MINION	EPIC	5	3	3		Bronze Redeemer	At the end of your turn,& summon a Dragon with stats equal to this minion's.
+TIME_700	std	TIME_TRAVEL	SPELL	COMMON	5				Chronological Aura	At the end of your turn, summon a 3/5 Dragon with Taunt. Lasts @ turns.
+JAIL_397	std	1988	MINION	LEGENDARY	5	5	6		Commander Beatrix	Taunt While building your deck, pick a 2-Cost minion. Ten _copies join your deck!
+MEND_803	std	1980	WEAPON	COMMON	5	3	2		Emboldening Blade	Battlecry:& Give your Silver Hand Recruits +1/+1 this game.
+CATA_473	std	1980	MINION	LEGENDARY	5	4	4		Nozdormu, Bronze Aspect	At the end of your turn, give your minions Divine Shield. Any that already had one __gain +3/+3 instead.
+BE_004	std	1994	MINION	LEGENDARY	5	4	4		Rajh	Battlecry: Assemble a minion from any class. Transform it into a Passive Hero Power.
+TIME_EVENT_998	std	1941	MINION	LEGENDARY	5	5	5		Runi, Temporal Guardian	Battlecry: Send all minions in your hand 2 turns into the future. They return with +5/+5.
+JAIL_516	std	1988	MINION	RARE	5	4	4		Scarlet Recruiter	Battlecry: Summon two minions from your deck that cost (2) or less. Give them Rush.
+CORE_UNG_952	std	CORE_MODERN	SPELL	RARE	5				Spikeridged Steed	Give a minion +2/+6 and Taunt. When it dies, summon a Stegodon.
+TLC_477	std	THE_LOST_CITY	SPELL	EPIC	5				Threshrider's Blessing	Give a friendly minion +4/+4 and "Deathrattle: Summon a random 4-Cost minion."
+EDR_258	std	1946	MINION	LEGENDARY	5	3	4		Toreth the Unbreaking	Divine Shield, Taunt Your Divine Shields take three hits to break.
+CORE_SW_047	std	CORE_MODERN	MINION	LEGENDARY	6	5	5		Highlord Fordragon	Divine Shield After a friendly minion loses Divine Shield,& give a minion __in your hand +5/+5.
+JAIL_326	std	1988	SPELL	EPIC	6				Judgment	Prepare Choose a friendly minion. Set all minions' stats equal to that minion's.
+TIME_043	std	TIME_TRAVEL	MINION	RARE	6	4	4	Mech	PMM Infinitizer	Battlecry: Set a friendly minion's Attack and Health to 8. It can't attack heroes this turn.
+CATA_475	std	1980	MINION	COMMON	6	3	6		Scalebreaker Bulwark	At the end of your turn,& deal 2 damage to all enemies.
+TLC_240	std	THE_LOST_CITY	MINION	RARE	6	6	3	Beast	Tyrannogill	Rush Deathrattle: Summon three 2/1 Murlocs. Give them each a random Bonus Effect.
+BE_143	std	1994	MINION	LEGENDARY	7	5	8		Amitut, Keeper of Amitus	Taunt. Battlecry: For each Holy spell in your deck, shuffle in a copy with Cast when Drawn.
+CORE_TSC_076	std	CORE_MODERN	SPELL	COMMON	7				Immortalized in Stone	Summon a 4/8, 2/4, and 1/2 Elemental with Taunt.
+EDR_255	std	1946	SPELL	COMMON	7				Renewing Flames	Lifesteal. Deal 5 damage to the lowest Health enemy, twice.
+FIR_941	std	1946	SPELL	COMMON	7				Searing Reflection	Draw a minion. Summon an 8/8 copy of it with Divine Shield.
+TSC_030	std	1658	MINION	LEGENDARY	7	4	5	Mech	The Leviathan	Colossal +1 Rush, Divine Shield After this attacks, Dredge.
+JAIL_329	std	1988	WEAPON	COMMON	7	3	3		Truth Seeker	After your hero attacks, give your Paladin minions +2/+2.
+CATA_432	std	1980	MINION	LEGENDARY	8	8	8	Dragon	Chromatus	Colossal +4 Taunt, Lifesteal, Elusive, Divine Shield
+TIME_009	std	TIME_TRAVEL	MINION	LEGENDARY	8	6	6	Mech	Gelbin of Tomorrow	Fabled Battlecry: Put one of each Aura from your deck into the battlefield.
+BE_183	std	1994	SPELL	EPIC	8				Halls of Origination	Lifesteal. Deal 8 damage randomly split among all enemies. Summon an 8-Cost minion.
+DINO_424	std	THE_LOST_CITY	SPELL	RARE	8				Hero's Welcome	Discover a Legendary minion to summon. Set its stats to 10/10.
+CORE_EX1_383	std	CORE_MODERN	MINION	LEGENDARY	8	8	8		Tirion Fordring	Divine Shield, Taunt Deathrattle:& Equip a 5/3_Ashbringer.
+EDR_259	std	1946	MINION	LEGENDARY	8	9	7	Beast	Ursol	Battlecry: Cast the highest Cost spell from your hand as _an Aura that lasts @ turns.
+JAIL_118	std	1988	MINION	LEGENDARY	9	5	5		V'ama, Looming Death	Battlecry: Destroy all non-Paladin minions.
+UNG_961	wild	UNGORO	SPELL	COMMON	0				Adaptation	Adapt a friendly minion.
+OG_198	wild	OG	SPELL	EPIC	0				Forbidden Healing	Spend all your Mana. Restore twice that much Health.
+HERO_04	wild	CORE	HERO	FREE	0	0	30		Uther Lightbringer	
+BT_020	wild	1414	MINION	COMMON	1	1	3		Aldor Attendant	Battlecry: Reduce the Cost_of your Librams by_(1) this game.
+BOT_908	wild	BOOMSDAY	SPELL	COMMON	1				Autodefense Matrix	Secret: When one of your minions is attacked, give it Divine Shield.
+FP1_020	wild	NAXX	SPELL	COMMON	1				Avenge	Secret: When one of your minions dies, give a random friendly minion +3/+2.
+SW_049	wild	1578	SPELL	COMMON	1				Blessed Goods	Discover a Secret, weapon, or Divine Shield minion.
+CS2_087	wild	CORE	SPELL	FREE	1				Blessing of Might	Give a minion +3_Attack.
+EX1_363	wild	EXPERT1	SPELL	COMMON	1				Blessing of Wisdom	Choose a minion. Whenever it attacks, draw a card.
+TRL_543	wild	TROLL	WEAPON	COMMON	1	2	0		Bloodclaw	Battlecry: Deal 5 damage to your hero.
+ULD_145	wild	ULDUM	MINION	RARE	1	2	1		Brazen Zealot	Whenever you summon a minion, gain +1 Attack.
+AT_073	wild	TGT	SPELL	RARE	1				Competitive Spirit	Secret: When your turn starts, give your minions +1/+1.
+BAR_880	wild	1525	SPELL	EPIC	1				Conviction (Rank 1)	Give a random friendly minion +3 Attack. (Upgrades when you have 5 Mana.)
+BOT_909	wild	BOOMSDAY	SPELL	RARE	1				Crystology	Draw two 1-Attack minions from your deck.
+DAL_141	wild	DALARAN	SPELL	RARE	1				Desperate Measures	Twinspell Cast a random Paladin Secret.
+VAC_916	wild	1905	SPELL	RARE	1				Divine Brew	Give a character Divine Shield. (3 Drinks left!)
+OG_223	wild	OG	SPELL	COMMON	1				Divine Strength	Give a minion +1/+2.
+EX1_132	wild	EXPERT1	SPELL	COMMON	1				Eye for an Eye	Secret: When your hero takes damage, deal_that much damage to the enemy hero.
+TOY_881	wild	1897	SPELL	COMMON	1				Fancy Packaging	Give a minion with Divine Shield +2/+3.
+RLK_923	wild	1776	SPELL	COMMON	1				Feast and Famine	Give your hero +3 Attack this turn. Manathirst (4): And Lifesteal.
+SCH_247	wild	1443	SPELL	COMMON	1				First Day of School	Add 2 random 1-Cost minions to your hand.
+RLK_917	wild	1776	SPELL	RARE	1				Flight of the Bronze	Discover a Dragon. Manathirst (7): Summon a 5/5 Drake with Taunt.
+BAR_550	wild	1525	SPELL	COMMON	1				Galloping Savior	Secret: After your opponent plays three cards in a turn, summon a 3/4 Steed with Taunt.
+CFM_800	wild	GANGS	SPELL	RARE	1				Getaway Kodo	Secret: When a friendly minion dies, return it to your hand.
+BOT_906	wild	BOOMSDAY	MINION	COMMON	1	1	3	Mech	Glow-Tron	Magnetic
+CFM_650	wild	GANGS	MINION	COMMON	1	2	1	Murloc	Grimscale Chum	Battlecry: Give a random Murloc in your hand +1/+1.
+EX1_371	wild	CORE	SPELL	FREE	1				Hand of Protection	Give a minion Divine Shield.
+GIL_903	wild	GILNEAS	SPELL	EPIC	1				Hidden Wisdom	Secret: After your opponent plays three cards in a turn, draw 2 cards.
+TSC_952	wild	1658	SPELL	RARE	1				Holy Maki Roll	Restore 2 Health. Repeatable this turn.
+EX1_360	wild	CORE	SPELL	FREE	1				Humility	Change a minion's Attack to 1.
+BT_009	wild	1414	MINION	RARE	1	2	1	Murloc	Imprisoned Sungill	Dormant for 2 turns. When this awakens, summon two 1/1 Murlocs.
+WC_033	wild	1525	SPELL	COMMON	1				Judgment of Justice	Secret: When an enemy minion attacks, set its Attack and Health to 1.
+BAR_873	wild	1525	MINION	COMMON	1	1	1		Knight of Anointment	Battlecry: Draw a Holy spell.
+VAC_922	wild	1905	SPELL	RARE	1				Lifesaving Aura	At the end of your turn, get a 1-Cost Sunscreen that gives +1/+2. Lasts @ turns.
+CS2_091	wild	CORE	WEAPON	FREE	1	1	0		Light's Justice	
+ULD_431	wild	ULDUM	SPELL	LEGENDARY	1				Making Mummies	Quest: Play 5 Reborn minions. Reward: Emperor Wraps.
+CFM_759	wild	GANGS	MINION	EPIC	1	1	2		Meanstreet Marshal	Deathrattle: If this minion has 2 or more Attack, draw a card.
+DAL_570	wild	DALARAN	SPELL	COMMON	1				Never Surrender!	Secret: When your opponent casts a spell, give your minions +2_Health.
+EX1_130	wild	EXPERT1	SPELL	COMMON	1				Noble Sacrifice	Secret: When an enemy attacks, summon a 2/1 Defender as the new target.
+DMF_236	wild	1466	SPELL	EPIC	1				Oh My Yogg!	Secret: When your opponent casts a spell, they instead cast a random one of the same Cost.
+GDB_462	wild	1935	SPELL	RARE	1				Orbital Satellite	Discover a Draenei. If you played an adjacent card this turn, Discover another.
+SW_048	wild	1578	WEAPON	RARE	1	0	3		Prismatic Jewel Kit	After a friendly minion loses Divine Shield, give minions in your hand  +1/+1. Lose 1 Durability.
+REV_842	wild	1691	SPELL	EPIC	1				Promotion	Give a Silver Hand Recruit +3/+3 and Taunt.
+EX1_136	wild	EXPERT1	SPELL	COMMON	1				Redemption	Secret: When a friendly minion dies, return it to life with 1 Health.
+EX1_379	wild	EXPERT1	SPELL	COMMON	1				Repentance	Secret: After your opponent plays a minion, reduce its Health to 1.
+DRG_008	wild	DRAGONS	SPELL	RARE	1				Righteous Cause	Sidequest: Summon 5 minions. Reward: Give your minions +1/+1.
+SW_313	wild	1578	SPELL	LEGENDARY	1				Rise to the Occasion	Questline: Play 3 different 1-Cost cards. Reward: Equip a 1/4 Light's Justice.
+LOE_027	wild	LOE	SPELL	COMMON	1				Sacred Trial	Secret: After your opponent has at least 3 minions and plays another, destroy it.
+DRG_233	wild	DRAGONS	SPELL	COMMON	1				Sand Breath	Give a minion +1/+2. Give it Divine Shield if you're holding a Dragon.
+RLK_921	wild	1776	MINION	RARE	1	2	1		Sanguine Soldier	Divine Shield  Battlecry: Deal 2 damage to your hero.
+OG_221	wild	OG	MINION	RARE	1	2	1		Selfless Hero	Deathrattle: Give a random friendly minion Divine Shield.
+SCH_524	wild	1443	SPELL	COMMON	1				Shield of Honor	Give a damaged minion +3 Attack and Divine Shield.
+REV_952	wild	1691	MINION	COMMON	1	2	1	Undead	Sinful Sous Chef	Deathrattle: Add 2 Silver Hand Recruits to your hand.
+CFM_305	wild	GANGS	SPELL	COMMON	1				Smuggler's Run	Give all minions in your hand +1/+1.
+UNG_954	wild	UNGORO	SPELL	LEGENDARY	1				The Last Kaleidosaur	Quest: Cast 5 spells on your minions. Reward: Galvadon.
+OG_006	wild	OG	MINION	EPIC	1	1	3	Murloc	Vilefin Inquisitor	Battlecry: Your Hero Power becomes 'Summon a   1/1 Murloc.'
+SCH_250	wild	1443	SPELL	COMMON	1				Wave of Apathy	Set the Attack of all enemy minions to 1 until your next turn.
+MIS_700	wild	1897	SPELL	COMMON	1				Whack-A-Gnoll	Discover a Paladin weapon from the past. Give it +1/+1.
+TTN_906	wild	1858	MINION	RARE	1	1	3	Mech	X-21 Repairbot	Deathrattle: Return any Mechs Magnetized to this to your hand.
+YOD_012	wild	1403	SPELL	RARE	2				Air Raid	Twinspell Summon two {0} Silver_Hand Recruits with Taunt.
+SCH_149	wild	1443	MINION	EPIC	2	1	1		Argent Braggart	Battlecry: Set this minion's Attack and Health to the highest in the battlefield.
+AT_077	wild	TGT	WEAPON	RARE	2	2	0		Argent Lance	Battlecry: Reveal a minion in each deck. If yours costs more, +1 Durability.
+RLK_924	wild	1776	MINION	LEGENDARY	2	3	2		Blood Matriarch Liadrin	After you summon a minion with less Attack than this, give it Divine Shield and Rush.
+WORK_002	wild	1905	MINION	COMMON	2	3	2	Mech	Busy-Bot	Battlecry: Give your 1-Attack minions +1/+1.
+GIL_635	wild	GILNEAS	MINION	EPIC	2	2	2	Undead	Cathedral Gargoyle	Battlecry: If you're holding a Dragon, gain Taunt and Divine Shield.
+SW_046	wild	1578	SPELL	COMMON	2				City Tax	Tradeable Lifesteal. Deal 1 damage to all enemy minions.
+MAW_017	wild	1691	MINION	RARE	2	2	3		Class Action Lawyer	Battlecry: If your deck has no Neutral cards, set _a minion's stats to 1/1.
+BOT_236	wild	BOOMSDAY	MINION	LEGENDARY	2	1	2		Crystalsmith Kangor	Divine Shield, Lifesteal Your healing is doubled.
+JAM_009	wild	1809	LOCATION	COMMON	2	0	2		Dance Floor	Give your minions Rush.
+ICC_039	wild	ICECROWN	SPELL	COMMON	2				Dark Conviction	Set a minion's Attack and Health to 3.
+ICC_244	wild	ICECROWN	SPELL	RARE	2				Desperate Stand	Give a minion "Deathrattle: Return this to life with 1 Health."
+LOOT_363	wild	LOOTAPALOOZA	MINION	COMMON	2	1	1		Drygulch Jailor	Deathrattle: Add 3 Silver_Hand Recruits to_your_hand.
+RLK_918	wild	1776	SPELL	RARE	2				For Quel'Thalas!	Give a friendly minion +3 Attack. Give your hero +2 Attack this turn.
+REV_983	wild	1691	LOCATION	RARE	2	0	3		Great Hall	Set a minion's Attack and Health to 3.
+WW_344	wild	1892	MINION	RARE	2	2	1	Dragon	Hi Ho Silverwing	Divine Shield Deathrattle: Draw a Holy spell.
+GDB_728	wild	1935	MINION	COMMON	2	2	2		Interstellar Researcher	Battlecry and Spellburst: Draw a Libram.
+TTN_854	wild	1858	SPELL	COMMON	2				Inventor's Aura	Your Mechs cost (1) less. Lasts @ turns.
+JAM_010	wild	1809	MINION	COMMON	2	0	4	Totem	Jukebox Totem	At the end of your turn, summon a{1} {0} Silver Hand Recruit.
+TSC_074	wild	1658	MINION	LEGENDARY	2	2	3		Kotori Lightblade	After you cast a Holy spell on this, cast it again on __another friendly minion.
+WW_365	wild	1892	SPELL	RARE	2				Lay Down the Law	Tradeable Set a minion's Attack and Health to 1. Quickdraw: Then deal 1 damage to it.
+LOOT_091	wild	LOOTAPALOOZA	SPELL	RARE	2				Lesser Pearl Spellstone	Summon a 2/2 Spirit with Taunt. @(Restore 3 Health to upgrade.)
+BT_025	wild	1414	SPELL	RARE	2				Libram of Wisdom	Give a minion +1/+1 and "Deathrattle: Add a 'Libram of Wisdom' spell to your hand."
+DAL_568	wild	DALARAN	SPELL	COMMON	2				Lightforged Blessing	Twinspell Give a friendly minion Lifesteal.
+ULD_217	wild	ULDUM	MINION	EPIC	2	1	2	Mech	Micro Mummy	Reborn At the end of your turn, give another random friendly minion +1 Attack.
+BT_019	wild	1414	MINION	LEGENDARY	2	2	1	Murloc	Murgur Murgurgle	Divine Shield Deathrattle: Shuffle 'Murgurgle Prime' into your deck.
+DAL_571	wild	DALARAN	WEAPON	RARE	2	2	0		Mysterious Blade	Battlecry: If you control a Secret, gain +1 Attack.
+TTN_852	wild	1858	MINION	COMMON	2	2	3	Mech	Noble Minibot	Magnetic After this attacks, give a random minion in your hand +1/+1.
+SW_316	wild	1578	SPELL	RARE	2				Noble Mount	Give a minion +1/+1 and Divine Shield. When it dies, summon a Warhorse.
+LOOT_088	wild	LOOTAPALOOZA	SPELL	COMMON	2				Potion of Heroism	Give a minion Divine_Shield. Draw a card.
+UNG_953	wild	UNGORO	MINION	EPIC	2	1	3	Murloc	Primalfin Champion	Deathrattle: Return any spells you cast on this minion to your hand.
+TSC_079	wild	1658	SPELL	EPIC	2				Radar Detector	Scan the bottom 5 cards of your deck. Draw any Mechs found this way, then shuffle your deck.
+GIL_203	wild	GILNEAS	SPELL	COMMON	2				Rebuke	Enemy spells cost (5) more next turn.
+DMF_194	wild	1466	MINION	COMMON	2	2	3	Murloc	Redscale Dragontamer	Deathrattle: Draw a Dragon.
+ONY_027	wild	1626	SPELL	COMMON	2				Ring of Courage	Tradeable Give a minion +1/+1. Repeat for each enemy minion.
+DRG_258	wild	DRAGONS	SPELL	EPIC	2				Sanctuary	Sidequest: Take no damage for a turn. Reward: Summon a 3/6 minion with Taunt.
+ULD_439	wild	ULDUM	MINION	COMMON	2	3	1	Beast	Sandwasp Queen	Battlecry: Add two 2/1 Sandwasps to your hand.
+TSC_083	wild	1658	MINION	COMMON	2	2	2	Mech	Seafloor Savior	Battlecry: Dredge. If it's a minion, give it this minion's Attack and Health.
+GVG_057	wild	GVG	SPELL	COMMON	2				Seal of Light	Restore 4 Health to your hero and gain +2 Attack this turn.
+VAC_920	wild	1905	MINION	EPIC	2	2	3		Service Ace	After this minion gains Attack, reduce the Cost of the highest Cost card in your hand by (1).
+GVG_058	wild	GVG	MINION	COMMON	2	2	2	Mech	Shielded Minibot	Divine Shield
+WW_051	wild	1892	SPELL	EPIC	2				Showdown!	Both players summon three 3/3 Outlaws. Give yours Rush.
+DEEP_018	wild	1892	SPELL	COMMON	2				Shroomscavate	Give a minion Divine Shield. Excavate a treasure.
+ULD_500	wild	ULDUM	MINION	LEGENDARY	2	2	3	Murloc	Sir Finley of the Sands	Battlecry: If your deck has no duplicates, Discover an upgraded Hero Power.
+DMF_195	wild	1466	SPELL	RARE	2				Snack Run	Discover a spell. Restore Health to your hero equal to its Cost.
+BAR_871	wild	1525	MINION	RARE	2	1	3		Soldier's Caravan	At the start of your turn, summon two {0} Silver Hand Recruits.
+GIL_145	wild	GILNEAS	SPELL	COMMON	2				Sound the Bells!	Echo Give a minion +1/+2.
+ETC_320	wild	1809	SPELL	EPIC	2				Spotlight	Tradeable Convert a friendly Divine_Shield into a 5/5 Elemental.
+ULD_728	wild	ULDUM	SPELL	COMMON	2				Subdue	Set a minion's Attack and Health to 1.
+BAR_875	wild	1525	WEAPON	RARE	2	1	2		Sword of the Fallen	After your hero attacks, cast a Secret from your deck.
+SC_405	wild	1935	MINION	RARE	2	1	1	Mech	Ultra-Capacitor	Starship Piece Battlecry: Gain +1/+1 for __each other friendly minion.__ Also triggers on launch.
+AV_213	wild	1626	SPELL	COMMON	2				Vitality Surge	Draw a minion. Restore Health to your hero equal to its Cost.
+EX1_382	wild	EXPERT1	MINION	RARE	3	3	3		Aldor Peacekeeper	Battlecry: Change an_enemy minion's Attack to 1.
+SW_315	wild	1578	MINION	COMMON	3	2	2		Alliance Bannerman	Battlecry: Draw a minion. Give minions in your hand +1/+1.
+TSC_644	wild	1658	MINION	RARE	3	4	2	Mech	Azsharan Mooncatcher	Divine Shield. Battlecry: Put a 'Sunken Mooncatcher' on the bottom of your deck.
+LOOT_398	wild	LOOTAPALOOZA	MINION	COMMON	3	2	4	Elemental	Benevolent Djinn	At the end of your turn, restore 3 Health to your_hero.
+ETC_318	wild	1809	SPELL	COMMON	3				Boogie Down	Summon two 1-Cost minions from your deck. Finale: Summon another.
+DRG_229	wild	DRAGONS	MINION	COMMON	3	3	3	Dragon	Bronze Explorer	Lifesteal Battlecry: Discover a Dragon.
+DAL_146	wild	DALARAN	MINION	COMMON	3	3	2	Dragon	Bronze Herald	Deathrattle: Add two 4/4 Dragons to your hand.
+DAL_727	wild	DALARAN	SPELL	RARE	3				Call to Adventure	Draw the lowest Cost minion from your deck. Give it +2/+2.
+TOY_809	wild	1897	MINION	EPIC	3	3	3		Cardboard Golem	Battlecry: Increase the duration of Auras in your hand, deck, and battlefield by 1.
+DMF_237	wild	1466	MINION	RARE	3	3	2		Carnival Barker	Whenever you summon a 1-Health minion, give it +1/+2.
+SW_317	wild	1578	MINION	RARE	3	1	4		Catacomb Guard	Lifesteal Battlecry: Deal damage equal to this minion's Attack to an enemy minion.
+SCH_523	wild	1443	WEAPON	EPIC	3	2	2		Ceremonial Maul	Spellburst: Summon a Student with Taunt and stats equal to the spell's Cost.
+DMF_244	wild	1466	SPELL	COMMON	3				Day at the Faire	Summon 3 Silver Hand Recruits. Corrupt: Summon 5.
+WW_341	wild	1892	SPELL	RARE	3				Deputization Aura	Your left-most minion has +2 Attack and Lifesteal. Lasts @ turns.
+ETC_317	wild	1809	WEAPON	COMMON	3	3	2		Disco Maul	Deathrattle: Give a random friendly minion +@/+@. (Play minions while equipped to improve!)
+EX1_349	wild	HOF	SPELL	RARE	3				Divine Favor	Draw cards until you have as many in hand as your opponent.
+DRG_235	wild	DRAGONS	MINION	LEGENDARY	3	3	3	Undead	Dragonrider Talritha	Deathrattle: Give a Dragon in your hand +3/+3 and this Deathrattle.
+AT_078	wild	TGT	SPELL	EPIC	3				Enter the Coliseum	Destroy all minions except each player's highest Attack minion.
+ETC_337	wild	1809	MINION	COMMON	3	2	2	Murloc	Funkfin	Divine Shield Your minions with Divine Shield have +2_Attack.
+SCH_302	wild	1443	SPELL	RARE	3				Gift of Luminance	Give a minion Divine Shield, then summon a_1/1 copy of it.
+SCH_532	wild	1443	MINION	RARE	3	4	2		Goody Two-Shields	Divine Shield Spellburst: Gain Divine Shield.
+TRL_308	wild	TROLL	MINION	LEGENDARY	3	3	4		High Priest Thekal	Battlecry: Convert all but 1_of your Hero's Health into Armor.
+AV_338	wild	1626	SPELL	COMMON	3				Hold the Bridge	Give a minion +2/+1 and Divine Shield. It gains Lifesteal until end of turn.
+WW_335	wild	1892	MINION	COMMON	3	4	3		Holy Cowboy	Battlecry: Your next Holy spell costs (2) less.
+ICC_801	wild	ICECROWN	MINION	RARE	3	2	2	Undead	Howling Commander	Battlecry: Draw a Divine_Shield minion from your deck.
+YOP_010	wild	1466	MINION	RARE	3	4	5	Beast	Imprisoned Celestial	Dormant for 2 turns. Spellburst: Give your minions Divine Shield.
+GDB_726	wild	1935	WEAPON	RARE	3	3	2		Interstellar Starslicer	Battlecry and Deathrattle: Reduce the Cost of your Librams by (1) this game.
+MAW_015	wild	1691	SPELL	COMMON	3				Jury Duty	Summon two Silver Hand Recruits. Give your Silver Hand Recruits +1/+1.
+LOE_017	wild	LOE	MINION	COMMON	3	3	4		Keeper of Uldaman	Battlecry: Set a minion's Attack and Health to 3.
+NX2_021	wild	1776	MINION	COMMON	3	5	5	Undead	Knight of the Dead	Battlecry: Deal 5 damage to your hero. Manathirst (7): Restore 5 Health to your hero instead.
+GDB_137	wild	1935	SPELL	COMMON	3				Libram of Clarity	Draw 2 minions. If this costs (0), give them +2/+1.
+SW_314	wild	1578	WEAPON	EPIC	3	3	2		Lightbringer's Hammer	Lifesteal Can't attack heroes.
+UNG_962	wild	UNGORO	MINION	RARE	3	3	3	Beast	Lightfused Stegodon	Battlecry: Adapt your Silver_Hand Recruits.
+SCH_526	wild	1443	MINION	LEGENDARY	3	3	2		Lord Barov	Battlecry: Set the Health of all other minions to 1. Deathrattle: Deal 1 damage to all minions.
+REV_947	wild	1691	MINION	COMMON	3	2	4		Muckborn Servant	Taunt Battlecry: Discover a Paladin card.
+YOG_525	wild	1858	MINION	COMMON	3	2	4	Mech	Muscle-o-Tron	Battlecry: Give all minions in your hand +1/+1. Forge: +2/+2 instead.
+TID_098	wild	1658	MINION	COMMON	3	3	4	Naga	Myrmidon	After you cast a spell on this minion, draw a card.
+KAR_010	wild	KARA	MINION	COMMON	3	2	3		Nightbane Templar	Battlecry: If you're holding a Dragon, summon two 1/1 Whelps.
+BAR_876	wild	1525	MINION	RARE	3	3	4		Northwatch Commander	Battlecry: If you control a Secret, draw a minion.
+GIL_685	wild	GILNEAS	MINION	RARE	3	2	5		Paragon of Light	While this minion has 3 or more Attack, it has Taunt and Lifesteal.
+OG_222	wild	OG	WEAPON	RARE	3	3	0		Rallying Blade	Battlecry: Give +1/+1 to your minions with Divine Shield.
+DED_502	wild	1578	SPELL	RARE	3				Righteous Defense	Set a minion's stats to 1/1. Give the stats it lost to a random minion in your hand.
+AV_345	wild	1626	MINION	LEGENDARY	3	2	2		Saidan the Scarlet	Rush. Whenever this minion gains Attack or Health, double that amount (wherever this is).
+ULD_438	wild	ULDUM	MINION	RARE	3	3	1	Beast	Salhet's Pride	Deathrattle: Draw two 1-Health minions from your_deck.
+SC_404	wild	1935	SPELL	COMMON	3				Salvage the Bunker	Summon two 2/2 Marines with Taunt. Your next Starship launch costs (2) less.
+GVG_101	wild	GVG	MINION	RARE	3	4	3		Scarlet Purifier	Battlecry: Deal 2 damage to all minions with Deathrattle.
+RLK_922	wild	1776	SPELL	COMMON	3				Seal of Blood	Give a minion +3/+3 and Divine Shield. Deal 3 damage to your hero.
+AT_074	wild	TGT	SPELL	COMMON	3				Seal of Champions	Give a minion +3 Attack and Divine Shield.
+WC_032	wild	1525	WEAPON	COMMON	3	2	3		Seedcloud Buckler	Deathrattle: Give your _minions Divine Shield.
+REV_948	wild	1691	SPELL	RARE	3				Service Bell	Discover a Class card from your deck and draw all copies of it.
+TSC_060	wild	1658	MINION	RARE	3	2	5	Beast	Shimmering Sunfish	Battlecry: If you're holding a Holy spell, gain Taunt and Divine Shield.
+DEEP_007	wild	1892	MINION	LEGENDARY	3	2	3	Murloc	Sir Finley, the Intrepid	Battlecry: If you've Excavated twice, transform all enemy minions into 1/1 Murlocs.
+DRG_225	wild	DRAGONS	MINION	RARE	3	1	2	Mech	Sky Claw	Your other Mechs have +1 Attack. Battlecry: Summon two 1/1 Microcopters.
+CFM_905	wild	GANGS	SPELL	EPIC	3				Small-Time Recruits	Draw three 1-Cost minions from your deck.
+WW_337	wild	1892	MINION	LEGENDARY	3	3	4	Undead	Spirit of the Badlands	Battlecry: If your deck started with no duplicates, get  a permanent  Mirage.
+ETC_330	wild	1809	SPELL	LEGENDARY	3				Starlight Groove	Give your hero Divine Shield. For the rest of the game, playing a Holy spell refreshes it.
+OG_310	wild	OG	MINION	RARE	3	4	3		Steward of Darkshire	Whenever you summon a 1-Health minion, give it Divine Shield.
+REV_955	wild	1691	MINION	LEGENDARY	3	3	3		Stewart the Steward	Deathrattle: Give the next Silver Hand Recruit you summon +3/+3 and this Deathrattle.
+AV_343	wild	1626	MINION	EPIC	3	3	1		Stonehearth Vindicator	Battlecry: Draw a spell that costs (3) or less. It costs (0) this turn.
+ONY_020	wild	1626	MINION	COMMON	3	1	5		Stormwind Avenger	After you cast a spell on this minion, it gains +2 Attack.
+EX1_366	wild	EXPERT1	WEAPON	EPIC	3	1	0		Sword of Justice	After you summon a minion, give it +1/+1 and this loses 1_Durability.
+TOY_811	wild	1897	MINION	COMMON	3	3	2	Beast	Tigress Plushy	Miniaturize Rush, Lifesteal, Divine Shield
+TRL_302	wild	TROLL	SPELL	COMMON	3				Time Out!	Your hero is Immune until your next turn.
+RLK_527	wild	1776	MINION	EPIC	3	3	4	Dragon	Timewarden	Battlecry: Until the end of your next turn, Dragons you summon gain Taunt and Divine Shield.
+TOY_882	wild	1897	MINION	RARE	3	2	3		Trinket Artist	Battlecry: Draw a Divine_Shield minion and an Aura.
+BT_018	wild	1414	WEAPON	EPIC	3	3	2		Underlight Angling Rod	After your Hero attacks, add a random Murloc to your hand.
+LOOT_286	wild	LOOTAPALOOZA	WEAPON	RARE	3	2	0		Unidentified Maul	Gains a bonus effect in_your hand.
+VAC_921	wild	1905	WEAPON	COMMON	3	3	2		Volley Maul	After your hero attacks, get a 1-Cost Sunscreen that gives +1/+2.
+GDB_141	wild	1935	MINION	LEGENDARY	3	3	3		Yrel, Beacon of Hope	Rush Deathrattle: Get three different Librams from an older timeline!
+YOG_510	wild	1858	MINION	RARE	4	4	3	Mech	Alarmed Securitybot	Deathrattle: Draw another minion. Set its Attack, Health, and Cost to 5.
+ULD_207	wild	ULDUM	MINION	COMMON	4	4	2	Undead	Ancestral Guardian	Lifesteal Reborn
+BOT_911	wild	BOOMSDAY	MINION	RARE	4	2	4	Mech	Annoy-o-Module	Magnetic Divine Shield Taunt
+ICC_034	wild	ICECROWN	MINION	RARE	4	5	2	Undead	Arrogant Crusader	Deathrattle: If it's your opponent's turn, summon a 2/2 Ghoul.
+TTN_907	wild	1858	MINION	COMMON	4	3	3	Dragon	Astral Serpent	At the end of your turn, if this didn't attack,& draw 2 cards.
+DMF_235	wild	1466	MINION	RARE	4	3	5		Balloon Merchant	Battlecry: Give your Silver Hand Recruits +1 Attack and Divine Shield.
+GIL_634	wild	GILNEAS	MINION	RARE	4	3	4		Bellringer Sentry	Battlecry and Deathrattle: Put a Secret from your deck into the battlefield.
+CS2_092	wild	CORE	SPELL	FREE	4				Blessing of Kings	Give a minion +4/+4. (+4 Attack/+4 Health)
+REV_958	wild	1691	MINION	COMMON	4	2	4		Buffet Biggun	Battlecry: Summon two Silver  Hand Recruits. Infuse (@):  Give them +2 Attack  and Divine Shield.
+LOOT_093	wild	LOOTAPALOOZA	SPELL	EPIC	4				Call to Arms	Recruit 3 minions that  cost (2) or less.
+BAR_902	wild	1525	MINION	LEGENDARY	4	4	3		Cariel Roame	Rush, Divine Shield Whenever this attacks, reduce the Cost of Holy ______spells in your hand by (1).___
+ICC_820	wild	ICECROWN	MINION	COMMON	4	3	2	Undead	Chillblade Champion	Charge Lifesteal
+TTN_908	wild	1810	SPELL	EPIC	4				Crusader Aura	Whenever a friendly minion attacks, give it +2/+1. Lasts @ turns.
+RLK_916	wild	1776	MINION	COMMON	4	4	4	Dragon	Daring Drake	Rush Battlecry: If you're holding a Dragon, gain +1/+1.
+AV_344	wild	1626	SPELL	RARE	4				Dun Baldar Bridge	After you summon a minion, give it +2/+2. Lasts 3 turns.
+SW_305	wild	1578	MINION	EPIC	4	3	5		First Blade of Wrynn	Divine Shield Battlecry: Gain Rush if this has at least 4 Attack.
+TOY_716	wild	1897	SPELL	EPIC	4				Flash Sale	Summon a 1/2 Mech with Divine Shield and Taunt. Give your minions +1/+2.
+DEEP_033	wild	1892	MINION	RARE	4	3	4	Beast	Fossilized Kaleidosaur	Battlecry: Gain two random Bonus Effects. Excavate a treasure.
+VAC_917	wild	1905	MINION	COMMON	4	3	4		Grillmaster	Battlecry: Draw your lowest Cost card. Deathrattle: Draw your highest Cost card.
+CFM_639	wild	GANGS	MINION	RARE	4	4	4		Grimestreet Enforcer	At the end of your turn, give all minions in your hand +1/+1.
+SC_412	wild	1935	MINION	RARE	4	4	4	Mech	Hellion	Your other minions have +1 Attack. (Transforms if you launched a Starship this game.)
+SCH_141	wild	1443	MINION	LEGENDARY	4	3	6		High Abbess Alura	Spellburst: Cast a spell from your deck (targets this if possible).
+MIS_709	wild	1897	SPELL	COMMON	4				Holy Glowsticks	Lifesteal Deal 4 damage to a minion. Costs (1) if you've cast a Holy spell this turn.
+GDB_721	wild	1935	MINION	COMMON	4	4	2		Interstellar Wayfarer	Divine Shield. Battlecry and Deathrattle: Reduce the Cost of your Librams by (1) this game.
+BAR_881	wild	1525	SPELL	COMMON	4				Invigorating Sermon	Give +1/+1 to all minions in your hand, deck, and battlefield.
+ETC_324	wild	1809	MINION	RARE	4	4	3	Beast	Jitterbug	Divine Shield After a friendly character loses_Divine Shield, draw a card.
+TTN_853	wild	1858	SPELL	EPIC	4				Judge Unworthy	Set an enemy minion's Health to 1, then deal 1 damage to all enemies.
+YOG_509	wild	1858	SPELL	RARE	4				Keeper's Strength	Give a friendly minion +2/+2. Deal its Attack damage to all other minions.
+GDB_138	wild	1935	SPELL	EPIC	4				Libram of Divinity	Give a minion +3/+3. If this costs (0), return this to your hand at the end of your turn.
+VAC_919	wild	1905	MINION	RARE	4	2	7		Lifeguard	Taunt  Battlecry: The next spell you cast has Lifesteal.
+ICC_071	wild	ICECROWN	WEAPON	EPIC	4	1	0		Light's Sorrow	After a friendly minion loses Divine Shield, gain +1 Attack.
+DRG_232	wild	DRAGONS	MINION	RARE	4	4	2		Lightforged Zealot	Battlecry: If your deck has no Neutral cards, equip a __4/2_Truesilver_Champion._
+AT_076	wild	TGT	MINION	COMMON	4	3	4	Murloc	Murloc Knight	Inspire: Summon a random Murloc.
+DRG_309	wild	DRAGONS	MINION	LEGENDARY	4	8	8	Dragon	Nozdormu the Timeless	Battlecry: Set each player to 10 Mana Crystals.
+MAW_016	wild	1691	SPELL	RARE	4				Order in the Court	Reorder your deck from  highest Cost to lowest Cost. Draw a card.
+TOY_810	wild	1897	WEAPON	COMMON	4	2	3		Painter's Virtue	Lifesteal After your hero attacks, give minions in your hand +1/+1.
+BOT_436	wild	BOOMSDAY	SPELL	EPIC	4				Prismatic Lens	Draw a minion and a spell from your deck. Swap their Costs.
+TRL_309	wild	TROLL	MINION	RARE	4	0	3	Undead	Spirit of the Tiger	Stealth for 1 turn. After you cast a spell, summon a Tiger with stats equal to its Cost.
+TTN_900	wild	1858	MINION	RARE	4	3	2		Stoneheart King	Deathrattle: Summon a 2/2 Earthen that gains +2/+2 for each other Earthen you've summoned this game.
+DED_501	wild	1578	MINION	COMMON	4	3	4	Beast	Sunwing Squawker	Battlecry: Repeat the last spell you've cast on a __friendly minion on this.
+GIL_817	wild	GILNEAS	MINION	LEGENDARY	4	4	3		The Glass Knight	Divine Shield Whenever you restore Health, gain Divine Shield.
+WORK_001	wild	1905	SPELL	RARE	4				Trust Fall	Discover two minions that cost (5) or less. They gain each other's Attack and Health.
+WORK_003	wild	1905	SPELL	COMMON	4				Vacation Planning	Restore 4 Health. Summon 3 Silver Hand Recruits. Draw 2 cards.
+TRL_545	wild	TROLL	MINION	RARE	4	4	4		Zandalari Templar	Battlecry: If you've restored 10 Health this game, gain +4/+4 and Taunt.@ ({0} left!)@ (Ready!)
+BT_026	wild	1414	MINION	RARE	5	4	6		Aldor Truthseeker	Taunt. Battlecry: Reduce the Cost of your Librams by (2) this game.
+DRG_226	wild	DRAGONS	MINION	COMMON	5	4	6	Dragon	Amber Watcher	Battlecry: Restore 8_Health.
+EX1_355	wild	EXPERT1	SPELL	RARE	5				Blessed Champion	Double a minion's Attack.
+SCH_138	wild	1443	SPELL	RARE	5				Blessing of Authority	Give a minion +8/+8. It_can't attack heroes this turn.
+GVG_063	wild	GVG	MINION	LEGENDARY	5	1	7		Bolvar Fordragon	Whenever a friendly minion dies while this is in your hand, gain +1 Attack.
+ICC_858	wild	ICECROWN	MINION	LEGENDARY	5	1	7	Undead	Bolvar, Fireblood	Divine Shield After a friendly minion loses_Divine Shield, gain +2 Attack.
+BAR_879	wild	1525	MINION	LEGENDARY	5	4	4		Cannonmaster Smythe	Battlecry: Transform your Secrets into 3/3 Soldiers. They transform back when they die.
+DMF_064	wild	1466	MINION	COMMON	5	5	5	Mech	Carousel Gryphon	Divine Shield Corrupt: Gain +3/+3 and_Taunt.
+AV_341	wild	1626	WEAPON	COMMON	5	3	2		Cavalry Horn	Deathrattle: Summon the lowest Cost minion in your hand.
+GVG_062	wild	GVG	MINION	RARE	5	6	3	Mech	Cobalt Guardian	Whenever you summon a Mech, gain Divine Shield.
+TTN_856	wild	1858	MINION	EPIC	5	4	5		Disciple of Amitus	At the end of your turn, summon a 2/2 Earthen that gains +2/+2 for each other Earthen you've summoned this game.
+BRM_018	wild	BRM	MINION	RARE	5	5	5	Dragon	Dragon Consort	Battlecry: The next Dragon you play costs (2) less.
+DAL_147	wild	DALARAN	MINION	EPIC	5	3	5		Dragon Speaker	Battlecry: Give all Dragons in your hand +3/+3.
+REV_961	wild	1691	MINION	EPIC	5	3	4		Elitist Snob	Battlecry: For each Paladin card in your hand, randomly  gain Divine Shield, Lifesteal,  Rush, or Taunt.
+TRL_304	wild	TROLL	WEAPON	RARE	5	3	0		Farraki Battleaxe	Overkill: Give a minion in your hand +2/+2.
+MIS_918	wild	1897	MINION	RARE	5	3	3	Mech	Flickering Lightbot	Gigantify Costs (1) less for each Holy spell you've cast this game.
+GIL_545	wild	GILNEAS	MINION	COMMON	5	3	4	Undead	Ghostly Charger	Divine Shield Rush
+BOT_910	wild	BOOMSDAY	MINION	EPIC	5	3	4		Glowstone Technician	Battlecry: Give all minions in your hand +2/+2.
+ETC_506	wild	1809	SPELL	RARE	5				Harmonic Disco	Discover a 5-Cost minion. Summon it with +1/+1. (Swaps each turn.)
+ETC_329	wild	1809	MINION	LEGENDARY	5	3	3		Kangor, Dancing King	Lifesteal Deathrattle: Swap this with a minion from your hand and give it Lifesteal.
+WW_342	wild	1892	MINION	COMMON	5	1	5		Lawful Longarm	Rush, Lifesteal Battlecry: Gain +1 Attack for each card in your hand.
+LOOT_333	wild	LOOTAPALOOZA	SPELL	EPIC	5				Level Up!	Give your Silver Hand Recruits +2/+2 and_Taunt.
+BT_011	wild	1414	SPELL	COMMON	5				Libram of Justice	Equip a 1/4 weapon. Change the Health of all enemy minions to 1.
+DMF_240	wild	1466	MINION	LEGENDARY	5	5	5	Demon	Lothraxion the Redeemed	Battlecry: For the rest of the game, after you summon a Silver Hand Recruit, give it Divine Shield.
+BOT_537	wild	BOOMSDAY	MINION	COMMON	5	0	5	Mech	Mechano-Egg	Deathrattle: Summon an 8/8 Robosaur.
+AT_079	wild	TGT	MINION	EPIC	5	5	5		Mysterious Challenger	Battlecry: Put one of each Secret from your deck into the battlefield.
+GIL_694	wild	GILNEAS	MINION	LEGENDARY	5	5	5	Undead	Prince Liam	Battlecry: Transform all 1-Cost cards in your deck _into Legendary minions.
+AV_342	wild	1626	SPELL	RARE	5				Protect the Innocent	Summon a 5/5 Defender with Taunt. If your hero was healed this turn, summon another.
+GVG_060	wild	GVG	MINION	EPIC	5	2	5		Quartermaster	Battlecry: Give your Silver Hand Recruits +2/+2.
+EX1_184	wild	EXPERT1	SPELL	RARE	5				Righteousness	Give your minions Divine Shield.
+VAC_923	wild	1905	MINION	LEGENDARY	5	3	8	Elemental	Sanc'Azel	Rush After this attacks, turn into a location.
+YOD_043	wild	1403	MINION	RARE	5	5	6	Dragon	Scalelord	Battlecry: Give your Murlocs Divine Shield.
+BOT_234	wild	BOOMSDAY	SPELL	RARE	5				Shrink Ray	Set the Attack and Health of all minions to 1.
+BRM_001	wild	BRM	SPELL	COMMON	5				Solemn Vigil	Draw 2 cards. Costs (1) less for each minion that died this turn.
+VAC_507	wild	1905	MINION	LEGENDARY	5	2	6		Sunsapper Lynessa	Rogue Tourist Your spells that cost (2) or less cast twice.
+NX2_023	wild	1776	MINION	LEGENDARY	5	4	6	Mech	The Purator	Taunt Battlecry: If your deck has no Neutral cards, draw a minion of each minion type.
+TOY_813	wild	1897	MINION	LEGENDARY	5	3	7		Toy Captain Tarim	Miniaturize Taunt. Battlecry: Set a minion's Attack and Health to this minion's.
+AT_104	wild	TGT	MINION	RARE	5	5	5		Tuskarr Jouster	Battlecry: Reveal a minion in each deck. If yours costs more, restore 7 Health to your hero.
+TTN_855t	wild	1858	SPELL	RARE	5				Tyr's Tears	Resurrect 3 different  minions from your class. Set their stats to 2/2. Forge: Resurrect another.
+DED_500	wild	1578	MINION	RARE	5	2	8	Pirate	Wealth Redistributor	Taunt. Battlecry: Swap the Attack of the highest and lowest Attack minion.
+EX1_384	wild	EXPERT1	SPELL	EPIC	6				Avenging Wrath	Deal 8 damage randomly split among all enemies. @spelldmg
+ICC_245	wild	ICECROWN	MINION	EPIC	6	3	9	Undead	Blackguard	Whenever your hero is healed, deal that much damage to a random enemy minion.
+RLK_927	wild	1776	MINION	EPIC	6	5	5		Blood Crusader	Battlecry: Your next Paladin minion this turn costs  Health instead of Mana.
+GDB_140	wild	1935	SPELL	EPIC	6				Celestial Aura	While you have exactly 1 minion in play, its Attack and Health are 10. Lasts @ turns.
+LOOT_313	wild	LOOTAPALOOZA	MINION	RARE	6	5	5	Beast	Crystal Lion	Divine Shield Costs (1) less for each Silver Hand Recruit you control.
+SCH_139	wild	1443	MINION	EPIC	6	4	5		Devout Pupil	Divine Shield, Taunt Costs (1) less for each spell you've cast on friendly characters this game.
+DMF_238	wild	1466	WEAPON	EPIC	6	3	3		Hammer of the Naaru	Battlecry: Summon a 6/6 Holy Elemental with Taunt.
+SCH_712	wild	1443	MINION	COMMON	6	4	9		Judicious Junior	Lifesteal
+ETC_328	wild	1809	MINION	RARE	6	4	2		Lead Dancer	Deathrattle: Summon a minion from your deck with less Attack than this minion.
+GDB_139	wild	1935	SPELL	RARE	6				Libram of Faith	Summon three 3/3 Draenei with Divine Shield. If this costs (0), give them Rush.
+GDB_144	wild	1935	MINION	LEGENDARY	6	9	9		Lumia	Lifesteal After a hero takes damage, they become Immune for the rest of the turn.
+ULD_143	wild	ULDUM	SPELL	RARE	6				Pharaoh's Blessing	Give a minion +4/+4, Divine Shield, and Taunt.
+VAC_915	wild	1905	SPELL	COMMON	6				Power Spike	Deal 4 damage. Give a random friendly minion +4/+4.
+UNG_015	wild	UNGORO	MINION	LEGENDARY	6	3	7		Sunkeeper Tarim	Taunt Battlecry: Set all other minions' Attack and Health to 3.
+WW_345	wild	1892	SPELL	LEGENDARY	6				The Badlands Bandits	Get eight 3/2 Bandits with Bonus Effects. Any that can't fit in your hand are summoned instead.
+TTN_857	wild	1858	MINION	LEGENDARY	6	4	5		Tyr	Battlecry: Resurrect a 2, 3, and 4-Attack minion from your class.
+LOOT_500	wild	LOOTAPALOOZA	WEAPON	LEGENDARY	6	4	0		Val'anyr	Deathrattle: Give a minion in your hand +4/+2. When it dies, reequip this.
+TOY_880	wild	1897	MINION	RARE	6	3	5		Wind-Up Enforcer	Tradeable Battlecry: Summon @ |4(copy, copies) of this minion. (Trade to upgrade!)
+TRL_305	wild	TROLL	SPELL	EPIC	7				A New Challenger...	Discover a 6-Cost minion. Summon it with Taunt and Divine Shield.
+TTN_858	wild	1858	MINION	LEGENDARY	7	1	8		Amitus, the Peacekeeper	Titan Taunt. Your minions can't take more than 2_damage at a time.
+RLK_919	wild	1776	MINION	LEGENDARY	7	8	8	Dragon	Anachronos	Battlecry: Send all other minions 2 turns into the future.
+SCH_533	wild	1443	SPELL	RARE	7				Commencement	Summon a minion from your deck. Give it Taunt and Divine Shield.
+TOY_808	wild	1897	SPELL	RARE	7				Crafter's Aura	At the end of your turn, summon a random 6-Cost minion. Lasts @ turns.
+REV_950	wild	1691	SPELL	RARE	7				Divine Toll	Shoot 5 rays at random minions. They give friendly minions +2/+2, and deal 2 damage to enemy minions.
+AT_081	wild	TGT	MINION	LEGENDARY	7	3	7		Eadric the Pure	Battlecry: Change all enemy minions' Attack to 1.
+CFM_062	wild	GANGS	MINION	RARE	7	6	6		Grimestreet Protector	Taunt Battlecry: Give adjacent _minions Divine Shield.
+BOT_912	wild	BOOMSDAY	SPELL	LEGENDARY	7				Kangor's Endless Army	Resurrect 3 friendly Mechs. They keep any Magnetic upgrades.
+BT_334	wild	1414	MINION	LEGENDARY	7	4	6		Lady Liadrin	Battlecry: Add a copy of each spell you cast on friendly characters this game to your hand.
+YOP_011	wild	1466	WEAPON	COMMON	7	5	3		Libram of Judgment	Corrupt: Gain Lifesteal.
+DRG_231	wild	DRAGONS	MINION	EPIC	7	7	7		Lightforged Crusader	Battlecry: If your deck has no Neutral cards, add 5 random Paladin cards to your hand.
+WC_034	wild	1525	SPELL	RARE	7				Party Up!	Summon five 2/2 Adventurers with random bonus effects.
+TOY_812	wild	1897	MINION	LEGENDARY	7	4	4		Pipsi Painthoof	Deathrattle: Summon a random Divine Shield, Rush, and Taunt minion from your deck.
+WW_336	wild	1892	SPELL	COMMON	7				Prismatic Beam	Deal 3 damage to all  enemies. Costs (1) less for each enemy minion.
+REV_951	wild	1691	MINION	LEGENDARY	7	7	7		The Countess	Battlecry: If your deck  has no Neutral cards, add  3 Legendary Invitations  to your hand.
+AV_340	wild	1626	MINION	EPIC	8	9	7	Dragon	Brasswing	At the end of your turn, deal 2 damage to all enemies. Honorable Kill: Restore 4 Health to your hero.
+DMF_241	wild	1466	MINION	LEGENDARY	8	7	5		High Exarch Yrel	Battlecry: If your deck has no Neutral cards, gain Rush, Lifesteal, Taunt, and Divine Shield.
+EX1_354	wild	EXPERT1	SPELL	EPIC	8				Lay on Hands	Restore 8 Health. Draw_3 cards.
+AV_206	wild	1626	HERO	LEGENDARY	8	0	30		Lightforged Cariel	Battlecry: Deal 2 damage to all enemies. Equip a 2/5 Immovable Object.
+OG_229	wild	OG	MINION	LEGENDARY	8	8	8	Elemental	Ragnaros, Lightlord	At the end of your turn, restore 8 Health to a damaged friendly character.
+GIL_596	wild	GILNEAS	WEAPON	RARE	8	3	0		Silver Sword	After your hero attacks, give your minions +1/+1.
+AV_339	wild	1626	MINION	RARE	8	8	8		Templar Captain	Rush. After this attacks a minion, summon a 5/5 Defender with Taunt.
+ULD_716	wild	ULDUM	SPELL	EPIC	8				Tip the Scales	Summon 7 Murlocs from your deck.
+SCH_135	wild	1443	MINION	LEGENDARY	8	3	12		Turalyon, the Tenured	Rush. Whenever this attacks a minion, set the defender's Attack and Health to 3.
+ETC_321	wild	1809	MINION	EPIC	9	3	6	Mech	Annoy-o-Troupe	Taunt, Divine Shield Deathrattle: Summon three 1/2 Mechs with Taunt and Divine Shield.
+TID_949	wild	1658	SPELL	EPIC	9				Front Lines	Summon a minion from each player's deck. Repeat until either side of the battlefield is full.
+BT_024	wild	1414	SPELL	EPIC	9				Libram of Hope	Restore 8 Health. Summon an 8/8 Guardian with Taunt and_Divine Shield.
+TID_077	wild	1658	MINION	COMMON	9	5	5	Elemental	Lightray	Taunt Costs (1) less for each Paladin card you've played this game.
+ICC_829	wild	ICECROWN	HERO	LEGENDARY	9	0	30		Uther of the Ebon Blade	Battlecry: Equip a 5/3 Lifesteal weapon.
+LOE_026	wild	LOE	SPELL	RARE	10				Anyfin Can Happen	Summon 7 Murlocs that died this game.
+WW_366	wild	1892	MINION	EPIC	10	4	6	Elemental	Living Horizon	Taunt, Divine Shield Costs (1) less for each other card in your hand.
+DAL_581	wild	DALARAN	MINION	LEGENDARY	10	4	12	Dragon	Nozari	Battlecry: Restore both heroes to full Health.
+VAC_558	wild	1905	SPELL	EPIC	10				Sea Shanty	Summon three 5/5 Pirates. Costs (1) less for each spell you've cast on characters this game.
+TSC_061	wild	1658	SPELL	EPIC	10				The Garden's Grace	Give a minion +4/+4 and Divine Shield. Costs (1) less for each Mana you've spent on Holy spells this game.
+TRL_300	wild	TROLL	MINION	LEGENDARY	25	7	5	Beast	Shirvallah, the Tiger	Divine Shield, Rush, Lifesteal  Costs (1) less for each Mana you've spent on spells.

@@ -1,0 +1,411 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+CORE_EX1_169	std	CORE_MODERN	SPELL	RARE	0				Innervate	Gain 1 Mana Crystal this turn only.
+JAIL_201	std	1988	SPELL	COMMON	0				Secret Ingredient	Choose One - Give your hero +2 Attack this turn; or get a random Druid card.
+MEND_040	std	1980	MINION	COMMON	1	6	6	Beast	Ash Worm	Starts Dormant. When your board is full, awaken.
+CATA_136	std	1980	SPELL	EPIC	1				Azshara's Triumph	Shuffle 5 random minions into your deck that cost (8) or more. Double their stats.
+FIR_908	std	1946	MINION	COMMON	1	1	2	Beast	Charred Chameleon	Battlecry: If you've used your Hero Power this turn, give a friendly minion +1/+2 and Rush.
+CATA_130	std	1980	MINION	COMMON	1	1	1	Beast	Crystalspine Cub	Whenever you spend your last Mana Crystal,& gain +1/+1.
+TLC_235	std	THE_LOST_CITY	SPELL	EPIC	1				Life Cycle	Destroy a minion. Summon a random minion of the same Cost to replace it.
+CORE_AT_037	std	CORE_MODERN	SPELL	COMMON	1				Living Roots	Choose One - Deal 2 damage; or Summon two 1/1 Saplings.
+Core_LOE_115	std	CORE_MODERN	SPELL	COMMON	1				Raven Idol	Choose One - Discover a minion; or Discover a spell.
+TLC_239	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Restore the Wild	Quest: Fill your board on 3 of your turns. Reward: The Everbloom.
+JAIL_202	std	1988	MINION	COMMON	1	1	2	Beast	Spiderling	Your hero has +1 Attack on your turn.
+EDR_273	std	1946	SPELL	RARE	1				Symbiosis	Discover a Choose One card from another class.
+CORE_SW_439	std	CORE_MODERN	MINION	RARE	1	2	1	Beast	Vibrant Squirrel	Deathrattle: Shuffle 4 Acorns into your deck. When drawn, summon a 2/1 Squirrel.
+TIME_701	std	TIME_TRAVEL	SPELL	RARE	1				Waveshaping	Discover a card from your deck. The others get put on the bottom.
+TIME_707	std	TIME_TRAVEL	SPELL	EPIC	2				Alternate Reality	Replace your hand and deck with random Choose One cards from the past. They cost (1) less.
+CORE_ULD_133	std	CORE_MODERN	MINION	EPIC	2	1	4		Crystal Merchant	If you have any unspent Mana at the end of your turn,& draw a card.
+BE_802	std	1994	SPELL	EPIC	2				Deathblossom	Get two 2/1 Plants with "Deathrattle: Summon a 5/5 Bug with Taunt." They cost (2).
+TIME_702	std	TIME_TRAVEL	SPELL	COMMON	2				Ebb and Flow	Deal 3 damage. If you played a minion while holding this, gain 5 Armor.
+BE_801	std	1994	SPELL	COMMON	2				Efflorescence	Draw a different spell. If it's a Nature spell, it casts twice.
+CATA_131	std	1980	MINION	RARE	2	2	2		Felwood Treant	Battlecry: Gain a temporary Mana Crystal. If you spent 4 Mana while holding this, it's ___permanent. ({0} left!)@Battlecry: Gain a temporary Mana Crystal. If you spent 4 Mana while holding this, it's ___permanent. (Ready!)@Battlecry: Gain a temporary Mana Crystal. If you spent 4 Mana while holding this, it's permanent.
+EDR_270	std	1946	SPELL	COMMON	2				Horn of Plenty	Discover a Nature spell. It costs (2) less.
+TIME_730	std	TIME_TRAVEL	MINION	RARE	2	2	3		Kaldorei Cultivator	Battlecry: Discover 2 Beasts. Put them on the bottom of your deck with +5/+5.
+DINO_130	std	THE_LOST_CITY	MINION	COMMON	2	0	2		Longneck Egg	Deathrattle:& Summon a 3/3 Beast. Give your minions +1/+1.
+CORE_CS2_009	std	CORE_MODERN	SPELL	RARE	2				Mark of the Wild	Give a minion Taunt and +2/+3. (+2 Attack/+3 Health)
+CATA_135	std	1980	SPELL	RARE	2				Mossbinding	Summon two 1/2 Golems. Spend all your Mana to give them +1/+1 for each Mana spent.
+JAIL_861	std	1988	SPELL	RARE	2				Noxious Bribe	Discover a Choose One card. It has both effects combined. Give your opponent a plain copy.
+CORE_EX1_160	std	CORE_MODERN	SPELL	COMMON	2				Power of the Wild	Choose One - Give your minions +1/+1; or Summon a 3/2 Panther.
+TLC_232	std	THE_LOST_CITY	SPELL	RARE	2				Ravenous Flock	At the start of your next turn,& summon three 2/1 Hatchlings.
+EDR_843	std	1946	SPELL	EPIC	2				Reforestation	Choose One - Draw a spell; or Draw a minion. (Hold this for @ |4(turn, turns) to do_both!)
+CORE_TRL_240	std	CORE_MODERN	MINION	COMMON	2	2	3		Savage Striker	Battlecry: Deal damage to an enemy minion equal to your hero's Attack.
+JAIL_872	std	1988	MINION	EPIC	2	1	4		Spider Rider	After your hero attacks,& draw a card.
+BE_851	std	1994	MINION	COMMON	2	2	3		Steward of the Vale	Battlecry: Assemble a Beast.
+TLC_231	std	THE_LOST_CITY	SPELL	COMMON	2				Story of Barnabus	Draw a minion. If it has 5 or more Attack, give it +5 Health and gain_5 Armor.
+BE_208	std	1994	SPELL	RARE	2				Titan Sized	Draw a minion. Give Beasts in your hand +2/+2.
+MEND_044	std	1980	LOCATION	EPIC	2	0	2		Tranquil Clearing	Give a minion +2 Health and Taunt. It falls asleep until the end of your next turn.
+JAIL_436	std	1988	SPELL	COMMON	2				Widow's Bite	Give your hero +1 Attack this turn. Gain 1 Armor. Add "Widow's Feast" to your hand.
+CORE_EX1_154	std	CORE_MODERN	SPELL	COMMON	2				Wrath	Choose One - Deal 3 damage to a minion; or 1 damage and draw a card.
+BE_854	std	1994	SPELL	RARE	3				Aetherial Kindling	Deal 3 damage. Summon a random 3-Cost minion.
+JAIL_860	std	1988	MINION	LEGENDARY	3	3	3		Chef Neth'rek	Start of Game: If your deck only has cards that cost (3) or less, set your Mana to 10 after five turns!
+CATA_EVENT_400	std	1941	MINION	EPIC	3	4	3	Undead	Commissary Crook	Prepare Battlecry: Spend all your Mana. Summon a random _minion of that Cost.
+TIME_023	std	TIME_TRAVEL	SPELL	COMMON	3				Contingency	Draw the bottom two cards from your deck.
+EDR_847	std	1946	MINION	RARE	3	3	3		Dreambound Disciple	Battlecry and Deathrattle:& Your next Hero Power costs (0).
+CORE_OG_047	std	CORE_MODERN	SPELL	COMMON	3				Feral Rage	Choose One - Give your hero +4 Attack this turn; or Gain 8 Armor.
+CATA_138	std	1980	SPELL	COMMON	3				Forest's Gift	Give a friendly minion +1/+1 for each minion you control.
+TLC_233	std	THE_LOST_CITY	MINION	RARE	3	2	3		Hatchery Helper	Battlecry:& Give your other minions with 2 or less Attack +1/+1 and Taunt.
+MEND_043	std	1980	SPELL	COMMON	3				Heartroot Stones	Draw a card and gain 3 Armor. If you didn't play a minion last turn, do it again.
+JAIL_866	std	1988	SPELL	RARE	3				Lethal Recipe	Draw 2 minions. If you have 10 or more Mana, give them +3/+3.
+FIR_906	std	1946	SPELL	RARE	3				Overheat	Give your minions +1/+1. Discard a random Nature spell to give them +1/+1 more.
+EDR_848	std	1946	SPELL	RARE	3				Photosynthesis	Restore 6 Health. Get 3 random Druid spells.
+BE_855	std	1994	MINION	COMMON	3	2	3	Beast	Primordial Bear	Battlecry:& Give your hero this minion's Attack this turn.
+TLC_237	std	THE_LOST_CITY	MINION	COMMON	3	0	2		Skyscreamer Eggs	Deathrattle:& Summon four 2/1 Hatchlings.
+JAIL_507	std	1988	MINION	EPIC	3	3	2		Spiteful Chef	Battlecry: Summon a 2-Cost Taunt minion. If you have 10 or more Mana, summon a 6-Cost instead.
+CATA_132	std	1980	MINION	EPIC	4	4	5	Dragon	Broodwatcher	Battlecry: Get two 3/3 Whelps with Taunt. If you spent 8 Mana while holding this, summon them. ({0} left!)@Battlecry: Get two 3/3 Whelps with Taunt. If you spent 8 Mana while holding this, summon them. (Ready!)@Battlecry: Get two 3/3 Whelps with Taunt. If you spent 8 Mana while holding this, summon them.
+TLC_234	std	THE_LOST_CITY	MINION	EPIC	4	5	1		Eternal Bloodpetal	Deathrattle: Summon a 0/1 Eternal Seedling.
+CORE_OG_044	std	CORE_MODERN	MINION	LEGENDARY	4	3	6		Fandral Staghelm	Your Choose One cards and powers have both effects combined.
+BE_859	std	1994	MINION	RARE	4	2	4	Beast	Foraging Slyvern	Taunt Deathrattle:& Draw cards equal to this minion's Attack.
+CORE_LOOT_309	std	CORE_MODERN	SPELL	COMMON	4				Oaken Summons	Gain 6 Armor. Summon a minion from your deck that costs (4) or less.
+DINO_432	std	THE_LOST_CITY	SPELL	RARE	4				Panther Mask	Set a minion's stats to 5/4 and give it Stealth. Draw 2 cards.
+MEND_045	std	1980	MINION	RARE	4	4	4	Dragon	Seeding Dragon	Taunt Deathrattle:& Get a random __Dragon. It costs (2) less.
+END_009	std	TIME_TRAVEL	SPELL	RARE	4				Splintered Reality	Summon two 2/2 Treants. They gain +1/+1 for each friendly Treant that died this game.@ (@)
+JAIL_875	std	1988	WEAPON	LEGENDARY	4	1	4		Staff of Trickery	After your hero attacks, Discover a Druid card. Reduce its Cost by your hero's Attack.
+CATA_134	std	1980	SPELL	RARE	4				Wildwood Circle	Shatter. Summon two  2/2 Treants. Give your minions "Deathrattle:  Summon a 2/2 Treant."@Summon two 2/2 Treants. Give your minions "Deathrattle: __Summon a 2/2 Treant."
+FIR_907	std	1946	LOCATION	LEGENDARY	5	0	3		Amirdrassil	Summon a @-Cost minion. Gain @ Armor. Draw @ |4(card, cards). Refresh @ Mana |4(Crystal, Crystals). (Improves each use!)
+CORE_ONY_018	std	CORE_MODERN	MINION	RARE	5	4	5		Boomkin	Choose One - Restore 8 Health to your hero; or Deal 4 damage.
+BE_850t	std	1994	MINION	EPIC	5	2	5	Beast	Curious Grimlynx	Taunt. Battlecry: Summon a {0}/{1} Beast with Rush. (It has the opposite stats of this minion!)
+TIME_703	std	TIME_TRAVEL	MINION	RARE	5	5	5	Beast	Endangered Dodo	Taunt Battlecry: If you have 10 or less Health, gain +5/+5 and ___summon a copy of this.
+CORE_TSC_650	std	CORE_MODERN	SPELL	COMMON	5				Flipper Friends	Choose One - Summon a 6/6 Orca with Taunt; or six 1/1 Otters with Rush.
+EDR_271	std	1946	MINION	EPIC	5	3	6		Grove Shaper	After you cast a Nature spell, summon a 2/2 Treant with "Deathrattle: Get a random Nature spell."
+EDR_845	std	1946	MINION	LEGENDARY	5	5	6		Hamuul Runetotem	Start of Game: If each spell in your deck is Nature, Imbue your Hero Power. Repeat this  every 3 spells you cast.
+TLC_236	std	THE_LOST_CITY	SPELL	RARE	5				Hybridization	Draw a 1, 2, 3, and 4-Cost minion. Kindred: They cost (1) less.
+JAIL_200	std	1988	SPELL	RARE	5				Infest the Scullery	Summon two random @-Cost minions. (Improved by your hero attacks this game.)
+CATA_133	std	1980	MINION	COMMON	5	4	5	Dragon	Iridescent Flitterwing	Elusive At the end of your turn,& give your other minions +1/+1.
+TIME_211	std	TIME_TRAVEL	MINION	LEGENDARY	5	5	5		Lady Azshara	Fabled. Choose One - Empower Zin-Azshari; or The Well of Eternity. (The __other gets destroyed!)
+TLC_230	std	THE_LOST_CITY	SPELL	COMMON	5				TREEEES!!!	Choose a minion. Summon four 2/2 Treants that attack it.
+EDR_060	std	1946	SPELL	COMMON	5				Ward of Earth	Gain 5 Armor. Summon a random 5-Cost minion and give it Taunt.
+MEND_041	std	1980	MINION	RARE	5	3	7		Wizened Wildspeaker	Taunt Battlecry: If you didn't play a minion last turn, refresh 3 Mana Crystals.
+CORE_SW_429	std	CORE_MODERN	SPELL	COMMON	6				Best in Shell	Tradeable Summon two 2/7 _Turtles with Taunt.
+TIME_033	std	TIME_TRAVEL	MINION	COMMON	6	3	5		Druid of Regrowth	Rewind Battlecry: Cast 2 random Nature spells.
+EDR_272	std	1946	MINION	COMMON	6	6	7	Beast	Evergreen Stag	Elusive Lifesteal Taunt
+BE_856	std	1994	MINION	LEGENDARY	6	4	6		Freya, Emerald Architect	Battlecry: Double the stats of all Beasts in your hand and deck.
+TIME_705	std	TIME_TRAVEL	MINION	LEGENDARY	6	4	7		Krona, Keeper of Eons	Taunt Battlecry: Set the Costs of the bottom 5 cards of your deck to (1).
+CORE_CATA_006	std	CORE_MODERN	MINION	LEGENDARY	6	4	3	Beast	Ulfar	Battlecry: Give your other minions "Deathrattle: Summon a minion with this minion's Cost."
+CATA_139	std	1980	MINION	LEGENDARY	6	0	5		Wickerfang	Colossal +4 After one of Wickerfang's Legs gains stats, this gains them too.
+MEND_046	std	1980	MINION	LEGENDARY	7	4	4		Bashana Runetotem	Battlecry: Get three 2/2 Treants. Carve 12 Mana worth of Nature spells into them.
+TSC_026	std	1658	MINION	LEGENDARY	7	6	5	Beast	Colaque	Colossal +1  Immune while you control Colaque's Shell.
+DEEP_028	std	1892	SPELL	COMMON	7				Crystal Cluster	Gain three empty Mana Crystals. Any that can't fit summon a 3/7 Elemental with Taunt.
+ETC_373	std	1809	SPELL	RARE	7				Drum Circle	Choose One - Summon five 2/2 Treants; or Give your minions +2/+4 and Taunt.
+TIME_704	std	TIME_TRAVEL	MINION	EPIC	7	6	6		Highborne Mentor	Battlecry: Get a 2/2 Pupil. Discover a spell that costs (7) or more from the past to teach it.
+TSC_656	std	1658	SPELL	COMMON	7				Miracle Growth	Draw 3 cards. Summon a Plant with Taunt and stats equal to your hand size.
+ONY_021	std	1626	SPELL	COMMON	7				Scale of Onyxia	Fill your board with 2/1 Whelps with Rush.
+CORE_RLK_657	std	CORE_MODERN	MINION	EPIC	7	6	6	Undead	Underking	Rush Battlecry and Deathrattle:& Gain 6 Armor.
+BE_852	std	1994	MINION	LEGENDARY	8	6	6		Ammunae	Battlecry: For the rest of the game, after you play a Deathrattle minion, summon a copy of it.
+CATA_140	std	1980	MINION	LEGENDARY	8	4	12	Dragon	Merithra of the Dream	Battlecry: Fill your hand with random Dragons. If you spent 25 Mana while holding this, they cost (1). ({0} left!)@Battlecry: Fill your hand with random Dragons. If you spent 25 Mana while holding this, they cost (1). (Ready!)@Battlecry: Fill your hand with random Dragons. If you spent 25 Mana while holding this, they cost (1).
+DINO_421	std	THE_LOST_CITY	MINION	RARE	8	8	8	Beast	Seismopod	Taunt, Elusive Deathrattle:& Give all minions in your hand and deck +3/+3.
+MEND_042	std	1980	SPELL	EPIC	9				Lifebloom	Restore 8 Health to all friendly characters. Summon two random 8-Cost minions.
+TLC_257	std	THE_LOST_CITY	MINION	LEGENDARY	9	5	5		Loh, the Living Legend	Battlecry:& Your minions cost (5) this game.
+EDR_209	std	1946	MINION	LEGENDARY	10	5	8		Forest Lord Cenarius	Choose Thrice - Give your other minions +1/+3; or Summon a 5/5 Ancient with Taunt.
+SCH_609	std	1443	SPELL	EPIC	10				Survival of the Fittest	Give +4/+4 to all minions in your hand, deck, and battlefield.
+TSC_654	wild	1658	SPELL	RARE	0				Aquatic Form	Dredge. If you have the Mana to play the card this turn, draw it.
+SC_755	wild	1935	SPELL	COMMON	0				Construct Pylons	Your next Protoss card this turn costs (2) less.
+DRG_315	wild	DRAGONS	SPELL	EPIC	0				Embiggen	Give all minions in your deck +2/+2. They cost (1) more (up to 10).
+YOG_529	wild	1858	SPELL	RARE	0				Forbidden Fruit	Spend all your Mana. Choose One - Gain that much Attack this turn; or twice as much Armor.
+SCH_427	wild	1443	SPELL	COMMON	0				Lightning Bloom	Refresh 2 Mana Crystals. Overload: (2)
+HERO_06	wild	CORE	HERO	FREE	0	0	30		Malfurion Stormrage	
+CS2_008	wild	CORE	SPELL	FREE	0				Moonfire	Deal 1 damage. @spelldmg
+TRL_243	wild	TROLL	SPELL	COMMON	0				Pounce	Give your hero +2_Attack this turn.
+DAL_354	wild	DALARAN	MINION	COMMON	1	2	1		Acornbearer	Deathrattle: Add two 1/1 Squirrels to your hand.
+GDB_852	wild	1935	SPELL	COMMON	1				Arkonite Revelation	Draw a card. If it's a spell, it costs (1) less.
+TSC_927	wild	1658	SPELL	COMMON	1				Azsharan Gardens	Give all minions in your hand +1/+1. Put a 'Sunken Gardens' on the bottom of your deck.
+LOOT_047	wild	LOOTAPALOOZA	SPELL	COMMON	1				Barkskin	Give a minion +3 Health. Gain 3 Armor.
+BOT_054	wild	BOOMSDAY	SPELL	COMMON	1				Biology Project	Each player gains 2_Mana Crystals.
+TSC_653	wild	1658	MINION	EPIC	1	1	3	Beast	Bottomfeeder	Deathrattle: Add a Bottomfeeder to the bottom of your deck with permanent +2/+2.
+WW_818	wild	1892	SPELL	RARE	1				Cactus Construct	Discover a 2-Cost minion. Summon a 1/2 copy of it.
+CS2_005	wild	CORE	SPELL	FREE	1				Claw	Give your hero +2_Attack this turn. Gain 2 Armor.
+DAL_350	wild	DALARAN	SPELL	COMMON	1				Crystal Power	Choose One - Deal 2 damage to a minion; or_Restore 5 Health. @spelldmg
+TSC_657	wild	1658	MINION	RARE	1	4	4	Naga	Dozing Kelpkeeper	Rush. Starts Dormant. After you've cast 5 Mana _worth of spells, awaken.
+DED_001	wild	1578	MINION	COMMON	1	1	1		Druid of the Reef	Choose One - Transform into a 3/1 Shark with Rush; or a 1/3 Turtle with Taunt.
+KAR_300	wild	KARA	MINION	COMMON	1	2	2	Beast	Enchanted Raven	
+BOT_444	wild	BOOMSDAY	SPELL	LEGENDARY	1				Floop's Glorious Gloop	Whenever a minion dies this turn, gain 1 Mana Crystal this turn only.
+OG_051	wild	OG	MINION	EPIC	1	1	1		Forbidden Ancient	Battlecry: Spend all your Mana. Gain +1/+1 for each Mana spent.
+TTN_950	wild	1858	SPELL	COMMON	1				Forest Seedlings	Summon two 1/1 Saplings. (Blossoms in @ |4(turn, turns).)
+ETC_382	wild	1809	MINION	EPIC	1	1	2	Beast	Free Spirit	Battlecry and Deathrattle: Your Hero Power gains 1 more Armor this game.
+TOY_803	wild	1897	MINION	EPIC	1	1	1		Jade Display	Deathrattle: Your Jade Displays have +1/+1 this game. Shuffle 2 of them into your deck.
+CFM_602	wild	GANGS	SPELL	RARE	1				Jade Idol	Choose One - Summon a{1} {0} Jade Golem; or Shuffle 3 copies of this card into your deck.@Choose One - Summon a Jade Golem; or Shuffle 3 copies of this card into your deck.
+UNG_116	wild	UNGORO	SPELL	LEGENDARY	1				Jungle Giants	Quest: Summon 4 minions with 5 or more Attack. Reward: Barnabus.
+LOOT_051	wild	LOOTAPALOOZA	SPELL	RARE	1				Lesser Jasper Spellstone	Deal 2 damage to a minion. @(Gain 3 Armor to upgrade.) @spelldmg
+RLK_650	wild	1776	MINION	COMMON	1	1	1	Undead	Lingering Zombie	Deathrattle: Summon a 1/1 Disarmed Zombie with "Deathrattle: Summon a 1/1 Zombie."
+SW_428	wild	1578	SPELL	LEGENDARY	1				Lost in the Park	Questline: Gain 4 Attack with your hero. Reward: Gain 5 Armor.
+CFM_614	wild	GANGS	SPELL	COMMON	1				Mark of the Lotus	Give your minions +1/+1.
+TID_001	wild	1658	SPELL	COMMON	1				Moonbeam	Deal 1 damage to an enemy, twice.
+EX1_161	wild	HOF	SPELL	COMMON	1				Naturalize	Destroy a minion. Your opponent draws 2_cards.
+SCH_333	wild	1443	SPELL	COMMON	1				Nature Studies	Discover a spell. Your next one costs (1) less.
+SCH_606	wild	1443	SPELL	RARE	1				Partner Assignment	Add a random 2-Cost and 3-Cost Beast to_your hand.
+ETC_375	wild	1809	MINION	COMMON	1	1	1		Peaceful Piper	Choose One - Draw a Beast; or Discover one.
+REV_313	wild	1691	SPELL	COMMON	1				Planted Evidence	Discover a spell. It costs (2) less this turn.
+EX1_578	wild	EXPERT1	SPELL	RARE	1				Savagery	Deal damage equal to your hero's Attack to a minion. @spelldmg
+DRG_317	wild	DRAGONS	SPELL	EPIC	1				Secure the Deck	Sidequest: Attack twice with your hero. Reward: Add 3 'Claw' spells to your hand.
+SW_422	wild	1578	SPELL	COMMON	1				Sow the Soil	Choose One - Give your minions +1 Attack; or_ Summon a 2/2 Treant.
+TRL_223	wild	TROLL	MINION	RARE	1	0	3	Undead	Spirit of the Raptor	Stealth for 1 turn. After your hero attacks and __kills a minion, draw a card.__
+DRG_051	wild	DRAGONS	SPELL	COMMON	1				Strength in Numbers	Sidequest: Spend 10 Mana on minions. Reward: Summon a minion from your deck.
+DRG_311	wild	DRAGONS	SPELL	RARE	1				Treenforcements	Choose One - Give a minion +2 Health and Taunt; or Summon a 2/2 Treant.
+ULD_131	wild	ULDUM	SPELL	LEGENDARY	1				Untapped Potential	Quest: End 4 turns with any unspent Mana. Reward: Ossirian Tear.
+RLK_655	wild	1776	SPELL	EPIC	1				Wither	Choose a minion. Each friendly Undead steals 1 Attack and Health from it.
+ULD_136	wild	ULDUM	SPELL	COMMON	1				Worthy Expedition	Discover a Choose One card.
+GVG_030	wild	GVG	MINION	COMMON	2	2	2	Mech	Anodized Robo Cub	Taunt. Choose One - +1 Attack; or +1 Health.
+GDB_851	wild	1935	SPELL	RARE	2				Astral Phaser	Choose One - Deal 2 damage to two random enemy minions; or Make one Dormant for 2 turns.
+MAW_025	wild	1691	MINION	COMMON	2	1	3		Attorney-at-Maw	Choose One - Silence a minion; or Give a minion Immune this turn.
+TOY_851	wild	1897	SPELL	COMMON	2				Bottomless Toy Chest	Discover a card from your deck. If you have Spell Damage, copy it.
+DRG_318	wild	DRAGONS	SPELL	RARE	2				Breath of Dreams	Draw a card. If you're holding a Dragon, gain an empty Mana Crystal.
+AV_295	wild	1626	SPELL	EPIC	2				Capture Coldtooth Mine	Choose One - Draw your lowest Cost card; or Draw your highest Cost card.
+RLK_656	wild	1776	SPELL	RARE	2				Chitinous Plating	Gain 4 Armor. At the start of your next turn, gain 4 more.
+AV_294	wild	1626	MINION	COMMON	2	2	3	Beast	Clawfury Adept	Battlecry: Give all other friendly characters +1 Attack this turn.
+SW_437	wild	1578	SPELL	EPIC	2				Composting	Give your minions "Deathrattle: Draw __a card."
+AT_038	wild	TGT	MINION	RARE	2	2	3		Darnassus Aspirant	Battlecry: Gain an empty Mana Crystal. Deathrattle: Lose a Mana Crystal.
+BOT_419	wild	BOOMSDAY	MINION	RARE	2	2	3		Dendrologist	Battlecry: If you control a Treant, Discover a spell.
+WW_821	wild	1892	SPELL	EPIC	2				Dragon Tales	Choose One - Get two random Dragons that cost (5) or less; or Get two that cost more than (5).
+DAL_733	wild	DALARAN	SPELL	RARE	2				Dreamway Guardians	Summon two 1/2 Dryads with Lifesteal.
+AT_042	wild	TGT	MINION	COMMON	2	2	1		Druid of the Saber	Choose One - Transform into a 2/1 with Charge; or a 3/2 with Stealth.
+ICC_051	wild	ICECROWN	MINION	RARE	2	1	2		Druid of the Swarm	Choose One - Transform into a 1/2 with Poisonous; or a 1/5 with Taunt.
+UNG_108	wild	UNGORO	SPELL	RARE	2				Earthen Scales	Give a friendly minion +1/+1, then gain Armor equal to its Attack.
+TTN_951	wild	1858	SPELL	RARE	2				Embrace of Nature	Draw a Choose_One card. Forge: It has both effects combined.
+SCH_242	wild	1443	MINION	COMMON	2	1	1		Gibberling	Spellburst: Summon a Gibberling.
+ETC_385	wild	1809	MINION	RARE	2	2	1	Beast	Groovy Cat	Battlecry and Deathrattle: Your Hero Power gives your hero 1 more Attack this game.
+DMF_075	wild	1466	SPELL	EPIC	2				Guess the Weight	Draw a card. Guess if your next card costs more or less to draw it.
+WORK_024	wild	1905	SPELL	RARE	2				Handle with Bear	Get two 3/3 Bears with Taunt. Each turn they are in your hand, they gain +1/+1.
+ETC_379	wild	1809	SPELL	COMMON	2				Harmonic Mood	Give your hero +2 Attack this turn. Gain 4 Armor. (Swaps each turn.)
+BT_132	wild	1414	SPELL	RARE	2				Ironbark	Give a minion +1/+3 and Taunt. Costs (0) if you have at least 7 Mana Crystals.
+DED_003	wild	1578	MINION	RARE	2	2	1	Pirate	Jerry Rig Carpenter	Battlecry: Draw a Choose One spell and split it.
+DAL_732	wild	DALARAN	MINION	LEGENDARY	2	2	3		Keeper Stalladris	After you cast a Choose One spell, add copies of both choices_to_your_hand.
+TTN_955	wild	1858	SPELL	COMMON	2				Lifebinder's Gift	Choose One - Get 2 random Nature spells; or Reduce the Cost of spells in your hand by (1).
+BAR_536	wild	1525	SPELL	RARE	2				Living Seed (Rank 1)	Draw a Beast. Reduce its Cost by (1). (Upgrades when you have 5 Mana.)
+DMF_057	wild	1466	SPELL	COMMON	2				Lunar Eclipse	Deal 3 damage to a minion. Your next spell this turn costs (2) less.
+TOY_850	wild	1897	LOCATION	COMMON	2	0	3		Magical Dollhouse	Gain Spell Damage +1 this turn only.
+OG_048	wild	OG	SPELL	COMMON	2				Mark of Y'Shaarj	Give a minion +2/+2. If it's a Beast, draw a card.
+BAR_549	wild	1525	SPELL	RARE	2				Mark of the Spikeshell	Give a minion +2/+2. If it has Taunt, add a copy of it to your hand.
+DED_002	wild	1578	SPELL	RARE	2				Moonlit Guidance	Discover a copy of a card in your deck. If you play it this turn, draw the original.
+REV_307	wild	1691	SPELL	COMMON	2				Natural Causes	Deal 2 damage. Summon a 2/2 Treant.
+RLK_956	wild	1776	MINION	COMMON	2	2	3	Undead	Nerubian Flyer	Battlecry: If a friendly Undead died after your last turn, summon a 2/2 Nerubian.
+JAM_026	wild	1809	MINION	COMMON	2	2	3		Popular Pixie	Choose One - Refresh your Hero Power; or Your next one costs (0).
+NX2_012	wild	1776	SPELL	RARE	2				Rake	Give your hero +2 Attack this turn. Deal damage equal to your hero's Attack to a minion.
+BAR_537	wild	1525	MINION	RARE	2	2	3	Quilboar	Razormane Battleguard	The first Taunt minion you_play each turn costs_(2) less.
+WW_823	wild	1892	SPELL	COMMON	2				Rehydrate	Restore 7 Health. Quickdraw: Refresh 2 Mana Crystals.
+YOD_001	wild	1403	SPELL	COMMON	2				Rising Winds	Twinspell Choose One - Draw a card; or Summon a 3/2_Eagle.
+GDB_103	wild	1935	MINION	COMMON	2	1	4		Sha'tari Cloakfield	Elusive. Your first spell each turn costs (1) less. Starship Piece
+DRG_312	wild	DRAGONS	MINION	COMMON	2	1	1		Shrubadier	Battlecry: Summon a 2/2_Treant.
+DMF_058	wild	1466	SPELL	COMMON	2				Solar Eclipse	The next spell you cast this turn casts twice.
+TID_000	wild	1658	MINION	RARE	2	2	2	Elemental	Spirit of the Tides	If you have any unspent Mana at the end of _your turn, gain +1/+2.
+WW_819	wild	1892	MINION	RARE	2	2	1	Dragon	Splish-Splash Whelp	Battlecry: If you're holding a Dragon, gain an empty Mana Crystal.
+YOD_040	wild	1403	MINION	RARE	2	2	3	Beast	Steel Beetle	Battlecry: If you're holding a spell that costs (5) or more, gain 5 Armor.
+BAR_533	wild	1525	SPELL	COMMON	2				Thorngrowth Sentries	Summon two 1/2 Turtles with Taunt.
+UNG_078	wild	UNGORO	MINION	COMMON	2	2	2		Tortollan Forager	Battlecry: Add a random minion with 5 or more Attack to your hand.
+VAC_508	wild	1905	SPELL	COMMON	2				Trail Mix	Gain 2 Mana Crystals next turn only.
+SW_436	wild	1578	MINION	COMMON	2	1	4	Beast	Wickerclaw	After your hero gains Attack, this minion gains +2 Attack.
+TOY_802	wild	1897	MINION	RARE	2	2	1		Wind-Up Sapling	Tradeable Battlecry: Refresh @ Mana |4(Crystal, Crystals). (Trade to upgrade!)
+YOG_403	wild	1858	MINION	COMMON	3	2	2		Aerosoilizer	Battlecry and Deathrattle: Summon a 2/2 Treant.
+BT_136	wild	1414	MINION	LEGENDARY	3	3	4		Archspore Msshi'fn	Taunt Deathrattle: Shuffle 'Msshi'fn Prime' into your deck.
+ULD_134	wild	ULDUM	SPELL	COMMON	3				BEEEES!!!	Choose a minion. Summon four 1/1 Bees that attack it.
+DAL_351	wild	DALARAN	SPELL	COMMON	3				Blessing of the Ancients	Twinspell Give your minions +1/+1.
+BT_134	wild	1414	SPELL	COMMON	3				Bogbeam	Deal 3 damage to_a minion. Costs (0) if you have at least 7 Mana Crystals.
+CFM_617	wild	GANGS	MINION	RARE	3	3	3		Celestial Dreamer	Battlecry: If you control a minion with 5 or more Attack, gain +2/+2.
+TTN_927	wild	1858	MINION	RARE	3	3	4		Conservator Nymph	Battlecry: Transform a friendly Treant into a 5/5 Ancient with Taunt.
+YOG_528	wild	1858	MINION	RARE	3	3	3		Contaminated Lasher	Battlecry: If you've cast 5 or more spells this game, _refresh 4 Mana Crystals.@ ({0} left!)@ (Ready!)
+ICC_808	wild	ICECROWN	MINION	COMMON	3	1	6	Undead	Crypt Lord	Taunt After you summon a minion,  gain +1 Health.
+YOP_025	wild	1466	MINION	COMMON	3	3	4	Dragon	Dreaming Drake	Taunt Corrupt: Gain +2/+2.
+BRM_010	wild	BRM	MINION	COMMON	3	2	2		Druid of the Flame	Choose One - Transform into a 5/2 minion; or a 2/5 minion.
+GIL_188	wild	GILNEAS	MINION	COMMON	3	2	2		Druid of the Scythe	Choose One - Transform into a 4/2 with Rush; or a 2/4 with Taunt.
+UNG_109	wild	UNGORO	MINION	COMMON	3	5	1	Beast	Elder Longneck	Battlecry: If you're holding a minion with 5 or more Attack, Adapt.
+TOY_805	wild	1897	SPELL	EPIC	3				Ensmallen	Reduce the Cost and Attack of minions in your deck by (1).
+UNG_103	wild	UNGORO	SPELL	RARE	3				Evolving Spores	Adapt your minions.
+GDB_856	wild	1935	MINION	LEGENDARY	3	3	3		Exarch Othaar	Battlecry: If you're building a Starship, get 3 different Arcane spells and reduce their Costs by (2).
+DMF_061	wild	1466	MINION	COMMON	3	2	2		Faire Arborist	Choose One - Draw a card; or Summon a 2/2 Treant. Corrupt: Do both.
+WC_004	wild	1525	MINION	COMMON	3	4	3		Fangbound Druid	Taunt Deathrattle: Reduce the Cost of a Beast in your hand by (2).
+GIL_637	wild	GILNEAS	SPELL	COMMON	3				Ferocious Howl	Draw a card. Gain 1 Armor for each card in your hand.
+TTN_930	wild	1858	SPELL	RARE	3				Frost Lotus Seedling	Draw 1 card. Gain 5 Armor. (Blossoms in @ |4(turn, turns).)
+AV_360	wild	1626	SPELL	RARE	3				Frostwolf Kennels	At the end of your turn, summon a 2/2 Wolf with Stealth. Lasts 3 turns.
+BT_128	wild	1414	SPELL	RARE	3				Fungal Fortunes	Draw 3 cards. Discard any minions drawn.
+ICC_079	wild	ICECROWN	SPELL	COMMON	3				Gnash	Give your hero +3_Attack this turn. Gain 3 Armor.
+LOOT_351	wild	LOOTAPALOOZA	MINION	RARE	3	3	1		Greedy Sprite	Deathrattle: Gain an empty Mana Crystal.
+GVG_032	wild	GVG	MINION	RARE	3	2	4		Grove Tender	Choose One - Give each player a Mana Crystal; or Each player draws a card.
+BAR_720	wild	1525	MINION	LEGENDARY	3	2	4		Guff Runetotem	After you cast a Nature spell, give another friendly minion +2/+2.
+CS2_007	wild	CORE	SPELL	FREE	3				Healing Touch	Restore 8 Health.
+AV_292	wild	1626	SPELL	COMMON	3				Heart of the Wild	Give a minion +2/+2, then give your Beasts +1/+1.
+REV_333	wild	1691	LOCATION	RARE	3	0	2		Hedge Maze	Trigger a friendly minion's Deathrattle.
+TID_002	wild	1658	MINION	COMMON	3	3	3	Naga	Herald of Nature	Battlecry: If you've cast a Nature spell while holding this, give your other minions +1/+1.
+VAC_517	wild	1905	LOCATION	RARE	3	0	3		Hiking Trail	Discover a Taunt minion. After you gain Armor, reopen this.
+BT_127	wild	1414	MINION	COMMON	3	3	3	Demon	Imprisoned Satyr	Dormant for 2 turns. When this awakens, reduce the Cost of a random minion in your hand by (5).
+MAW_026	wild	1691	SPELL	RARE	3				Incarceration	Choose a minion. It goes Dormant for 3 turns.
+CFM_713	wild	GANGS	SPELL	COMMON	3				Jade Blossom	Summon a{1} {0} Jade Golem. Gain an empty Mana Crystal.@Summon a Jade Golem. Gain an empty Mana Crystal.
+DMF_733	wild	1466	MINION	LEGENDARY	3	2	2		Kiri, Chosen of Elune	Battlecry: Add a Solar Eclipse and Lunar Eclipse to your hand.
+BOT_420	wild	BOOMSDAY	SPELL	COMMON	3				Landscaping	Summon two 2/2 Treants.
+DAL_355	wild	DALARAN	MINION	RARE	3	2	5		Lifeweaver	Whenever you restore Health, add a random Druid spell to your hand.
+EX1_155	wild	EXPERT1	SPELL	COMMON	3				Mark of Nature	Choose One - Give a minion +4 Attack; or +4 Health and Taunt.
+DMF_730	wild	1466	SPELL	RARE	3				Moontouched Amulet	Give your hero +4 Attack this turn. Corrupt: And gain 6 Armor.
+LOE_050	wild	LOE	MINION	COMMON	3	3	2	Beast	Mounted Raptor	Deathrattle: Summon a random 1-Cost minion.
+AT_044	wild	TGT	SPELL	EPIC	3				Mulch	Destroy a minion. Add a random minion to your opponent's hand.
+VAC_949	wild	1905	SPELL	EPIC	3				New Heights	Increase your maximum Mana by 3 and gain an empty Mana Crystal.
+SW_419	wild	1578	MINION	EPIC	3	2	4		Oracle of Elune	After you play a minion that costs (2) or less, summon a copy of it.
+MIS_301	wild	1897	SPELL	RARE	3				Overgrown Beanstalk	Summon a 2/2 Treant. Draw a card for each Treant you control.
+AV_210	wild	1626	MINION	RARE	3	3	4		Pathmaker	Battlecry: Cast the other choice from the last Choose One spell you've cast. @Battlecry: {0}
+CFM_616	wild	GANGS	SPELL	EPIC	3				Pilfered Power	Gain an empty Mana Crystal for each friendly minion.
+REV_336	wild	1691	SPELL	RARE	3				Plot of Sin	Summon two 2/2  Treants. Infuse (@): Two  5/5 Ancients instead.
+AV_296	wild	1626	MINION	RARE	3	2	4		Pride Seeker	Battlecry: Your next Choose One card costs (2) less.
+CS2_011	wild	CORE	SPELL	FREE	3				Savage Roar	Give your characters +2_Attack this turn.
+TSC_651	wild	1658	SPELL	EPIC	3				Seaweed Strike	Deal 4 damage to a minion. If you played a Naga while holding this, also give your hero +4 Attack this turn.
+MIS_300	wild	1897	MINION	COMMON	3	2	4	Beast	Snuggle Teddy	Gigantify Elusive, Lifesteal, Taunt
+EX1_158	wild	EXPERT1	SPELL	COMMON	3				Soul of the Forest	Give your minions "Deathrattle: Summon a 2/2 Treant."
+GDB_108	wild	1935	MINION	RARE	3	3	3		Starlight Reactor	After you cast an Arcane spell, recast it (targets chosen randomly). Starship Piece
+CS2_012	wild	CORE	SPELL	FREE	3				Swipe	Deal 4 damage to an enemy and 1 damage to all other enemies. @spelldmg
+WW_816	wild	1892	SPELL	COMMON	3				Take to the Skies	Draw two Dragons. Give them +1/+1.
+VAC_518	wild	1905	MINION	COMMON	3	1	5		Tortollan Traveler	Taunt Deathrattle: Draw another Taunt minion. Reduce its Cost by (2).
+DEEP_029	wild	1892	MINION	COMMON	3	3	2		Trogg Gemtosser	Finale: Deal 1 damage to a random enemy for each of your Mana Crystals.
+TRL_343	wild	TROLL	MINION	LEGENDARY	3	1	2		Wardruid Loti	Choose One - Transform into one of Loti's four dinosaur forms.
+CS2_013	wild	CORE	SPELL	FREE	3				Wild Growth	Gain an empty Mana Crystal.
+GIL_571	wild	GILNEAS	SPELL	RARE	3				Witching Hour	Summon a random friendly Beast that died this game.
+LOOT_056	wild	LOOTAPALOOZA	MINION	EPIC	4	3	5	Beast	Astral Tiger	Deathrattle: Shuffle a  copy of this minion into_your_deck.
+EX1_570	wild	EXPERT1	SPELL	RARE	4				Bite	Give your hero +4_Attack this turn. Gain 4 Armor.
+LOOT_054	wild	LOOTAPALOOZA	SPELL	EPIC	4				Branching Paths	Choose Twice - Draw a card; Give your minions  +1 Attack; Gain 6 Armor.
+TOY_801	wild	1897	MINION	RARE	4	3	5	Dragon	Chia Drake	Miniaturize Choose One - Gain Spell Damage +1; or Draw a spell.
+WW_826	wild	1892	MINION	RARE	4	3	5	Dragon	Desert Nestmatron	Taunt. Battlecry: If you're holding a Dragon, refresh 4 Mana Crystals.
+MAW_024	wild	1691	SPELL	RARE	4				Dew Process	For the rest of the game, players draw an extra card at the start of their turn.
+AV_211	wild	1626	MINION	COMMON	4	4	4	Beast	Dire Frostwolf	Stealth Deathrattle: Summon a 2/2 Wolf with Stealth.
+TTN_503	wild	1858	MINION	EPIC	4	4	4		Disciple of Eonar	Battlecry: Your next  Choose One card or power has both effects combined.
+GDB_883	wild	1935	SPELL	COMMON	4				Distress Signal	Summon two random 2-Cost minions. Refresh 2 Mana Crystals.
+BOT_434	wild	BOOMSDAY	MINION	LEGENDARY	4	3	4		Flobbidinous Floop	While in your hand, this is a 3/4 copy of the last minion you played.
+GIL_833	wild	GILNEAS	MINION	RARE	4	1	6		Forest Guide	At the end of your turn, both players draw a card.
+ULD_137	wild	ULDUM	MINION	RARE	4	2	3		Garden Gnome	Battlecry: If you're holding a spell that costs (5) or more, summon two 2/2 Treants.
+BT_129	wild	1414	SPELL	RARE	4				Germination	Summon a copy of a friendly minion. Give the copy Taunt.
+DEEP_027	wild	1892	MINION	RARE	4	6	8	Elemental	Gloomstone Guardian	Taunt. Choose One - Discard 2 cards; or Destroy one of your Mana Crystals. Forge: Do NEITHER.
+SCH_613	wild	1443	MINION	RARE	4	4	5		Groundskeeper	Taunt Battlecry: If you're holding a spell that costs (5) or more, restore 5 Health.
+LOOT_048	wild	LOOTAPALOOZA	MINION	COMMON	4	3	6		Ironwood Golem	Taunt Can only attack if you have 3 or more Armor.
+BOT_404	wild	BOOMSDAY	SPELL	EPIC	4				Juicy Psychmelon	Draw a 7, 8, 9, and 10-Cost minion  from your deck.
+LOE_051	wild	LOE	MINION	RARE	4	4	4		Jungle Moonkin	Both players have Spell Damage +2.
+EX1_166	wild	EXPERT1	MINION	RARE	4	2	4		Keeper of the Grove	Choose One - Deal_2_damage; or Silence a minion.
+SW_432	wild	1578	SPELL	RARE	4				Kodo Mount	Give a minion +4/+2 and Rush. When it dies, summon a Kodo.
+TRL_254	wild	TROLL	SPELL	RARE	4				Mark of the Loa	Choose One - Give a minion +2/+4 and Taunt; or Summon two 3/2 Raptors.
+OG_202	wild	OG	MINION	RARE	4	3	4		Mire Keeper	Choose One - Summon a 2/2 Slime; or Gain an empty Mana Crystal.
+WORK_025	wild	1905	MINION	RARE	4	2	1	Beast	Number Cruncher	Rush, Taunt Choose Thrice - Gain +2 Attack; or +2 Health.
+BT_130	wild	1414	SPELL	COMMON	4				Overgrowth	Gain two empty Mana_Crystals.
+SW_431	wild	1578	MINION	RARE	4	4	4	Beast	Park Panther	Rush. Whenever this attacks, give your hero +3 Attack this turn.
+BAR_540	wild	1525	MINION	LEGENDARY	4	3	4	Quilboar	Plaguemaw the Rotting	After a friendly minion with  Taunt dies, summon a new _copy of it without Taunt.
+FP1_019	wild	NAXX	SPELL	COMMON	4				Poison Seeds	Destroy all minions and summon 2/2 Treants to replace them.
+TRL_244	wild	TROLL	SPELL	RARE	4				Predatory Instincts	Draw a Beast from your deck. Double its Health.
+BAR_534	wild	1525	SPELL	COMMON	4				Pride's Fury	Give your minions +1/+3.
+ONY_019	wild	1626	MINION	RARE	4	3	4		Raid Negotiator	Battlecry: Discover a Choose One card. It has both effects combined.
+ETC_387	wild	1809	SPELL	LEGENDARY	4				Rhythm and Roots	Choose One (Secretly) - Summon three 5/5 Ancients in 2 turns; or 8/8 Giants in 4 turns.
+UNG_101	wild	UNGORO	MINION	RARE	4	3	3		Shellshifter	Choose One - Transform into a 5/3 with Stealth; or a 3/5 with Taunt.
+TOY_800	wild	1897	SPELL	RARE	4				Sparkling Phial	Deal 2 damage. Your next card this turn costs that much less.
+WW_820	wild	1892	MINION	COMMON	4	5	4	Dragon	Spinetail Drake	Battlecry: If you're holding a Dragon, deal 5 damage to an enemy minion.
+ETC_384	wild	1809	SPELL	COMMON	4				Spread the Word	Draw 2 cards. Costs (1) less for each Attack your hero has.
+ICC_807	wild	ICECROWN	MINION	RARE	4	2	3		Strongshell Scavenger	Battlecry: Give your Taunt minions +2/+2.
+BAR_535	wild	1525	MINION	COMMON	4	3	5	Beast	Thickhide Kodo	Taunt Deathrattle: Gain 5 Armor.
+ETC_388	wild	1809	WEAPON	EPIC	4	2	3		Timber Tambourine	Deathrattle: Summon @ 5/5 |4(Ancient, Ancients). (Play cards that cost (5) or more while __equipped to improve!)
+GDB_854	wild	1935	MINION	LEGENDARY	4	5	4	Beast	Uluu, the Everdrifter	Each turn this is in your hand, gain two random Choose One choices.@Choose One - {0}; or {1}.
+WORK_050	wild	1905	SPELL	COMMON	4				Un'Goro Brochure	Draw two minions. Give them +2/+2. (Flips each turn.)
+REV_318	wild	1691	MINION	EPIC	4	3	2		Widowbloom Seedsman	Battlecry: Draw a Nature spell. Gain an empty  Mana Crystal.
+AV_293	wild	1626	MINION	LEGENDARY	4	2	5		Wing Commander Mulverick	Rush. Your minions have "Honorable Kill: Summon a_ 2/2 Wyvern with Rush."
+GIL_553	wild	GILNEAS	SPELL	EPIC	4				Wispering Woods	Summon a 1/1 Wisp for each card in your hand.
+DRG_314	wild	DRAGONS	SPELL	RARE	5				Aeroponics	Draw 2 cards. Costs (2) less for each Treant you control.
+ULD_138	wild	ULDUM	MINION	EPIC	5	3	5		Anubisath Defender	Taunt. Costs (0) if you've cast a spell that costs (5) or more this turn.
+YOP_026	wild	1466	SPELL	RARE	5				Arbor Up	Summon two 2/2 Treants. Give your minions +2/+1.
+AT_043	wild	TGT	SPELL	EPIC	5				Astral Communion	Gain 10 Mana Crystals. Discard your hand.
+RLK_654	wild	1776	SPELL	RARE	5				Beetlemancy	Choose One - Gain 12 Armor; or Summon two 3/3 Beetles with Taunt.
+GIL_507	wild	GILNEAS	MINION	RARE	5	4	1		Bewitched Guardian	Taunt Battlecry: Gain +1 Health _for each card in your hand._
+JAM_028	wild	1809	MINION	COMMON	5	2	2		Blood Treant	Costs Health instead of Mana.
+GDB_882	wild	1935	SPELL	EPIC	5				Cosmic Phenomenon	Summon three 2/3 Elementals with Taunt. If your board is full, give your minions +1/+1.
+DAL_799	wild	DALARAN	MINION	EPIC	5	4	4	Beast	Crystal Stag	Rush. Battlecry: If you've restored 5 Health this game, summon a copy of this.@ ({0} left!)@ (Ready!)
+REV_310	wild	1691	MINION	COMMON	5	6	5		Death Blossom Whomper	Battlecry: Draw a Deathrattle minion and gain its Deathrattle.
+VAC_511	wild	1905	MINION	RARE	5	3	5	Dragon	Dozing Dragon	Dormant for 2 turns. While Dormant, summon a 3/5 Dragon with Taunt _at the end of your turn.
+GVG_080	wild	GVG	MINION	COMMON	5	4	4		Druid of the Fang	Battlecry: If you have a Beast, transform this minion into a 7/7.
+RLK_658	wild	1776	MINION	LEGENDARY	5	5	4	Undead	Elder Nadox	Battlecry: Destroy a friendly Undead. Your minions gain its Attack.
+ULD_139	wild	ULDUM	MINION	LEGENDARY	5	5	5		Elise the Enlightened	Battlecry: If your deck has no duplicates, duplicate your hand.
+ICC_047	wild	ICECROWN	MINION	EPIC	5	5	3	Undead	Fatespinner	Choose a Deathrattle (Secretly) - Deal 3 damage to all minions; or Give them +2/+2.
+EX1_571	wild	EXPERT1	SPELL	EPIC	5				Force of Nature	Summon three 2/2 Treants.
+GIL_130	wild	HOF	MINION	EPIC	5	2	6	Beast	Gloom Stag	Taunt Battlecry: If your deck has only odd-Cost cards, gain +2/+2.
+BT_135	wild	1414	SPELL	EPIC	5				Glowfly Swarm	Summon a 2/2 Glowfly for each spell in your_hand.
+DMF_734	wild	1466	MINION	LEGENDARY	5	4	6		Greybough	Taunt Deathrattle: Give a random friendly minion "Deathrattle: Summon Greybough."
+LOOT_329	wild	LOOTAPALOOZA	MINION	LEGENDARY	5	2	4		Ixlid, Fungal Lord	After you play a minion, summon a copy of it.
+CFM_343	wild	GANGS	MINION	COMMON	5	3	6		Jade Behemoth	Taunt Battlecry: Summon a{1} {0} Jade Golem.@Taunt Battlecry: Summon a Jade Golem.
+UNG_111	wild	UNGORO	SPELL	EPIC	5				Living Mana	Transform your Mana Crystals into 2/2 Treants. Recover the mana when they die.
+CFM_811	wild	GANGS	SPELL	EPIC	5				Lunar Visions	Draw 2 cards. Minions drawn cost (2) less.
+KAR_065	wild	KARA	MINION	COMMON	5	5	4		Menagerie Warden	Battlecry: Choose a friendly Beast. Summon a_copy of it.
+VAC_519	wild	1905	MINION	LEGENDARY	5	5	5		Mistah Vistah	Mage Tourist Battlecry: In 3 turns, replay every spell you've cast __between now and then.
+EX1_164	wild	EXPERT1	SPELL	RARE	5				Nourish	Choose One - Gain 2_Mana Crystals; or Draw 3 cards.
+ULD_292	wild	ULDUM	MINION	COMMON	5	3	3	Elemental	Oasis Surger	Rush Choose One - Gain +2/+2; or Summon a copy of this minion.
+TOY_806	wild	1897	MINION	LEGENDARY	5	5	5		Sky Mother Aviana	Battlecry: Shuffle 10 random Legendary minions into your deck. They cost (1).
+NEW1_007	wild	EXPERT1	SPELL	RARE	5				Starfall	Choose One - Deal 5 damage to a minion; or 2 damage to all enemy minions.
+ETC_376	wild	1809	MINION	RARE	5	4	5		Summer Flowerchild	__Battlecry: Draw two cards__ that cost (6) or more. Finale: They cost (1) less.
+TRL_341	wild	TROLL	MINION	EPIC	5	4	4		Treespeaker	Battlecry: Transform your Treants into 5/5 Ancients.
+SCH_616	wild	1443	MINION	RARE	5	5	4	Beast	Twilight Runner	Stealth Whenever this attacks, draw 2 cards.
+UNG_100	wild	UNGORO	MINION	COMMON	5	5	5	Beast	Verdant Longneck	Battlecry: Adapt.
+ICC_050	wild	ICECROWN	SPELL	COMMON	5				Webweave	Summon two 1/2 Poisonous Spiders.
+AV_205	wild	1626	HERO	LEGENDARY	5	0	30		Wildheart Guff	Battlecry: Set your maximum Mana to 20. Gain an empty Mana Crystal. Draw a card.
+TOY_804	wild	1897	SPELL	COMMON	5				Woodland Wonders	Summon two 2/5 Beetles with Taunt. Costs (3) less if you have Spell Damage.
+VAC_506	wild	1905	MINION	LEGENDARY	6	4	5	Pirate	Cruise Captain Lora	Battlecry: Summon 2 random locations.
+GVG_041	wild	GVG	SPELL	EPIC	6				Dark Wispers	Choose One - Summon 5 Wisps; or Give_a minion +5/+5 and Taunt.
+NX2_010	wild	1776	MINION	COMMON	6	6	6	Undead	Death Beetle	Taunt Manathirst (@): Gain +4/+4 and Charge.
+JAM_029	wild	1809	MINION	RARE	6	3	4		Doomkin	Battlecry: Take one of your opponent's empty Mana_Crystals.
+DRG_313	wild	DRAGONS	MINION	COMMON	6	4	8	Dragon	Emerald Explorer	Taunt Battlecry: Discover a Dragon.
+SCH_614	wild	1443	MINION	LEGENDARY	6	5	4		Forest Warden Omu	Spellburst: Refresh your Mana Crystals.
+TSC_652	wild	1658	MINION	RARE	6	5	5	Naga	Green-Thumb Gardener	Battlecry: Refresh empty Mana Crystals equal to the Cost of the highest Cost spell in your hand.
+ULD_135	wild	ULDUM	SPELL	RARE	6				Hidden Oasis	Choose One - Summon a 6/6 Ancient with Taunt; or Restore 12 Health.
+WC_006	wild	1525	MINION	LEGENDARY	6	3	7		Lady Anacondra	Your Nature spells cost (2) less.
+NX2_011	wild	1776	SPELL	RARE	6				Life from Death	Draw 3 cards. Infuse (@): This costs (1).
+GVG_034	wild	GVG	MINION	RARE	6	7	6	Mech	Mech-Bear-Cat	Whenever this minion takes damage, add a Spare Part card to your hand.
+KAR_075	wild	KARA	SPELL	RARE	6				Moonglade Portal	Restore 6 Health. Summon a random 6-Cost minion.
+GVG_031	wild	GVG	SPELL	RARE	6				Recycle	Shuffle an enemy minion into your opponent's deck.
+SCH_612	wild	1443	SPELL	EPIC	6				Runic Carvings	Choose One - Summon four 2/2 Treant Totems; or Overload: (2) to summon them with Rush.
+ICC_054	wild	ICECROWN	SPELL	RARE	6				Spreading Plague	Summon a 1/5 Scarab with Taunt. If your_opponent has more minions, cast this again.
+TRL_255	wild	TROLL	SPELL	EPIC	6				Stampeding Roar	Summon a random Beast from your hand and give it Rush.
+EX1_173	wild	CORE	SPELL	FREE	6				Starfire	Deal 5 damage. Draw a card. @spelldmg
+BOT_422	wild	BOOMSDAY	MINION	RARE	6	3	4		Tending Tauren	Choose One - Give your other minions +1/+1; or Summon two 2/2 Treants.
+MIS_712	wild	1897	MINION	LEGENDARY	6	7	7	Beast	Toyrantus	Taunt, Elusive Battlecry: If you have 10 Mana Crystals, gain +7/+7.
+RLK_652	wild	1776	SPELL	COMMON	6				Unending Swarm	Resurrect all friendly minions that cost (2) or less.
+ETC_386	wild	1809	MINION	LEGENDARY	6	6	6	Quilboar	Zok Fogsnout	Battlecry: Summon two {0}/{1} Quilboar with Taunt. _(Improved by your hero Attack_ __\& Armor gained this turn!)
+TTN_926	wild	1858	MINION	EPIC	7	5	5		Ancient of Growth	Choose One - Summon three 2/2 Treants; or __Transform your Treants into__ _5/5 Ancients with Taunt.
+EX1_178	wild	EXPERT1	MINION	EPIC	7	5	5		Ancient of War	Choose One - +5 Attack; or +5 Health and Taunt.
+VAC_950	wild	1905	MINION	COMMON	7	6	7	Elemental	Bouldering Buddy	Rush, Taunt Costs (1) if you have at least 10 Mana Crystals.
+WW_822	wild	1892	MINION	EPIC	7	3	4	Dragon	Dragon Golem	Taunt Battlecry: Summon a copy of this for each Dragon in your hand.
+BOT_423	wild	BOOMSDAY	MINION	EPIC	7	4	4		Dreampetal Florist	At the end of your turn, reduce the Cost of a random minion in your hand by (7).
+BAR_538	wild	1525	MINION	EPIC	7	7	6	Beast	Druid of the Plains	Rush Frenzy: Transform into a 6/7 Kodo with Taunt.
+GDB_857	wild	1935	SPELL	EPIC	7				Final Frontier	Discover a 10-Cost minion from the past. Set its Cost to (1).
+AV_291	wild	1626	MINION	EPIC	7	4	5	Beast	Frostsaber Matriarch	Taunt. Costs (1) less  for each Beast you've _summoned this game.
+BOT_507	wild	BOOMSDAY	MINION	COMMON	7	4	4		Gloop Sprayer	Battlecry: Summon a copy of each adjacent minion.
+TRL_241	wild	TROLL	MINION	LEGENDARY	7	4	9	Beast	Gonk, the Raptor	After your hero attacks and_kills a minion, it may_attack again.
+DRG_319	wild	DRAGONS	MINION	LEGENDARY	7	5	10		Goru the Mightree	Taunt Battlecry: For the rest of the game, your Treants have +1/+1.
+TSC_658	wild	1658	MINION	LEGENDARY	7	4	5	Naga	Hedra the Heretic	Battlecry: For each spell you've cast while holding this, summon a minion of that spell's Cost.
+SC_763	wild	1935	MINION	RARE	7	5	8	Mech	Immortal	Taunt, Divine Shield Battlecry: Spend 4 Mana to double this minion's stats.
+TRL_232	wild	TROLL	MINION	COMMON	7	7	7	Beast	Ironhide Direhorn	Overkill: Summon a 5/5_Ironhide Runt.
+ICC_832	wild	ICECROWN	HERO	LEGENDARY	7	0	30		Malfurion the Pestilent	Choose One - Summon 2 Poisonous Spiders; or 2 Scarabs with Taunt.
+BT_133	wild	1414	MINION	EPIC	7	7	7	Beast	Marsh Hydra	Rush After this attacks, add a random 8-Cost minion to your hand.
+ULD_273	wild	ULDUM	SPELL	RARE	7				Overflow	Restore 5 Health to all characters. Draw 5 cards.
+TOY_807	wild	1897	MINION	LEGENDARY	7	6	6		Owlonius	Spell Damage +1 Your spells get double bonus from Spell_Damage.
+REV_314	wild	1691	MINION	LEGENDARY	7	5	5	Dragon	Topior the Shrubbagazzor	Battlecry: For the rest of the game, after you cast a Nature spell, summon a 3/3 Whelp with Rush.
+DMF_060	wild	1466	MINION	RARE	7	4	4	Beast	Umbral Owl	Rush Costs (1) less for each spell you've cast this game.
+YOD_003	wild	1403	MINION	RARE	7	6	8	Beast	Winged Guardian	Taunt Reborn Elusive
+OG_195	wild	OG	SPELL	EPIC	7				Wisps of the Old Gods	Choose One - Summon seven 1/1 Wisps; or Give your minions +2/+2.
+RLK_659	wild	1776	MINION	LEGENDARY	8	7	7	Undead	Anub'Rekhan	Battlecry: Gain 5 Armor. Your next 3 minions this turn cost Armor instead of Mana.
+BAR_539	wild	1525	SPELL	EPIC	8				Celestial Alignment	Set your Mana Crystals to 0. Set the Cost of cards in your hand and deck to (1).
+DMF_732	wild	1466	SPELL	EPIC	8				Cenarion Ward	Gain 8 Armor. Summon a random 8-Cost minion.
+EX1_573	wild	EXPERT1	MINION	LEGENDARY	8	5	8		Cenarius	Choose One - Give your other minions +2/+2; or Summon two 2/2 Treants with Taunt.
+RLK_651	wild	1776	MINION	COMMON	8	4	6	Undead	Crypt Keeper	Taunt. Costs (1) less for each Armor you have.
+TTN_954	wild	1858	SPELL	COMMON	8				Cultivation	Give your minions +2/+2. Costs (1) less for each Treant you've summoned this game.
+WC_036	wild	1525	MINION	RARE	8	4	9	Beast	Deviate Dreadfang	After you cast a Nature spell, summon a 4/2 Viper with Rush.
+TTN_940	wild	1858	MINION	LEGENDARY	8	4	6		Freya, Keeper of Nature	Choose One - Duplicate your hand; or Summon copies of all other friendly minions.
+EX1_183	wild	EXPERT1	SPELL	COMMON	8				Gift of the Wild	Give your minions +2/+2 and Taunt.
+LOOT_314	wild	LOOTAPALOOZA	MINION	RARE	8	3	5	Beast	Grizzled Guardian	Taunt Deathrattle: Recruit 2_minions that cost (4)_or_less.
+VAC_948	wild	1905	SPELL	RARE	8				Hydration Station	Resurrect three of your different highest Cost Taunt minions.
+CS2_232	wild	CORE	MINION	FREE	8	8	8		Ironbark Protector	Taunt
+REV_311	wild	1691	SPELL	RARE	8				Nightshade Bud	Choose One - Discover a minion from your deck to summon; or a spell to cast.
+WW_824	wild	1892	MINION	LEGENDARY	8	8	8	Dragon	Rheastrasza	Battlecry: If your deck started with no duplicates, summon the Purified Dragon Nest.
+REV_319	wild	1691	MINION	LEGENDARY	8	8	8		Sesselie of the Fae Court	Taunt Deathrattle: Draw a minion. Reduce its Cost by (8).
+SW_447	wild	1578	MINION	LEGENDARY	8	5	5		Sheldras Moontree	Battlecry: The next 3 spells you draw are Cast When Drawn.
+VAC_907	wild	1905	SPELL	EPIC	8				Sleep Under the Stars	Choose Thrice - Draw 2 cards; Gain 5 Armor; Refresh 3 Mana Crystals.
+GIL_658	wild	GILNEAS	MINION	LEGENDARY	8	8	8	Undead	Splintergraft	Battlecry: Choose a friendly minion. Add a 10/10 copy to your hand that costs (10).
+GDB_855	wild	1935	MINION	RARE	8	8	8	Beast	Star Grazer	Elusive, Taunt Spellburst: Give your hero +8 Attack this turn and gain 8 Armor.
+DAL_256	wild	DALARAN	SPELL	RARE	8				The Forest's Aid	Twinspell Summon five 2/2 Treants.
+AT_045	wild	TGT	MINION	LEGENDARY	9	5	5		Aviana	Your minions cost (1).
+DMF_059	wild	1466	MINION	RARE	9	10	10	Elemental	Fizzy Elemental	Rush Taunt
+WW_825	wild	1892	MINION	LEGENDARY	9	4	12	Dragon	Fye, the Setting Sun	Rush, Lifesteal, Taunt Costs (1) less for each Dragon you've summoned this game.
+ICC_835	wild	ICECROWN	MINION	LEGENDARY	9	3	7	Beast	Hadronox	Deathrattle: Summon your Taunt minions that died this game.
+BOT_523	wild	BOOMSDAY	MINION	RARE	9	8	8	Mech	Mulchmuncher	Rush. Costs (1) less for each friendly Treant that died this game.
+GVG_033	wild	GVG	SPELL	EPIC	9				Tree of Life	Restore all characters to full Health.
+BRM_009	wild	BRM	MINION	RARE	9	7	8		Volcanic Lumberer	Taunt Costs (1) less for each minion that died this turn.
+DRG_320	wild	DRAGONS	MINION	LEGENDARY	9	4	12	Dragon	Ysera, Unleashed	Battlecry: Shuffle 7 Dream Portals into your deck. When drawn, summon a random Dragon.
+BT_131	wild	1414	MINION	LEGENDARY	9	5	5		Ysiel Windsinger	Battlecry: Your spells cost (1) this turn.
+REV_365	wild	1691	SPELL	EPIC	10				Convoke the Spirits	Cast 8 random Druid spells (targets chosen randomly).
+TTN_903	wild	1858	MINION	LEGENDARY	10	5	7		Eonar, the Life-Binder	Titan After this uses an ability, summon a 5/5 Ancient with Taunt.
+CFM_308	wild	GANGS	MINION	LEGENDARY	10	7	7	Undead	Kun the Forgotten King	Choose One - Gain 10 Armor; or Refresh your Mana Crystals.
+ICC_085	wild	ICECROWN	SPELL	EPIC	10				Ultimate Infestation	Deal 5 damage. Draw 5 cards. Gain 5 Armor. Summon a 5/5 Ghoul.
+SC_756	wild	1935	MINION	COMMON	12	2	14	Mech	Carrier	At the end of your turn, summon four 4/1 Interceptors that attack random enemies.

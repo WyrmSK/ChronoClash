@@ -1,0 +1,418 @@
+id	format	set	type	rarity	cost	atk	hp	race	name	text
+CORE_RLK_814	std	CORE_MODERN	MINION	COMMON	1	1	2		Crystalsmith Cultist	Battlecry: If you're holding a Shadow spell,& gain +1/+1.
+BE_223	std	1994	SPELL	COMMON	1				Elder Word: Flay	Deal 3 damage to a random enemy. (The next Shadow spell you play repeats this!)
+BE_220	std	1994	SPELL	COMMON	1				Entropic Rift	Get two random Shadow Spells.
+CORE_AT_055	std	CORE_MODERN	SPELL	COMMON	1				Flash Heal	Restore 5 Health.
+TLC_820	std	THE_LOST_CITY	MINION	RARE	1	2	1		Glade Ecologist	Deathrattle: Get a 1-Cost Holy spell that gives a minion +2 or -2 Health.
+CORE_CS1_130	std	CORE_MODERN	SPELL	COMMON	1				Holy Smite	Deal 3 damage to a minion.
+CATA_302	std	1980	SPELL	COMMON	1				Mend	Restore a minion to full Health. Draw a card.
+TIME_447	std	TIME_TRAVEL	SPELL	RARE	1				Power Word: Barrier	Give a character Divine Shield. Give minions in your hand +2 Health.
+CORE_CS2_004	std	CORE_MODERN	SPELL	COMMON	1				Power Word: Shield	Give a minion +2_Health. Draw a card.
+CORE_EX1_193	std	CORE_MODERN	MINION	COMMON	1	1	2	Undead	Psychic Conjurer	Battlecry: Copy a card in your opponent’s deck and add it to your hand.
+TLC_817	std	THE_LOST_CITY	SPELL	LEGENDARY	1				Reach Equilibrium	Quest: Cast 4 Holy spells Reward: Life's Breath. Quest: Cast 4 Shadow spells. Reward: Death's Touch.
+CATA_301	std	1980	LOCATION	RARE	1	0	3		Ruby Sanctum	Your next Healing effect this turn deals damage instead.
+BE_228	std	1994	MINION	RARE	1	1	2		Servant of Zuramat	Battlecry: Silence a_minion.
+JAIL_940	std	1988	SPELL	RARE	1				Undeath Sentence	Trigger the Deathrattle of a random friendly minion that died this game.
+END_027	std	TIME_TRAVEL	SPELL	COMMON	1				Wings of Eternity	Discover a Dragon from the past with a Dark Gift.
+TIME_431	std	TIME_TRAVEL	MINION	COMMON	2	1	4		Amber Priestess	Taunt Battlecry: Restore Health to a character equal to this minion's Health.
+JAIL_434	std	1988	MINION	EPIC	2	3	2	Undead	Enthralled Shade	Deathrattle: Reduce the Cost of cards in your hand that were copied from your opponent by (1).
+CAP_802	std	1988	SPELL	RARE	2				Follow the Ghosts	Summon a 2/1 Ghost with Reborn. Give a playable card in your hand this effect for a turn.
+JAIL_941	std	1988	SPELL	COMMON	2				Holy Embrace	Restore 4 Health. _Get a 'Dark Embrace' _that deals 4 damage.
+EDR_449	std	1946	MINION	COMMON	2	3	2	Beast	Lunarwing Messenger	Lifesteal Battlecry: Imbue your Hero_Power.
+JAIL_432	std	1988	MINION	RARE	2	2	3		Mind Sweeper	Battlecry: If you played a copy of an opponent's card while holding this, deal 2 damage to all enemy minions.
+CATA_303	std	1980	SPELL	COMMON	2				Purifying Breath	Deal 5 damage to a minion. If it dies, restore 5 Health to the enemy hero.
+DINO_426	std	THE_LOST_CITY	SPELL	COMMON	2				Ritual of Life	Discover a 3-Cost minion. Summon a 2/3 copy of it.
+CORE_ICC_210	std	CORE_MODERN	MINION	COMMON	2	2	3	Undead	Shadow Ascendant	At the end of your turn,& give another random friendly minion +1/+1.
+FIR_916	std	1946	SPELL	COMMON	2				Smoldering Ascent	Deal {0} damage to all enemy minions. (Upgrades each turn, but discards after {1}!)@Deal {0} damage to all enemy minions. (Discards this turn!)
+JAIL_942	std	1988	MINION	COMMON	2	2	6	Undead	Specter of Despair	Taunt _Can't attack.
+FIR_777	std	1946	MINION	COMMON	2	1	3	Undead	Spirit of the Kaldorei	Taunt, Lifesteal Battlecry: If you used your Hero Power this turn, gain +3/+3.
+EDR_463	std	1946	SPELL	RARE	2				Twilight Influence	Choose One - Destroy a minion with 3 or less Attack; or Summon a random 2-Cost minion.
+TLC_811	std	THE_LOST_CITY	MINION	LEGENDARY	3	1	6	Beast	Archaios	Whenever another friendly minion attacks, set its Health equal to this minion's Health.
+BE_227	std	1994	WEAPON	LEGENDARY	3	0	3		Blade of The Black Empire	At the end of your turn, if you have cast a Shadow spell, the enemy takes fatigue. Otherwise you do.
+TIME_433	std	TIME_TRAVEL	SPELL	COMMON	3				Cease to Exist	Rewind Silence and destroy a random enemy minion.
+BE_012	std	1994	MINION	EPIC	3	3	2		Dark Deacon	Battlecry: If you've cast 2 Shadow spells while holding this, choose a C'Thun ability to trigger. ({0} left!)@Battlecry: If you've cast 2 Shadow spells while holding this, choose a C'Thun ability to trigger. (Ready)@Battlecry: If you've cast 2 Shadow spells while holding this, choose a C'Thun ability to trigger.
+CORE_BAR_311	std	CORE_MODERN	SPELL	COMMON	3				Devouring Plague	Lifesteal. Deal 4 damage randomly split among all enemy minions.
+TIME_037	std	TIME_TRAVEL	MINION	COMMON	3	2	2		Disciple of the Dove	Battlecry: Draw a minion.& Give minions in your hand +2 Health.
+BE_221	std	1994	SPELL	RARE	3				Elder Word: Foresight	Draw a card and reduce its Cost by (2). (The next Shadow spell you play repeats this!)
+CAP_801	std	1988	SPELL	COMMON	3				Haunt	Give a minion +2/+3, Reborn, and Taunt.
+CORE_CS1_112	std	CORE_MODERN	SPELL	COMMON	3				Holy Nova	Deal 2 damage to all enemy minions. Restore 2 Health to all friendly characters.
+CATA_304	std	1980	MINION	RARE	3	3	8	Undead	Injured Attendant	Lifesteal Battlecry:& Deal 4 damage to this minion.
+TIME_432	std	TIME_TRAVEL	SPELL	RARE	3				Intertwined Fate	Discover a copy of a card from your deck and one from your opponent's.
+EDR_970	std	1946	MINION	RARE	3	3	3		Kaldorei Priestess	Battlecry: Give all enemy minions -2 Attack until your next turn. Imbue your Hero Power.
+FIR_918	std	1946	SPELL	RARE	3				Light of the New Moon	Give a minion +3/+3. (Cast @ |4(spell, spells) to return this to your hand when played.)
+CAP_800	std	1988	MINION	EPIC	3	2	3	Beast	Sinful Steed	Reborn. This is Reborn with full Health and enchantments.
+CAP_804	std	1988	MINION	COMMON	3	3	2		Specter Specialist	Battlecry: Give a friendly minion Reborn. If it already has Reborn, _summon a copy of it.
+TLC_814	std	THE_LOST_CITY	MINION	COMMON	3	3	4		Twilight Mender	Deathrattle:& Get a random Holy and Shadow spell.
+EDR_472	std	1946	MINION	COMMON	3	3	3		Weaver of the Cycle	Battlecry: If you're holding a spell that costs (5) or more, deal 3 damage.
+EDR_460	std	1946	SPELL	COMMON	3				Wish of the New Moon	Deal 6 damage to a minion. (Cast @ |4(spell, spells) to gain Lifesteal.)
+BE_196	std	1994	MINION	RARE	4	0	3		Befuddled Summoner	At the end of your turn, summon a copy of a random enemy minion. ___It attacks the original.
+CATA_216	std	1980	MINION	EPIC	4	4	5		Cleansing Cleric	Battlecry: Your healing effects restore 2 more Health this game.
+TIME_427	std	TIME_TRAVEL	MINION	RARE	4	2	3	Elemental	Cleansing Lightspawn	Lifesteal Battlecry: Deal damage to an enemy minion equal ___to this minion's Health.
+TIME_429	std	TIME_TRAVEL	MINION	EPIC	4	4	5		Divine Augur	Battlecry: Set the Attack and Health of every minion in your hand to the higher of the two stats.
+TLC_816	std	THE_LOST_CITY	SPELL	COMMON	4				Gravedawn Sunbloom	Draw 2 cards. Kindred: This costs (2) less.
+TLC_815	std	THE_LOST_CITY	SPELL	RARE	4				Gravedawn Voidbulb	Summon a random 4-Cost minion and give it Taunt. Kindred: Do it again.
+CORE_CFM_604	std	CORE_MODERN	SPELL	RARE	4				Greater Healing Potion	Restore 12 Health to a friendly character. Draw a card.
+CATA_305	std	1980	MINION	COMMON	4	3	3	Dragon	Incensed Matriarch	At the end of your turn, if this is at full Health,&  gain +3 Health.
+CAP_803	std	1988	MINION	RARE	4	3	3	Undead	Lingering Spirit	Reborn Deathrattle: Restore 3 Health to your hero. Excess healing _____damages a random enemy.__
+CATA_306	std	1980	SPELL	RARE	4				Schism	Shatter Give a friendly minion +2/+3 and Elusive. Summon a copy of it.@Give a friendly minion +2/+3 and Elusive. Summon a copy of it.
+EDR_462	std	1946	MINION	RARE	4	3	6	Dragon	Selenic Drake	Elusive At the end of your turn,& get a random Dragon.~GAMEPLAY_ASPROXY_EDR_462
+CORE_EX1_197	std	CORE_MODERN	SPELL	EPIC	4				Shadow Word: Ruin	Destroy all minions with 5 or more Attack.
+CAP_805	std	1988	SPELL	EPIC	4				Slime 'em!	Destroy all minions. Each player gets a 3-Cost spell that resummons theirs.
+CORE_SW_442	std	CORE_MODERN	SPELL	COMMON	4				Void Shard	Lifesteal Deal 4 damage.
+BE_EVENT_102	std	1941	SPELL	EPIC	5				Dark Terraforming	Deal 5 damage to a minion. This continues to the left and right with 1 less damage.
+BE_222	std	1994	SPELL	COMMON	5				Elder Word: Manifest	Summon a 5/5 Voidwing with Lifesteal. (The next Shadow spell you play repeats this!)
+JAIL_913	std	1988	SPELL	COMMON	5				Hold Them Off!	Prepare Give a minion +5/+5 and Lifesteal.
+CATA_308	std	1980	SPELL	EPIC	5				Medivh's Triumph	Deal 4 damage to all minions. Costs (1) if you control a Legendary card.
+BE_045	std	1994	MINION	EPIC	5	4	6		Mismatcher	Taunt. Battlecry: Assemble a minion that costs (3) or less with cards that cost (5) or more.
+CORE_BAR_313	std	CORE_MODERN	MINION	EPIC	5	5	5		Priest of An'she	Taunt. Battlecry: If you've restored Health this turn,& gain +3/+3.
+EDR_461	std	1946	SPELL	EPIC	5				Ritual of the New Moon	Summon two random 3-Cost minions. (Cast @ |4(spell, spells) to summon 6-Cost minions instead.)
+JAIL_433	std	1988	SPELL	EPIC	5				Unshackle Soul	Destroy a minion. If you played a copy of an opponent's card while holding this, this costs (1).
+CORE_CATA_002	std	CORE_MODERN	MINION	LEGENDARY	6	4	5	Undead	Calia Menethil	Battlecry: Resurrect your highest-Cost minion that died this game.
+TIME_435	std	TIME_TRAVEL	MINION	LEGENDARY	6	6	2	Dragon	Eternus	Battlecry: Take control of an enemy minion with this __minion's Health or less.
+TLC_819	std	THE_LOST_CITY	MINION	EPIC	6	4	7	Naga	Gladesong Siren	Lifesteal Costs (1) if you've cast a Holy and Shadow spell this turn.
+CORE_SCH_512	std	CORE_MODERN	SPELL	RARE	6				Initiation	Deal 4 damage to a minion. If it dies, summon a new copy.
+JAIL_448	std	1988	MINION	LEGENDARY	6	6	6		Karov the Broken	Taunt  Deathrattle: Get three 1/1 copies of random Legendary __minions. They cost (1).
+CORE_BAR_310	std	CORE_MODERN	MINION	RARE	6	6	6	Elemental	Lightshower Elemental	Taunt Deathrattle:& Restore 8 Health to all friendly characters.
+EDR_476	std	1946	SPELL	EPIC	6				Moonwell	Deal 4 damage to all enemy characters. Restore 4 Health to all friendly characters.
+TLC_818	std	THE_LOST_CITY	SPELL	EPIC	6				Resuscitate	Resurrect a 1, 2, and 3-Cost minion. Give them Reborn.
+CATA_307	std	1980	MINION	LEGENDARY	7	8	8	Dragon	Alexstrasza, Guardian of Life	Battlecry: Set your remaining Health to 15. When you reach full Health, deal 15 damage to your opponent.
+JAIL_430	std	1988	MINION	LEGENDARY	7	7	7	Undead	Azalina Soulsever	Your starting Health is 40. Your deck is 20 cards, plus 20 copied from your enemy. Battlecry: Draw until your hand is full.
+DINO_428	std	THE_LOST_CITY	SPELL	RARE	7				Behemoth Mask	Set a minion's stats to 8/10 and give it Lifesteal. Force a random enemy minion to attack it.
+TSC_216	std	1658	MINION	LEGENDARY	7	8	10	Beast	Blackwater Behemoth	Colossal +1 Lifesteal
+CORE_EX1_198	std	CORE_MODERN	MINION	LEGENDARY	7	7	1		Natalie Seline	Battlecry: Destroy a minion and gain its Health.
+TIME_436	std	TIME_TRAVEL	LOCATION	EPIC	7	0	3		Past Conflux	Summon a random Dragon that costs (5) or more. Advance to the present!
+CAP_806	std	1988	MINION	LEGENDARY	7	5	5		Raith Van Geist	Battlecry: Resurrect your minions that were Reborn this game. They attack ___random enemy minions.
+JAIL_912	std	1988	MINION	RARE	7	6	6		Soothsayer	Prepare, Taunt Deathrattle: Restore 6 Health to your hero.& Summon a _random 6-Cost minion.
+CATA_300	std	1980	MINION	LEGENDARY	7	5	9		The Black Blood	Colossal +3.  After you restore Health to a character,& attack a random enemy minion.
+EDR_464	std	1946	MINION	LEGENDARY	7	5	7		Tyrande	Battlecry:& The next 3 spells you play cast twice.
+TLC_821	std	THE_LOST_CITY	MINION	RARE	7	6	7	Elemental	Wilted Shadow	Lifesteal Whenever you heal an enemy, this attacks it.
+DINO_431	std	THE_LOST_CITY	MINION	COMMON	8	5	10	Beast	Atlasaurus	Taunt. Deathrattle:& Summon a random Taunt minion that costs (5) or more.
+BE_790	std	1994	MINION	LEGENDARY	8	3	3		Zer'Ontu	Taunt. Battlecry: Summon a 0, 1, and 2-Attack minion from your deck. Gain their stats.
+EDR_895	std	1946	MINION	LEGENDARY	9	7	11		Aviana, Elune's Chosen	Battlecry: Start a three turn lunar cycle. When the Full_Moon rises, your cards cost (1) this game.
+CORE_ICC_214	std	CORE_MODERN	MINION	EPIC	9	4	8		Obsidian Statue	Taunt, Lifesteal Deathrattle:& Destroy a  random enemy minion.
+TIME_890	std	TIME_TRAVEL	MINION	LEGENDARY	10	7	7		Medivh the Hallowed	Fabled. Costs (0) if you control Karazhan. Battlecry: Silence and destroy all other minions.
+TLC_835	std	THE_LOST_CITY	SPELL	COMMON	10				Story of Amara	Set your hero's Health to 40.
+HERO_09	wild	CORE	HERO	FREE	0	0	30		Anduin Wrynn	
+EX1_621	wild	EXPERT1	SPELL	COMMON	0				Circle of Healing	Restore 4 Health to ALL_minions.
+BAR_309	wild	1525	SPELL	COMMON	0				Desperate Prayer	Restore 5 Health to each hero.
+OG_101	wild	OG	SPELL	EPIC	0				Forbidden Shaping	Spend all your Mana. Summon a random minion that costs that much.
+DAL_723	wild	DALARAN	SPELL	RARE	0				Forbidden Words	Spend all your Mana. Destroy a minion with that much Attack or less.
+GDB_464	wild	1935	SPELL	EPIC	0				Gravity Lapse	Set EVERY minion's Attack and Health to the lower of the two.
+TSC_210	wild	1658	SPELL	COMMON	0				Illuminate	Dredge. If it's a spell, reduce its Cost by (3).
+DAL_011	wild	DALARAN	SPELL	EPIC	0				Lazul's Scheme	Reduce the Attack of an enemy minion by @ until your next turn. (Upgrades each turn!)
+SCH_514	wild	1443	SPELL	COMMON	0				Raise Dead 	Deal 3 damage to your hero. Return two friendly minions that died this game to your hand.
+TRL_128	wild	TROLL	SPELL	COMMON	0				Regenerate	Restore 3 Health.
+EX1_332	wild	EXPERT1	SPELL	COMMON	0				Silence	Silence a minion.
+BOT_517	wild	BOOMSDAY	SPELL	COMMON	0				Topsy Turvy	Swap a minion's Attack and Health.
+RLK_823	wild	1776	SPELL	COMMON	0				Undying Allies	After you play an Undead this turn, give it Reborn.
+DRG_301	wild	DRAGONS	SPELL	COMMON	0				Whispers of EVIL	Add a Lackey to your_hand.
+ULD_724	wild	ULDUM	SPELL	LEGENDARY	1				Activate the Obelisk	Quest: Restore 15_Health. Reward: Obelisk's Eye.
+VAC_419	wild	1905	SPELL	COMMON	1				Acupuncture	Deal 4 damage to both heroes.
+RLK_812	wild	1776	SPELL	RARE	1				Animate Dead	Resurrect a friendly minion that costs (3) or less.
+TTN_401	wild	1858	MINION	RARE	1	1	2	Mech	Astral Automaton	Has +1/+1 for each other Astral Automaton you've summoned this game.
+UNG_940	wild	UNGORO	SPELL	LEGENDARY	1				Awaken the Makers	Quest: Summon 6 Deathrattle minions. Reward: Amara, Warden of Hope.
+UNG_030	wild	UNGORO	SPELL	COMMON	1				Binding Heal	Restore 5 Health to a minion and your hero.
+VAC_512	wild	1905	MINION	COMMON	1	2	3	Undead	Brain Masseuse	Whenever this minion takes damage, also deal that amount to your hero.
+SW_440	wild	1578	SPELL	EPIC	1				Call of the Grave	Discover a Deathrattle minion. If you have enough Mana to play it, trigger its Deathrattle.
+GIL_142	wild	GILNEAS	MINION	LEGENDARY	1	1	1	Beast	Chameleos	Each turn this is in your hand, transform it into a card your opponent is holding.
+WC_803	wild	1525	MINION	COMMON	1	1	2		Cleric of An'she	Battlecry: If you've restored Health this turn, Discover a spell from your deck.
+YOD_013	wild	1403	MINION	RARE	1	1	1		Cleric of Scales	Battlecry: If you're holding a Dragon, Discover a spell from your deck.
+BOT_435	wild	BOOMSDAY	SPELL	COMMON	1				Cloning Device	Discover a copy of a minion in your opponent's deck.
+UNG_032	wild	UNGORO	MINION	RARE	1	1	2	Elemental	Crystalline Oracle	Deathrattle: Copy a card from your opponent's deck _and add it to your hand.
+JAM_022	wild	1809	SPELL	COMMON	1				Deafen	Silence a minion. Combo: Also deal 2 damage to it.
+DRG_303	wild	DRAGONS	MINION	COMMON	1	1	2		Disciple of Galakrond	Battlecry: Invoke Galakrond.
+SCH_233	wild	1443	SPELL	COMMON	1				Draconic Studies	Discover a Dragon. Your next one costs (1) less.
+ULD_265	wild	ULDUM	SPELL	COMMON	1				Embalming Ritual	Give a minion Reborn.
+ETC_449	wild	1809	LOCATION	COMMON	1	0	2		Fan Club	Restore 3 Health to all friendly characters.
+SCH_137	wild	1443	MINION	COMMON	1	1	4		Frazzled Freshman	
+AV_330	wild	1626	SPELL	EPIC	1				Gift of the Naaru	Restore 3 Health to all characters. If any are still damaged, draw a card.
+SC_757	wild	1935	SPELL	RARE	1				Hallucination	Summon a copy of a friendly Protoss minion. It takes double damage.
+ETC_312	wild	1809	WEAPON	COMMON	1	0	2		Idol's Adoration	Your Hero Power costs (0). After you use it, lose 1 Durability.
+BT_258	wild	1414	MINION	COMMON	1	2	5	Demon	Imprisoned Homunculus	Dormant for 2 turns. Taunt
+CS1_129	wild	EXPERT1	SPELL	COMMON	1				Inner Fire	Change a minion's Attack to be equal to its Health.
+GVG_012	wild	GVG	SPELL	RARE	1				Light of the Naaru	Restore 3 Health. If the target is still damaged, summon a Lightwarden.
+NX2_019	wild	1776	SPELL	COMMON	1				Mind Sear	Deal 2 damage to a minion. If it dies, deal 3 damage to the enemy hero.
+CS2_003	wild	CORE	SPELL	FREE	1				Mind Vision	Put a copy of a random card in your opponent's hand into your hand.
+VAC_404	wild	1905	SPELL	RARE	1				Nightshade Tea	Deal 2 damage to a minion. Deal 2 damage to your hero. (3 Drinks left!)
+CS2_235	wild	CORE	MINION	FREE	1	1	3		Northshire Cleric	Whenever a minion is healed, draw a card.
+GDB_454	wild	1935	MINION	RARE	1	3	3		Overzealous Healer	Deathrattle: Restore 6 Health to the enemy hero. Spellburst: Silence this minion.
+CFM_661	wild	GANGS	SPELL	RARE	1				Pint-Size Potion	Give all enemy minions -3 Attack this turn only.
+CFM_603	wild	GANGS	SPELL	COMMON	1				Potion of Madness	Gain control of an enemy minion with 2 or less Attack until end of turn.
+TSC_828	wild	1658	MINION	LEGENDARY	1	1	1	Naga	Priestess Valishj	Battlecry: Refresh an empty Mana Crystal for each spell ___you've cast this turn.@ (@)
+LOOT_353	wild	LOOTAPALOOZA	SPELL	COMMON	1				Psionic Probe	Copy a spell in your opponent's deck and add it to your hand.
+EX1_192	wild	CORE	SPELL	FREE	1				Radiance	Restore 5 Health to your hero.
+BT_197	wild	1414	MINION	LEGENDARY	1	1	3		Reliquary of Souls	Lifesteal Deathrattle: Shuffle 'Reliquary Prime' into your deck.
+BT_252	wild	1414	SPELL	COMMON	1				Renew	Restore 3 Health. Discover a spell.
+SW_433	wild	1578	SPELL	LEGENDARY	1				Seek Guidance	Questline: Play a 2, 3, and 4-Cost card. Reward: Discover a card from your deck.
+TSC_215	wild	1658	SPELL	EPIC	1				Serpent Wig	Give a minion +1/+2. If you played a Naga while holding this, add a Serpent Wig to your hand.
+AV_324	wild	1626	SPELL	EPIC	1				Shadow Word: Devour	Choose a minion. It steals 1 Health from _ALL other minions.
+GVG_009	wild	GVG	MINION	EPIC	1	3	1		Shadowbomber	Battlecry: Deal 3 damage to each hero.
+SW_012	wild	1578	WEAPON	RARE	1	0	3		Shadowcloth Needle	After you cast a Shadow spell, deal 1 damage to all enemies. Lose 1 Durability.
+YOG_300	wild	1858	MINION	RARE	1	1	3	Undead	Shadowtouched Kvaldir	Battlecry: Your next healing effect deals damage instead.
+SW_441	wild	1578	SPELL	COMMON	1				Shard of the Naaru	Tradeable Silence all enemy minions.
+TRL_502	wild	TROLL	MINION	RARE	1	0	3	Undead	Spirit of the Dead	Stealth for 1 turn. After a friendly minion dies, shuffle a 1-Cost copy of it into your deck.
+REV_002	wild	1691	MINION	RARE	1	1	3		Suspicious Usher	Battlecry: Discover a Legendary minion. If your opponent guesses your __choice, they get a copy.
+BOT_558	wild	BOOMSDAY	MINION	RARE	1	0	2		Test Subject	Deathrattle: Return any spells you cast on this minion to your hand.
+REV_249	wild	1691	SPELL	COMMON	1				The Light! It Burns!	Deal damage to a minion  equal to its Attack.
+MAW_023	wild	1691	SPELL	RARE	1				Theft Accusation	Choose a minion. Destroy it after you play a card copied from the opponent.
+BRM_004	wild	BRM	MINION	COMMON	1	2	1	Dragon	Twilight Whelp	Battlecry: If you're holding a Dragon, gain +2 Health.
+TSC_211	wild	1658	SPELL	RARE	1				Whispers of the Deep	Silence a friendly minion, then deal damage equal to its Attack randomly split among all enemy minions.
+TRL_501	wild	TROLL	MINION	EPIC	2	3	2	Undead	Auchenai Phantasm	Battlecry: This turn, your healing effects deal damage instead.
+AV_329	wild	1626	SPELL	RARE	2				Bless	Give a minion +2 Health, then set its Attack to be equal to its Health.
+BAR_314	wild	1525	SPELL	EPIC	2				Condemn (Rank 1)	Deal 1 damage to all enemy minions. (Upgrades when you have 5 Mana.)
+AT_016	wild	TGT	SPELL	EPIC	2				Confuse	Swap the Attack and Health of all minions.
+TTN_430	wild	1858	SPELL	RARE	2				Creation Protocol	Discover a copy of a minion in your deck. Forge: Get another copy.
+BOT_509	wild	BOOMSDAY	MINION	COMMON	2	2	1	Mech	Dead Ringer	Deathrattle: Draw a Deathrattle minion from your deck.
+DED_513	wild	1578	MINION	COMMON	2	3	2	Pirate	Defias Leper	Battlecry: If you're holding a Shadow spell, deal 2 damage.
+GIL_661	wild	GILNEAS	SPELL	COMMON	2				Divine Hymn	Restore 6 Health to all friendly characters.
+CS2_236	wild	CORE	SPELL	FREE	2				Divine Spirit	Double a minion's Health.
+GDB_460	wild	1935	SPELL	COMMON	2				Divine Star	Deal 3 damage to a minion. Give a random minion in your hand +3_Health.
+BT_262	wild	1414	MINION	RARE	2	1	4		Dragonmaw Sentinel	Battlecry: If you're holding a Dragon, gain +1 Attack and Lifesteal.
+ETC_332	wild	1809	MINION	RARE	2	1	2	Naga	Dreamboat	Battlecry: Restore 3 Health to all other friendly minions. Gain +1/+1 for each one Overhealed.
+DAL_413	wild	DALARAN	MINION	COMMON	2	2	2		EVIL Conscripter	Deathrattle: Add a Lackey to your hand.
+OG_104	wild	OG	SPELL	EPIC	2				Embrace the Shadow	This turn, your healing effects deal damage instead.
+DRG_306	wild	DRAGONS	MINION	EPIC	2	2	2		Envoy of Lazul	Battlecry: Look at 3 cards. Guess which one is in your opponent's hand to get a copy of it.
+WORK_031	wild	1905	MINION	RARE	2	4	4		Envoy of Prosperity	Battlecry: Put the highest Cost card in your hand on top of your deck.
+TTN_484	wild	1858	MINION	RARE	2	2	2		False Disciple	Battlecry: Discover a Legendary Priest minion from the past.
+JAM_027	wild	1809	MINION	COMMON	2	2	2		Fanboy	Choose One - Give a friendly minion +2 Attack and Rush; or +2 Health and Lifesteal.
+JAM_025	wild	1809	SPELL	RARE	2				Funnel Cake	Restore 3 Health to a  minion and its neighbors. For each one Overhealed, refresh a Mana Crystal.
+ULD_266	wild	ULDUM	MINION	RARE	2	1	2	Undead	Grandmummy	Reborn  Deathrattle: Give a random friendly minion +1/+1.
+DEEP_023	wild	1892	MINION	COMMON	2	2	2	Elemental	Hidden Gem	Stealth At the end of your turn, restore 2 Health to all friendly characters.
+ULD_272	wild	ULDUM	SPELL	RARE	2				Holy Ripple	Deal 1 damage to all enemies. Restore 1_Health to all friendly characters. @spelldmg
+WW_395	wild	1892	SPELL	COMMON	2				Holy Springwater	Restore 8 Health to a damaged character. Save any excess in a 1-Cost Bottle.
+DMF_054	wild	1466	SPELL	COMMON	2				Insight	Draw a minion. Corrupt: Reduce its Cost by (2).
+GDB_457	wild	1935	SPELL	COMMON	2				Lightspeed	Echo Give a minion +1/+2 and Rush.
+EX1_341	wild	EXPERT1	MINION	RARE	2	0	5		Lightwell	At the start of your turn, restore 3 Health to a damaged friendly character.
+AV_326	wild	1626	MINION	COMMON	2	1	4	Elemental	Luminous Geode	After a friendly minion is healed, give it +2 Attack.
+DS1_233	wild	HOF	SPELL	COMMON	2				Mind Blast	Deal 5 damage to the enemy hero. @spelldmg
+RLK_845	wild	1776	MINION	COMMON	2	3	2	Undead	Mind Eater	Deathrattle: Add a copy of a card in your opponent's deck to your hand.
+REV_246	wild	1691	MINION	EPIC	2	2	3		Mysterious Visitor	Battlecry: Reduce the Cost of cards copied from your opponent by (3).
+GDB_439	wild	1935	SPELL	RARE	2				Orbital Halo	Give a minion +1/+1 and Divine Shield. Costs (0) if you played an adjacent card this turn.
+TOY_381	wild	1897	MINION	COMMON	2	2	3		Papercraft Angel	Your Hero Power costs (0).
+ULD_714	wild	ULDUM	SPELL	COMMON	2				Penance	Lifesteal Deal 3 damage to a_minion. @spelldmg
+ETC_338	wild	1809	SPELL	COMMON	2				Power Chord: Synchronize	Choose a minion. Add a copy of it to your hand. Finale: Give both +1/+2.
+SCH_136	wild	1443	SPELL	RARE	2				Power Word: Feast	Give a minion +2/+2. Restore it to full Health at the end of this turn.
+KAR_013	wild	KARA	SPELL	COMMON	2				Purify	Silence a friendly minion. Draw a card.
+TOY_384	wild	1897	SPELL	COMMON	2				Purifying Power	Silence all friendly minions, then give them +1/+2.
+TSC_213	wild	1658	MINION	COMMON	2	2	3	Naga	Queensguard	Battlecry: Gain +1/+1 for each spell you've cast this turn.
+BRM_017	wild	BRM	SPELL	RARE	2				Resurrect	Summon a random friendly minion that died this game.
+TOY_387	wild	1897	SPELL	RARE	2				Scale Replica	Draw your lowest and highest Cost Dragon.
+TRL_097	wild	TROLL	SPELL	COMMON	2				Seance	Choose a minion. Add_a copy of it to your hand.
+SC_764	wild	1935	MINION	COMMON	2	2	2	Mech	Sentry	Lifesteal. Deathrattle: Your Protoss minions cost (1) less this game.
+BAR_315	wild	1525	MINION	LEGENDARY	2	1	1		Serena Bloodfeather	Battlecry: Choose an enemy minion. Steal Attack and Health from it until this has more.
+BT_254	wild	1414	MINION	EPIC	2	2	3		Sethekk Veilweaver	After you cast a spell on a minion, add a Priest spell to your hand.
+UNG_029	wild	UNGORO	SPELL	EPIC	2				Shadow Visions	Discover a copy of a spell in your deck.
+CS2_234	wild	CORE	SPELL	FREE	2				Shadow Word: Pain	Destroy a minion with 3_or less Attack.
+GVG_072	wild	GVG	MINION	RARE	2	2	3	Mech	Shadowboxer	Whenever a minion is healed, deal 1 damage to a random enemy.
+AT_014	wild	TGT	MINION	EPIC	2	2	3		Shadowfiend	Whenever you draw a card, reduce its Cost by (1).
+DAL_030	wild	DALARAN	MINION	EPIC	2	2	2		Shadowy Figure	Battlecry: Transform into a_2/2 copy of a friendly Deathrattle minion.
+WORK_017	wild	1905	SPELL	RARE	2				Silvermoon Brochure	Give a minion Immune this turn and +2/+2. (Flips each turn.)
+BAR_312	wild	1525	MINION	RARE	2	1	3		Soothsayer's Caravan	At the start of your turn, copy a spell from your opponent's deck to your hand.
+ICC_802	wild	ICECROWN	SPELL	COMMON	2				Spirit Lash	Lifesteal Deal 1 damage to_all_minions. @spelldmg
+GIL_835	wild	GILNEAS	MINION	COMMON	2	2	1		Squashling	Echo Battlecry: Restore 2 Health.
+SW_444	wild	1578	MINION	COMMON	2	2	3		Twilight Deceptor	Battlecry: If any hero took damage this turn, draw a Shadow spell.
+YOG_508	wild	1858	SPELL	COMMON	2				Twilight Torrent	Choose a character. If it's friendly, restore 6 Health. If it's an enemy, deal 3 damage.
+SW_446	wild	1578	MINION	EPIC	2	1	3		Voidtouched Attendant	Both heroes take one extra damage from all sources.
+AT_116	wild	TGT	MINION	RARE	2	1	4		Wyrmrest Agent	Battlecry: If you're holding a Dragon, gain +1 Attack and Taunt.
+ICC_212	wild	ICECROWN	MINION	COMMON	3	3	3	Undead	Acolyte of Agony	Lifesteal
+DED_512	wild	1578	SPELL	COMMON	3				Amulet of Undying	Tradeable Resurrect @ friendly Deathrattle |4(minion, minions). (Upgrades when Traded!)
+GDB_441	wild	1935	MINION	RARE	3	2	4		Anchorite	Whenever another minion is Overhealed, give it that much extra Health.
+BT_257	wild	1414	SPELL	COMMON	3				Apotheosis	Give a minion +2/+3 and Lifesteal.
+WW_384	wild	1892	MINION	EPIC	3	2	4		Benevolent Banker	Battlecry: Discover a spell from your deck. Quickdraw: Enemy deck instead.
+DRG_307	wild	DRAGONS	SPELL	RARE	3				Breath of the Infinite	Deal 2 damage to all minions. If you're holding a Dragon, only damage enemies. @spelldmg
+TOY_382	wild	1897	MINION	COMMON	3	3	3		Careless Crafter	Deathrattle: Get two 0-Cost Bandages that restore 3 Health.
+REV_290	wild	1691	LOCATION	RARE	3	0	3		Cathedral of Atonement 	Give a minion +2/+1 and draw a card.
+VAC_957	wild	1905	MINION	LEGENDARY	3	3	3		Chillin' Vol'jin	Hunter Tourist Battlecry: Choose 2 minions. Swap their stats.
+MAW_021	wild	1691	SPELL	COMMON	3				Clear Conscience	Give a friendly minion +2/+3 and "Elusive on your opponent's turn."
+DED_514	wild	1578	MINION	RARE	3	3	4	Beast	Copycat	Battlecry: Add a copy of the next card your opponent plays to your hand.
+UNG_035	wild	UNGORO	MINION	EPIC	3	3	4		Curious Glimmerroot	Battlecry: Look at 3 cards. Guess which one started in your opponent's deck to get a copy of it.
+FP1_023	wild	NAXX	MINION	COMMON	3	3	4		Dark Cultist	Deathrattle: Give a random friendly minion +3 Health.
+YOD_015	wild	1403	SPELL	RARE	3				Dark Prophecy	Discover a 2-Cost minion. Summon it and give it +3 Health.
+AV_315	wild	1626	SPELL	COMMON	3				Deliverance	Deal 3 damage to a minion. Honorable Kill: Summon a new 3/3 copy of it.
+WC_013	wild	1525	MINION	RARE	3	2	3		Devout Dungeoneer	Battlecry: Draw a spell. If it's a Holy spell, reduce its Cost by (2).
+LOOT_209	wild	LOOTAPALOOZA	WEAPON	LEGENDARY	3	0	0		Dragon Soul	After you cast 3 spells in a turn, summon a 5/5 Dragon.
+BT_256	wild	1414	MINION	RARE	3	2	2		Dragonmaw Overseer	At the end of your turn, give another friendly minion +2/+2.
+BOT_219	wild	BOOMSDAY	SPELL	RARE	3				Extra Arms	Give a minion +2/+2. Add 'More Arms!' to your hand that gives +2/+2.
+DMF_184	wild	1466	MINION	COMMON	3	4	3		Fairground Fool	Taunt Corrupt: Gain +4 Health.
+TOY_714	wild	1897	SPELL	RARE	3				Fly Off the Shelves	Deal 1 damage to all enemy minions. Repeat for each Dragon you're holding.
+MIS_714	wild	1897	SPELL	COMMON	3				Funhouse Mirror	Summon a copy of an enemy minion. It attacks the original.
+LOOT_534	wild	LOOTAPALOOZA	MINION	COMMON	3	2	2	Undead	Gilded Gargoyle	Deathrattle: Add a Coin to your hand.
+TTN_745	wild	1858	SPELL	COMMON	3				Grace of the Highfather	Restore 8 Health. Discover a card that costs the amount Overhealed.
+TSC_212	wild	1658	MINION	RARE	3	3	2	Naga	Handmaiden	Battlecry: If you've cast three spells while holding this, draw 3 cards.@ ({0} left!)@ (Ready!)
+RLK_822	wild	1776	MINION	EPIC	3	4	3	Undead	Haunting Nightmare	Deathrattle: Haunt a card in your hand. When you play it, summon a 4/3 Soldier.
+ETC_339	wild	1809	MINION	EPIC	3	2	5	Undead	Heartthrob	Overheal: Summon a random minion with Cost equal to the amount Overhealed.
+TID_085	wild	1658	MINION	COMMON	3	3	4	Naga	Herald of Light	Battlecry: If you've cast a Holy spell while holding this, restore 6 Health to all friendly characters.
+ONY_017	wild	1626	SPELL	COMMON	3				Horn of Wrathion	Draw a minion. If it's a Dragon, summon two 2/1 Whelps with Rush.
+VAC_414	wild	1905	SPELL	COMMON	3				Hot Coals	Deal 2 damage to all enemies. If your hero took damage this turn, deal 1 more.
+REV_253	wild	1691	SPELL	COMMON	3				Identity Theft	Discover a copy of a card from your opponent's hand and deck.
+WW_381	wild	1892	MINION	COMMON	3	3	7		Injured Hauler	Battlecry: Deal 4 damage to this minion. Overheal: Deal 2 damage to all enemy minions.
+WORK_032	wild	1905	MINION	COMMON	3	4	3	Undead	Job Shadower	Battlecry: If your hero took damage this turn, summon a copy of this.
+GDB_442	wild	1935	MINION	LEGENDARY	3	3	3		K'ure, the Light Beyond	Spellburst: Summon a random 3-Cost minion. (Holy spells don't remove this Spellburst.)
+CFM_626	wild	GANGS	MINION	COMMON	3	3	4		Kabal Talonpriest	Battlecry: Give a friendly minion +3 Health.
+ETC_335	wild	1809	SPELL	LEGENDARY	3				Love Everlasting	Your first spell each turn costs (2) less. Lasts until you don't play a spell on your turn.
+DRG_308	wild	DRAGONS	MINION	LEGENDARY	3	3	3		Mindflayer Kaahrj	Battlecry: Choose an enemy minion. Deathrattle: Summon a new copy of it.
+SCH_159	wild	1443	MINION	LEGENDARY	3	1	3		Mindrender Illucia	Battlecry: Replace your hand with a copy of your opponent's until end of turn.
+DMF_120	wild	1466	MINION	RARE	3	2	5		Nazmani Bloodweaver	After you cast a spell, reduce the Cost of a random card in your hand by (1).
+BOT_216	wild	BOOMSDAY	MINION	RARE	3	3	4		Omega Medic	Battlecry: If you have 10 Mana Crystals, restore 10 Health to your hero.
+DMF_187	wild	1466	SPELL	RARE	3				Palm Reading	Discover a spell. Reduce the Cost of spells in your hand by (1).
+REV_250	wild	1691	MINION	LEGENDARY	3	1	6		Pelagos	After you cast a spell  on a friendly minion, set  its Attack and Health to  the higher of the two.
+DEEP_026	wild	1892	SPELL	COMMON	3				Pendant of Earth	Discover a minion  from your deck. Restore Health to your hero equal to its Cost.
+WW_394	wild	1892	MINION	LEGENDARY	3	3	3		Pip the Potent	Battlecry: Copy each 1-Cost card in your hand.
+JAM_023	wild	1809	MINION	RARE	3	4	3	Pirate	Plagiarizarrr	Battlecry: Get a copy of the top card of your opponent's deck.
+SW_445	wild	1578	MINION	RARE	3	3	4		Psyfiend	After you cast a Shadow spell, deal 2 damage to each hero.
+VAC_457	wild	1905	SPELL	RARE	3				Rest in Peace	Each player summons their highest Cost minion that died this game.
+TRL_131	wild	TROLL	MINION	COMMON	3	3	3	Undead	Sand Drudge	Whenever you cast a spell, summon a 1/1 Zombie with Taunt.
+ETC_305	wild	1809	SPELL	RARE	3				Shadow Chord: Distort	Give a minion -5/-5. If it has 0 Attack, destroy it.
+EX1_622	wild	CORE	SPELL	FREE	3				Shadow Word: Death	Destroy a minion with 5_or more Attack.
+YOG_520	wild	1858	MINION	LEGENDARY	3	1	5	Undead	Soulburner Varia	After a friendly Undead dies, deal 2 damage to the enemy hero and get a random Shadow Priest spell.
+AV_664	wild	1626	SPELL	RARE	3				Stormpike Aid Station	At the end of your turn, give your minions +2 Health. Lasts 3 turns.
+TTN_482	wild	1858	MINION	COMMON	3	4	3		Student of the Stars	Deathrattle: Shuffle a copy of this into your deck with permanent +3/+3.
+TRL_500	wild	TROLL	SPELL	EPIC	3				Surrender to Madness	Destroy 3 of your Mana Crystals. Give all minions in your deck +2/+2.
+REV_011	wild	1691	MINION	LEGENDARY	3	4	3		The Harvester of Envy	After you play a card copied from the opponent, steal the original.
+TTN_485	wild	1858	SPELL	EPIC	3				The Stars Align	Transform minions in your hand into ones that cost (3) more. (They keep their original Cost.)
+EX1_339	wild	EXPERT1	SPELL	COMMON	3				Thoughtsteal	Copy 2 cards in your opponent's deck and add them to your hand.
+UNG_037	wild	UNGORO	MINION	COMMON	3	2	5		Tortollan Shellraiser	Taunt Deathrattle: Give a random _friendly minion +1/+1.
+LOOT_528	wild	LOOTAPALOOZA	MINION	EPIC	3	2	4		Twilight Acolyte	Battlecry: If you're holding a Dragon, swap this minion's Attack with another minion's.
+LOOT_187	wild	LOOTAPALOOZA	SPELL	RARE	3				Twilight's Call	Summon 1/1 copies of 2 friendly Deathrattle minions that died this game.
+LOOT_278	wild	LOOTAPALOOZA	SPELL	COMMON	3				Unidentified Elixir	Give a minion +2/+2. Gains a bonus effect in_your hand.
+GVG_010	wild	GVG	SPELL	COMMON	3				Velen's Chosen	Give a minion +2/+4 and Spell Damage +1.
+GIL_813	wild	GILNEAS	SPELL	EPIC	3				Vivid Nightmare	Choose a friendly minion. Summon a copy of it with 1 Health remaining.
+ULD_269	wild	ULDUM	MINION	RARE	3	3	3		Wretched Reclaimer	Battlecry: Destroy a friendly minion, then return it to life with full Health.
+JAM_024	wild	1809	MINION	COMMON	4	3	4	Elemental	Ambient Lightspawn	Finale and Overheal: Give another random friendly minion +2/+2.
+GDB_455	wild	1935	MINION	LEGENDARY	4	4	4		Askara	Battlecry: The next two Draenei you play summon a copy of themselves.
+EX1_591	wild	EXPERT1	MINION	RARE	4	3	5		Auchenai Soulpriest	Your cards and powers that restore Health now deal damage instead.
+DMF_186	wild	1466	SPELL	RARE	4				Auspicious Spirits	Summon a random 4-Cost minion. Corrupt: Summon a 7-Cost minion instead.
+TSC_775	wild	1658	SPELL	RARE	4				Azsharan Ritual	Silence a minion and summon a copy of it. Put a 'Sunken Ritual' on the bottom of your deck.
+RLK_813	wild	1776	MINION	RARE	4	2	5		Bonecaller	Taunt Deathrattle: Resurrect a friendly Undead that died this game.
+REV_248	wild	1691	SPELL	EPIC	4				Boon of the Ascended	Give a minion +2 Health. Summon a Kyrian with its stats and Taunt.
+SCH_513	wild	1443	MINION	RARE	4	3	3	Undead	Brittlebone Destroyer	Battlecry: If your hero's Health changed this turn, destroy a minion.
+SCH_120	wild	1443	MINION	EPIC	4	2	6		Cabal Acolyte	Taunt Spellburst: Gain control of a random enemy minion with 2 or less Attack.
+NX2_020	wild	1776	SPELL	RARE	4				Cannibalize	Destroy a minion. Restore its Health to all friendly characters.
+TOY_388	wild	1897	MINION	EPIC	4	4	3		Chalk Artist	Battlecry: Draw a minion. Transform it into a random _Legendary one (keeping its __original stats and Cost).
+MIS_305	wild	1897	SPELL	RARE	4				Delayed Product	Discover and summon a minion that costs (8) or more. It goes Dormant for 2 turns.
+TID_700	wild	1658	MINION	RARE	4	4	4	Elemental	Disarming Elemental	Battlecry: Dredge for your opponent. Set its Cost to (6).
+SCH_126	wild	1443	MINION	LEGENDARY	4	3	6		Disciplinarian Gandling	After you play a minion, destroy it and summon a 4/4 Failed Student.
+TID_920	wild	1658	SPELL	RARE	4				Drown	Put an enemy minion on the bottom of your deck.
+LOOT_410	wild	LOOTAPALOOZA	MINION	RARE	4	3	3	Dragon	Duskbreaker	Battlecry: If you're holding a Dragon, deal 3 damage to all other minions.
+ICC_213	wild	ICECROWN	SPELL	RARE	4				Eternal Servitude	Discover a friendly minion that died this game. Summon it.
+DRG_300	wild	DRAGONS	MINION	EPIC	4	3	6	Dragon	Fate Weaver	Battlecry: If you've Invoked twice, reduce the Cost of cards in your hand by (1).
+ETC_316	wild	1809	SPELL	EPIC	4				Fight Over Me	Choose two enemy minions. They fight! Add copies of any that die to your hand.
+DEEP_024	wild	1892	MINION	RARE	4	4	4	Elemental	Glowstone Gyreworm	Lifesteal Quickdraw: Deal 5 damage. Forge: Change Quickdraw to Battlecry.
+RLK_829	wild	1776	SPELL	EPIC	4				Grave Digging	Draw 2 cards. Costs (1) if a friendly Undead died after your last turn.
+DRG_302	wild	DRAGONS	SPELL	COMMON	4				Grave Rune	Give a minion "Deathrattle: Summon 2 copies of this."
+ETC_334	wild	1809	MINION	LEGENDARY	4	4	8		Heartbreaker Hedanis	Battlecry: Deal 4 damage to this minion. Overheal: Deal 5 damage to a random enemy.
+RLK_832	wild	1776	MINION	LEGENDARY	4	3	5		High Cultist Basaleph	Battlecry: Resurrect all friendly Undead that died after your last turn.
+ULD_262	wild	ULDUM	MINION	LEGENDARY	4	2	7		High Priest Amet	Whenever you summon a minion, set its Health equal to this minion's.
+MAW_022	wild	1691	MINION	COMMON	4	2	6	Dragon	Incriminating Psychic	Taunt  Deathrattle: Copy two  random cards from your opponent's hand.
+WW_393	wild	1892	SPELL	RARE	4				Invasive Shadeleaf	Deal 10 damage to an enemy minion. Save any excess in a 1-Cost Bottle.
+ONY_026	wild	1626	MINION	RARE	4	4	4	Dragon	Lightmaw Netherdrake	Battlecry: If you're holding a Holy and a Shadow spell, deal 3 damage to all other minions.
+EX1_335	wild	EXPERT1	MINION	COMMON	4	0	5	Elemental	Lightspawn	This minion's Attack is always equal to its Health.
+YOP_008	wild	1466	MINION	RARE	4	3	6	Elemental	Lightsteed	Your healing effects also give affected minions +2_Health.
+UNG_963	wild	UNGORO	MINION	LEGENDARY	4	3	5	Elemental	Lyra the Sunshard	Whenever you cast a spell, add a random Priest spell to your hand.
+EX1_626	wild	EXPERT1	SPELL	RARE	4				Mass Dispel	Silence all enemy minions. Draw a card.
+EX1_345	wild	EXPERT1	SPELL	EPIC	4				Mindgames	Put a copy of a random minion from your opponent's deck into the battlefield.
+GDB_440	wild	1935	MINION	EPIC	4	4	2		Mystified To'cha	Battlecry: If the combined Health of both heroes is exactly 42, set your hero's Health to 42.
+AV_331	wild	1626	MINION	LEGENDARY	4	1	4		Najak Hexxen	Battlecry: Take control of an enemy minion. Deathrattle: Give the minion back.
+VAC_420	wild	1905	MINION	LEGENDARY	4	4	4		Narain Soothfancy	Battlecry: Get two Fortunes that are copies of the top card of your deck.
+REV_247	wild	1691	MINION	COMMON	4	2	5		Partner in Crime	Battlecry: Summon a  copy of this minion at  the end of your turn.
+WW_600	wild	1892	SPELL	EPIC	4				Posse Possession	Summon a 4/4 copy of a random minion in your opponent's hand.
+KAR_035	wild	KARA	MINION	COMMON	4	3	6		Priest of the Feast	Whenever you cast a spell, restore 3 Health to your hero.
+ULD_268	wild	ULDUM	MINION	EPIC	4	3	1		Psychopomp	Battlecry: Summon a random friendly minion that died this game. Give it Reborn.
+MIS_919	wild	1897	LOCATION	COMMON	4	0	2		Puppet Theatre	Choose an enemy minion. Get a 1/1 copy of it that costs (1).
+NX2_018	wild	1776	MINION	COMMON	4	5	4	Undead	Rotting Necromancer	Battlecry: Dredge. If it's an Undead, deal 5 damage to the enemy hero.
+TTN_483	wild	1858	SPELL	COMMON	4				Serenity	Give all enemy minions -2 Attack. Destroy any with 0 Attack.
+EX1_334	wild	EXPERT1	SPELL	RARE	4				Shadow Madness	Gain control of an enemy minion with 3 or less Attack until end of turn.
+OG_100	wild	OG	SPELL	RARE	4				Shadow Word: Horror	Destroy all minions with 2 or less Attack.
+OG_335	wild	OG	MINION	RARE	4	4	3	Undead	Shifting Shade	Deathrattle: Copy a card from your opponent's deck _and add it to your hand.
+DMF_116	wild	1466	MINION	LEGENDARY	4	4	4		The Nameless One	Battlecry: Choose a minion. Become a 4/4 copy of it, then Silence it.
+WW_053	wild	1892	SPELL	COMMON	4				Tram Heist	Get a copy of each card your opponent played last turn.
+DAL_065	wild	DALARAN	SPELL	COMMON	4				Unsleeping Soul	Silence a friendly minion, then summon a copy of it.
+BAR_307	wild	1525	MINION	RARE	4	3	4	Undead	Void Flayer	Battlecry: For each spell in your hand, deal 1 damage to a random enemy minion.
+BAR_735	wild	1525	MINION	LEGENDARY	4	4	4		Xyrella	Battlecry: If you've restored Health this turn, deal that much damage to all enemy minions.
+WC_014	wild	1525	SPELL	EPIC	5				Against All Odds	Destroy ALL odd-Attack minions.
+DRG_304	wild	DRAGONS	MINION	RARE	5	4	5	Dragon	Chronobreaker	Deathrattle: If you're holding a Dragon, deal 3 damage to all enemy minions.
+REV_252	wild	1691	SPELL	RARE	5				Clean the Scene	Destroy all minions with 3 or less Attack. Infuse (@): 6 or less.
+DAL_039	wild	DALARAN	MINION	RARE	5	2	6		Convincing Infiltrator	Taunt Deathrattle: Destroy a  random enemy minion.
+YOP_007	wild	1466	MINION	LEGENDARY	5	3	5		Dark Inquisitor Xanesh	Battlecry: Reduce the Cost of all Corrupt and Corrupted cards in your hand and deck by (2).
+SW_448	wild	1578	MINION	LEGENDARY	5	5	6		Darkbishop Benedictus	Start of Game: If the spells in your deck are all Shadow, enter Shadowform.
+OG_234	wild	OG	MINION	COMMON	5	4	5		Darkshire Alchemist	Battlecry: Restore 5 Health.
+ICC_207	wild	ICECROWN	SPELL	RARE	5				Devour Mind	Copy 3 cards in your opponent's deck and add them to your hand.
+CFM_662	wild	GANGS	SPELL	EPIC	5				Dragonfire Potion	Deal 5 damage to all minions except Dragons. @spelldmg
+LOE_111	wild	LOE	SPELL	RARE	5				Excavated Evil	Deal 3 damage to all minions. Shuffle this card into your opponent's deck. @spelldmg
+DMF_121	wild	1466	MINION	COMMON	5	3	3	Mech	Fortune Teller	Taunt Battlecry: Gain +1/+1 for each spell in your hand.
+GIL_837	wild	HOF	MINION	EPIC	5	4	4	Beast	Glitter Moth	Battlecry: If your deck has only odd-Cost cards, double the Health of your other minions.
+CFM_657	wild	GANGS	MINION	COMMON	5	5	5		Kabal Songstealer	Battlecry: Silence a minion.
+TRL_258	wild	TROLL	SPELL	RARE	5				Mass Hysteria	Force each minion to_attack another random minion.
+BOT_529	wild	BOOMSDAY	SPELL	EPIC	5				Power Word: Replicate	Choose a friendly minion. Summon a 5/5 copy of it.
+OG_094	wild	OG	SPELL	COMMON	5				Power Word: Tentacles	Give a minion +2/+6.
+BT_253	wild	1414	SPELL	RARE	5				Psyche Split	Give a minion +1/+2. Summon a copy of it.
+GIL_156	wild	GILNEAS	MINION	COMMON	5	5	8	Elemental	Quartz Elemental	Can't attack while damaged.
+TOY_383	wild	1897	MINION	LEGENDARY	5	5	5		Raza the Resealed	Battlecry: Shuffle copies of 5 random friendly minions that died this game into your deck. They cost (0).
+BOT_566	wild	BOOMSDAY	MINION	EPIC	5	4	6		Reckless Experimenter	Deathrattle minions you play cost (3) less, but die at end of turn. (Cost can't be reduced below 1.)
+ULD_270	wild	ULDUM	MINION	COMMON	5	5	5		Sandhoof Waterbearer	At the end of your turn, restore 5 Health to a damaged friendly character.
+VAC_418	wild	1905	MINION	RARE	5	5	5	Undead	Sauna Regular	Taunt Costs (1) less for each time your hero has taken damage on your turn.
+DEEP_021	wild	1892	SPELL	RARE	5				Shadow Word: Steal	Return an enemy minion to YOUR hand.
+RLK_815	wild	1776	SPELL	RARE	5				Shadow Word: Undeath	Deal 2 damage to all enemies. If a friendly Undead died after your last turn, deal 2 more.
+DEEP_025	wild	1892	SPELL	RARE	5				Shattered Reflections	Choose a minion. Add a copy to your hand, deck, and battlefield.
+AV_328	wild	1626	MINION	COMMON	5	5	5	Undead	Spirit Guide	Taunt Deathrattle: Draw a Holy spell and a Shadow spell.
+WW_052	wild	1892	SPELL	RARE	5				Swarm of Lightbugs	Summon 10 1/1 Lightbugs with Lifesteal. Save any excess in a 1-Cost Bottle.
+TSC_702	wild	1658	SPELL	COMMON	5				Switcheroo	Draw 2 minions. Swap their Health.
+DRG_246	wild	DRAGONS	SPELL	RARE	5				Time Rip	Destroy a minion. Invoke Galakrond.
+TOY_385	wild	1897	MINION	LEGENDARY	5	4	6	Dragon	Timewinder Zarimi	Battlecry: Once per game, if you've played 8 other Dragons, take an extra turn.@ ({0} left!)@ (Ready!)
+OG_096	wild	OG	MINION	RARE	5	6	5		Twilight Darkmender	Battlecry: If your C'Thun  has at least 10 Attack, restore 10 Health to your hero.
+VAC_423	wild	1905	MINION	EPIC	5	4	5		Twilight Medium	Taunt Battlecry: Set the Cost of the top card of your deck to (0).
+GVG_083	wild	GVG	MINION	RARE	5	5	5	Mech	Upgraded Repair Bot	Battlecry: Give a friendly Mech +4 Health.
+GVG_014	wild	GVG	MINION	LEGENDARY	5	6	2		Vol'jin	Battlecry: Swap Health with another minion.
+YOD_014	wild	1403	MINION	COMMON	6	4	4	Dragon	Aeon Reaver	Battlecry: Deal damage to_a minion equal to its_Attack.
+EX1_091	wild	EXPERT1	MINION	EPIC	6	4	5		Cabal Shadow Priest	Battlecry: Take control of an enemy minion that has 2 or less Attack.
+TOY_380	wild	1897	MINION	RARE	6	3	7	Dragon	Clay Matriarch	Miniaturize Taunt. Deathrattle: Summon a 4/4 Whelp with Elusive.
+GIL_805	wild	GILNEAS	MINION	RARE	6	6	5	Undead	Coffin Crasher	Deathrattle: Summon a Deathrattle minion from your hand.
+ICC_849	wild	ICECROWN	SPELL	EPIC	6				Embrace Darkness	Choose an enemy minion. At the start of your turn, gain control of it.
+LOE_104	wild	LOE	SPELL	COMMON	6				Entomb	Choose an enemy minion. Shuffle it into your deck.
+ETC_314	wild	1809	SPELL	RARE	6				Harmonic Pop	Deal 3 damage to all minions. Summon a 6/6 Popstar. (Swaps each turn.)
+OG_316	wild	OG	MINION	LEGENDARY	6	5	5		Herald Volazj	Battlecry: Summon a 1/1 copy of each of your other minions.
+EX1_624	wild	EXPERT1	SPELL	RARE	6				Holy Fire	Deal 5 damage. Restore 5 Health to your hero. @spelldmg
+GIL_840	wild	GILNEAS	MINION	LEGENDARY	6	5	5	Undead	Lady in White	Battlecry: Cast 'Inner Fire' _on every minion in your deck_ (set Attack equal to Health).
+GVG_008	wild	GVG	SPELL	EPIC	6				Lightbomb	Deal damage to each minion equal to its Attack. @spelldmg
+ONY_028	wild	1626	MINION	LEGENDARY	6	4	6		Mi'da, Pure Light	Divine Shield, Lifesteal Deathrattle: Shuffle a Fragment into your deck that resummons Mi'da when drawn.
+TTN_481	wild	1858	MINION	LEGENDARY	6	5	5		Ra-den	Taunt. Deathrattle: Summon each other minion you've played this game that did not start in your deck.
+VAC_417	wild	1905	SPELL	EPIC	6				Sensory Deprivation	Summon a copy of an enemy minion. If you have 20 or less Health, destroy the original.
+GDB_452	wild	1935	MINION	COMMON	6	4	8		Shield of Askara	Taunt Divine Shield Lifesteal
+RLK_816	wild	1776	MINION	LEGENDARY	6	6	6	Undead	Sister Svalna	Battlecry: Permanently add a Vision of Darkness to your hand.
+EX1_623	wild	EXPERT1	MINION	COMMON	6	6	6		Temple Enforcer	Battlecry: Give a friendly minion +3 Health.
+WW_387	wild	1892	MINION	RARE	6	4	6		Thirsty Drifter	Taunt Costs (1) less for each 1-Cost card you've played this game.
+AV_325	wild	1626	MINION	RARE	6	3	7	Undead	Undying Disciple	Taunt Deathrattle: Deal damage equal to this minion's Attack to all enemy minions.
+BOT_258	wild	BOOMSDAY	MINION	LEGENDARY	6	5	5		Zerek, Master Cloner	Deathrattle: If you've cast any spells on this minion, resummon it.
+TTN_429	wild	1858	MINION	LEGENDARY	7	3	10		Aman'Thul	Titan After this uses an ability, Discover any Legendary _minion from any class.
+ICC_215	wild	ICECROWN	MINION	LEGENDARY	7	4	6		Archbishop Benedictus	Battlecry: Shuffle a copy of_your opponent's deck into your deck.
+TRL_260	wild	TROLL	MINION	LEGENDARY	7	7	7	Undead	Bwonsamdi, the Dead	Battlecry: Draw 1-Cost minions from your deck until your hand is full.
+SW_443	wild	1578	SPELL	RARE	7				Elekk Mount	Give a minion +4/+7 and Taunt. When it dies, summon an Elekk.
+UNG_854	wild	UNGORO	SPELL	RARE	7				Free From Amber	Discover a minion that costs (8) or more. Summon it.
+DRG_660	wild	DRAGONS	HERO	LEGENDARY	7	0	30		Galakrond, the Unspeakable	Battlecry: Destroy 1 random enemy minion. (@)
+LOOT_507	wild	LOOTAPALOOZA	SPELL	RARE	7				Lesser Diamond Spellstone	Resurrect 2 different friendly minions. @(Cast 4 spells to upgrade.)
+GIL_190	wild	GILNEAS	MINION	RARE	7	4	9	Dragon	Nightscale Matriarch	Whenever a friendly minion is healed, summon a 3/3_Whelp.
+EX1_350	wild	EXPERT1	MINION	LEGENDARY	7	7	7		Prophet Velen	Double the damage and healing of your spells and Hero Power.
+LOOT_008	wild	LOOTAPALOOZA	SPELL	EPIC	7				Psychic Scream	Shuffle all minions into your opponent's deck.
+TOY_879	wild	1897	SPELL	EPIC	7				Repackage	Stuff all minions into a 2-Cost Box, then shuffle it into the opponent's deck.
+ICC_235	wild	ICECROWN	SPELL	RARE	7				Shadow Essence	Summon a 5/5 copy of_a random minion in_your deck.
+BT_341	wild	1414	MINION	EPIC	7	4	9	Dragon	Skeletal Dragon	Taunt At the end of your turn, add a Dragon to your hand.
+BT_198	wild	1414	SPELL	LEGENDARY	7				Soul Mirror	Summon copies of enemy minions. They attack their copies.
+LOOT_538	wild	LOOTAPALOOZA	MINION	LEGENDARY	7	6	6	Dragon	Temporus	Battlecry: Your opponent takes two turns. Then you take two turns.
+WW_392	wild	1892	MINION	LEGENDARY	8	5	5		Elise, Badlands Savior	Battlecry: If your deck started with no duplicates, summon 5/5 copies of 4 random minions in your deck.
+DMF_056	wild	1466	MINION	LEGENDARY	8	8	8		G'huun the Blood God	Battlecry: Draw 2 cards. They cost Health instead of Mana.
+DMF_055	wild	1466	SPELL	EPIC	8				Idol of Y'Shaarj	Summon a 10/10 copy_of a minion in your deck.
+DRG_090	wild	DRAGONS	MINION	LEGENDARY	8	8	8	Dragon	Murozond the Infinite	Battlecry: Play all cards your opponent played last_turn.
+BAR_308	wild	1525	SPELL	COMMON	8				Power Word: Fortitude	Give a minion +3/+5. Costs (1) less for each spell in your hand.
+TRL_259	wild	TROLL	MINION	LEGENDARY	8	7	5		Princess Talanji	Battlecry: Summon all minions from your hand that_didn't start in your_deck.
+ICC_830	wild	ICECROWN	HERO	LEGENDARY	8	0	30		Shadowreaper Anduin	Battlecry: Destroy all minions with 5 or more_Attack.
+TTN_441	wild	1858	MINION	EPIC	8	8	8		Shapeless Constellation	Battlecry: Transform into an 8/8 copy of a random minion in your hand.
+TSC_209	wild	1658	SPELL	EPIC	8				Whirlpool	Destroy all minions and all copies of them (wherever they are).
+AV_207	wild	1626	HERO	LEGENDARY	8	0	30		Xyrella, the Devout	Battlecry: Trigger the Deathrattle of every friendly minion that died this game.
+DMF_053	wild	1466	MINION	EPIC	9	8	8	Elemental	Blood of G'huun	Taunt At the end of your turn, summon a 5/5 copy of a minion in your deck.
+DAL_724	wild	DALARAN	SPELL	RARE	9				Mass Resurrection	Summon 3 friendly minions that died this game.
+ULD_718	wild	ULDUM	SPELL	EPIC	9				Plague of Death	Silence and destroy all_minions.
+BOT_567	wild	BOOMSDAY	SPELL	LEGENDARY	9				Zerek's Cloning Gallery	Summon a 1/1 copy of_each minion in your_deck.
+SCH_140	wild	1443	MINION	EPIC	10	8	8	Undead	Flesh Giant	Costs (1) less for each time your hero's Health changed during your turns.
+CS1_113	wild	CORE	SPELL	FREE	10				Mind Control	Take control of an enemy minion.
+TRL_408	wild	TROLL	MINION	RARE	12	7	8	Undead	Grave Horror	Taunt Costs (1) less for each spell you've cast this game.
+SC_762	wild	1935	MINION	EPIC	12	10	10	Mech	Mothership	Taunt Battlecry and Deathrattle: Get two random Protoss minions.
