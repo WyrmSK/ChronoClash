@@ -508,7 +508,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(65677, "DED_513", new Power { PowerTask = Run((game, controller, source, target, stack) =>
             {
                 if (target is ICharacter victim && RemixIf.HoldingShadowSpell(source)) Damage(source, victim, 2);
-            }) }, RemixKit.GlowsWhen(RemixIf.HoldingShadowSpell, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0))));
+            }) }, RemixKit.AimsWhen(RemixIf.HoldingShadowSpell, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0))));
             R.Card(65597, "DED_004", new Power { Traded = (controller, card) =>
             {
                 var spells = controller.HandZone.Where(c => c is Spell).ToArray();
@@ -537,7 +537,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 if (target is Minion victim && RemixIf.HeroDamagedThisTurn(source))
                     Damage(source, victim, game.HistoryFacts.Query.HeroDamageTaken(controller.Id, game.HistoryFacts.Query.ThisTurn));
-            }) }, RemixKit.GlowsWhen(RemixIf.HeroDamagedThisTurn, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0), (PlayReq.REQ_ENEMY_TARGET, 0))));
+            }) }, RemixKit.AimsWhen(RemixIf.HeroDamagedThisTurn, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0), (PlayReq.REQ_ENEMY_TARGET, 0))));
             R.Card(65605, "DED_504", new Power
             {
                 PowerTask = Run((game, controller, source, target, stack) =>

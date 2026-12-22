@@ -31,7 +31,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(101969, "WW_434", Cry((game, me, source, target) =>
             {
                 if (target is ICharacter struck && KeywordRules.Quickdraw(source)) Damage(source, struck, 6);
-            }), Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET));
+            }), AimsPowered(Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET)));
             R.Card(101051, "WW_819", Cry((game, me, source, target) =>
             {
                 if (!RemixIf.HoldingDragon(source) || me.BaseMana >= 10) return;

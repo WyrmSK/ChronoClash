@@ -12,7 +12,7 @@ using UnityEngine;
 internal static class NativeRunTips
 {
     internal const string OptionId = "options.innkeeperTips", OptionObject = "SoloStoneInnkeeperTipsCheckbox", OptionLabel = "Innkeeper Tips";
-    private const float Still = 1.5f, Shown = 8f, Between = 2f, Look = .5f;
+    private const float Still = 1.5f, Shown = 8f, Between = 2f, Look = .5f, StillAfterNews = .2f;
 
     private static ManualLogSource log;
     private static ConfigEntry<bool> enabled;
@@ -22,6 +22,12 @@ internal static class NativeRunTips
     // A run was seen under way this session: its end is news.
     private static bool underWay;
     private static bool failed;
+
+    /// <summary>The innkeeper has yet to tell this one.</summary>
+    internal static bool Awaits(string id) => On && id != null && !RunTipRules.Seen(seen.Value, id);
+
+    // What just joined you was told by its own balloon, with the screen already still.
+    private static bool AfterNews => NativeCompanions.Told && Awaits(RunTipRules.Companion) || NativeReinforcements.Told && Awaits(RunTipRules.Reinforcement);
 
     private static bool On => enabled != null && enabled.Value && !failed;
 
@@ -70,7 +76,7 @@ internal static class NativeRunTips
             bool still = scene != null && !scene.IsTransitioning() && scene.IsSceneLoaded() && (!fight || ClientBridge.BoardSettled());
             if (!still) { stillSince = 0; return; }
             if (stillSince == 0) stillSince = time;
-            if (time - stillSince < Still || time < quietUntil || NativeCompanions.Telling) return;
+            if (time - stillSince < (AfterNews ? StillAfterNews : Still) || time < quietUntil || NativeCompanions.Telling) return;
 
             string due = RunTipRules.Due(seen.Value, id => Now(id, definition, run, fight));
             if (due == null) return;

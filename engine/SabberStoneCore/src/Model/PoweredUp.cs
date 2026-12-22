@@ -57,6 +57,10 @@ namespace SabberStoneCore.Model
                 || (marks[KeywordRules.QuickdrawTag] == 1 && KeywordRules.Quickdraw(entity)));
         }
 
+        /// <summary>The card's own condition, wherever the card is (IsMet asks it of a card in hand, for the glow).</summary>
+        internal static bool Holds(IPlayable entity) =>
+            TryCondition(entity.Card, out var condition) && condition(entity) || KeywordMarkMet(entity);
+
         public static bool IsMet(IPlayable entity)
         {
             if (entity.Game.State != State.RUNNING || entity.Zone != entity.Controller.HandZone) return false;

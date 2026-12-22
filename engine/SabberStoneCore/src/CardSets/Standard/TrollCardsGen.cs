@@ -645,10 +645,13 @@ namespace SabberStoneCore.CardSets.Standard
 			// --------------------------------------------------------
 			cards.Add("TRL_315", new CardDef(new Power
 			{
-				Trigger = TriggerBuilder.Type(TriggerType.INSPIRE)
-					.SetTask(new DrawTask())
-					.SetCondition(SelfCondition.IsDefenderDead)
-					.GetTrigger()
+				// Not the Hero Power's chosen target: many hit at random or hit several minions.
+				Trigger = new Trigger(TriggerType.TAKE_DAMAGE)
+				{
+					TriggerSource = TriggerSource.ALL_MINIONS,
+					OwnerCondition = SelfCondition.IsKilledByMyHeroPower,
+					SingleTask = new DrawTask()
+				}
 			}));
 
 			// ------------------------------------------ MINION - MAGE
@@ -668,7 +671,7 @@ namespace SabberStoneCore.CardSets.Standard
 			// --------------------------------------------------------
 			cards.Add("TRL_316", new CardDef(new Power
 			{
-				PowerTask = ComplexTask.Conditional(SelfCondition.CheckThreshold(RelaSign.EQ),
+				PowerTask = ComplexTask.Conditional(SelfCondition.CheckThreshold(RelaSign.GEQ),
 					new SummonTask("TRL_316t"))
 
 			}));

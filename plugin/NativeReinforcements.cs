@@ -46,7 +46,7 @@ internal static class NativeReinforcements
         new Who { Name = "Anduin Wrynn", Spanish = "Anduin Wrynn", Art = "HERO_09", Class = 6,
             En = "<b>Battlecry:</b> Restore 8 Health to your hero and your other minions.", Es = "<b>Grito de batalla:</b> Restaura 8 de Salud a tu héroe y a tus otros esbirros." },
         new Who { Name = "Thrall", Spanish = "Thrall", Art = "HERO_02", Class = 8,
-            En = "<b>Battlecry:</b> Summon two 2/3 Spirit Wolves with <b>Taunt</b>.", Es = "<b>Grito de batalla:</b> Invoca dos lobos espirituales 2/3 con <b>Provocar</b>." },
+            En = "<b>Battlecry:</b> Deal 2-3 damage to all enemy minions.", Es = "<b>Grito de batalla:</b> Inflige 2-3 p. de daño a todos los esbirros enemigos." },
         new Who { Name = "Gul'dan", Spanish = "Gul'dan", Art = "HERO_07", Class = 9,
             En = "<b>Battlecry:</b> Draw 3 cards. Deal 3 damage to your hero.", Es = "<b>Grito de batalla:</b> Roba 3 cartas. Inflige 3 p. de daño a tu héroe." },
         new Who { Name = "Garrosh Hellscream", Spanish = "Garrosh Grito Infernal", Art = "HERO_01", Class = 10,
@@ -150,7 +150,7 @@ internal static class NativeReinforcements
     {
         if (options == null || !enabled.Value || options.PlayerAt(run.Seed, run.Class, run.Round - 1) != null) return;
         if (!(RemixReinforcements.Named(options.PlayerAt(run.Seed, run.Class, run.Round)) is ReinforcementKind kind)) return;
-        NativeCompanions.Announce(RemixReinforcements.Body(kind), all[(int)kind].Name + " joins the battle!", run.Remix.Map, () => { Told = true; Speak((int)kind); });
+        NativeCompanions.Announce(RemixReinforcements.Body(kind), all[(int)kind].Name + " joins the battle!", run.Remix.Map, RunTipRules.Reinforcement, () => { Told = true; Speak((int)kind); });
     }
 
     // ---- On the board.

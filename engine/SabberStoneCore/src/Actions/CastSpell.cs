@@ -205,7 +205,7 @@ namespace SabberStoneCore.Actions
                 bool failedQuest = spell.IsQuest && !QuestRules.CanInstall(c, spell.Card);
                 var targeting = automatic || lockedTarget ? SpellTargetingProfile(spell, chooseOne) : spell;
                 if (failedSecret || failedQuest
-                    || automatic && !lockedTarget && targeting.Card.MustHaveTargetToPlay && !targeting.HasAnyValidPlayTargets)
+                    || automatic && !lockedTarget && ((Playable)targeting).MustAim && !targeting.HasAnyValidPlayTargets)
                 {
                     OverloadBlock(c, spell, game.History);
                     // DECK/HAND exits already freeze a SHOW snapshot in that zone (Entity ZONE setter), the

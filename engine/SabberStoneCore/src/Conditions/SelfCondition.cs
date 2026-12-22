@@ -359,6 +359,12 @@ namespace SabberStoneCore.Conditions
 		public static readonly SelfCondition IsDefenderDead =
 			new SelfCondition(p => p.Game.CurrentEventData?.EventTarget.ToBeDestroyed ?? false);
 
+		/// <summary>In a TAKE_DAMAGE trigger's OwnerCondition: the owner's Hero Power, whichever it is now, just killed a
+		/// minion. A further hit on a minion already dying is no second kill.</summary>
+		public static readonly SelfCondition IsKilledByMyHeroPower = new SelfCondition(p =>
+			p.Game.CurrentEventData is Model.EventMetaData hit && hit.EventSource is HeroPower power && power.Controller == p.Controller
+			&& hit.EventTarget is Minion victim && victim.ToBeDestroyed && (victim.Health > 0 || victim.Health + hit.EventNumber > 0));
+
 		public static readonly SelfCondition IsDefenderNotDead =
 			new SelfCondition(p => !p.Game.CurrentEventData?.EventTarget.ToBeDestroyed ?? false);
 

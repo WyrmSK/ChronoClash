@@ -62,6 +62,9 @@ internal static class NativeMatchTracker
         if (failed || settings == null) return;
         try
         {
+#if ENGINE_SOURCE
+            if (TickRunMap()) return;
+#endif
             var match = ClientBridge.CurrentMatch;
             var game = match?.Game;
             if (!settings.AnyTracker || game == null || !MatchOverlay.InMatch()) { Forget(); return; }
@@ -112,6 +115,50 @@ internal static class NativeMatchTracker
     }
 
 #if ENGINE_SOURCE
+    // ChronoClash 0.1.2 (a player: "would be cool to see our deck before choosing to go to a shop or a lab"; the user: the deck tracker, no new
+    // panel): on a Dungeon Run's map the same deck tracker lists the run's deck, down the left edge, where neither the encounter panel
+    // nor its Enter button is, and like in a match it stays under no condition but the T key's; only the run's own balloons, in the same corner, hide it.
+    private static bool onRunMap;
+    private static string mapDeck;
+    private static float nextMapLook;
+    private static string mapDrawn;
+
+    internal static bool RunMapShown()
+    {
+        if (!NativeRunMapProbe.RunMapOpen || !SceneMgr.IsInitialized()) return false;
+        SceneMgr scenes = SceneMgr.Get();
+        return scenes.GetMode() == SceneMgr.Mode.LETTUCE_MAP && scenes.IsSceneLoaded() && !scenes.IsTransitionNowOrPending();
+    }
+
+    private static bool TickRunMap()
+    {
+        bool shown = settings.DeckTracker && RunMapShown();
+        if (shown && mapDeck != null)
+        {
+            onRunMap = !NativeRunBalloon.Shown;
+            if (Time.realtimeSinceStartup < nextMapLook) return true;
+        }
+        nextMapLook = Time.realtimeSinceStartup + .5f;
+        RunDefinition definition = shown ? NativeRunModes.Current : null;
+        RunState run = definition == null ? null : LocalLadder.Profile?.RunOf(definition);
+        if (run == null)
+        {
+            if (mapDeck != null) { mapDeck = mapDrawn = null; onRunMap = false; view = null; measuredView = null; drawnWidth = 0f; panelShown = scrollDragging = false; listScroll = 0f; fittedWidth = -1f; deckName = title = "Deck"; CardArt.Clear(); }
+            return false;
+        }
+        string deck = string.Join(",", run.Deck);
+        if (deck != mapDeck)
+        {
+            Forget();
+            mapDeck = deck;
+            deckName = title = "Your deck";
+            view = DeckTrackerRows.Decklist(run.Deck, Describe);
+            log.LogInfo("DECK_TRACKER run map " + view.Summary);
+        }
+        onRunMap = !NativeRunBalloon.Shown;
+        return true;
+    }
+
     private static string lastOpponent;
 
     // The opponent's cards as the player's fair view of the history shows them. The fair view keeps a fact's card only when the
@@ -288,6 +335,11 @@ internal static class NativeMatchTracker
             if (settings.CardHistory) NativeCardHistory.Draw();
             if (settings.SecretHelper) NativeSecretHelper.Draw();
             if (settings.MulliganGuide && stats != null) MulliganGuide();
+            bool map = false;
+#if ENGINE_SOURCE
+            map = mapDeck != null;
+            if (map && !onRunMap) { resizing = scrollDragging = false; return; }
+#endif
             if (!settings.DeckTracker || view == null) { resizing = scrollDragging = false; return; }
             bool statsShown = settings.DeckStats && stats != null, columns = statsShown && MatchOverlay.StatsShown;
             int height = Screen.height, width = Screen.width;
@@ -310,7 +362,7 @@ internal static class NativeMatchTracker
                 // Row(): cost badge, a gap, the name, then the count column. The header: the deck's name. The last line: the counts.
                 float needed = Mathf.Max(pad * 2 + row * .86f + line * .35f + nameWidth + row * 1.2f,
                     pad * 2 + headerRoom + Measure(deckName, header).x, pad * 2 + Measure(Counts(10, 99), name).x);
-                drawnWidth = Mathf.Clamp(needed, height * RowShare * WidthRows, height * RowShare * MaxWidthRows);
+                drawnWidth = Mathf.Clamp(needed, height * RowShare * WidthRows, map ? TrackerSizing.MapWidth(width, height, height * RowShare * WidthRows, height * RowShare * MaxWidthRows) : height * RowShare * MaxWidthRows);
                 measuredView = view; measuredRow = styleRow;
                 fittedWidth = -1f;
             }
@@ -325,7 +377,7 @@ internal static class NativeMatchTracker
             float panelWidth = TrackerSizing.Size(defaultWidth, widthShare, TrackerSizing.MinWidthShare);
             float restoredHeight = TrackerSizing.Size(defaultHeight, heightShare, TrackerSizing.MinHeightShare);
             // Anchored at the right edge and at the bottom of the full-size panel, so the top-left handle moves with the drag.
-            float x = width - height * MarginShare - panelWidth;
+            float x = map ? height * MarginShare : width - height * MarginShare - panelWidth;
             float panelTop = top + defaultHeight - restoredHeight;
             float panelHeight = minimized ? pad * 2 + line * 1.3f : restoredHeight;
             var panelArea = new Rect(x, panelTop, panelWidth, panelHeight);
@@ -341,11 +393,14 @@ internal static class NativeMatchTracker
             GUI.DrawTexture(buttonArea, countBox);
             Text(buttonArea, minimized ? "+" : "–", number, Align.Center);
             minimizeRect = buttonArea;
-            handleRect = minimized ? Rect.zero : new Rect(x, panelTop, handleSize + pad * 2, handleSize + pad * 2);
-            if (!minimized) Grip(x + pad, panelTop + pad, handleSize);
+            handleRect = minimized || map ? Rect.zero : new Rect(x, panelTop, handleSize + pad * 2, handleSize + pad * 2);
+            if (!minimized && !map) Grip(x + pad, panelTop + pad, handleSize);
+#if ENGINE_SOURCE
+            if (map && mapDrawn != mapDeck) { mapDrawn = mapDeck; log.LogInfo("DECK_TRACKER run map drawn at " + panelArea + " of " + width + "x" + height); }
+#endif
             panelShown = true; panelRect = panelArea; shownDefaultWidth = defaultWidth; shownDefaultHeight = defaultHeight;
             scrollStep = line * .9f; listRect = Rect.zero; listContent = 0f;
-            if (minimized) { dragScrollTrack = Rect.zero; Preview(panelArea, true); return; }
+            if (minimized) { dragScrollTrack = Rect.zero; Preview(panelArea, !map); return; }
             y += line * 1.3f;
             if (statsShown)
             {
@@ -396,8 +451,8 @@ internal static class NativeMatchTracker
                     : "Win rates over " + stats.TrackedGames + (stats.TrackedGames == 1 ? " game" : " games") + " (" + settings.StatsKey + " hides them)", small, Align.Left);
                 y += line * StatsLine;
             }
-            Text(new Rect(x + pad, y, inner, line), Counts(friendlyHand, view.Remaining), name, Align.Left);
-            Preview(panelArea, true);
+            Text(new Rect(x + pad, y, inner, line), map ? view.Remaining + (view.Remaining == 1 ? " card" : " cards") : Counts(friendlyHand, view.Remaining), name, Align.Left);
+            Preview(panelArea, !map);
         }
         catch (Exception error) { Fail(error); }
     }

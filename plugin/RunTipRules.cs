@@ -13,8 +13,8 @@ internal static class RunTipRules
     internal static readonly IReadOnlyList<KeyValuePair<string, string>> All = new List<KeyValuePair<string, string>> {
         Tip(ChronoMine, "That was a Chrono Event! You were falling behind, so time lent you a hand. Careful, it can help the boss too!"),
         Tip(ChronoBoss, "That was a Chrono Event! The boss was falling behind, so time gave it a hand. It can help you too!"),
-        Tip(Companion, "It fights by your side for free! With a lightning bolt, it acts on its own. With a 0, you click it."),
-        Tip(Reinforcement, "Once per fight, pay its mana and it joins you on the board. Keep it for when you need it most!"),
+        Tip(Companion, "A companion joined you! It fights for free: with a lightning bolt it acts on its own, with a 0 you click it."),
+        Tip(Reinforcement, "A hero joined you! Once per fight, pay its mana to bring it to the board. Keep it for when you need it most!"),
         Tip(EliteWon, "You beat an elite! They're tougher, but they always pay with a Legendary relic and an active relic."),
         Tip(Defeat, "Don't give up yet! You can come back once per run."),
         Tip(Lab, "Craft and duplicate as much as your gold allows. But you can only disenchant one card per visit!"),

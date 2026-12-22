@@ -15,7 +15,7 @@ using static Core2026Proof;
 // 8.41: the remix's conditional cards glow in hand when their condition holds. A remix card script that checks an "If you ..."
 // condition itself (if (...) return;) registered no hand glow (PoweredUpWhen), and LegacyPoweredUpRules.GateGlow only reads
 // engine-built gates (user 14/12: Bonechewer Raider with a damaged minion). Now each such card reads one RemixIf method for
-// its effect and registers the same method as its glow (RemixKit.GlowsWhen), as 8.40 did for RemixKit.StartedUnique.
+// its effect and registers the same method as its glow (RemixKit.GlowsWhen, or AimsWhen, which glows too), as 8.40 did for RemixKit.StartedUnique.
 internal static class Remix841GlowProof
 {
     private static void Ok(bool value, string message) => Core2026Proof.Check(value, "841 glow: " + message);
@@ -217,7 +217,7 @@ internal static class Remix841GlowProof
         foreach (var (file, text) in RemixScripts())
             foreach (var span in Registrations(text))
                 foreach (string name in call.Matches(span).Select(m => m.Groups[1].Value).Distinct())
-                    if (!Regex.IsMatch(span, @"GlowsWhen\(RemixIf\." + name + @"\b"))
+                    if (!Regex.IsMatch(span, @"(Glows|Aims)When\(RemixIf\." + name + @"\b"))
                         drift.Add(Path.GetFileName(file) + ": " + Id.Match(span).Groups[1].Value + " reads RemixIf." + name + " without its glow");
         Ok(drift.Count == 0, "self-written condition gates without their glow: " + string.Join("; ", drift));
     }

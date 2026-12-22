@@ -25,7 +25,11 @@ internal static class MatchOverlay
         try
         {
             if (!Settings.AnyTracker && !Settings.TurnCountdown) return;
-            if (ClientBridge.CurrentMatch?.Game == null || !InMatch()) return;
+            bool onMap = false;
+#if ENGINE_SOURCE
+            onMap = Settings.DeckTracker && NativeMatchTracker.RunMapShown();
+#endif
+            if (!onMap && (ClientBridge.CurrentMatch?.Game == null || !InMatch())) return;
             if (InputCollection.GetKeyUp(Settings.Toggle)) Hidden = !Hidden;
             if (Settings.DeckTracker && Settings.DeckStats && InputCollection.GetKeyUp(Settings.StatsKey)) StatsShown = !StatsShown;
         }

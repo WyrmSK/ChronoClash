@@ -22,7 +22,15 @@ namespace SabberStoneCore.Presentation
         private static string[][] Slots(string cardId)
         {
             if (Client == null || string.IsNullOrEmpty(cardId)) return null;
-            try { var slots = Client(cardId); return slots?.Length == 5 ? slots : null; } catch (Exception) { return null; }
+            try
+            {
+                var slots = Client(cardId);
+                if (slots?.Length != 5) return null;
+                // A remix companion or reinforcement wears another card's picture; that card's sub-spells are not its own. George's is the
+                // boss of Descent of Dragons, whose one swaps the boss's portrait for Karl's (a player, 22/12: an empty hero frame).
+                return PlayEffectSlots.Borrowed(cardId) ? new[] { slots[Play], slots[Additional], slots[SubOption], slots[Trigger], Array.Empty<string>() } : slots;
+            }
+            catch (Exception) { return null; }
         }
 
         /// <summary>The prefab's name, without its path, extension and guid.</summary>
@@ -271,5 +279,15 @@ namespace SabberStoneCore.Presentation
             return slots?[Trigger] != null && effectIndex >= 0 && effectIndex < slots[Trigger].Length && slots[Trigger][effectIndex] is string own
                 && own.Length > 0 ? own : null;
         }
+
+        // The effect nearly every Corrupt card and every Infuse card names as its own.
+        internal const string SharedCorrupt = "Corrupt_Upgrade_Impact.prefab:c53c79d778305e34882d938ef11b46d2",
+            SharedInfuse = "REVFX_Infuse_Upgrade_Impact.prefab:54254e969f3ac8043bad0e236596c2ff";
+
+        /// <summary>The same for a card that changes by its Corrupt (1524) or Infuse (2456): the later cards name no effect (Dreaming Drake; the user, 22/12:
+        /// "la animacion de corrupcion sigue sin andar"), so the keyword's shared one is shown.</summary>
+        public static string HandUpgrade(string cardId, int effectIndex, int keyword) =>
+            HandUpgrade(cardId, effectIndex) ?? (Slots(cardId) == null || effectIndex < 0 ? null
+                : keyword == 1524 ? SharedCorrupt : keyword == 2456 ? SharedInfuse : null);
     }
 }

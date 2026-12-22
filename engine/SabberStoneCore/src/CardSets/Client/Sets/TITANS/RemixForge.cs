@@ -209,7 +209,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(97649, "TTN_951", Tooth(false));
             R.Card(98335, "TTN_951t", Tooth(true));
 
-            R.Card(102424, "DEEP_024", Gyreworm(true), aimIfAny);
+            R.Card(102424, "DEEP_024", Gyreworm(true), AimsPowered(aimIfAny));
             R.Card(102425, "DEEP_024t", Gyreworm(false), aimIfAny);
             R.Card(102427, "DEEP_027", new Power());
             R.Card(102428, "DEEP_027a", Cry((game, me, source, target) =>

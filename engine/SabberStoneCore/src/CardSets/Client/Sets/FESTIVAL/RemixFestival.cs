@@ -770,7 +770,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(91885, "ETC_101", Cry((game, me, source, target) =>
             {
                 if (RemixIf.NoOtherMinions(source)) Hit(source, target, 2);
-            }), RemixKit.GlowsWhen(RemixIf.NoOtherMinions, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET)));
+            }), RemixKit.AimsWhen(RemixIf.NoOtherMinions, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET)));
             R.Card(91986, "ETC_102", Cry((game, me, source, target) =>
             {
                 GainDurability(me.Hero.Weapon, 1);

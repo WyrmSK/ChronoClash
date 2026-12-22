@@ -141,6 +141,8 @@ namespace SabberStoneCore.CardSets.Client.Sets
         private static int HeroPowerDamageDealt(IPlayable card) => card.Controller.NumHeroPowerDamageThisGame;
         // The card's effect and its hand glow (RemixKit.GlowsWhen) read this one rule.
         private static bool TenHeroPowerDamage(IEntity source) => HeroPowerDamageDealt((IPlayable)source) >= 10;
+        // Jan'alai, the Dragonhawk: the same count, 8 or more.
+        private static bool EightHeroPowerDamage(IEntity source) => HeroPowerDamageDealt((IPlayable)source) >= 8;
         // Colossus: "Deal @ damage", 1 and 1 more for each Protoss spell its owner has cast this game.
         private static int ColossusDamage(IPlayable card) => 1 + Played(card.Controller).Count(p => IsSpell(p.Card) && Protoss(p.Card));
 
@@ -242,6 +244,10 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 if (!TenHeroPowerDamage(source)) return;
                 foreach (var enemy in Enemies(me)) Damage(source, enemy, 10);
             }), RemixKit.GlowsWhen(TenHeroPowerDamage, ShowsPlayerCount(HeroPowerDamageDealt)));
+            R.Card(50088, "TRL_316", Cry((game, me, source, target) =>
+            {
+                if (EightHeroPowerDamage(source)) Summon(game, me, source, Cards.FromId("TRL_316t"));
+            }), RemixKit.GlowsWhen(EightHeroPowerDamage, ShowsPlayerCount(HeroPowerDamageDealt)));
             R.Card(67873, "AV_115", Cry((game, me, source, target) =>
             {
                 me.Hero.HeroPower.Cost = 0;

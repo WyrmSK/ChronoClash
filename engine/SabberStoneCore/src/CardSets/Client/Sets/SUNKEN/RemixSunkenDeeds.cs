@@ -219,7 +219,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                             source[GameTag.TAG_SCRIPT_DATA_NUM_2] = 1;
                     })
                 }
-            }, RemixKit.GlowsWhen(ShadowWhileHeld, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0))));
+            }, RemixKit.AimsWhen(ShadowWhileHeld, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0))));
         }
 
         // A card put into a hand, returned so its cost can be changed; nothing when the hand is full.

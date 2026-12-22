@@ -12,10 +12,15 @@ internal static class NativeRunBalloon
     private static SceneMgr.Mode told;
     private static Action closed;
 
+    // Only as long as a balloon lasts: whatever keeps one from going must not hide the rest for good.
+    internal static bool Shown => up != null && UnityEngine.Time.realtimeSinceStartup - toldAt < 9f;
+    private static float toldAt;
+
     // `gone`: what its teller forgets when it closes before its time.
     internal static void Told(Notification balloon, Action gone, ManualLogSource logger)
     {
         up = balloon;
+        toldAt = UnityEngine.Time.realtimeSinceStartup;
         closed = gone;
         log = logger;
         told = SceneMgr.Get().GetMode();

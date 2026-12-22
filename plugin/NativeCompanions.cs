@@ -59,14 +59,17 @@ internal static class NativeCompanions
     // What is told once the run's screen is back, about which card, and since when that screen stands. OnMap (remix 9.16, the user looked
     // for it there): a run with a map tells it on the map, not over the fight's rewards.
     private static readonly Queue<News> news = new Queue<News>();
-    private sealed class News { internal string Card, Text; internal Action Sound; internal bool OnMap; }
+    private sealed class News { internal string Tip, Card, Text; internal Action Sound; internal bool OnMap; }
     private static float still, toldAt;
     // remix 9.21: the balloon last told, measured once it has grown (where it is drawn, what covers it).
     private static Notification shown;
     private static bool shownChecked;
-    private const float NewsLast = 8f;
+    // The user, 22/12: the innkeeper told what joined you some 13 seconds after the map was there. News he still has to explain is shorter, and
+    // he speaks as it goes (NativeRunTips).
+    private const float NewsLast = 8f, NewsBeforeTip = 4f, NewsStill = .8f, NewsGone = .5f;
+    private static float newsLasts = NewsLast;
     /// <summary>A companion's balloon is up or about to be; one was shown this session (NativeRunTips).</summary>
-    internal static bool Telling => news.Count > 0 || toldAt > 0 && Time.realtimeSinceStartup < toldAt + NewsLast + 1f;
+    internal static bool Telling => news.Count > 0 || toldAt > 0 && Time.realtimeSinceStartup < toldAt + newsLasts + NewsGone;
     internal static bool Told { get; private set; }
     // Each companion's card, and whether it acts by itself.
     private static readonly Dictionary<string, bool> byItself = new Dictionary<string, bool>();
@@ -180,12 +183,12 @@ internal static class NativeCompanions
         if (options == null || failed || !enabled.Value) return;
         string before = options.PlayerAt(run.Seed, run.Round - 1), now = options.PlayerAt(run.Seed, run.Round);
         if (now == before) return;
-        Announce(RemixCompanions.Id(now), before == null ? NameOf(now) + " joined your journey!" : "Your " + NameOf(before) + " evolved into " + NameOf(now) + "!", run.Remix.Map,
+        Announce(RemixCompanions.Id(now), before == null ? NameOf(now) + " joined your journey!" : "Your " + NameOf(before) + " evolved into " + NameOf(now) + "!", run.Remix.Map, RunTipRules.Companion,
             () => { Told = true; Sound(now); });
     }
 
     /// <summary>A balloon with that card's picture, and its sound, once the run's screen is back.</summary>
-    internal static void Announce(string card, string text, bool onMap, Action sound) => news.Enqueue(new News { Card = card, Text = text, OnMap = onMap, Sound = sound });
+    internal static void Announce(string card, string text, bool onMap, string tip, Action sound) => news.Enqueue(new News { Tip = tip, Card = card, Text = text, OnMap = onMap, Sound = sound });
 
     // In the client's own balloon, bottom left, with the companion's picture and its sound, a moment after the run's map (or, with none, its
     // screen) is there.
@@ -196,15 +199,16 @@ internal static class NativeCompanions
             shownChecked = true;
             log?.LogInfo("COMPANIONS balloon drawn at " + NativeRunMapCounters.Seen(shown));
         }
-        if (news.Count == 0 || toldAt > 0 && Time.realtimeSinceStartup < toldAt + NewsLast + 1f) return;
+        if (news.Count == 0 || toldAt > 0 && Time.realtimeSinceStartup < toldAt + newsLasts + NewsGone) return;
         var scene = SceneMgr.IsInitialized() ? SceneMgr.Get() : null;
         if (scene == null || scene.GetMode() == SceneMgr.Mode.GAMEPLAY || news.Peek().OnMap && !NativeRunMapProbe.RunMapOpen || scene.IsTransitioning() || !scene.IsSceneLoaded()) { still = 0; return; }
         if (still == 0) still = Time.realtimeSinceStartup;
-        if (Time.realtimeSinceStartup - still < 1.5f) return;
+        if (Time.realtimeSinceStartup - still < NewsStill) return;
         News one = news.Dequeue();
         string text = one.Text;
         still = 0;
         toldAt = Time.realtimeSinceStartup;
+        newsLasts = NativeRunTips.Awaits(one.Tip) ? NewsBeforeTip : NewsLast;
         log?.LogInfo("COMPANIONS " + text);
         try
         {
@@ -215,7 +219,7 @@ internal static class NativeCompanions
             {
                 log?.LogWarning("COMPANIONS the innkeeper tells it: " + error.Message);
                 full = SmallQuote;
-                told = NotificationManager.Get()?.CreateInnkeeperQuote(UserAttentionBlocker.NONE, text, "", NewsLast);
+                told = NotificationManager.Get()?.CreateInnkeeperQuote(UserAttentionBlocker.NONE, text, "", newsLasts);
             }
             // remix 9.23: readable, inside what is seen of the map (NativeRunMapCounters.Place).
             if (told != null) log?.LogInfo("COMPANIONS balloon " + NativeRunMapCounters.Place(told, full));
@@ -237,7 +241,7 @@ internal static class NativeCompanions
         var picture = NativeChronos.Portrait(card) as Texture2D ?? throw new InvalidOperationException("no picture of " + card);
         Notification quote;
         NativeRunQuotes.Ours = true;
-        try { quote = NotificationManager.Get()?.CreateBigCharacterQuoteWithText(RingQuote, NotificationManager.DEFAULT_CHARACTER_POS, "", text, NewsLast, null, true); }
+        try { quote = NotificationManager.Get()?.CreateBigCharacterQuoteWithText(RingQuote, NotificationManager.DEFAULT_CHARACTER_POS, "", text, newsLasts, null, true); }
         finally { NativeRunQuotes.Ours = false; }
         if (quote == null) throw new InvalidOperationException("no ring quote");
         MeshRenderer[] parts = quote.GetComponentsInChildren<MeshRenderer>(true);

@@ -79,7 +79,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 if (target == null || !RemixIf.HoldingBigSpell(source)) return;
                 new HealTask(5, EntityType.TARGET).Process(game, controller, source, target, new TaskStack());
-            }) }, RemixKit.GlowsWhen(RemixIf.HoldingBigSpell, Needs(PlayReq.REQ_TARGET_IF_AVAILABLE)));
+            }) }, RemixKit.AimsWhen(RemixIf.HoldingBigSpell, Needs(PlayReq.REQ_TARGET_IF_AVAILABLE)));
 
             // Forest Warden Omu.
             R.Card(59555, "SCH_614", new Power { Trigger = OnSpellburst((game, controller, self, spell) =>

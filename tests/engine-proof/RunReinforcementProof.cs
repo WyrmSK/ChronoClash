@@ -156,8 +156,11 @@ internal static class RunReinforcementProof
         g = Called(Anduin, new[] { "CS2_200" }, new[] { "CS2_200" }, x => { x.Player1.Hero.Damage = 10; foreach (var m in new[] { x.Player1.BoardZone[0], x.Player2.BoardZone[0] }) m.Damage = 5; });
         Check(g.Player1.Hero.Damage == 2 && g.Player1.BoardZone[0].Damage == 0 && g.Player2.BoardZone[0].Damage == 5, "Anduin: 8 to his hero and minions");
 
+        g = Called(Thrall, new[] { "CS2_182" }, Enumerable.Repeat("CS2_182", 7).ToArray());
+        Check(g.Player2.BoardZone.All(m => m.Damage == 2 || m.Damage == 3) && g.Player2.BoardZone.Select(m => m.Damage).Distinct().Count() == 2
+            && g.Player1.BoardZone.Count == 2 && g.Player1.BoardZone[0].Damage == 0 && g.Player2.Hero.Damage == 0, "Thrall: 2 or 3 to each enemy minion, nothing else");
         g = Called(Thrall);
-        Check(g.Player1.BoardZone.Count(m => m.AttackDamage == 2 && m.Health == 3 && m.HasTaunt) == 2 && g.Player1.BoardZone.Count == 3, "Thrall: two 2/3 wolves with Taunt");
+        Check(g.Player1.BoardZone.Count == 1, "Thrall: he comes with no enemy minion too");
 
         int held = 0;
         g = Called(Guldan, before: x => held = x.Player1.HandZone.Count);
@@ -169,7 +172,7 @@ internal static class RunReinforcementProof
         g = Called(Rexxar);
         var animals = g.Player1.BoardZone.Where(m => m.Card.Id.StartsWith("NEW1_03")).Select(m => m.Card.Id).ToList();
         Check(animals.Count == 2 && animals.Distinct().Count() == 2, "Rexxar: two different animal companions");
-        foreach (ReinforcementKind kind in new[] { Rexxar, Thrall })
+        foreach (ReinforcementKind kind in new[] { Rexxar })
         {
             g = Called(kind, new[] { "CS2_182", "CS2_182" });
             Controller side = g.Player1;

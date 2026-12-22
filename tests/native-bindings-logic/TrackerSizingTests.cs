@@ -4,6 +4,9 @@ internal static class TrackerSizingTests
     private static void Check(bool ok, string name)
     {
         if (!ok) throw new Exception("tracker sizing: " + name);
+        // On a run's map: the narrowest on 16:9 (and narrower screens), as wide as in a match where the screen leaves room.
+        if (TrackerSizing.MapWidth(1920, 1080, 290, 420) != 290 || TrackerSizing.MapWidth(1440, 1080, 290, 420) != 290 || TrackerSizing.MapWidth(3440, 1440, 390, 560) != 560)
+            throw new Exception("the tracker's width on the run's map");
         Console.WriteLine("PASS tracker sizing: " + name);
     }
 

@@ -32,6 +32,9 @@ internal static class RunTipRulesTests
         string balloon = File.ReadAllText(Path.Combine(root, "plugin", "NativeRunBalloon.cs"));
         Check(tips.Contains("NativeRunBalloon.Told(tip,") && companions.Contains("NativeRunBalloon.Told(told,") && balloon.Contains("scenes.GetMode() == told && !scenes.IsTransitionNowOrPending()")
             && File.ReadAllText(Path.Combine(root, "plugin", "OfflineProbe.cs")).Contains("NativeRunBalloon.Tick();"), "every balloon of the run closes as the screen it was told on goes");
+        // The user, 22/12: the tip says what joined you, and comes as its balloon goes.
+        Check(RunTipRules.Text(RunTipRules.Companion).StartsWith("A companion joined you!") && RunTipRules.Text(RunTipRules.Reinforcement).StartsWith("A hero joined you!")
+            && companions.Contains("NativeRunTips.Awaits(one.Tip) ? NewsBeforeTip : NewsLast") && tips.Contains("(AfterNews ? StillAfterNews : Still)"), "what joined you is said, and soon");
         Console.WriteLine("PASS run tips");
     }
 }

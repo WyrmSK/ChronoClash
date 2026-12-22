@@ -362,11 +362,11 @@ namespace SabberStoneCore.CardSets.Client.Sets
             }), Aim(PlayReq.REQ_TARGET_TO_PLAY, PlayReq.REQ_ENEMY_TARGET));
             R.Card(101462, "WW_377", Cry((game, me, source, target) =>
             {
-                if (!(target is Minion centre)) return;
                 var struck = Quickdraw(game, source) ? Enemies(me)
-                    : centre.GetAdjacentMinions().Append(centre).Cast<ICharacter>().ToArray();
+                    : target is Minion centre ? centre.GetAdjacentMinions().Append(centre).Cast<ICharacter>().ToArray()
+                    : Array.Empty<ICharacter>();
                 foreach (var enemy in struck) Damage(source, enemy, 2, true);
-            }), Enemy);
+            }), RemixKit.AimsUnlessPowered(Enemy));
             R.Card(101849, "WW_422", new Power { Trigger = new Trigger(TriggerType.AFTER_PLAY_CARD)
             {
                 TriggerSource = TriggerSource.ENEMY,
@@ -593,7 +593,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(100938, "WW_413", Cry((game, me, source, target) =>
             {
                 if (RemixIf.ExcavatedTwice(source) && target is Minion flung) flung.Destroy();
-            }), RemixKit.GlowsWhen(RemixIf.ExcavatedTwice, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_MINION_TARGET, PlayReq.REQ_ENEMY_TARGET)));
+            }), RemixKit.AimsWhen(RemixIf.ExcavatedTwice, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_MINION_TARGET, PlayReq.REQ_ENEMY_TARGET)));
             R.Card(100942, "WW_415", When(TriggerType.AFTER_CAST, TriggerSource.FRIENDLY, (game, me, source, target) =>
             {
                 if (!(game.CurrentEventData?.EventSource is Spell coin) || coin.Card.Id != "GAME_005") return;

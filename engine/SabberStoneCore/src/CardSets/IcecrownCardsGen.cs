@@ -2405,6 +2405,7 @@ namespace SabberStoneCore.CardSets
 					new FuncNumberTask(p =>
 					{
 						p.Game.DeathProcessingAndAuraUpdate();
+						p.Game.PowerHistory?.Wave();
 						return 0;
 					}),
 					new DamageTask(1, EntityType.ALLMINIONS, true))

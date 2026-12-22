@@ -520,7 +520,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(80091, "RLK_123", Cry((game, me, source, target) =>
             {
                 if (RemixIf.UndeadDiedSinceLastTurn(source)) Hit(source, target, 2);
-            }), RemixKit.GlowsWhen(RemixIf.UndeadDiedSinceLastTurn, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET)));
+            }), RemixKit.AimsWhen(RemixIf.UndeadDiedSinceLastTurn, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET)));
             R.Card(86572, "RLK_220", When(TriggerType.ATTACK, TriggerSource.SELF, (game, me, source, target) =>
                 Damage(source, me.Opponent.Hero, 2)));
             R.Card(86573, "RLK_221", Cry((game, me, source, target) =>

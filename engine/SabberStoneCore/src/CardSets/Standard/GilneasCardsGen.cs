@@ -1612,6 +1612,7 @@ namespace SabberStoneCore.CardSets.Standard
 					wave = new CustomTask((game, controller, source, target, unused) =>
 					{
 						game.DeathProcessingAndAuraUpdate();
+						game.PowerHistory?.Wave();
 						new DamageTask(2, EntityType.ALLMINIONS_NOSOURCE).Process(game, controller, source, target);
 						if (++waves < ComplexTask.DeathTriggeredDamageWaveLimit && game.DeadMinions.Count > 0)
 							game.TaskQueue.Enqueue(wave, controller, source, target, separateActivation: true);

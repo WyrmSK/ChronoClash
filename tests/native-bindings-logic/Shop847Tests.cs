@@ -37,8 +37,8 @@ internal static class Shop847Tests
         string match = File.ReadAllText(Path.Combine(plugin, "NativeMatch.cs"));
         Check(match.Contains("TriggerPresentationRules.HandSelfChange(view, 0)") && match.Contains("TRIGGER_HAND_SELF"), "NativeMatch applies the hand rule and logs it");
         // remix 9.2: Corrupt, Infuse and the Spellstones: a spell's own effect lands on the card in the hand, not on the hero.
-        Check(match.Contains("ShowOnHandCard(list, index, held);") && match.Contains("ShowOnHandCard(list, index, upgraded)) return;")
-            && match.Contains("AuthoredSubSpells.HandUpgrade(card.Id, start.EffectIndex)") && match.Contains("SpellPrefabGuid = prefab, SourceEntityId = start.Source")
+        Check(match.Contains("ShowOnHandCard(list, index, held, keyword);") && match.Contains("ShowOnHandCard(list, index, upgraded)) return;")
+            && match.Contains("AuthoredSubSpells.HandUpgrade(card.Id, start.EffectIndex, keyword)") && match.Contains("SpellPrefabGuid = prefab, SourceEntityId = start.Source")
             && match.Contains("TargetEntityIds = new List<int> { start.Source }"),
             "a hand spell's own change shows its effect on the card");
         string slots = File.ReadAllText(Path.Combine(plugin, "NativePlayEffectSlots.cs")), rescue = File.ReadAllText(Path.Combine(plugin, "NativeSpellWatchdog.SubSpell.cs"));

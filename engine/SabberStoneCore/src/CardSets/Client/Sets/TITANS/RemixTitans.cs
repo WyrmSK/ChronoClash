@@ -945,7 +945,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(101559, "YOG_527", Cry((game, me, source, target) =>
             {
                 if (RemixIf.ControlMech(source)) Hit(source, target, 4);
-            }), RemixKit.GlowsWhen(RemixIf.ControlMech, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET)));
+            }), RemixKit.AimsWhen(RemixIf.ControlMech, Aim(PlayReq.REQ_TARGET_IF_AVAILABLE, PlayReq.REQ_NONSELF_TARGET)));
             R.Card(101099, "YOG_523", Rattle((game, me, source, target) =>
             {
                 Tendril(game, me, source);

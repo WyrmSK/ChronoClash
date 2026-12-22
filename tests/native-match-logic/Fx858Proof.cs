@@ -227,7 +227,8 @@ internal static class Fx858Proof
             var rows = game.PowerHistory.Full.Skip(from).ToArray();
             int hits = rows.OfType<PowerHistoryMetaData>().Count(meta => meta.Type == MetaDataType.DAMAGE);
             var cues = rows.OfType<PowerHistorySubSpellStart>().ToArray();
-            int shots = cues.Count(cue => cue.SpellPrefabGuid.Contains("Missile") || cue.SpellPrefabGuid.Contains("Impact_Small_Green"));
+            // A volley is one cue over everything it hits.
+            int shots = cues.Where(cue => cue.SpellPrefabGuid.Contains("Missile") || cue.SpellPrefabGuid.Contains("Impact_Small_Green")).Sum(cue => cue.Targets.Count);
             if (hits > 0 && shots != hits) wrong.Add(id + " hits " + hits + " time(s) and shows " + shots);
             if (cues.Length == 0) wrong.Add(id + " shows nothing: " + Rows(game, from));
         }

@@ -36,10 +36,15 @@ internal static class HeroPowerInputTests
         string watchdog = File.ReadAllText(Path.Combine(root, "plugin", "NativeSpellWatchdog.cs"));
         Check(watchdog.Contains("UpdateHeroPowers(front, matchId, now, log)") && watchdog.Contains("stuckPowers.Clear();"),
             "the watchdog runs the hero power check every sample and forgets it outside a native match");
-        Check(hook.Contains("front.IsValidOption(entity)") && hook.Contains("card.IsInputEnabled()")
+        Check(!hook.Contains("front.IsValidOption(") && hook.Contains("front.GetOptionsPacket()?.List") && hook.Contains("card.IsInputEnabled()")
             && hook.Contains("processor.GetCurrentTaskList() == null") && hook.Contains("front.IsInTargetMode()")
             && hook.Contains("card.DeactivatePlaySpell()") && hook.Contains("card.SetInputEnabled(true)")
             && hook.Contains("Record(\"HERO_POWER_INPUT_RELEASE\""),
-            "the hook reads the client's own state, uses its own cleanup and logs each step");
+            "the hook reads the engine's offer (never through the locked card), uses the client's own cleanup and logs each step");
+
+        // The client starts a clicked power's play effect by itself; a companion borrows its card's id, not that effect, so nothing would end it.
+        string bridge = File.ReadAllText(Path.Combine(root, "plugin", "ClientBridge.cs"));
+        Check(bridge.Contains("PlayEffectSlots.Borrowed(") && bridge.Contains("\"ActivatePlaySpell\", nameof(BeforeLocalPlaySpell)"),
+            "a click on a companion or a reinforcement never starts the effect of the card it borrows");
     }
 }

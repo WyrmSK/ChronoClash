@@ -107,6 +107,9 @@ namespace SabberStoneCore.Actions
                 throw new ArgumentException("Invalid Dormant definition/condition: " + owner.Id);
             if (definition.WhileDormantId != null && (!cards.TryGetValue(definition.WhileDormantId, out var helper) || helper.Type != CardType.ENCHANTMENT))
                 throw new ArgumentException("Invalid Dormant listener: " + owner.Id);
+            // The user, 22/12: a sleeping Dozing Dragon showed its lightning bolt only for the moment it acted. A sleeper's own bolt is off
+            // while it sleeps; the client shows one for an enchantment that has it, so what acts meanwhile says so.
+            if (definition.WhileDormantId != null) cards[definition.WhileDormantId].Tags[GameTag.TRIGGER_VISUAL] = 1;
         }
 
         internal static void PrepareConditionalEntry(Minion minion)

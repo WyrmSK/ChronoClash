@@ -15,6 +15,11 @@ namespace SabberStoneCore.Presentation
         // A slot past every additional effect: nothing plays. A remix companion or reinforcement borrows its card's id, not its effect (CompanionFx).
         public const int None = 99;
 
+        /// <summary>The card is a remix one under another's id: that one's play effect never ends here, so it must not start either. The client starts it
+        /// by itself on a click, and a power whose effect never ends cannot be used again (a player, 22/12: "I cant select my pet after the first use").</summary>
+        public static bool Borrowed(string cardId) =>
+            CardSets.Client.Adventures.DungeonRun.RemixCompanions.IsOne(cardId) || CardSets.Client.Adventures.DungeonRun.RemixReinforcements.IsOne(cardId);
+
         // cardId -> (slot 0 has a spell, the first additional slot has a spell), or null when unknown.
         public static Func<string, (bool Primary, bool Additional)?> ClientSlots;
 
@@ -23,7 +28,7 @@ namespace SabberStoneCore.Presentation
 
         public static int PowerEffectIndex(string cardId, int effectIndex, int subOption)
         {
-            if (CardSets.Client.Adventures.DungeonRun.RemixCompanions.IsOne(cardId) || CardSets.Client.Adventures.DungeonRun.RemixReinforcements.IsOne(cardId)) return None;
+            if (Borrowed(cardId)) return None;
             if (effectIndex != 0 || subOption >= 0 || string.IsNullOrEmpty(cardId) || ClientSlots == null) return effectIndex;
             (bool Primary, bool Additional)? slots;
             try { slots = ClientSlots(cardId); } catch (Exception) { return effectIndex; }

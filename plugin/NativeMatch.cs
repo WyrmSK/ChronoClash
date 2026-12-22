@@ -4652,6 +4652,9 @@ public sealed class NativeMatch
         if (!entity.NativeTags.ContainsKey(tag) && HandBurnTag(entity.Card, tag, entity.Zone?.Type ?? (EngineZone)entity[GameTag.ZONE],
             entity[GameTag.TAG_SCRIPT_DATA_NUM_2]) is int burn) return burn;
         if (entity.Card.Id == "JAIL_EVENT_100t" && tag == GameTag.MODULAR_ENTITY_PART_1) return 0;
+        // What acts while its minion sleeps keeps the minion's lightning bolt on (DormantRules.Validate): an enchantment holds no such tag itself.
+        if (tag == GameTag.TRIGGER_VISUAL && entity is SabberStoneCore.Model.Entities.Enchantment acting && acting.Target is Minion sleeper
+            && sleeper.IsDormant && SabberStoneCore.Actions.DormantRules.HelperIds(sleeper).Item2 == acting.Id) return 1;
 #endif
         // Elusive is an alias: Silence and targeting auras never write tag 1211.
         if ((int)tag == 1211 && entity is Character character)
@@ -7962,7 +7965,7 @@ public sealed class NativeMatch
             if (LookupCard(source.Card) is { } held && (keyword = TriggerPresentationRules.HandTransformBy(tag => held[(GameTag)tag])) != 0)
             {
                 start.TriggerKeyword = keyword;
-                ShowOnHandCard(list, index, held);
+                ShowOnHandCard(list, index, held, keyword);
                 return;
             }
             // remix 8.47: a hand card's own change (a Spellstone's upgrade) plays no effect and aims at nothing.
@@ -7994,10 +7997,10 @@ public sealed class NativeMatch
     // the card. The same effect named as a sub-spell of the block lands on its source: the card in the hand.
     // remix 9.23 (the user: it still does not): Corrupt's effect fastens itself to the Actor of its TARGET and Infuse's to its SOURCE's; a
     // hand card's change aims at nothing, so Corrupt's was left loose in the scene, for a spell and a minion alike. The card is named as both.
-    private bool ShowOnHandCard(List<PowerHistoryData> list, int index, SabberStoneCore.Model.Card card)
+    private bool ShowOnHandCard(List<PowerHistoryData> list, int index, SabberStoneCore.Model.Card card, int keyword = 0)
     {
         var start = list[index].PowerStart;
-        if (SabberStoneCore.Presentation.AuthoredSubSpells.HandUpgrade(card.Id, start.EffectIndex) is not { } prefab) return false;
+        if (SabberStoneCore.Presentation.AuthoredSubSpells.HandUpgrade(card.Id, start.EffectIndex, keyword) is not { } prefab) return false;
         int end = index + 1;
         for (; end < list.Count && !list[end].HasPowerEnd; end++)
             if (list[end].HasPowerStart || list[end].HasSubSpellStart) return false;

@@ -186,6 +186,7 @@ namespace SabberStoneCore.CardSets.Client.Sets.Wild
                 if (!controller.BoardZone.AnyInteractable(m => !m.IsDead) &&
                     !controller.Opponent.BoardZone.AnyInteractable(m => !m.IsDead)) break;
                 if (!CorpseRules.TrySpend(controller, 1, source)) break;
+                game.PowerHistory?.Wave();
                 damage.Process(game, controller, source, target, stack);
                 game.DeathProcessingAndAuraUpdate();
             }

@@ -39,6 +39,9 @@ namespace SabberStoneCore.Model.Entities
 			|| Card.RequiresTargetIfAvailableAndMinimumFriendlySecrets // && Controller.Secrets.Count > 0;
 			|| Card.RequiresTargetIfAvailableAndNo3CostCardInDeck;
 
+		/// <summary>Whether this card cannot be played without a target as it stands.</summary>
+		internal bool MustAim => Card.MustHaveTargetToPlay && !Actions.PoweredAim.Dropped(this);
+
 		/// <summary>Gets all characters which can be targetted when playing this entity.</summary>
 		/// <value>
 		/// <see cref="T:SabberStoneCore.Model.Entities.ICharacter" />
@@ -65,6 +68,7 @@ namespace SabberStoneCore.Model.Entities
                     && ChooseOnePlayables.Any(option => !option.Card.MustHaveTargetToPlay && option.Card.IsPlayableByCardReq(Controller))
                     && !HasAnyValidPlayTargets;
             }
+			if (Actions.PoweredAim.Dropped(this)) return target == null;
 			if (target == null)
 			{
 				if (Card.MustHaveTargetToPlay)
@@ -151,6 +155,7 @@ namespace SabberStoneCore.Model.Entities
 		{
             if (ChooseOne && Actions.Generic.UsesChooseBoth(this))
                 return GetChooseBothPlayTargets();
+            if (Actions.PoweredAim.Dropped(this)) return new List<ICharacter>();
             var targets = Card.GetValidPlayTargets(Controller);
             return Card.SourceTargetingPredicate == null ? targets
                 : targets.Where(t => Card.SourceTargetingPredicate(this, t)).ToList();
@@ -164,6 +169,7 @@ namespace SabberStoneCore.Model.Entities
 			get
 			{
                 if (ChooseOne && Actions.Generic.UsesChooseBoth(this)) return GetValidPlayTargets().Any();
+				if (Actions.PoweredAim.Dropped(this)) return false;
 				bool friendlyMinions = false;
 				bool enemyMinions = false;
 				bool hero = false;

@@ -180,7 +180,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 if (target is ICharacter victim && RemixIf.ControlMurloc(source))
                     Damage(source, victim, 2);
-            }) }, RemixKit.GlowsWhen(RemixIf.ControlMurloc, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0))));
+            }) }, RemixKit.AimsWhen(RemixIf.ControlMurloc, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0))));
             R.Card(63069, "BAR_041", new Power { PowerTask = Run((game, controller, source, target, stack) =>
             {
                 foreach (var minion in Mine(controller))
@@ -267,7 +267,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             R.Card(63216, "BAR_916", new Power { PowerTask = Run((game, controller, source, target, stack) =>
             {
                 if (target is Minion victim && RemixIf.DeckTenOrFewer(source)) Damage(source, victim, 6);
-            }) }, RemixKit.GlowsWhen(RemixIf.DeckTenOrFewer, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0))));
+            }) }, RemixKit.AimsWhen(RemixIf.DeckTenOrFewer, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0))));
             R.Card(63217, "BAR_917", new Power { Aura = new AdaptiveCostEffect(p =>
                 p.Controller.DeckZone.Count <= 10 ? p.Card.Cost - 1 : 0) });
         }

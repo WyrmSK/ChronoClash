@@ -117,7 +117,9 @@ internal static partial class ClientBridge
     {
         // The click normally starts this spell before the native POWER animation takes it over.
         // We skip that animation below, so starting the spell here would leave it in BIRTH and the power's flip waiting forever.
-        return !OwnsLiveMatch || __0?.GetEntity()?.GetCardId() != DogWhistleId;
+        // The same for a companion or a reinforcement: the effect is the one of the card whose id it borrows, and the engine never plays it.
+        string id = OwnsLiveMatch ? __0?.GetEntity()?.GetCardId() : null;
+        return id != DogWhistleId && !SabberStoneCore.Presentation.PlayEffectSlots.Borrowed(id);
     }
 
     private static bool BeforeLocalPowerAnimation(PowerTaskList __1, ref bool __result)

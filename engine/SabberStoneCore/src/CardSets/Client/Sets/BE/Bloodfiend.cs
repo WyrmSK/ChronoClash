@@ -19,7 +19,10 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 int spent = CorpseRules.SpendUpTo(c, 4);
                 // All waves share the Battlecry death phase, including hits on mortally wounded minions.
                 for (int i = 0; i < spent; i++)
+                {
+                    g.PowerHistory?.Wave();
                     new DamageTask(1, EntityType.ALLMINIONS_NOSOURCE).Process(g, c, s, null, stack);
+                }
             }) };
         }
 

@@ -9,7 +9,8 @@ launcher espera encontrar después de un setup:
   5. (remix 8.11) deja [Diagnostics] FxTelemetry = true en client\\BepInEx\\config\\solostone.plugin.cfg, así el plugin
      escribe FX_GAP (un efecto que nunca corrió) para remix/tools/log_triage.py; --no-fx-telemetry lo deja como está.
 
-Solo trabaja sobre una instalación de prueba del remix (releaseVersion 0.5.0-remix.*) y se niega a tocar la
+Solo trabaja sobre una instalación de prueba del remix (releaseVersion 0.5.0-remix.*) o la ChronoClash de esta PC (0.1.x, para
+ponerle una beta antes de publicarla; la versión publicada la reemplaza después desde el launcher) y se niega a tocar la
 instalación normal de %LOCALAPPDATA%\\SoloStone. El juego tiene que estar cerrado.
 
 Uso:
@@ -111,7 +112,7 @@ def main():
     if not os.path.isfile(record_path):
         fail("no hay install.json en " + root)
     record = read_json(record_path)
-    if not str(record.get("releaseVersion", "")).startswith("0.5.0-remix."):
+    if not str(record.get("releaseVersion", "")).startswith(("0.5.0-remix.", "0.1.")):
         fail("no es una instalación de prueba del remix: " + str(record.get("releaseVersion")))
     if game_running():
         fail("el juego está abierto; cerralo y volvé a correr esto")

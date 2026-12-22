@@ -33,7 +33,7 @@ internal static partial class NativeSpellWatchdog
             var entity = card?.GetEntity();
             if (entity == null || !seen.Add(entity.GetEntityId())) continue;
             int id = entity.GetEntityId();
-            if (!HeroPowerInputRules.Stuck(queueIdle, selecting, front.IsGameOver(), front.IsValidOption(entity), card.IsInputEnabled()))
+            if (!HeroPowerInputRules.Stuck(queueIdle, selecting, front.IsGameOver(), Offered(front, entity), card.IsInputEnabled()))
             {
                 stuckPowers.Remove(id);
                 continue;
@@ -70,6 +70,12 @@ internal static partial class NativeSpellWatchdog
         }
         foreach (int gone in stuckPowers.Keys.Where(k => !seen.Contains(k)).ToList()) stuckPowers.Remove(gone);
     }
+
+    // The engine's own offer, off the options packet. GameState.IsValidOption asks the card's input first (IsEntityInputEnabled), so it says no
+    // of every locked power, and this backstop never released one until 0.1.2.
+    private static bool Offered(GameState front, Entity entity) => !front.IsResponsePacketBlocked() && !entity.IsBusy()
+        && front.GetOptionsPacket()?.List?.Any(option => option.Type == Network.Options.Option.OptionType.POWER
+            && option.Main.ID == entity.GetEntityId() && option.Main.PlayErrorInfo.IsValid()) == true;
 
     // Every Hero Power place of the friendly side, not only the client's two: the remix adds one for the companion and one for the
     // reinforcement (NativeCompanions.AddZone, indexes 2 and 3), and the client locks those the same way. remix 9.22: the Beast

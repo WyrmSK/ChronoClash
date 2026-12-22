@@ -42,11 +42,11 @@ namespace SabberStoneCore.Presentation
         {
             var result = new Dictionary<(string, BlockType, int, int, int, VisualPhase), SubSpellRecipe>();
             void Add(string cards, VisualPhase phase, string prefab, VisualTargets targets = VisualTargets.Resolved,
-                bool pulse = false, BlockType block = BlockType.POWER, int keyword = 0, int subOption = -1, VisualSource source = VisualSource.Hero, bool group = false, int effectIndex = 0)
+                bool pulse = false, BlockType block = BlockType.POWER, int keyword = 0, int subOption = -1, VisualSource source = VisualSource.Hero, bool group = false, int effectIndex = 0, bool joined = false)
             {
                 if (block == BlockType.TRIGGER && keyword == (int)GameTag.DEATHRATTLE && source == VisualSource.Hero) source = VisualSource.Dying;
                 foreach (string card in cards.Split(' '))
-                    result.Add((card, block, effectIndex, subOption, keyword, phase), new SubSpellRecipe(prefab, source, targets, pulse, group));
+                    result.Add((card, block, effectIndex, subOption, keyword, phase), new SubSpellRecipe(prefab, source, targets, pulse, group, joined));
             }
             Add("TIME_001 JAIL_470 JAIL_225 MEND_302 TIME_614 JAIL_881", VisualPhase.Damage,
                 "ReuseFX_Generic_Missile_Cannon_Super_Quickest:ed9fdef57cbdcbb44bbfd9f06c1c8d24");
@@ -246,7 +246,7 @@ namespace SabberStoneCore.Presentation
 
         private delegate void AddRecipe(string cards, VisualPhase phase, string prefab, VisualTargets targets = VisualTargets.Resolved,
             bool pulse = false, BlockType block = BlockType.POWER, int keyword = 0, int subOption = -1, VisualSource source = VisualSource.Hero,
-            bool group = false, int effectIndex = 0);
+            bool group = false, int effectIndex = 0, bool joined = false);
 
         // remix 8.55: the abilities of the Titans and the Old Gods. The client never plays these by itself: it authors them as
         // m_SubSpellEffectDefs or m_SubOptionEffectDefs of the body or of the ability card (client 37.0.0.254477 CardDefs, read-only)
@@ -339,11 +339,19 @@ namespace SabberStoneCore.Presentation
                 add(cards, VisualPhase.DamageGroup, prefab, VisualTargets.None, source: VisualSource.Effect, group: true);
             void LastWave(string cards, string prefab) =>
                 add(cards, VisualPhase.DamageGroup, prefab, VisualTargets.None, block: BlockType.TRIGGER, keyword: (int)GameTag.DEATHRATTLE, group: true);
-            void LastShots(string cards, string prefab) =>
-                add(cards, VisualPhase.Damage, prefab, block: BlockType.TRIGGER, keyword: (int)GameTag.DEATHRATTLE);
+            // A card that hits several at once fires one volley, as a stand-in does (PowerHistory.StandIn). The ones that split or repeat
+            // their damage keep one missile after another, and Bola Shot its own slam on each minion.
+            var inTurn = new HashSet<string>(("RLK_818 WW_006 WW_348 TTN_753t WW_427 VAC_520 VAC_520t VAC_520t2 TID_075 BE_258 JAM_002 BE_183 DMF_254t3 RLK_534 "
+                + "TTN_460 VAC_416 TOY_370 BE_327t2 TTN_458 TTN_458t TOY_606 WC_020 BE_223 TSC_211 RLK_570t3t YOP_027 TRL_127 AV_285 DMF_085 GDB_100b DED_525").Split(' '));
+            void Shots(string cards, string prefab, VisualSource source, BlockType block = BlockType.POWER, int keyword = 0)
+            {
+                foreach (string id in cards.Split(' '))
+                    add(id, VisualPhase.Damage, prefab, block: block, keyword: keyword, source: source, joined: !inTurn.Contains(id));
+            }
+            void LastShots(string cards, string prefab) => Shots(cards, prefab, VisualSource.Hero, BlockType.TRIGGER, (int)GameTag.DEATHRATTLE);
             // A spell shoots from its caster's hero, a minion from itself.
-            void Spell(string cards, string prefab) => add(cards, VisualPhase.Damage, prefab);
-            void Body(string cards, string prefab) => add(cards, VisualPhase.Damage, prefab, source: VisualSource.Effect);
+            void Spell(string cards, string prefab) => Shots(cards, prefab, VisualSource.Hero);
+            void Body(string cards, string prefab) => Shots(cards, prefab, VisualSource.Effect);
 
             Wave("AV_108 BAR_840 BAR_845 RLK_104 SW_089 GDB_226 YOG_502t TTN_463", whirlwind);
             Wave("BT_117 DRG_249", "ReuseFX_AE_Physical_Whirlwind_Small_Super_BothSides_Quick:c8b6e1df48a46a14bbe4d3f75e66f10d");

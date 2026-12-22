@@ -42,7 +42,7 @@ internal sealed class MatchTrackerSettings
     {
         this.file = file;
         deckTracker = file.Bind("Display", "DeckTracker", false,
-            "In a match, list the cards still in your deck, from what you have seen leave it and go into it. Off by default. Also in Options > Tracker Options.");
+            "In a match, list the cards still in your deck, from what you have seen leave it and go into it; on a Dungeon Run's map, the run's deck. Off by default. Also in Options > Tracker Options.");
         attackCounter = file.Bind("Display", "AttackCounter", false,
             "In a match, show beside each hero how much it can still attack for this turn, or could on its next turn. Off by default. Also in Options > Tracker Options.");
         turnCountdown = file.Bind("Display", "TurnCountdown", false,

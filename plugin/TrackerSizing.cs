@@ -27,6 +27,11 @@ internal static class TrackerSizing
         return ClampShare(ClampShare(startShare, minShare) + grow / defaultSize, minShare);
     }
 
+    /// <summary>The widest the panel may be on a run's map: the map keeps to the middle 16:9 of the screen, and beside it the panel has the room a
+    /// wider screen leaves plus its narrowest width, which stays clear of the leftmost coin of a full row.</summary>
+    internal static float MapWidth(float screenWidth, float screenHeight, float narrowest, float widest) =>
+        Math.Max(narrowest, Math.Min(widest, narrowest + (screenWidth - screenHeight * 16f / 9f) / 2f));
+
     internal static int ToPercent(float share) => (int)Math.Round(ClampShare(share, 0f) * 100f);
     internal static float FromPercent(int percent) => percent / 100f;
 

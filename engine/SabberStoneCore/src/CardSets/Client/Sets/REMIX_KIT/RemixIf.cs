@@ -180,5 +180,12 @@ namespace SabberStoneCore.CardSets.Client.Sets
         /// cannot drift. also: the card's other settings (Needs, Targets...), applied first.</summary>
         internal static Action<Card> GlowsWhen(Func<IPlayable, bool> condition, Action<Card> also = null) =>
             Both(also, card => card.PoweredUpWhen(condition));
+
+        /// <summary>GlowsWhen for a card that uses its target only then: without the condition it asks for none.</summary>
+        internal static Action<Card> AimsWhen(Func<IPlayable, bool> condition, Action<Card> aim) => AimsPowered(GlowsWhen(condition, aim));
+        /// <summary>The card asks for a target only while it glows (Quickdraw: Deal 5 damage).</summary>
+        internal static Action<Card> AimsPowered(Action<Card> aim) => Both(aim, card => SabberStoneCore.Actions.PoweredAim.Register(card, true));
+        /// <summary>The card asks for a target only while it does not glow (Quickdraw: To all enemies instead).</summary>
+        internal static Action<Card> AimsUnlessPowered(Action<Card> aim) => Both(aim, card => SabberStoneCore.Actions.PoweredAim.Register(card, false));
     }
 }

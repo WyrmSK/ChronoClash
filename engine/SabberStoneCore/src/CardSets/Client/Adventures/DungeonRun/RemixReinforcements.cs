@@ -30,7 +30,7 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
         // Corrupted Karl beside Corrupted George (the Evil Twins), and Lich Baz'hial once she has come back.
         public const string Karl = "TRLA_174", Risen = "TRLA_180";
         internal const int HeroAttack = 4, Copied = 2, Grown = 2, Healed = 8, Drawn = 3, Paid = 3, Armor = 6, Struck = 3, Burnt = 2;
-        private const string ThisTurn = "EX1_570e", Wolf = "EX1_tk11", Ghoul = "ICC_900t", Imp = "GIL_191t", Frog = "hexfrog";
+        private const string ThisTurn = "EX1_570e", Ghoul = "ICC_900t", Imp = "GIL_191t", Frog = "hexfrog";
         private static readonly string[] Animals = { "NEW1_032", "NEW1_033", "NEW1_034" };
 
         private sealed class Row
@@ -170,7 +170,7 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
             switch (kind)
             {
                 case ReinforcementKind.Sharky: return Hurt(me).Length > 0;
-                case ReinforcementKind.Hagatha: case ReinforcementKind.Gnomenapper: case ReinforcementKind.Cyanigosa: return RemixKit.Foes(me).Length > 0;
+                case ReinforcementKind.Hagatha: case ReinforcementKind.Gnomenapper: case ReinforcementKind.Cyanigosa: case ReinforcementKind.Thrall: return RemixKit.Foes(me).Length > 0;
                 default: return true;
             }
         }
@@ -189,7 +189,7 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
                 case ReinforcementKind.Sharky: return Strongest(Hurt(me)) is Minion hurt && (Stats(hurt) >= 8 || hurt.AttackDamage >= 5);
                 case ReinforcementKind.Hagatha: return Strongest(foes) is Minion big && (Stats(big) >= 10 || big.AttackDamage >= 6);
                 case ReinforcementKind.Gnomenapper: return foes.Average(Stats) >= 7;
-                case ReinforcementKind.Cyanigosa: return foes.Count(m => m.Health <= 2 && !m.HasDivineShield) >= 2 || foes.Length >= 4;
+                case ReinforcementKind.Cyanigosa: case ReinforcementKind.Thrall: return foes.Count(m => m.Health <= 2 && !m.HasDivineShield) >= 2 || foes.Length >= 4;
                 case ReinforcementKind.Lanathel: return me.Hero.Damage >= 10 || me.Opponent.Hero.Health + me.Opponent.Hero.Armor <= 10;
                 case ReinforcementKind.Sthara: return me.Opponent.DeckZone.Count >= 10;
                 case ReinforcementKind.Zaraam: return mine.Length >= 3;
@@ -238,7 +238,9 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
                     using (Fx("ReuseFX_Holy_BuffImpact_Heal_Small_Super:98a6ddb5b34da2a419a16dcab9a2ef2c", source, hurt)) HealingRules.Heal((IPlayable)source, hurt, Healed);
                     break;
                 case ReinforcementKind.Thrall:
-                    RemixKit.SummonBeside(game, me, source, new[] { Cards.FromId(Wolf), Cards.FromId(Wolf) });
+                    // remix 9.24 (the user: with his wolves he was too much like Rexxar): a Lightning Storm, 2 or 3 to each.
+                    using (Fx("ReuseFX_Lightning_Missile_Bolt_Small_Super_Simultaneous:4e176ec954bdc6f4bb7494e521d35c8a", source, foes))
+                        foreach (Minion foe in foes) RemixKit.Damage(source, foe, 2 + DungeonRunCards.Pick(game, 2));
                     break;
                 case ReinforcementKind.Guldan:
                     for (int i = 0; i < Drawn; i++) Generic.Draw(me);
@@ -248,7 +250,7 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
                     using (Fx("ReuseFX_Physical_BuffImpact_Armor_Super_SourceHero:bf7e3e26888c9d94894b6d54a3ac6ba6", source, me.Hero)) me.Hero.GainArmor((IPlayable)source, Armor);
                     break;
                 case ReinforcementKind.Rexxar:
-                    // remix 9.23 (the user): one at each side of him; Thrall's wolves too.
+                    // remix 9.23 (the user): one at each side of him.
                     RemixKit.SummonBeside(game, me, source, RemixKit.Some(game, Animals, 2).Select(Cards.FromId).ToArray());
                     break;
                 case ReinforcementKind.Arthas:

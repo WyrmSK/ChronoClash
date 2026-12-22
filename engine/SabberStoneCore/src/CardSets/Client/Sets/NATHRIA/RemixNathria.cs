@@ -469,7 +469,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 if (target is Minion minion && RemixIf.NoNeutralsInDeck(source))
                     Enchant(game, source, "MAW_017e", minion);
-            }), RemixKit.GlowsWhen(RemixIf.NoNeutralsInDeck, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0), (PlayReq.REQ_NONSELF_TARGET, 0))));
+            }), RemixKit.AimsWhen(RemixIf.NoNeutralsInDeck, Targets((PlayReq.REQ_TARGET_IF_AVAILABLE, 0), (PlayReq.REQ_MINION_TARGET, 0), (PlayReq.REQ_NONSELF_TARGET, 0))));
             R.Token(79936, "MAW_017e", new Power { Enchant = new Enchant(Effects.SetAttack(1), Effects.SetMaxHealth(1)) });
 
             R.Card(77299, "REV_247", EndOfTurnOnce());

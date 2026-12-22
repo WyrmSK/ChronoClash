@@ -1156,6 +1156,15 @@ namespace SabberStoneCore.Kettle
             return opens;
         }
 
+        /// <summary>One wave of an effect that repeats itself (Defile, Corpse Explosion) begins. The client plays the explosion of these cards
+        /// once for each EFFECT_TIMING row, over the TARGET rows up to the next one (DefileSpell); with none it shows nothing. Called after
+        /// the wave before has settled and before this one's damage.</summary>
+        internal void Wave()
+        {
+            if (_enabled && CurrentBlock is PowerHistoryBlockStart block && block.BlockType == BlockType.POWER)
+                Add(new PowerHistoryMetaData { Type = MetaDataType.EFFECT_TIMING, Data = 0, Info = new List<int>() });
+        }
+
         /// <summary>Closes the running play effect and opens the card's next one (the client's m_AdditionalPlayEffectDefs, by EffectIndex),
         /// for a card whose second effect the client animates on its own.</summary>
         internal void NextPlayEffect()

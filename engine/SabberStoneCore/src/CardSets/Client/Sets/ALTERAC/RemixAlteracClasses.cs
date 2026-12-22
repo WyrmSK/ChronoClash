@@ -518,6 +518,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 for (int wave = 0; wave < 30; wave++)
                 {
                     bool died = false;
+                    game.PowerHistory?.Wave();
                     foreach (var minion in AllMinions(game).Where(m => m != source && m.Health > 0).ToArray())
                     {
                         Damage(source, minion, 1);
