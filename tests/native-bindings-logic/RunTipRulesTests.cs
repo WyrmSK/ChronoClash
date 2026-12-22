@@ -28,6 +28,10 @@ internal static class RunTipRulesTests
             && companions.Contains("NativeRunMapCounters.Seen(shown)") && map.Contains("seen = visible;")
             && map.Contains("onMap && !seen.Empty ? seen") && companions.Contains("CreateBigCharacterQuoteWithText(RingQuote") && map.Contains("partyBox = default; seen = default;"),
             "balloons on the map are moved inside what is seen of it, and measured in the log");
+        // The user, 22/12: a balloon still up when its screen goes stood over the book and the cards to choose.
+        string balloon = File.ReadAllText(Path.Combine(root, "plugin", "NativeRunBalloon.cs"));
+        Check(tips.Contains("NativeRunBalloon.Told(tip,") && companions.Contains("NativeRunBalloon.Told(told,") && balloon.Contains("scenes.GetMode() == told && !scenes.IsTransitionNowOrPending()")
+            && File.ReadAllText(Path.Combine(root, "plugin", "OfflineProbe.cs")).Contains("NativeRunBalloon.Tick();"), "every balloon of the run closes as the screen it was told on goes");
         Console.WriteLine("PASS run tips");
     }
 }

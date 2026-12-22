@@ -170,6 +170,21 @@ internal static class NativeClientApi
     private static readonly Lazy<MethodInfo> portraitMaterialPath = new Lazy<MethodInfo>(() =>
         ResolveVariant(typeof(CardDef), "GetPortraitMaterialPath", Text, 1, Premium));
 
+    // 37.2 inserted an Option, so the numbers after it moved by one: an option is asked for by name, never by the number this was built with.
+    internal static Option OptionNamed(string name) => (Option)Enum.Parse(typeof(Option), name);
+
+    // 37.2: CardWithPremiumStatus carries the variant too, and its card id is an int (a long before).
+    private static readonly Lazy<ConstructorInfo> deckCard = new Lazy<ConstructorInfo>(() =>
+        typeof(CardWithPremiumStatus).GetConstructor(Declared, null, new[] { typeof(long), Premium, Number }, null)
+        ?? typeof(CardWithPremiumStatus).GetConstructor(Declared, null, new[] { typeof(long), Premium }, null)
+        ?? throw new MissingMethodException(typeof(CardWithPremiumStatus).FullName, ".ctor"));
+    private static readonly Lazy<MethodInfo> deckCardId = new Lazy<MethodInfo>(() =>
+        Find(typeof(CardWithPremiumStatus), "get_cardId", Number, Type.EmptyTypes) ?? Require(typeof(CardWithPremiumStatus), "get_cardId", typeof(long), Type.EmptyTypes));
+
+    internal static CardWithPremiumStatus DeckCard(long id, TAG_PREMIUM premium) =>
+        (CardWithPremiumStatus)deckCard.Value.Invoke(deckCard.Value.GetParameters().Length == 3 ? new object[] { id, premium, 0 } : new object[] { id, premium });
+    internal static long DeckCardId(this CardWithPremiumStatus card) => Convert.ToInt64(deckCardId.Value.Invoke(card, null));
+
     internal static object PortraitTexture(this CardDef definition, TAG_PREMIUM premium) =>
         portraitTexture.Value.Invoke(definition, Updated(portraitTexture.Value, 3) ? new object[] { premium, 0, true, false } : new object[] { premium, true, false });
     internal static object PortraitMaterial(this CardDef definition, TAG_PREMIUM premium) =>

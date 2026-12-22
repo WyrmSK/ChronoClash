@@ -79,6 +79,7 @@ internal static class NativeRunTips
             // Inside what is seen of the map (at 3440x1440 the corner is behind the box's frame), and readable.
             string moved = NativeRunMapCounters.Place(tip, NativeCompanions.SmallQuote);
             quietUntil = time + Shown + Between;
+            NativeRunBalloon.Told(tip, () => quietUntil = Time.realtimeSinceStartup + Between, log);
             seen.Value = RunTipRules.WithSeen(seen.Value, due);
             log.LogInfo("RUN_TIPS told " + due + "; balloon " + moved);
         }

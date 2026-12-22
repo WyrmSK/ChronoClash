@@ -173,6 +173,10 @@ namespace SoloStone
         static string Named(string text) => Regex.Replace(text ?? "", @"(?<![\w\\/.])SoloStone(?![\w\\/.-]\w)", PublicNames.Product);
         static string Short(string v) => string.IsNullOrEmpty(v) ? "" : v.EndsWith(".0", StringComparison.Ordinal) && v.Count(c => c == '.') > 1 ? v.Substring(0, v.Length - 2) : v;
         static string Gb(long bytes) { double gb = Math.Max(0, bytes) / (1024.0 * 1024 * 1024); return gb.ToString(gb < 100 ? "0.0" : "0", System.Globalization.CultureInfo.InvariantCulture) + " GB"; }
+        internal static bool NoGame(string folder) {
+            try { return !string.IsNullOrEmpty(folder) && !File.Exists(Path.Combine(folder, "Hearthstone.exe")); }
+            catch (ArgumentException) { return true; }
+        }
         internal WebWizardState State() {
             var v = model.Verdict;
             var state = new WebWizardState {
@@ -184,10 +188,11 @@ namespace SoloStone
             else if (v == null) { state.SourceState = "none"; state.SourceText = "Not found. Install Hearthstone from Battle.net, or choose its folder"; }
             else if (v.Kind == VerdictKind.Allow) { state.SourceState = "ok"; state.SourceText = "Found. Version " + Short(v.FoundVersion) + " works"; }
             else if (v.Kind == VerdictKind.Warning) { state.SourceState = "warning"; state.SourceText = "Version " + Short(v.FoundVersion) + " was not tested with " + PublicNames.Product + ". It may not work"; }
+            else if (NoGame(model.Source)) { state.SourceState = "bad"; state.SourceText = "Hearthstone is not in this folder. Choose the one with Hearthstone.exe"; }
             else { state.SourceState = "bad"; state.SourceText = Named(Texts.Headline(v)); }
             if (model.TargetChecking || !model.TargetKnown) { state.TargetState = "checking"; state.TargetText = "Checking this folder"; }
             else if (model.TargetProblem != null) { state.TargetState = "bad"; state.TargetText = Named(model.TargetProblem); }
-            else { state.TargetState = "ok"; state.TargetText = (model.Required > 0 && v != null ? "Needs " + Gb(model.Required) + ". " : "") + Gb(model.Free) + " free"; }
+            else { state.TargetState = "ok"; state.TargetText = (model.Required > 0 && v != null && v.Kind != VerdictKind.Block ? "Needs " + Gb(model.Required) + ". " : "") + Gb(model.Free) + " free"; }
             return state;
         }
         protected override void Render() {

@@ -910,7 +910,7 @@ internal static class NativeRunRemixUI
         {
             if (display == null || AdventureDungeonCrawlDisplay.Get() != display || !RunScreen(out _, out RunState run) || run == null
                 || run.Status != RunStatus.Active) return;
-            var cards = run.Deck.Concat(run.Passives).Select(id => new CardWithPremiumStatus(GameUtils.TranslateCardIdToDbId(id), TAG_PREMIUM.NORMAL)).ToList();
+            var cards = run.Deck.Concat(run.Passives).Select(id => NativeClientApi.DeckCard(GameUtils.TranslateCardIdToDbId(id), TAG_PREMIUM.NORMAL)).ToList();
             SetUpDeckList.Invoke(display, new object[] { cards, true, true, null, null, null, null });
             log?.LogInfo("RUN_REMIX_UI deck list rebuilt (" + why + "): " + cards.Count + " cards");
         }
@@ -1386,7 +1386,7 @@ internal static class NativeRunRemixUI
             if (challenge != null && run.Status == RunStatus.Active)
             {
                 long challengeId = GameUtils.TranslateCardIdToDbId(challenge);
-                if (challengeId != 0 && !__0.Any(c => c.cardId == challengeId)) __0.Add(new CardWithPremiumStatus(challengeId, TAG_PREMIUM.NORMAL));
+                if (challengeId != 0 && !__0.Any(c => c.DeckCardId() == challengeId)) __0.Add(NativeClientApi.DeckCard(challengeId, TAG_PREMIUM.NORMAL));
             }
             var golden = run.Remix.Golden.Where(p => p.Value > 0).ToDictionary(p => (long)GameUtils.TranslateCardIdToDbId(p.Key), p => p.Value);
             // remix 8.15: each copy its own look, from its own affixes (the copies that are not golden, in the run's order).
@@ -1400,13 +1400,13 @@ internal static class NativeRunRemixUI
                     if (tiersOfCopies.Any(t => t != null)) copyTiers[GameUtils.TranslateCardIdToDbId(card)] = tiersOfCopies;
                 }
             if (golden.Count == 0 && copyTiers.Count == 0) return;
-            int[] premiums = RunRemixScreen.DeckPremiumsByCopy(__0.Select(c => c.cardId).ToList(), golden,
+            int[] premiums = RunRemixScreen.DeckPremiumsByCopy(__0.Select(c => c.DeckCardId()).ToList(), golden,
                 (id, copy) => copyTiers.TryGetValue(id, out var list) && copy < list.Count && list[copy] != null ? Look(id, list[copy]) : RunRemixScreen.Normal);
             int changed = 0;
             for (int i = 0; i < __0.Count; i++)
                 if ((int)__0[i].premium != premiums[i])
                 {
-                    __0[i] = new CardWithPremiumStatus(__0[i].cardId, (TAG_PREMIUM)premiums[i]);
+                    __0[i] = NativeClientApi.DeckCard(__0[i].DeckCardId(), (TAG_PREMIUM)premiums[i]);
                     changed++;
                 }
             if (changed > 0) log?.LogInfo("RUN_REMIX_UI deck list looks: " + changed + " cards");

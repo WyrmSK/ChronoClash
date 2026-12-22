@@ -480,7 +480,6 @@ internal static class NativeRunMapProbe
     private static readonly List<object> coinHandles = new List<object>();
     private static readonly List<DefLoader.DisposableCardDef> coinDefs = new List<DefLoader.DisposableCardDef>();
     private static readonly HashSet<int> coinWithout = new HashSet<int>();
-    private static MethodInfo getPortraitTexture;
 
     // After the client set a coin's portrait materials (up to two): a boss card with no coin material of its own got the stand-in, so
     // its slot takes a copy of the stand-in carrying the card's portrait. Only while the run map is open.
@@ -558,8 +557,7 @@ internal static class NativeRunMapProbe
         if (def?.CardDef == null) { def?.Dispose(); coinWithout.Add(cardId); return null; }
         if (!string.IsNullOrEmpty(def.CardDef.m_MercenaryMapBossCoinPortraitPath)) { def.Dispose(); coinWithout.Add(cardId); return null; }   // its own coin: the client's is right
         // AssetHandle<Texture> lives in an assembly the plugin does not reference, so the handle is read by reflection.
-        object handle = (getPortraitTexture ?? (getPortraitTexture = typeof(CardDef).GetMethod("GetPortraitTexture", new[] { typeof(TAG_PREMIUM), typeof(bool), typeof(bool) })))
-            .Invoke(def.CardDef, new object[] { TAG_PREMIUM.NORMAL, true, false });
+        object handle = def.CardDef.PortraitTexture(TAG_PREMIUM.NORMAL);
         Texture portrait = handle?.GetType().GetProperty("Asset", BindingFlags.Public | BindingFlags.Instance)?.GetValue(handle, null) as Texture;
         if (portrait == null)
         {

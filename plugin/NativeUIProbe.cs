@@ -1674,7 +1674,7 @@ internal static partial class NativeUIProbe
             if (mode == SceneMgr.Mode.TOURNAMENT)
             {
                 PublishMedal();
-                if (lastSelectedId != 0) Options.Get().SetLong(Option.LAST_CUSTOM_DECK_CHOSEN, lastSelectedId);
+                if (lastSelectedId != 0) Options.Get().SetLong(NativeClientApi.OptionNamed(nameof(Option.LAST_CUSTOM_DECK_CHOSEN)), lastSelectedId);
             }
             target = mode; sceneWaiting = true; sceneBegan = Time.realtimeSinceStartup;
             State("Loading:" + mode);
@@ -2648,7 +2648,7 @@ internal static partial class NativeUIProbe
             "menuButtonInitialized=" + (Field(BnetBar.Get()?.m_menuButton, "m_highlightsByState") != null),
             "renderResolution=" + Screen.width + "x" + Screen.height,
             "fullscreen=" + Screen.fullScreen,
-            "spectatorOpenJoin=" + Options.Get().GetBool(Option.SPECTATOR_OPEN_JOIN),
+            "spectatorOpenJoin=" + Options.Get().GetBool(NativeClientApi.OptionNamed(nameof(Option.SPECTATOR_OPEN_JOIN))),
             "homeButton.Play=" + ButtonStatus(box?.m_PlayButton, pressDisabled),
             "homeButton.Packs=" + ButtonStatus(box?.m_OpenPacksButton, pressDisabled),
             "homeButton.Collection=" + ButtonStatus(box?.m_CollectionButton, pressDisabled),

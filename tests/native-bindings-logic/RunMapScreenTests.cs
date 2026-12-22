@@ -93,6 +93,8 @@ internal static class RunMapScreenTests
             && curtain.Contains("if (!patched || broken || scenes == null") && curtain.Contains("if (phase != Phase.Off || !patched || broken) return;")
             && curtain.Contains("__instance.m_Fade = drawnFade;"),
             "the curtain is only drawn while its rules keep it down, a failure takes it away, and the client's own fade value is left as it was");
+        Check(curtain.Contains("if (next != Phase.Down) Hurry(false);") && curtain.Contains("phase = Phase.Off;\n        Hurry(false);".Replace("\n", curtain.Contains("\r\n") ? "\r\n" : "\n"))
+            && curtain.Contains("on && Time.timeScale != 1f"), "the hidden animations run fast only while all is black, and the game's speed is given back every way out");
         Check(probe.Contains("new[] { 0, data.Rows.Count - 2, data.Rows.Count - 1 }"), "the first, second to last and last rows of the map are spread side by side as well");
 
         // remix 8.19: one coin entry per kind (RunMapScreen.Coins), a visit's coin with its button; the enhanced boss, an elite coin.

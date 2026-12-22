@@ -59,7 +59,10 @@ internal static class RunRouteRules
         runActive && mapReady && !offer && !rewardsWaiting;
 
     internal const float CurtainDownSeconds = 0.3f;   // the run screen fades out before the map is asked for
-    internal const float CurtainUpSeconds = 0.5f;     // the map fades in
+    internal const float CurtainUpSeconds = 0.35f;    // the map fades in
+    // The user, 22/12: "el fade en negro esta mucho en pantalla". Most of the 2.1-2.3 s of black was the client's box closing on the book
+    // and opening on the map, unseen: behind the curtain its animations run this many times faster. The loading itself takes what it takes.
+    internal const float CurtainHurry = 6f;
     internal const float CurtainBoxSeconds = 2.5f;    // at most this long for the box to finish opening on the map
     internal const float CurtainRunScreenSeconds = 3f; // the run screen still up and still this long, the curtain goes (the screen is shown)
     internal const float CurtainSeconds = 12f;        // never longer down than this (the map's own fallback shows the run screen at 8 s)

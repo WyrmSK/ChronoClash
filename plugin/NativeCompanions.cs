@@ -221,6 +221,7 @@ internal static class NativeCompanions
             if (told != null) log?.LogInfo("COMPANIONS balloon " + NativeRunMapCounters.Place(told, full));
             shown = told;
             shownChecked = false;
+            if (told != null) NativeRunBalloon.Told(told, () => toldAt = 0, log);
             one.Sound();
         }
         catch (Exception error) { log?.LogWarning("COMPANIONS not told: " + (error.InnerException ?? error).Message); }

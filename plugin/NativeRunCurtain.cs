@@ -23,7 +23,7 @@ internal static class NativeRunCurtain
     private static float level, from, phaseAt, downAt, sceneAt;
     private static string sceneSeen, why;
     private static Action then;
-    private static bool patched, broken;
+    private static bool patched, broken, hurrying;
     private static CameraFade fade;
     private static float drawnFade;
     private static Color drawnColor;
@@ -137,6 +137,7 @@ internal static class NativeRunCurtain
                 if (level <= 0f) Off(null);
                 return;
         }
+        if (phase == Phase.Down && SceneMgr.Get()?.GetMode() != SceneMgr.Mode.GAMEPLAY) Hurry(true);
         // Armed or Down: whether it goes up.
         string scene = null;
         if (NativeUIProbe.SceneSettled)
@@ -160,9 +161,19 @@ internal static class NativeRunCurtain
         return run != null && (run.Offer != null || run.PendingRewards.Count > 0);
     }
 
+    // Only while all is black, and only from the normal speed: in a fight the card effects have their own (NativeCardFxSpeed).
+    private static void Hurry(bool on)
+    {
+        if (on == hurrying || on && Time.timeScale != 1f) return;
+        hurrying = on;
+        if (on) Time.timeScale = RunRouteRules.CurtainHurry;
+        else if (Time.timeScale == RunRouteRules.CurtainHurry) Time.timeScale = 1f;
+    }
+
     private static void Enter(Phase next)
     {
         phase = next;
+        if (next != Phase.Down) Hurry(false);
         phaseAt = Time.realtimeSinceStartup;
         if (next == Phase.Down) level = 1f;
     }
@@ -181,6 +192,7 @@ internal static class NativeRunCurtain
     {
         if (reason != null) log?.LogInfo("RUN_CURTAIN off: " + reason + " (" + why + ")");
         phase = Phase.Off;
+        Hurry(false);
         level = 0f;
         then = null;
         sceneSeen = null;

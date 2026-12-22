@@ -224,8 +224,8 @@ public sealed class OfflineProbe : BaseUnityPlugin
         // Register before native parsing so the account-only checkbox reloads as a local bool.
         if (AccessTools.Field(typeof(LocalOptions), "m_path").GetValue(LocalOptions.Get()) != null)
             throw new InvalidOperationException("Native options initialized before local settings registration");
-        OptionDataTables.s_typeMap[Option.SPECTATOR_OPEN_JOIN] = typeof(bool);
-        Options.Get().GetClientOptions()[Option.SPECTATOR_OPEN_JOIN] = "spectatoropenjoin";
+        OptionDataTables.s_typeMap[NativeClientApi.OptionNamed(nameof(Option.SPECTATOR_OPEN_JOIN))] = typeof(bool);
+        Options.Get().GetClientOptions()[NativeClientApi.OptionNamed(nameof(Option.SPECTATOR_OPEN_JOIN))] = "spectatoropenjoin";
         Logger.LogInfo("LOCAL_SETTINGS_REGISTERED before native options load");
         IdleThinkEmotes = Config.Bind("Gameplay", "IdleThinkEmotes", false,
             "Native idle 'thinking' voice lines are off by default: SoloStone is play-at-your-own-pace. Enable to restore native behaviour.");
@@ -518,6 +518,7 @@ public sealed class OfflineProbe : BaseUnityPlugin
         NativeCompanions.Tick();
         NativeReinforcements.Tick();
         NativeRunTips.Tick();
+        NativeRunBalloon.Tick();
 #endif
         NativeDeckInferenceOption.Tick();
         MatchOverlay.Tick();

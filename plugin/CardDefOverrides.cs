@@ -130,7 +130,7 @@ internal static class CardDefOverrides
                 prefix: new HarmonyMethod(typeof(CardDefOverrides), nameof(BeforePanels)));
             // The run's deck list (DeckBigCard) shows keyword panels only when its prefab asks for them
             // (m_showTooltipsForAdventure, which the loot crates' deck lists set): asked for while the table has entries.
-            harmony.Patch(typeof(DeckBigCard).GetMethods().FirstOrDefault(m => m.Name == nameof(DeckBigCard.Show) && m.GetParameters().Length == 6
+            harmony.Patch(typeof(DeckBigCard).GetMethods().FirstOrDefault(m => m.Name == nameof(DeckBigCard.Show) && m.GetParameters().Length >= 6
                     && m.GetParameters()[0].ParameterType == typeof(EntityDef))
                 ?? throw new MissingMethodException("DeckBigCard", "Show(EntityDef, ...)"),
                 prefix: new HarmonyMethod(typeof(CardDefOverrides), nameof(BeforeDeckBigCard)));
