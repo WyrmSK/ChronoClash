@@ -21,6 +21,69 @@
       "title": "Battlecry bug",
       "status": "resolved",
       "reply": "Fixed in 0.1.3! Vulpera Scoundrel now works with relics that double Battlecries, and so do Envoy of Lazul, Chromatic Egg and Body Wrapper. Thanks for the report!"
+    },
+    {
+      "id": "whisperer-0.1.4",
+      "thread": "1585204385955188817",
+      "title": "The Whisperer infinite coin loop",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! The Whisperer stops after 3 Coins in a row and goes on with its turn. Thanks for the report!"
+    },
+    {
+      "id": "galakrond-0.1.4",
+      "thread": "1585217472456560650",
+      "title": "Warrior Galakrond bug",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! Galakrond and other hero cards now keep the Attack you gained this turn. Thanks for the report!"
+    },
+    {
+      "id": "undermine-0.1.4",
+      "thread": "1585216964140335175",
+      "title": "Bug with warrior training hero power (Undermine)",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! Undermine no longer gets stuck after you use it once. Thanks for the report!"
+    },
+    {
+      "id": "herald-0.1.4",
+      "thread": "1585069154812170350",
+      "title": "Interaction Herald with Call of Legends and double battlecries",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! With Call of Legends, Herald effects now go first, then the minion turns into a Legendary. Thanks for the report!"
+    },
+    {
+      "id": "banana-0.1.4",
+      "thread": "1585225765220257822",
+      "title": "Infinity banana with Mukla",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! Infinite Banana now goes back to the same spot in your hand. Thanks for the report!"
+    },
+    {
+      "id": "aviana-0.1.4",
+      "thread": "1585221724675506257",
+      "title": "Aviana, Elune's chosen without an animation",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! Aviana now shows her moons and no longer freezes the game. Thanks for the report!"
+    },
+    {
+      "id": "sunwell-0.1.4",
+      "thread": "1585304111719649382",
+      "title": "Playing The Sunwell softlocks match",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! The Sunwell no longer freezes the match when you swap a card back into your deck. Thanks for the report!"
+    },
+    {
+      "id": "kazakus-0.1.4",
+      "thread": "1585305720193159330",
+      "title": "Kazakus, Golem Shaper",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! Kazakus now lets you choose, and so do Mixologist and 10 more cards that build or pick something. Thanks for the report!"
+    },
+    {
+      "id": "fireshaper-0.1.4",
+      "thread": "1585343435387314299",
+      "title": "Fireshaper and spell damage",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.4! Fireshaper already added your Spell Damage, but its card kept saying 1. Now it shows the real number and says that Spell Damage improves it. Thanks for the report!"
     }
   ]
 }
