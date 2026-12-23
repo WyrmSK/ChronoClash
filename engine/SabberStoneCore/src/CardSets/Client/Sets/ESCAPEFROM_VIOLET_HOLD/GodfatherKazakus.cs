@@ -80,7 +80,6 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 var stolen=c.Opponent.HandZone[g.Random.Next(c.Opponent.HandZone.Count)];
                 using var historyTransfer=g.Facts.CardTransfer(stolen,c.Opponent.Id,Zone.HAND,s);
                 using var transfer=TemporaryRules.PreserveHandTransfer(stolen);
-                if(stolen.OngoingEffect is SabberStoneCore.Auras.AdaptiveCostEffect cost) cost.Remove();
                 c.Opponent.HandZone.RemoveForTrade(stolen);
                 stolen.Controller=c;stolen[GameTag.CONTROLLER]=c.PlayerId;
                 Generic.AddHandPhase(c,stolen);

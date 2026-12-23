@@ -99,6 +99,21 @@ internal static partial class Remix2019Proof
             Check(((Minion)dragon).IsDormant && sent.Where(tag => tag.Item1 == listener && tag.Item3 == (int)GameTag.TRIGGER_VISUAL).Last().Item4 == 1,
                 "VAC_511: the bolt stays on while it sleeps, also after it acted");
         }
+        // And one that only waits, by turns or for something to happen, has it from its clock.
+        foreach (var (sleeping, clock) in new[] { ("TOY_866", "TOY_866e"), ("SW_077", "SW_077e"), ("YOP_021", "BT_737e"), ("TIME_063", "TIME_063e1") })
+        {
+            var (match, rows, me) = Wire923();
+            var minion = Entity.FromCard(me, Cards.FromId(sleeping), zone: me.HandZone); minion.Cost = 0;
+            Send923(match); rows.Clear();
+            Act923(match, PlayCardTask.Any(me, minion));
+            Act923(match, EndTurnTask.Any(me));
+            var sent = rows.SelectMany(row => row.HasFullEntity ? row.FullEntity.Tags.Select(tag => (row.FullEntity.Entity, row.FullEntity.Name, tag.Name, tag.Value))
+                : row.HasShowEntity ? row.ShowEntity.Tags.Select(tag => (row.ShowEntity.Entity, row.ShowEntity.Name, tag.Name, tag.Value))
+                : row.HasTagChange ? new[] { (row.TagChange.Entity, (string)null, row.TagChange.Tag, row.TagChange.Value) } : new (int, string, int, int)[0]).ToList();
+            int helper = sent.First(tag => tag.Item2 == clock).Item1;
+            Check(((Minion)minion).IsDormant && sent.Where(tag => tag.Item1 == helper && tag.Item3 == (int)GameTag.TRIGGER_VISUAL).Last().Item4 == 1,
+                sleeping + ": the bolt is on while it sleeps");
+        }
         AuthoredSubSpells.Client = card => Own923.TryGetValue(card, out var own) ? own : null;
         try
         {

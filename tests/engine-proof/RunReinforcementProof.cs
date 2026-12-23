@@ -96,7 +96,7 @@ internal static class RunReinforcementProof
         // The list the user approved: Cost, Attack, Health.
         var bodies = new Dictionary<ReinforcementKind, (int, int, int)> {
             [Illidan] = (6, 5, 3), [Valeera] = (4, 4, 3), [Jaina] = (6, 4, 4), [Malfurion] = (7, 3, 5), [Anduin] = (6, 4, 5), [Thrall] = (6, 3, 4), [Guldan] = (6, 5, 5),
-            [Garrosh] = (7, 5, 7), [Rexxar] = (7, 4, 4), [Uther] = (7, 4, 5), [Arthas] = (8, 5, 5), [Sharky] = (5, 5, 4), [Sthara] = (5, 4, 4), [Lanathel] = (6, 4, 5),
+            [Garrosh] = (7, 5, 7), [Rexxar] = (7, 4, 4), [Uther] = (7, 4, 5), [Arthas] = (8, 5, 5), [Sharky] = (7, 5, 4), [Sthara] = (5, 4, 4), [Lanathel] = (6, 4, 5),
             [Hagatha] = (6, 3, 4), [Rafaam] = (6, 4, 4), [Gnomenapper] = (6, 4, 4), [Bazhial] = (6, 4, 4), [Zaraam] = (6, 3, 5), [Cyanigosa] = (7, 5, 5), [Twins] = (8, 3, 4) };
         foreach (ReinforcementKind k in kinds)
         {
@@ -204,8 +204,8 @@ internal static class RunReinforcementProof
 
     private static void Villains()
     {
-        Game g = Comes(Sharky, new[] { "CS2_182", "CS2_200", "CS2_182" }, x => { x.Player1.BoardZone[0].Damage = 1; x.Player1.BoardZone[1].Damage = 1; });
-        Check(g.Player1.BoardZone.Count == 2 && g.Player1.BoardZone.All(m => m.Card.Id == "CS2_182"), "Sharky: the strongest of the damaged ones dies");
+        Game g = Comes(Sharky, new[] { "CS2_182", "CS2_200", "CS2_182" }, x => x.Player1.BoardZone[0].Damage = 1);
+        Check(g.Player1.BoardZone.Count == 2 && g.Player1.BoardZone.All(m => m.Card.Id == "CS2_182"), "Sharky: the strongest one dies, damaged or not");
 
         g = Comes(Sthara);
         int hurt = g.Player1.Hero.Damage;

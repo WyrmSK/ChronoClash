@@ -12,6 +12,7 @@
     <Content Include="../SoloStone.Launcher/*.cs" Link="launcher-source/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="../SoloStone.Launcher/Gui/*.cs" Link="launcher-source/Gui/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="../SoloStone.Launcher/SoloStone.Launcher.csproj" Link="launcher-source/SoloStone.Launcher.csproj" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../remix/launcher/index.html" Link="launcher-source/index.html" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="../SoloStone.iss" Link="launcher-source/SoloStone.iss" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="../build.ps1" Link="launcher-source/build.ps1" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="../../plugin/InstallerRuntime.cs" Link="launcher-source/InstallerRuntime.cs" CopyToOutputDirectory="PreserveNewest" />

@@ -8,7 +8,7 @@ namespace SoloStone
     public enum VerdictTone { Neutral, Warning, Block }
     public static class Texts
     {
-        public const string AppName = "SoloStone";
+        public const string AppName = PublicNames.Product;
         public const string HowTitle = "How SoloStone works";
         public const string HowBody = "• Plays Hearthstone offline, on your PC.\r\n• Makes a separate copy of your Hearthstone. Your own install is only read, never changed.\r\n• Blocks the copy from the internet.";
         public const string BeforeBody = "• Hearthstone is installed through Battle.net.\r\n• Battle.net and Hearthstone are closed.";
@@ -75,15 +75,15 @@ namespace SoloStone
             + "Your Hearthstone folder, Battle.net and account stay unchanged. Your saves are kept when you uninstall.";
         public static string TestedLine(string tested) => "Latest client we tested with: " + (string.IsNullOrEmpty(tested) ? "unknown" : tested);
         public static string YourLine(string found) => "Your client: " + (string.IsNullOrEmpty(found) ? "unknown" : found);
-        public static string SoloStoneLine(string release) => "SoloStone: " + (string.IsNullOrEmpty(release) ? "unknown" : release);
+        public static string SoloStoneLine(string release) => AppName + ": " + (string.IsNullOrEmpty(release) ? "unknown" : release);
         public static string SpaceLine(long required, long free) =>
             "About " + Gb(required) + " needed. " + Gb(Math.Max(0, free)) + " available on that drive.";
         static string Gb(long bytes) => (bytes / (1024.0 * 1024 * 1024)).ToString("0.0", System.Globalization.CultureInfo.InvariantCulture) + " GB";
         public static string Version(string version, string build) => string.IsNullOrEmpty(version) || string.IsNullOrEmpty(build) ? version : (build.IndexOf('.') >= 0 ? build : version + "." + build);
         public static VerdictTone VerdictColor(VerdictKind? kind) => kind == VerdictKind.Block ? VerdictTone.Block : kind == VerdictKind.Warning ? VerdictTone.Warning : VerdictTone.Neutral;
-        public static string Headline(Verdict v) => v.Kind == VerdictKind.Allow ? "This client works with SoloStone."
-            : v.Kind == VerdictKind.Warning ? "SoloStone has not been tested with this Hearthstone version."
-            : v.Reasons != null && v.Reasons.Length != 0 ? (v.Reasons[0].StartsWith("This SoloStone release runs on Hearthstone ", StringComparison.Ordinal) ? "Client version " + Version(v.FoundVersion, v.FoundBuild) + " is not supported. Tested version: " + Version(v.TestedVersion, v.TestedBuild) + "." : string.Join(" ", v.Reasons)) : "SoloStone cannot use this client.";
+        public static string Headline(Verdict v) => v.Kind == VerdictKind.Allow ? "This client works with "+PublicNames.Product+"."
+            : v.Kind == VerdictKind.Warning ? PublicNames.Product+" has not been tested with this Hearthstone version."
+            : v.Reasons != null && v.Reasons.Length != 0 ? (v.Reasons[0].StartsWith("This "+PublicNames.Product+" release runs on Hearthstone ", StringComparison.Ordinal) ? "Client version " + Version(v.FoundVersion, v.FoundBuild) + " is not supported. Tested version: " + Version(v.TestedVersion, v.TestedBuild) + "." : string.Join(" ", v.Reasons)) : PublicNames.Product+" cannot use this client.";
         public static string Detail(Verdict v) {
             if (v == null) return "";
             if (v.Kind == VerdictKind.Block) return "";

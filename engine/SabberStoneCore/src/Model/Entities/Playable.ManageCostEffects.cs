@@ -128,6 +128,8 @@ namespace SabberStoneCore.Model.Entities
 			public void DeactivateAdaptiveEffect()
 			{
 				_adaptiveCostEffect = null;
+                // The cached cost holds what the effect took off.
+                _toBeUpdated = true;
 			}
 
 			/// <summary>

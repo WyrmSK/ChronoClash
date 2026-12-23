@@ -6,6 +6,7 @@ using SabberStoneCore.Conditions;
 using SabberStoneCore.Enchants;
 using SabberStoneCore.Enums;
 using SabberStoneCore.Model;
+using SabberStoneCore.Model.Effects;
 using SabberStoneCore.Model.Entities;
 using SabberStoneCore.Tasks;
 using SabberStoneCore.Tasks.SimpleTasks;
@@ -425,17 +426,18 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 })));
             }
             R.Keep(97459, "ETC_314t2");
-            R.Card(90687, "ETC_316", Cry((game, me, source, target) =>
+            // The play's target is the first fighter; the player then aims at the second.
+            R.Card(90687, "ETC_316", new Power { PowerTask = new DecisionSpellTask("client/ETC_316/v1",
+                new SelectEntityThenContinueTask(new SelectorSpec(SelectorSource.Board, SelectorSide.Enemy, cardType: CardType.MINION,
+                    excludePlayTarget: true, ifEmpty: EmptySelectorAction.StopRecipe)),
+                Run((game, me, source, target, stack) =>
             {
-                if (!(target is Minion first)) return;
-                var rivals = Foes(me).Where(m => m != first).ToArray();
-                if (rivals.Length == 0) return;
-                var second = Pick(game, rivals);
+                if (!(target is Minion first) || !(stack.Playables.LastOrDefault() is Minion second)) return;
                 Damage(first, second, first.AttackDamage);
                 Damage(second, first, second.AttackDamage);
                 foreach (var fighter in new[] { first, second })
                     if (fighter.Health <= 0) AddToHand(me, source, fighter.Card);
-            }), Aim(PlayReq.REQ_TARGET_TO_PLAY, PlayReq.REQ_MINION_TARGET, PlayReq.REQ_ENEMY_TARGET));
+            })) }, Aim(PlayReq.REQ_TARGET_TO_PLAY, PlayReq.REQ_MINION_TARGET, PlayReq.REQ_ENEMY_TARGET));
             R.Card(90952, "ETC_332", Cry((game, me, source, target) =>
             {
                 int full = 0;

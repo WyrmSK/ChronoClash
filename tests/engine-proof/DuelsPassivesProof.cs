@@ -164,6 +164,17 @@ internal static class DuelsPassivesProof
             Summon(g.Player1, "CS2_182");
             Check(g.Player2.Hero.Health == health - 3, "Fireshaper: a minion is not a spell");
         }
+        // With Robe of the Magi (+3), a Spell Damage minion too: 1 + 3, then 1 + 3 + 1.
+        foreach (Game g in Both("PVPDR_SCH_Passive23"))
+        {
+            SabberStoneCore.Actions.Generic.AddEnchantmentBlock(g, Cards.FromId("LOOTA_825e"), g.Player1.Hero, g.Player1);
+            int health = g.Player2.Hero.Health;
+            Play(g, g.Player1, "CS2_027");
+            Check(g.Player2.Hero.Health == health - 4, "Fireshaper: Robe of the Magi counts");
+            Summon(g.Player1, "CS2_142");
+            Play(g, g.Player1, "CS2_027");
+            Check(g.Player2.Hero.Health == health - 9, "Fireshaper: Robe of the Magi and a minion add up");
+        }
 
         // Crystal Gem: one more (temporary) Mana Crystal on the first two turns, none on the third; the boss gets none.
         foreach (Game g in Both("PVPDR_SCH_Passive14"))

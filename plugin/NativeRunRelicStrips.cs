@@ -29,6 +29,8 @@ using ScreenBox = RunVisitLayout.Box;
 //   (8.22's strips measured the name plates too, LISTA-BUGS 9). The mouse over a coin shows the relic's card large beside the cluster.
 //   A coin pulses, with a golden coin behind it as its halo, when a block of the game comes from its relic or from what its relic
 //   made (RunRelicStrips.Fired). The visits and offers keep their strip of cards.
+// - A fight's large card shows its damage as it stands now (RunRelicText): its owner's Spell Damage is read from the client's own
+//   player, on each hover and while it lasts, and the client's own text builder writes the number.
 // Anything that fails turns the strips off for the fight, with one warning; the match goes on.
 internal static class NativeRunRelicStrips
 {
@@ -122,6 +124,8 @@ internal sealed class RelicStripHost : MonoBehaviour
         internal Actor Actor;
         internal DefLoader.DisposableCardDef Def;
         internal bool Ready, Failed, Refreshed;
+        // What its text's damage number was last raised by.
+        internal RunRelicText.Raise Raised;
         // The scale it came with, so every placing starts from the same size.
         internal Vector3 Natural;
         // remix 9.19: its coin in a fight, the golden one behind it while it pulses, their sizes, and when its pulse began (-1: none).
@@ -396,6 +400,7 @@ internal sealed class RelicStripHost : MonoBehaviour
         piece.SetActive(true);
         // Its parts built again once it is active (its art and text were set while it was put away).
         if (!relic.Refreshed) { relic.Refreshed = true; relic.Actor.UpdateAllComponents(); }
+        Number(relic);
         piece.transform.localScale = relic.Natural;
         Pose(piece, want.CenterX, want.CenterY, z);
         ScreenBox got = NativeRunVisitKit.Measure(view, piece);
@@ -581,7 +586,11 @@ internal sealed class RelicStripHost : MonoBehaviour
     private int HoverSide(RunRelicStrips.Side side, string who, int current, Vector3 mouse)
     {
         int next = RunRelicStrips.Hover(side, current, mouse.x, mouse.y, layout.ScreenH, layout.Aspect);
-        if (next == current) return current;
+        if (next == current)
+        {
+            if (current >= 0) Number(relics.FirstOrDefault(r => r.Side == who && r.Index == current && r.Ready && r.Piece != null));
+            return current;
+        }
         Relic was = relics.FirstOrDefault(r => r.Side == who && r.Index == current && r.Ready && r.Piece != null);
         // A coin's card is out of sight but under the mouse; a strip's goes back to its place.
         if (was != null && side.Coins) was.Piece.SetActive(false);
@@ -590,6 +599,46 @@ internal sealed class RelicStripHost : MonoBehaviour
         if (now != null) Put(now, RunRelicStrips.Big(side, next, layout.ScreenH, layout.Aspect), depth * Nearer);
         return next;
     }
+
+    // ---- The damage number on a fight's large card.
+
+    private bool numbersOff;
+
+    // Failing leaves every card with its printed number, with one warning; the strip goes on.
+    private void Number(Relic relic)
+    {
+        if (relic == null || onVisit || numbersOff || !RunRelicText.AddsSpellDamage(relic.Card)) return;
+        try { Raise(relic); }
+        catch (Exception error)
+        {
+            numbersOff = true;
+            NativeRunRelicStrips.Warn(RunRelicStrips.Tag + " damage numbers stay as printed for this fight: " + error);
+            foreach (Relic each in relics)
+                try { if (!each.Raised.None && each.Actor != null) { each.Actor.SetCardDefPowerTextOverride(null); each.Actor.UpdatePowersText(); } } catch (Exception) { }
+        }
+    }
+
+    private static void Raise(Relic relic)
+    {
+        GameState state = GameState.Get();
+        Player owner = relic.Side == "player" ? state?.GetFriendlySidePlayer() : state?.GetOpposingSidePlayer();
+        if (owner == null) return;
+        // As Player.TotalSpellpower sums it for a card with no spell school.
+        int power = owner.GetTag(GAME_TAG.CURRENT_SPELLPOWER_BASE) - owner.GetTag(GAME_TAG.CURRENT_NEGATIVE_SPELLPOWER)
+            + owner.GetTag(GAME_TAG.CURRENT_TEMP_SPELLPOWER_BASE);
+        RunRelicText.Raise raise = RunRelicText.For(relic.Card, power, owner.GetTag(GAME_TAG.SPELLPOWER_DOUBLE),
+            RunRelicText.IsSpell(relic.Card) && HasOwlonius(owner));
+        if (raise.Bonus == relic.Raised.Bonus && raise.Doubles == relic.Raised.Doubles) return;
+        relic.Raised = raise;
+        // The raw text is the one the card reads anyway (the game's language, the remix's own faces); null puts that back.
+        relic.Actor.SetCardDefPowerTextOverride(raise.None ? null : TextUtils.TransformCardText(CardTextBuilder.GetRawCardTextInHand(relic.Card),
+            new TextUtils.TransformCardTextParams { DamageBonus = raise.Bonus, DamageBonusDouble = raise.Doubles }));
+        relic.Actor.UpdatePowersText();
+    }
+
+    // Owlonius doubles its owner's spells' bonus in the engine, with no tag on the player for it.
+    private static bool HasOwlonius(Player owner) => owner.GetBattlefieldZone()?.GetCards().Any(c => c?.GetEntity() is Entity minion
+        && minion.GetCardId() == "TOY_807" && !minion.HasTag(GAME_TAG.SILENCED) && !minion.HasTag(GAME_TAG.UNTOUCHABLE)) == true;
 
     // ---- Helpers.
 

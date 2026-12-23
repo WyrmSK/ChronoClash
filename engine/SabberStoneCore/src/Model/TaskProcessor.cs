@@ -219,6 +219,17 @@ namespace SabberStoneCore.Model
                     historyTrigger, triggerKeyword, subOption, historyParent, effect));
 		}
 
+		/// <summary>Moves the tasks one card queued for the event about to be processed ahead of the others, each group in its order.</summary>
+		internal void OwnTasksFirst(IEntity source)
+		{
+			if (CurrentQueue == null || CurrentQueue.Count < 2) return;
+			var tasks = CurrentQueue.ToArray();
+			if (!Array.Exists(tasks, t => t.Source == source)) return;
+			CurrentQueue.Clear();
+			foreach (var task in tasks.Where(t => t.Source == source)) CurrentQueue.Enqueue(task);
+			foreach (var task in tasks.Where(t => t.Source != source)) CurrentQueue.Enqueue(task);
+		}
+
 		public void EnqueueBase(in ISimpleTask task, in Controller controller, in IEntity source, in IPlayable target)
 		{
 			//_baseQueue.Enqueue((task, controller, source, target));

@@ -48,9 +48,11 @@
     <Compile Include="../../plugin/RunEventScreen.cs" Link="RunEventScreen.cs" />
     <Compile Include="../../plugin/RunMapScreen.cs" Link="RunMapScreen.cs" />
     <Compile Include="../../plugin/RunMapCoinArt.cs" Link="RunMapCoinArt.cs" />
+    <Compile Include="../../plugin/RunMapHover.cs" Link="RunMapHover.cs" />
     <Compile Include="../../plugin/Runs/RunMap.cs" Link="RunMap.cs" />
     <Compile Include="../../plugin/RunOfferAuraRules.cs" Link="RunOfferAuraRules.cs" />
     <Compile Include="../../plugin/RunRelicStrips.cs" Link="RunRelicStrips.cs" />
+    <Compile Include="../../plugin/RunRelicText.cs" Link="RunRelicText.cs" />
     <Compile Include="../../plugin/BugMarkRules.cs" Link="BugMarkRules.cs" />
     <Compile Include="../../plugin/BugButtonRules.cs" Link="BugButtonRules.cs" />
     <Compile Include="../../plugin/NativeVisualOwnership.cs" Link="NativeVisualOwnership.cs" />

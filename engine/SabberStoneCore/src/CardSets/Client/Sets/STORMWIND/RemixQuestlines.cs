@@ -188,14 +188,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 if (target is Minion seen) Generic.ReturnToHandBlock.Invoke(seen.Controller, seen);
             }), Targets((PlayReq.REQ_TARGET_TO_PLAY, 0), (PlayReq.REQ_MINION_TARGET, 0), (PlayReq.REQ_ENEMY_TARGET, 0)));
-            R.Card(66411, "SW_052t5", Cry((game, me, source, target) =>
-            {
-                // Three cards of their deck; the cheapest of them goes on top.
-                var seen = Some(game, me.Opponent.DeckZone.ToArray(), 3);
-                if (seen.Length == 0) return;
-                var chosen = seen.OrderBy(c => c.Cost).First();
-                me.Opponent.DeckZone.Add(me.Opponent.DeckZone.Remove(chosen));
-            }));
+            R.Card(66411, "SW_052t5", new Power { PowerTask = EyesInTheSky.Look("client/SW_052t5/v1") });
             R.Card(66412, "SW_052t6", Cry((game, me, source, target) =>
             {
                 if (target is Minion hidden) Enchant(game, source, "SW_052t6e", hidden);

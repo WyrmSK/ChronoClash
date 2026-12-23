@@ -1617,6 +1617,9 @@ public sealed class FairBotState
     private List<PlayerTask> RootOptions()
     {
         var options = Bot.Options();
+#if ENGINE_SOURCE
+        options = SabberStoneCore.Actions.EchoLoopRules.ForBot(Bot, options);
+#endif
         if (rootLegal == null) return options;
         var allowed = options.Where(t => rootLegal.Contains(BotAction.From(t))).ToList();
         // Nothing in common means the view cannot describe this decision; keep it as it was.

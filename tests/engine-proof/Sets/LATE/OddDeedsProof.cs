@@ -41,9 +41,11 @@ internal static partial class Remix2019Proof
         {
             var game = New(); var me = game.Player1;
             Play(game, me, "SCH_351");
-            var pair = me.BoardZone.Where(m => m.Card.Cost == 5 && m.Card.Id != "SCH_351").ToArray();
-            var fake = pair.Where(m => m.AppliedEnchantments?.Any(e => e.Card.Id == "SCH_351e") == true).ToArray();
-            Check(fake.Length == 1, "Jandice marks one illusion");
+            string illusion = game.IdEntityDic[me.Choice.Choices[0]].Card.Id;
+            Answer(game);
+            var fake = me.BoardZone.Where(m => m.Card.Id == illusion).ToArray();
+            Check(fake.Length == 1 && me.BoardZone.Count(m => m.AppliedEnchantments?.Any(e => e.Card.Id == "SCH_351e") == true) == 2,
+                "Jandice's player picks the illusion, and both minions look the same");
             End(game);
             Play(game, me.Opponent, "CS2_008", fake[0]);
             Check(fake[0].Zone != me.BoardZone, "the illusion dies when it takes damage");
@@ -684,8 +686,10 @@ internal static partial class Remix2019Proof
             var shaper = Add(me, "BAR_079");
             foreach (var card in me.DeckZone.ToArray()) card.Cost = 2;
             Core2026Proof.PlayEntity(game, me, shaper);
+            Check(me.Choice != null && !me.HandZone.Any(c => c.Card.Id.StartsWith("BAR_079_m")), "Kazakus asks before there is a Golem");
+            while (me.Choice != null) Answer(game);
             var golem = me.HandZone.First(c => c.Card.Id.StartsWith("BAR_079_m"));
-            Check(golem[GameTag.TAG_SCRIPT_DATA_NUM_1] != 0, "Kazakus crafts a Golem with two parts");
+            Check(golem[GameTag.MODULAR_ENTITY_PART_1] != 0 && golem[GameTag.MODULAR_ENTITY_PART_2] != 0, "Kazakus crafts a Golem with two parts");
             me.UsedMana = 0;
             Core2026Proof.PlayEntity(game, me, golem);
             Check(golem.Zone == me.BoardZone, "and it plays");
@@ -733,7 +737,8 @@ internal static partial class Remix2019Proof
             for (int i = 0; i < 4; i++) { var dragon = (Minion)Play(game, me, "NEW1_023"); Die(game, dragon); me.UsedMana = 0; }
             me.UsedMana = 0;
             Play(game, me, "ONY_005");
-            Check(me.DeckZone.Count == 10 && me.DeckZone.All(c => c.Card.Rarity == Rarity.LEGENDARY), "ONY_005 builds a new deck");
+            while (me.Choice != null) Answer(game);
+            Check(me.DeckZone.Count == 10 && me.DeckZone.All(c => c.Card.Id.StartsWith("ONY_005t")), "ONY_005 builds a deck of Treasures");
         }
         {
             var game = New(); var me = game.Player1;
@@ -796,7 +801,8 @@ internal static partial class Remix2019Proof
             var game = New(); var me = game.Player1;
             me.GraveyardZone.Add(Entity.FromCard(me, Cards.FromId("TTN_039t")));
             Play(game, me, "TTN_751");
-            Check(me.Hero.Weapon != null, "TTN_751 builds a weapon after a Forge");
+            while (me.Choice != null) Answer(game);
+            Check(me.HandZone.Any(c => c is Weapon), "TTN_751 builds a weapon after a Forge");
         }
         {
             var game = New(); var me = game.Player1;
@@ -886,9 +892,10 @@ internal static partial class Remix2019Proof
         {
             var game = New(); var me = game.Player1;
             Play(game, me, "VAC_523");
+            while (me.Choice != null) Answer(game);
             var potion = me.HandZone.First(c => c.Card.Id == "VAC_523t");
             me.UsedMana = 0;
-            Core2026Proof.PlayEntity(game, me, potion);
+            Core2026Proof.PlayEntity(game, me, potion, potion.Card.RequiresTarget ? game.Player2.Hero : null);
             Check(potion.Zone != me.HandZone, "the potion is drunk");
         }
         {

@@ -412,6 +412,7 @@ namespace SabberStoneCore.Actions
             int amount = quote.Amount;
             if (!(source is HeroPower) && payer.Game.CurrentEventData?.EventSource == source) CaptureHeldQualifications(payer, source, amount);
             FreezeManaNumbers(source);
+            EchoLoopRules.Paying(payer, source, quote.Kind == CostPaymentKind.Mana);
             source[GameTag.TAG_LAST_KNOWN_COST_IN_HAND] = amount;
             // History: every committed payment (zero included) records one ManaSpent fact, the play annotation.
             if (amount > 0)

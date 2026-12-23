@@ -184,6 +184,9 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
                 game.TaskQueue.Enqueue(new CustomTask(GraveEcho), controller, Actor(controller, GraveEchoesEnchant), dead, historyTrigger: true);
         }
 
+        /// <summary>This minion's summon is about to turn it into another one, so its own "when summoned" goes first (Generic.AfterSummonTrigger).</summary>
+        internal static bool BecomesOnSummon(Minion minion) => Becoming(minion) && Summoned(minion);
+
         // Whether Call of Legends changes this summoned minion (its own condition and BecomeLegend's).
         private static bool Becoming(Minion minion) => minion.Card.Rarity != Rarity.LEGENDARY && !ByHeroPower(minion) && Actor(minion.Controller, LegendsEnchant) != null;
 

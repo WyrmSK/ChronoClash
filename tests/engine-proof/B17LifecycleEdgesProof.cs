@@ -148,7 +148,9 @@ internal static class B17LifecycleEdgesProof
         var g=DeathKnightC1Proof.NewGame(1);var p=g.Player1;PoolPilotProof.EmptyHand(p);
         Play(g,p,"EDR_464");var body=Summon(p,"CS2_182");
         Play(g,p,"TIME_042t",body);
-        Core2026Proof.Check(p.HandZone.Count(c=>c.Card.Id=="TIME_042t")==2 && body.AttackDamage==6,"Niri repeat grants separate fresh Banana each time");
+        // The Banana "stays in your hand" (0.1.4, a player's report): one play keeps one card however often its text repeats.
+        // Until then each repeat added another at the right end of the hand, so a repeated Banana multiplied (StayInHandRules).
+        Core2026Proof.Check(p.HandZone.Count(c=>c.Card.Id=="TIME_042t")==1 && body.AttackDamage==6,"Niri repeat buffs twice and keeps one Banana");
         PoolPilotProof.FillHand(p);int count=p.HandZone.Count;
         var source=(Spell)Entity.FromCard(p,Cards.FromId("TIME_042t"),zone:p.SetasideZone);
         Generic.CastSpell(p,g,source,body,0);

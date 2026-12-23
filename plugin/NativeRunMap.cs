@@ -103,6 +103,15 @@ internal static class NativeRunMap
         return value;
     }
 
+    // The Hero Power of the boss each fight node of the map shows, for its coin's card (NativeRunMapPower).
+    private static readonly Dictionary<int, string> powers = new Dictionary<int, string>();
+
+    internal static string PowerOf(int nodeId) => powers.TryGetValue(nodeId, out string power) ? power : null;
+
+    // The one it fights with: the engine gives a boss its hero card's own (a run's encounter names no other).
+    private static string PowerOf(RunEngine engine, RunBoss boss) =>
+        (engine.Admission.AffixCards as IRunHeroPowers)?.HeroPowerOf(boss.Hero) ?? boss.HeroPower;
+
     // The map of the run as it stands, in the client's own message. Null (with the reason) when it cannot be built.
     internal static ProtoMap Build(RunDefinition definition, RunEngine engine, RunState run, out string why)
     {
@@ -114,6 +123,7 @@ internal static class NativeRunMap
         RunMapLayout layout = engine.MapLayout(run);
         Dictionary<int, RunMapNodeState> states = engine.MapStates(run);
         var nodes = new List<LettuceMapNode>();
+        powers.Clear();
         // Layout version 3 has more rows than the client's screen places (ten), so the screen is sent a window of them that follows the
         // row to play (RunMapLayout.WindowStart); the nodes keep their ids, and an edge to a row outside the window is left out.
         bool forks = layout.Version >= 3;
@@ -140,6 +150,7 @@ internal static class NativeRunMap
             string boss = forks ? (fights ? node.Boss : null)
                 : fights && states[node.Id] != RunMapNodeState.Blocked
                     ? node.Round <= run.Defeated.Count ? run.Defeated[node.Round - 1] : node.Round == run.Round ? run.NextBoss : null : null;
+            if (boss != null && definition.Boss(boss) is RunBoss against) powers[node.Id] = PowerOf(engine, against);
             string portrait = node.Kind == RunMapKind.Start ? run.Hero : boss != null && definition.Boss(boss) is RunBoss bossRecord ? bossRecord.Hero : null;
             if (portrait != null)
             {

@@ -94,11 +94,26 @@ internal static class WhenDrawn849Proof
         // Its draw (the Illusion draws a card) still happens: the Yeti.
         Core2026Proof.Check(me.HandZone.Any(c => c.Card.Id == "CS2_182"), "the Illusion's draw happened");
 
-        // A full board keeps it in the hand, as before.
-        (game, me) = Fixture(Illusion);
+        Core2026Proof.Check(TopdeckEffect(game, from, illusion.Id) == 0, "a summoned Illusion plays the FX that takes it to the board");
+
+        // A full board keeps it in the hand, as before, and then without that FX, which left it invisible in the hand (run:7cca).
+        (game, me) = Fixture("CS2_182", Illusion);
         for (int i = 0; i < 7; i++) Entity.FromCard(me, Cards.FromId("CS2_182"), zone: me.BoardZone);
-        var kept = me.DeckZone.First();
+        var kept = me.DeckZone.First(c => c.Card.Id == Illusion);
+        from = game.PowerHistory.Full.Count;
         Generic.Draw(me, kept);
-        Core2026Proof.Check(kept.Zone == me.HandZone, "with a full board the Illusion stays in the hand");
+        Core2026Proof.Check(kept.Zone == me.HandZone && me.HandZone.Count == 2, "with a full board the Illusion stays in the hand and still draws");
+        Core2026Proof.Check(TopdeckEffect(game, from, kept.Id) == -1, "an Illusion that stays in the hand plays no FX");
+
+        // Any other when-drawn card keeps its FX: a Burrowing Mine is cast with a full board too.
+        (game, me) = Fixture(Mine);
+        for (int i = 0; i < 7; i++) Entity.FromCard(me, Cards.FromId("CS2_182"), zone: me.BoardZone);
+        var mine = me.DeckZone.First();
+        from = game.PowerHistory.Full.Count;
+        Generic.Draw(me, mine);
+        Core2026Proof.Check(TopdeckEffect(game, from, mine.Id) == 0, "a card cast as it is drawn plays its FX");
     }
+
+    private static int? TopdeckEffect(Game game, int from, int source) => game.PowerHistory.Full.Skip(from).OfType<PowerHistoryBlockStart>()
+        .Single(b => b.Source == source && b.BlockType == BlockType.TRIGGER && b.TriggerKeyword == (int)GameTag.TOPDECK).EffectIndex;
 }

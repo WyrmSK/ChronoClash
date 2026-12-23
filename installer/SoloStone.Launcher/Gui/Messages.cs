@@ -25,7 +25,7 @@ namespace SoloStone
     }
     public static class Messages
     {
-        public const string UpdateFinishing = "SoloStone is finishing an update. The launcher opens by itself when it is done.";
+        public const string UpdateFinishing = PublicNames.Product+" is finishing an update. The launcher opens by itself when it is done.";
         // Exit 42: the plugin's own checks. detail names what the client lacks.
         public static string ClientBlocked(string detail) => "This Hearthstone client no longer matches SoloStone, so the game stopped"
             + (string.IsNullOrEmpty(detail) ? "." : ": " + detail + ".") + " Your saves were not changed. SoloStone needs an update for this client.";
@@ -38,9 +38,9 @@ namespace SoloStone
             if (e is OperationCanceledException) return "Stopped. Nothing else was changed.";
             if (e is UnauthorizedAccessException) return "Windows denied access to a folder. Choose a folder your account owns.";
             if (e is IOException) return "A required file is missing, busy, or cannot be copied. Quit Battle.net and the game, check available space, then try again.";
-            return "SoloStone could not complete this step. Your original game was not changed. Details: "+Record(e);
+            return PublicNames.Product+" could not complete this step. Your original game was not changed. Details: "+Record(e);
         }
-        public static string Unexpected(Exception e) => "SoloStone hit a problem in this window. Close SoloStone and start it again. Details: "+Record(e);
+        public static string Unexpected(Exception e) => PublicNames.Product+" hit a problem in this window. Close "+PublicNames.Product+" and start it again. Details: "+Record(e);
         // An unexpected failure must stay diagnosable: the friendly sentence hides the type and stack.
         static string Record(Exception e) {
             string path=Path.Combine(Path.GetTempPath(),"SoloStone-error.log");

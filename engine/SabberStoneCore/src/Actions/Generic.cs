@@ -143,8 +143,10 @@ namespace SabberStoneCore.Actions
 				return true;
 			};
 
-		public static Func<Controller, IPlayable, bool> AddHandPhase
-			=> delegate (Controller c, IPlayable playable)
+		public static Func<Controller, IPlayable, bool> AddHandPhase => (c, playable) => AddToHand(c, playable);
+
+		/// <summary>AddHandPhase at a hand slot (from 0); -1 is the right end.</summary>
+		internal static bool AddToHand(Controller c, IPlayable playable, int position = -1)
 			{
 				var entryKind = playable == null ? HistoryHandEntryKind.Other : c.Game.Facts.HandEntryKind(playable);
 				if (c.HandZone.IsFull)
@@ -172,10 +174,10 @@ namespace SabberStoneCore.Actions
 				}
 
 				c.Game.Log(LogLevel.INFO, BlockType.PLAY, "AddHandPhase", !c.Game.Logging ? "" : $"adding to hand {playable}.");
-				c.HandZone.Add(playable);
+				c.HandZone.Add(playable, position);
 
 				return true;
-			};
+			}
 
 		public static Func<Controller, IPlayable, bool> DiscardBlock
 			=> delegate (Controller c, IPlayable playable)
@@ -580,6 +582,9 @@ namespace SabberStoneCore.Actions
                 // Cross-type board transforms need replacement rules; refuse before changing either entity.
                 if (p.Zone is BoardZone && p.Card.Type != newCard.Type &&
                     (p is BoardObject || newCard.Type == CardType.LOCATION)) return p;
+                // A side's Hero, Weapon and Hero Power belong to no zone that could swap them: as another type, the id would name
+                // an entity in no zone while the side kept the old one, and every later attack or effect at that id would throw.
+                if (p.Card.Type != newCard.Type && (p is HeroPower || p == p.Controller.Hero || p == p.Controller.Hero?.Weapon)) return p;
                 // The old definition's Choose One branches leave with it: the new one gets its own below, or none. The
                 // client lists a card's options by PARENT_CARD, so the history names the retired ones for the projection.
                 var previousOptions = p.ChooseOnePlayables;

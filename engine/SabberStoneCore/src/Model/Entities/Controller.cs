@@ -491,6 +491,8 @@ namespace SabberStoneCore.Model.Entities
 
 			#region MinionAttackTasks
 			Minion[] attackTargets = null;
+			// Only a hero with Taunt is in the way: whoever can't attack heroes (Rush) goes past him, as in Character.ValidAttackTargets.
+			Minion[] pastHeroTaunt = null;
 			bool isOpHeroValidAttackTarget = false;
 			var boardSpan = BoardZone.GetSpan();
 			for (int j = 0; j < boardSpan.Length; j++)
@@ -505,8 +507,9 @@ namespace SabberStoneCore.Model.Entities
 
 				GenerateAttackTargets();
 
-				for (int i = 0; i < attackTargets.Length; i++)
-					allOptions.Add(MinionAttackTask.Any(this, minion, attackTargets[i], skipPrePhase));
+				Minion[] minionTargets = pastHeroTaunt != null && (minion.CantAttackHeroes || minion.AttackableByRush) ? pastHeroTaunt : attackTargets;
+				for (int i = 0; i < minionTargets.Length; i++)
+					allOptions.Add(MinionAttackTask.Any(this, minion, minionTargets[i], skipPrePhase));
 
 				if (isOpHeroValidAttackTarget && !(minion.CantAttackHeroes || minion.AttackableByRush))
 					allOptions.Add(MinionAttackTask.Any(this, minion, Opponent.Hero, skipPrePhase));
@@ -520,8 +523,9 @@ namespace SabberStoneCore.Model.Entities
 			{
 				GenerateAttackTargets();
 
-				for (int i = 0; i < attackTargets.Length; i++)
-					allOptions.Add(HeroAttackTask.Any(this, attackTargets[i], skipPrePhase));
+				Minion[] heroTargets = pastHeroTaunt != null && hero.CantAttackHeroes ? pastHeroTaunt : attackTargets;
+				for (int i = 0; i < heroTargets.Length; i++)
+					allOptions.Add(HeroAttackTask.Any(this, heroTargets[i], skipPrePhase));
 
 				if (isOpHeroValidAttackTarget && !hero.CantAttackHeroes)
 					allOptions.Add(HeroAttackTask.Any(this, Opponent.Hero, skipPrePhase));
@@ -847,6 +851,7 @@ namespace SabberStoneCore.Model.Entities
 					if (tCount > 0) Array.Copy(taunts, targets, tCount);
 					attackTargets = targets;
 					isOpHeroValidAttackTarget = heroTaunt;
+					if (tCount == 0) pastHeroTaunt = eMinions;
 					return;
 				}
 				attackTargets = eMinions;

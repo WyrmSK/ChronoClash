@@ -41,11 +41,13 @@ namespace SoloStone
         readonly CancellationTokenSource skipUpdate = new CancellationTokenSource();
         CancellationTokenSource applying, upgrading;
         bool updating, confirmingUninstall, retrying;
+        readonly string continueUpdate; // the release already chosen in the ChronoClash window, whose question is asked here
         internal string UninstallerPath;
         internal bool DeleteSavesChosen;
         internal int ExitCode => model.ExitCode;
 
-        internal LauncherForm(WindowsLauncherOps ops, bool warningPreAccepted) {
+        internal LauncherForm(WindowsLauncherOps ops, bool warningPreAccepted, string continueUpdate = null) {
+            this.continueUpdate = continueUpdate;
             this.ops = ops;
             model = new LauncherModel(warningPreAccepted);
             runner = new LauncherRunner(model, ops, a => Ui.Post(this, () => { a(); Render(); }));
@@ -152,7 +154,10 @@ namespace SoloStone
             Background(() => runner.CheckClientUpgrade(source));
         }
         void BeginStart() {
-            Background(() => { runner.Start(skipUpdate.Token); });
+            Background(() => {
+                runner.Start(skipUpdate.Token);
+                if (continueUpdate != null) Ui.Post(this, () => { if (model.CanOffer && model.OfferedVersion == continueUpdate) BeginApply(runner.UpdateNow); });
+            });
         }
         void BeginApply(Func<CancellationToken, Action, bool> apply) {
             applying?.Dispose();

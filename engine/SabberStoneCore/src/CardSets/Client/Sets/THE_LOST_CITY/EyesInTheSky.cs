@@ -16,7 +16,11 @@ namespace SabberStoneCore.CardSets.Client.Sets
         internal static void Configure(Card card)
         {
             card.Implemented = true; card.ExcludeFromLegacyRandomPools = true;
-            card.Power = new Power { PowerTask = new DecisionBattlecryTask("client/TLC_521/v1",
+            card.Power = new Power { PowerTask = Look("client/TLC_521/v1") };
+        }
+
+        // "Look at 3 cards in your opponent's deck. Pick one to put on top": Spy-o-matic says the same.
+        internal static DecisionBattlecryTask Look(string key) => new DecisionBattlecryTask(key,
                 new DiscoverThenContinueTask((g,c,s,stack)=> {
                     using var scope = g.Facts.ChoiceOffers();
                     var selected = DiscoverRealRules.Take(c.Opponent.DeckZone.ToList(),3,g);
@@ -27,7 +31,6 @@ namespace SabberStoneCore.CardSets.Client.Sets
                     var offer = stack.Playables?.LastOrDefault();
                     if (offer != null && g.IdEntityDic.TryGetValue(offer[DiscoverRealRules.BoundEntity],out var real) && real.Zone == c.Opponent.DeckZone)
                         c.Opponent.DeckZone.PutOnTop(real);
-                })) };
-        }
+                }));
     }
 }

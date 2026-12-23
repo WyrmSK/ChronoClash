@@ -87,7 +87,7 @@ namespace SoloStone
         public void Restart() {
             GuiHost.ReleaseInstance();
             // A helper is waiting for this process to exit, and it opens the launcher when it finishes.
-            if (WindowsUpdateHost.HandedOff) Environment.Exit(0);
+            if (WindowsUpdateHost.HandedOff) { WindowsUpdateHost.WaitForHelperWindow(); Environment.Exit(0); }
             string exe = Path.Combine(root, "app", "SoloStone.exe");
             Process.Start(new ProcessStartInfo(exe, "launch --root " + FirewallPlan.Quote(root)) { UseShellExecute = false, WorkingDirectory = Path.GetDirectoryName(exe) });
             Environment.Exit(0);

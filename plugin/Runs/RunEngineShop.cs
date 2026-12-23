@@ -283,7 +283,7 @@ public sealed partial class RunEngine
         if (!reroll) { shop.Crafted = 0; shop.Disenchanted = 0; }
         Random random = Draw(state, ShopDraw);
         shop.Items = hasShop ? Stock(state, options, random) : new List<RunShopItem>();
-        if (hasLab) shop.Items.AddRange(LabStock(state, lab, random));
+        if (hasLab) { shop.Items.AddRange(LabStock(state, lab, random)); DealCards(state, RunShopTab.Duplicate); }
         shop.Tab = RunShopTab.Cards;
         shop.Page = 0;
         var tabs = ShopTabs(state);

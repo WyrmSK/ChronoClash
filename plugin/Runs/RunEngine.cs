@@ -717,7 +717,7 @@ public sealed partial class RunEngine
     // Rerolls the current offer may still take: its own (RunDefinition.RerollsPerOffer, spent first) plus the run's pool
     // (RunDefinition.RerollsPerRun, shared by every offer of the run, plus RerollsPerWin for each boss beaten).
     // remix 8.7: an event takes no reroll.
-    // remix 8.19: nor do the smithy, the camp and the places (their stock, and a bet's outcome, are drawn once).
+    // remix 8.19: nor do the camp and the places (their stock, and a bet's outcome, are drawn once).
     // remix 8.54: nor does a shop or lab visit take the run's: it has exactly one free reroll of its own (RerollsPerVisit).
     // remix 8.56: and so has the library.
     // remix 9.3: nor does the training, whose three powers are always the same.
@@ -737,9 +737,11 @@ public sealed partial class RunEngine
     private static bool OnVisit(RunState state) => state?.Offer?.Kind == RunRewardKind.Shop && state.Remix.Shop != null;
 
     // Whether the tab on screen has a stock to draw again: the shop's tabs, the lab's craft page and the library's (their rarity's
-    // cards). Disenchanting and duplicating list the deck.
-    public bool VisitRerolls(RunState state) => OnVisit(state) && !EventOpen(state) && (!PlaceOpen(state) || state.Remix.Shop.Tab == RunShopTab.Library && ShopPage(state).Count > 0)
-        && state.Remix.Shop.Tab != RunShopTab.Disenchant && state.Remix.Shop.Tab != RunShopTab.Duplicate;
+    // cards). Disenchanting and duplicating list the deck. The user (23/12): a tab that deals a few of the deck's cards (VisitDeals: the
+    // smithy's jobs and Duplicate, in Balance) has the visit's reroll too, while the deck has others for it.
+    public bool VisitRerolls(RunState state) => OnVisit(state) && !EventOpen(state) && (VisitDeals(state.Remix.Shop.Tab) ? DealsOthers(state, state.Remix.Shop.Tab)
+        : (!PlaceOpen(state) || state.Remix.Shop.Tab == RunShopTab.Library && ShopPage(state).Count > 0)
+            && state.Remix.Shop.Tab != RunShopTab.Disenchant && state.Remix.Shop.Tab != RunShopTab.Duplicate);
 
     private int OfferRerollsLeft(RunState state) => state?.Offer == null ? 0 : Math.Max(0, Definition.RerollsPerOffer - state.Offer.Rerolls);
 
@@ -765,7 +767,8 @@ public sealed partial class RunEngine
         NoteQuest(state);
         NoteIgnored(state);
         rerolling = offer.Rerolls + 1;
-        try { state.Offer = OnVisit(state) && (state.Remix.Shop.Tab == RunShopTab.Craft || state.Remix.Shop.Tab == RunShopTab.Library) ? RerollStock(state) : BuildOffer(state, offer.Kind); }
+        try { state.Offer = !OnVisit(state) ? BuildOffer(state, offer.Kind) : VisitDeals(state.Remix.Shop.Tab) ? RerollDealt(state)
+            : state.Remix.Shop.Tab == RunShopTab.Craft || state.Remix.Shop.Tab == RunShopTab.Library ? RerollStock(state) : BuildOffer(state, offer.Kind); }
         finally { rerolling = 0; }
         TickIgnored(state, state.Offer);
         state.Offer.Rerolls = offer.Rerolls + 1;

@@ -29,7 +29,7 @@ internal static class NativeRunDeckPick
         {
             RunShopState shop = run?.Remix.Shop;
             if (display == null || engine == null || shop == null || NativeRunVisitMode.V2 || !RunShopTabs.PicksDeckCard(shop.Tab, shop.Event)
-                || engine.SmithyDeals(shop.Tab)) // the user, 22/12: only the dealt cards can be picked, never a deck row
+                || engine.VisitDeals(shop.Tab)) // the user, 22/12: only the dealt cards can be picked, never a deck row
             {
                 Reset();
                 return;
@@ -61,7 +61,7 @@ internal static class NativeRunDeckPick
             AdventureDungeonCrawlDisplay display = AdventureDungeonCrawlDisplay.Get();
             if (display == null || NativeRunRemixUI.Choosing || !NativeRunShop.Open(out RunEngine engine, out RunState run)) return;
             RunShopState shop = run.Remix.Shop;
-            if (!RunShopTabs.PicksDeckCard(shop.Tab, shop.Event) || engine.SmithyDeals(shop.Tab)) return;
+            if (!RunShopTabs.PicksDeckCard(shop.Tab, shop.Event) || engine.VisitDeals(shop.Tab)) return;
             if (Removes(shop)) { AskToRemove(display, engine, run, card); return; }
             int here = engine.ShopPage(run).FindIndex(e => e.Card == card);
             if (here >= 0)

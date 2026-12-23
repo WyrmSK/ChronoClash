@@ -14,6 +14,9 @@ using System.Linq;
 //                       the deck wants that many cards of the rules (the last row that applies); not an aggressive deck;
 //   "curve": { "low", "lowShare", "high", "highShare" }  under lowShare percent of the deck costs low or less, or over highShare
 //                       percent costs high or more: the cards that cost low or less answer it;
+//      "fill": { "from", "share", "cost", "draft", "after" }  RunEngineArchetypes.SteerCurve: a deck of "from" cards or more with under "share"
+//                       percent of cards that cost "cost" or less (absent: low), shown none, is shown one in "draft" percent of the draft's
+//                       offers and "after" percent of the others;
 //   "aggro": { "cost", "tags", "share" }  an aggressive deck: its cards cost no more than cost on average, or share percent of
 //                       them have one of the tags.
 public sealed class RunOfferNeeds
@@ -23,6 +26,8 @@ public sealed class RunOfferNeeds
     public IReadOnlyList<RunOfferNeed> Cards = new RunOfferNeed[0];
     // Low -1: no curve rule.
     public int Low = -1, LowShare, High, HighShare;
+    // FillFrom 0: no fill.
+    public int FillFrom, FillShare, FillCost, FillDraft, FillAfter;
     public double AggroCost;
     public IReadOnlyList<string> AggroTags = new string[0];
     public int AggroShare = 101;
@@ -58,11 +63,22 @@ public sealed class RunOfferNeeds
         if (row.TryGetValue("curve", out object curveRow) && curveRow != null)
         {
             var curve = NpcWorldJson.Object(curveRow);
-            Known(curve, new[] { "low", "lowShare", "high", "highShare" }, what + ".curve");
+            Known(curve, new[] { "low", "lowShare", "high", "highShare", "fill" }, what + ".curve");
             needs.Low = RunRemixOptions.Int(curve, "low", 0, 10, what + ".curve");
             needs.LowShare = RunRemixOptions.Int(curve, "lowShare", 0, 100, what + ".curve");
             needs.High = RunRemixOptions.Int(curve, "high", 0, 30, what + ".curve");
             needs.HighShare = RunRemixOptions.Int(curve, "highShare", 1, 100, what + ".curve");
+            if (curve.TryGetValue("fill", out object fillRow) && fillRow != null)
+            {
+                const string where = what + ".curve.fill";
+                var fill = NpcWorldJson.Object(fillRow);
+                Known(fill, new[] { "from", "share", "cost", "draft", "after" }, where);
+                needs.FillFrom = RunRemixOptions.Int(fill, "from", 1, 60, where);
+                needs.FillShare = RunRemixOptions.Int(fill, "share", 1, 100, where);
+                needs.FillCost = fill.ContainsKey("cost") ? RunRemixOptions.Int(fill, "cost", 0, 10, where) : needs.Low;
+                needs.FillDraft = RunRemixOptions.Int(fill, "draft", 0, 100, where);
+                needs.FillAfter = RunRemixOptions.Int(fill, "after", 0, 100, where);
+            }
         }
         if (row.TryGetValue("aggro", out object aggroRow) && aggroRow != null)
         {
@@ -86,6 +102,14 @@ public sealed class RunOfferNeeds
     public bool Aggressive(RunArchetypes archetypes, IRunAffixCards cards, IReadOnlyList<string> deck) =>
         deck.Count > 0 && (deck.Average(card => cards.CostOf(card)) <= AggroCost
             || deck.Count(card => archetypes.TagsOf(card).Any(AggroTags.Contains)) * 100 >= AggroShare * deck.Count);
+
+    // The percent of the offers that show a cheap card to this deck when none of their own is; 0: the deck has enough, or is too small.
+    public int FillChance(IRunAffixCards cards, IReadOnlyList<string> deck, bool draft) =>
+        FillFrom == 0 || cards == null || deck.Count < FillFrom || deck.Count(card => cards.CostOf(card) <= FillCost) * 100 >= FillShare * deck.Count ? 0
+        : draft ? FillDraft : FillAfter;
+
+    // A cheap card of any type, a Location (which has no type here) too.
+    public bool Fills(IRunAffixCards cards, string card) => cards.CostOf(card) <= FillCost;
 
     // Whether the card answers the need. A board clear is no single-target removal.
     public bool Answers(string need, RunArchetypes archetypes, IRunAffixCards cards, string card)

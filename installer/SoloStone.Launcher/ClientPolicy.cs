@@ -129,7 +129,7 @@ namespace SoloStone
         // Embedded so a release's own tested client cannot be edited beside the exe.
         public static TestedClient Compiled() {
             using(var stream=typeof(TestedClient).Assembly.GetManifestResourceStream("tested-client.json")) {
-                if(stream==null) throw new InvalidOperationException("This SoloStone build is missing its tested-client list. "+InstallRecord.StartOver);
+                if(stream==null) throw new InvalidOperationException("This "+PublicNames.Product+" build is missing its tested-client list. "+InstallRecord.StartOver);
                 var memory=new MemoryStream(); stream.CopyTo(memory);
                 var spec=JsonBytes.Parse<TestedClient>(memory.ToArray());
                 if(spec.Schema!=1 || !ClientVersion.IsVersion(spec.Version) || !ClientPolicy.ValidFiles(spec.Files)
@@ -208,17 +208,17 @@ namespace SoloStone
 
                 return blocked;
             }
-            if(found==null) return block(new[]{"SoloStone could not read it from the client files."});
+            if(found==null) return block(new[]{PublicNames.Product+" could not read it from the client files."});
             if(facts.Missing.Count!=0) return block(new[]{"Your client folder is incomplete: "+facts.Missing[0]+" is missing."});
             Verdict mismatch(string reason) { var verdict=block(new[]{reason}); verdict.ClientMismatch=true; return verdict; }
             bool isCompiled=facts.Version==compiled.Version && SameHashes(facts.Files,compiled.Files);
             // Plan 2a: an exact hash set only, and never the release's own compiled tested client.
             if(!isCompiled && (signedKnownBad??new KnownBadClient[0]).Any(bad=>bad!=null && SameHashes(facts.Files,bad.Files)))
-                return block(new[]{"This exact client is on SoloStone's known-bad list."});
+                return block(new[]{"This exact client is on "+PublicNames.Product+"'s known-bad list."});
             if(binding.State==BindingState.Unreadable) return block(new[]{binding.Reason});
             if(ClientVersion.Major(facts.Version)!=ClientVersion.Major(compiled.Version))
-                return mismatch("This SoloStone release runs on Hearthstone "+ClientVersion.Major(compiled.Version)+" only, and your client is Hearthstone "+ClientVersion.Major(facts.Version)+".");
-            if(binding.State==BindingState.Failed) return mismatch("This client's code no longer matches SoloStone: "+binding.Reason);
+                return mismatch("This "+PublicNames.Product+" release runs on Hearthstone "+ClientVersion.Major(compiled.Version)+" only, and your client is Hearthstone "+ClientVersion.Major(facts.Version)+".");
+            if(binding.State==BindingState.Failed) return mismatch("This client's code no longer matches "+PublicNames.Product+": "+binding.Reason);
             bool provisional=binding.State==BindingState.NotAvailable;
             bool exact=isCompiled || tested.Any(t=>t.Version==facts.Version && SameHashes(facts.Files,t.Files));
             if(exact || SameMinor(facts.Version,compiled.Version) || tested.Any(t=>SameMinor(facts.Version,t.Version))) {
@@ -226,13 +226,13 @@ namespace SoloStone
                 allow.Exact=exact;
                 return allow;
             }
-            return WithBuild(Build(VerdictKind.Warning,testedVersion,facts.Version,new[]{"SoloStone has not been tested with this Hearthstone version. Matches can break, and card text can differ from the rules."},provisional),compiled,tested,facts);
+            return WithBuild(Build(VerdictKind.Warning,testedVersion,facts.Version,new[]{PublicNames.Product+" has not been tested with this Hearthstone version. Matches can break, and card text can differ from the rules."},provisional),compiled,tested,facts);
         }
-        public const string BattleRunning="Battle.net is running. Quit Battle.net before using SoloStone.";
+        public const string BattleRunning="Battle.net is running. Quit Battle.net before using "+PublicNames.Product+".";
         // Agent.exe has no window to quit, and it exits by itself soon after Battle.net; the windows retry every 2 seconds.
-        public const string AgentRunning="Battle.net is still closing. This usually takes a minute, then SoloStone continues by itself.";
-        public const string GameRunning="Hearthstone is running. Quit Hearthstone before using SoloStone.";
-        public const string CopyRunning="SoloStone's game is running. Quit it before using SoloStone.";
+        public const string AgentRunning="Battle.net is still closing. This usually takes a minute, then "+PublicNames.Product+" continues by itself.";
+        public const string GameRunning="Hearthstone is running. Quit Hearthstone before using "+PublicNames.Product+".";
+        public const string CopyRunning=PublicNames.Product+"'s game is running. Quit it before using "+PublicNames.Product+".";
         public static string RunningGameFailure(string path,string copy) => path!=null && copy!=null && Safety.Same(path,copy) ? CopyRunning : GameRunning;
         public static bool IsRunningFailure(string reason) => reason==BattleRunning || reason==AgentRunning || reason==GameRunning || reason==CopyRunning;
         static string TestedBuild(TestedClient compiled,TestedClient[] tested,string version) => version==compiled.Version ? compiled.Build : tested.FirstOrDefault(t=>t.Version==version)?.Build;
@@ -253,7 +253,7 @@ namespace SoloStone
             return new Verdict { KindName=kind.ToString(), TestedVersion=tested, FoundVersion=found, Reasons=reasons, Provisional=provisional, Message=string.Join(" ",parts) };
         }
         public static string Sentence(string tested,string found) {
-            string first=tested==null?"":"Latest client tested with this SoloStone: "+tested+". ";
+            string first=tested==null?"":"Latest client tested with this "+PublicNames.Product+": "+tested+". ";
             return first+(found==null?"Your client's version is unknown.":"Your client: "+found+".");
         }
     }

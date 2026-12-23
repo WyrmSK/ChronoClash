@@ -122,12 +122,15 @@ namespace SabberStoneCore.Actions
                 AssembleRules.FirstHalf, AssembleRules.SecondHalf })
                 if (source.Card[tag] != 0 && !tags.ContainsKey(tag)) tags[tag] = source[tag];
             bool watfin = source.Game.IdEntityDic.TryGetValue(source[GameTag.CREATOR],out var creator) && creator.Card.Id == "JAIL_EVENT_100";
-            if (!watfin && source.Card.Id != "CATA_470t1" && source.Card.Id != "JAIL_504t3p" && source.Card.Id != "LOOTA_BOSS_50t" && source.Card.Id != "ICC_828t" && source.Card.Id != "JAIL_EVENT_100t") return;
+            if (!watfin && !Composed.Contains(source.Card.Id)) return;
             if (!watfin && source.Card[GameTag.MODULAR_ENTITY_PART_1] == 0) return;
             // Historical snapshots cannot consult the later live object or the uncomposed registry token.
             foreach (var tag in source.Card.Tags.Keys)
                 if (!tags.ContainsKey(tag)) tags[tag] = source[tag];
         }
+
+        private static readonly HashSet<string> Composed = new HashSet<string> { "CATA_470t1", "JAIL_504t3p", "LOOTA_BOSS_50t", "ICC_828t",
+            "JAIL_EVENT_100t", "VAC_523t", "BAR_079_m1", "BAR_079_m2", "BAR_079_m3", "TTN_060t", "TTN_060t1", "TTN_060t2" };
 
         private static IEnumerable<IAura> AuraParts(IAura aura) => aura is MultiAura multi
             ? multi.SelectMany(AuraParts) : new[] { aura };
@@ -221,6 +224,28 @@ namespace SabberStoneCore.Actions
             var result = Build(template, tags, first.Text + "\n" + second.Text, requirements);
             result.ConsumesHistory = first.ConsumesHistory || second.ConsumesHistory;
             result.Power = new Power { PowerTask = Chain(first.Power.PowerTask, second.Power.PowerTask) };
+            return result;
+        }
+
+        /// <summary>A body and two parts, each a keyword or an effect (Kazakus' Golem, Ignis' weapon). The client prints both parts' text.</summary>
+        internal static Card Crafted(Card body, Card first, Card second)
+        {
+            var tags = new Dictionary<GameTag, int>(body.Tags);
+            foreach (var tag in Keywords)
+                if (Math.Max(first[tag], second[tag]) is int value && value != 0) tags[tag] = value;
+            if (first[GameTag.SPELLPOWER] + second[GameTag.SPELLPOWER] is int power && power != 0) tags[GameTag.SPELLPOWER] = power;
+            tags[GameTag.MODULAR_ENTITY_PART_1] = first.AssetId;
+            tags[GameTag.MODULAR_ENTITY_PART_2] = second.AssetId;
+            tags[TextBuilder] = 3;
+            var requirements = new Dictionary<PlayReq, int>();
+            foreach (var requirement in first.PlayRequirements.Concat(second.PlayRequirements)) requirements[requirement.Key] = requirement.Value;
+            var result = Build(body, tags, first.Text + "\n" + second.Text, requirements);
+            var triggers = new[] { first.Power?.Trigger, second.Power?.Trigger }.Where(t => t != null).ToArray();
+            result.Power = new Power {
+                PowerTask = Chain(first.Power?.PowerTask, second.Power?.PowerTask),
+                DeathrattleTask = Chain(first.Power?.DeathrattleTask, second.Power?.DeathrattleTask),
+                Trigger = triggers.Length == 0 ? null : triggers.Length == 1 ? triggers[0] : new MultiTrigger(triggers)
+            };
             return result;
         }
 

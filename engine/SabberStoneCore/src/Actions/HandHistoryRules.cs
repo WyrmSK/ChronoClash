@@ -18,7 +18,7 @@ namespace SabberStoneCore.Actions
         private const GameTag ArmorTurn = (GameTag)33324, ArmorAmount = (GameTag)33325;
         public const GameTag Churn = (GameTag)33326; // on both players: cards drawn, played or destroyed
 
-        public static bool IsInternalTag(GameTag tag) => (int)tag >= 33320 && (int)tag <= 33332;
+        public static bool IsInternalTag(GameTag tag) => (int)tag >= 33320 && (int)tag <= 33332 || tag == StayInHandRules.Left;
 
         public const GameTag PlayedTurn = (GameTag)33327; // on a card played from hand
         public const GameTag HurtTimes = (GameTag)33328, HurtTotal = (GameTag)33329; // damage its hero took on its turns

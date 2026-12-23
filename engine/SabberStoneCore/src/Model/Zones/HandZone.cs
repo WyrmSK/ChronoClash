@@ -210,6 +210,9 @@ namespace SabberStoneCore.Model.Zones
             PlayLockRules.HandExit(entity);
             PayloadRules.HandExit(entity);
             if (TemporaryRules.IsTemporary(entity)) TemporaryRules.OnHandExit(entity);
+            // The card keeps its cost modifiers, but a cost that follows the match is the hand's: left running it would be a second
+            // one once the card is drawn again, and nothing would ever end it (issue #8). Ordinary removal ends it in ResetCost.
+            if (entity.OngoingEffect is AdaptiveCostEffect || entity.OngoingEffect is MultiAura) entity.OngoingEffect.Remove();
 			int before = _count;
 			var removed = base.Remove(entity);
 			if (!CardStateMutationActive && Controller.SecretZone.ModernQuests.Count != 0)

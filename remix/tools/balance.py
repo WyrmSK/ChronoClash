@@ -48,12 +48,14 @@ def apply_balance(run):
 
     run["library"]["mixed"] = spec["library"]["mixed"]
     run["lab"].setdefault("stock", {})["perRarity"] = spec["lab"]["perRarity"]
+    run["lab"]["stock"]["offer"] = spec["lab"]["offer"]
     run["smithy"]["offer"] = spec["smithy"]["offer"]
     run["smithy"].setdefault("discount", {"currency": "gold"})["price"] = spec["smithy"]["discountPrice"]
 
     fit = copy.deepcopy(spec["treasureFit"])
     fit.pop("about")
-    fit["total"] = schedule(fit["total"], "balance.json total", rounds, 10)
+    for key in ("total", "extra", "extraLoudMax"):
+        fit[key] = schedule(fit[key], "balance.json " + key, rounds, 10)
     run["bossPower"]["treasureFit"] = fit
     return ["  Balance: reliquias del jugador en las rondas {}; jefes con {} en total, a medida de su mazo; vida de jefe +{}%, maná {}; "
             "biblioteca de {}, laboratorio sin crear, herrería de a {}, poder de héroe a {}".format(

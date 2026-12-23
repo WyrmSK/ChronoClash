@@ -157,7 +157,7 @@ internal static class PluginSourcePins
             failures.Add("deck tracker panel must size through TrackerSizing, save its size when a drag ends, and take input only while its panel is shown");
         // A player, 22/12: the run's deck on the map, before choosing where to go; the T key hides it there too.
         if (!trackerSource.Contains("if (TickRunMap()) return;") || !trackerSource.Contains("DeckTrackerRows.Decklist(run.Deck, Describe)")
-            || !trackerSource.Contains("onRunMap = !NativeRunBalloon.Shown;") || !trackerSource.Contains("float x = map ? height * MarginShare")
+            || !trackerSource.Contains("onRunMap = !NativeRunBalloon.Over(MapPlace);") || !trackerSource.Contains("float x = map ? height * MarginShare")
             || !File.ReadAllText(Path.Combine(root, "plugin/MatchOverlay.cs")).Contains("NativeMatchTracker.RunMapShown()"))
             failures.Add("the deck tracker lists the run's deck on the run's map, at the left, hidden only while a balloon of the run is up");
         if (File.ReadAllText(Path.Combine(root, "plugin/OfflineProbe.cs")).Contains("NativeMatchTracker.Draw") == false)

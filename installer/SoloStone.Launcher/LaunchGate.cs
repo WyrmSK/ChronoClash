@@ -61,14 +61,14 @@ namespace SoloStone
             string folder=source;
             if(folder==null) {
                 try { folder=InstallRecord.Load(root).Client; }
-                catch(Exception e) when(e is InvalidOperationException || e is IOException || e is UnauthorizedAccessException) { return ClientPolicy.Blocked(e is InvalidOperationException?e.Message:"The SoloStone installation could not be read.",compiled.Version); }
+                catch(Exception e) when(e is InvalidOperationException || e is IOException || e is UnauthorizedAccessException) { return ClientPolicy.Blocked(e is InvalidOperationException?e.Message:"The "+PublicNames.Product+" installation could not be read.",compiled.Version); }
             }
             try {
                 folder=Safety.Canonical(folder);
                 if(prepared) {
                     var current=InstallRecord.Load(root);
                     if(!Safety.Same(folder,current.Stage) || !InstallRecord.OwnsCopy(folder,current.InstallId))
-                        throw new InvalidOperationException("The prepared client copy does not carry SoloStone's marker.");
+                        throw new InvalidOperationException("The prepared client copy does not carry "+PublicNames.Product+"'s marker.");
                 }
                 Safety.Tree(folder).Count();
             }
@@ -127,7 +127,7 @@ namespace SoloStone
             report.Backups=new Backups(root).List().Select(b=>b.Id).ToArray();
             return report;
         }
-        static string ReadError(Exception e) => e is InvalidOperationException?e.Message:"The SoloStone installation could not be read.";
+        static string ReadError(Exception e) => e is InvalidOperationException?e.Message:"The "+PublicNames.Product+" installation could not be read.";
         public string ToJson() => System.Text.Encoding.UTF8.GetString(JsonBytes.ToBytes(this));
     }
     public enum UpdateState { NotConfigured, Off, UpToDate, Available, Held, Busy, Failed }
@@ -143,8 +143,8 @@ namespace SoloStone
         // Null means offer it. Otherwise, why not.
         public static string OfferProblem(LatestRelease latest,string installed,HeldUpdate held) {
             if(!SemVer.Valid(installed)) return "The installed version is unknown.";
-            if(!SemVer.Newer(latest.Version,installed)) return "SoloStone is up to date.";
-            if(held!=null && SemVer.Valid(held.Version) && !SemVer.Newer(latest.Version,held.Version) && held.BlocksAt(DateTime.UtcNow)) return "SoloStone "+held.Version+" is on hold.";
+            if(!SemVer.Newer(latest.Version,installed)) return PublicNames.Product+" is up to date.";
+            if(held!=null && SemVer.Valid(held.Version) && !SemVer.Newer(latest.Version,held.Version) && held.BlocksAt(DateTime.UtcNow)) return PublicNames.Product+" "+held.Version+" is on hold.";
             return null;
         }
         UpdateClient NewClient() => new UpdateClient(http,config.Repo);
@@ -181,14 +181,14 @@ namespace SoloStone
             // Failed twice: wait, and say until when. The update line shows this on every start, so updates never stop silently, and the day ends by itself.
             var attempts=engine.Attempts();
             var until=problem==null && attempts!=null && attempts.Version==manifest.Latest.Version && attempts.From==installed?attempts.WaitsUntil(DateTime.UtcNow):null;
-            if(until!=null) return new UpdateStatus { State=UpdateState.Held, Installed=installed, Latest=manifest.Latest, Message="SoloStone "+manifest.Latest.Version+" could not be installed twice, so SoloStone tries again after "+until.Value.ToLocalTime().ToString("g",System.Globalization.CultureInfo.CurrentCulture)+". Your version keeps working." };
-            if(problem==null) return new UpdateStatus { State=UpdateState.Available, Installed=installed, Latest=manifest.Latest, Message="SoloStone "+manifest.Latest.Version+" is available" };
+            if(until!=null) return new UpdateStatus { State=UpdateState.Held, Installed=installed, Latest=manifest.Latest, Message=PublicNames.Product+" "+manifest.Latest.Version+" could not be installed twice, so "+PublicNames.Product+" tries again after "+until.Value.ToLocalTime().ToString("g",System.Globalization.CultureInfo.CurrentCulture)+". Your version keeps working." };
+            if(problem==null) return new UpdateStatus { State=UpdateState.Available, Installed=installed, Latest=manifest.Latest, Message=PublicNames.Product+" "+manifest.Latest.Version+" is available" };
             bool isHeld=held!=null && SemVer.Valid(installed) && SemVer.Newer(manifest.Latest.Version,installed);
             return new UpdateStatus { State=isHeld?UpdateState.Held:UpdateState.UpToDate, Installed=installed, Latest=manifest.Latest, Message=problem };
         }
         public UpdateResult Apply(bool acceptWarning,CancellationToken cancel,string offeredVersion=null,Action committing=null,string source=null) {
             var status=Check(cancel);
-            if(status.State!=UpdateState.Available) return new UpdateResult { Outcome=status.State==UpdateState.Held?UpdateOutcome.Held:UpdateOutcome.Nothing, Message=status.Message };
+            if(status.State!=UpdateState.Available) return new UpdateResult { Outcome=status.State==UpdateState.Held?UpdateOutcome.Held:UpdateOutcome.Nothing, Message=status.Message, CheckFailed=status.State==UpdateState.Failed || status.State==UpdateState.Busy };
             var latest=status.Latest;
             // The player agreed to one version. A newer release that appeared since is offered, not installed.
             if(offeredVersion!=null && latest.Version!=offeredVersion) return new UpdateResult { Outcome=UpdateOutcome.NewerOffered, Version=latest.Version, Message=status.Message };

@@ -59,16 +59,6 @@ namespace SabberStoneCore.CardSets.Client.Sets
         private static void Discard(Controller owner, IPlayable card) =>
             owner.SetasideZone.Add(owner.HandZone.Remove(card));
 
-        private static void Rockets(Game game, Controller me, IEntity source, int rockets, int damage)
-        {
-            for (int i = 0; i < rockets; i++)
-            {
-                var foes = Foes(me).Where(m => !m.ToBeDestroyed && m.Health > 0).ToArray();
-                if (foes.Length == 0) return;
-                Damage(source, Pick(game, foes), damage, spell: false);
-            }
-        }
-
         private static void Secret(Action<int, string, Action<Card>> register, int dbf, string id, Act spring)
         {
             new Remix2019Registrar(register).Card(dbf, id, new Power
@@ -111,8 +101,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 }
             }));
 
-            // "You pick the targets": the engine cannot ask, so each rocket picks a random enemy minion.
-            R.Card(65705, "DED_525", Cry((game, me, source, target) => Rockets(game, me, source, 5, 2)));
+            R.Card(65705, "DED_525", new Power { PowerTask = AimedHits("client/DED_525/v1", 5, 2, heroes: false, different: false) });
 
             // Burned cards go at the start of your third turn from now.
             void Fire(int dbf, string id, string marker, Func<Game, Controller, IPlayable[]> burn, bool theirs)
@@ -333,25 +322,34 @@ namespace SabberStoneCore.CardSets.Client.Sets
                     me.DeckZone.Add(me.HandZone.Remove(loan), 0);
                 })) });
 
-            // Two 5-Cost minions; a random one of them is the illusion.
-            R.Card(59609, "SCH_351", Cry((game, me, source, target) =>
-            {
-                var pool = Remix2019.Pool(game, source, c => c.Type == CardType.MINION && c.Cost == 5);
-                if (pool.Length == 0) return;
-                var summoned = new System.Collections.Generic.List<Minion>();
-                for (int i = 0; i < 2; i++)
+            // Two 5-Cost minions, both shown first: the one picked is the illusion. Both carry the same enchantment ("this might be an
+            // illusion"); which one it is stays in a tag the client is never sent.
+            R.Card(59609, "SCH_351", new Power { PowerTask = new DecisionBattlecryTask("client/SCH_351/v1",
+                new DiscoverThenContinueTask((game, me, source, stack) =>
                 {
-                    var made = Summon(game, me, source, Pick(game, pool));
-                    if (made != null) summoned.Add(made);
-                }
-                if (summoned.Count > 0) Enchant(game, source, "SCH_351e", Pick(game, summoned));
-            }));
+                    var shown = Some(game, Remix2019.Pool(game, source, c => c.Type == CardType.MINION && c.Cost == 5), 2);
+                    stack.Number = shown.Length > 0 ? shown[0].AssetId : 0;
+                    stack.Number1 = shown.Length > 1 ? shown[1].AssetId : 0;
+                    return shown;
+                }),
+                Run((game, me, source, target, stack) =>
+                {
+                    int picked = stack.Playables.LastOrDefault()?.Card.AssetId ?? 0;
+                    foreach (int shown in new[] { stack.Number, stack.Number1 }.Where(id => id != 0))
+                    {
+                        var made = Summon(game, me, source, Cards.FromAssetId(shown));
+                        if (made == null || made.Zone != made.Controller.BoardZone) continue;
+                        Enchant(game, source, "SCH_351e", made);
+                        if (shown == picked && made.AppliedEnchantments?.LastOrDefault(e => e.Card.Id == "SCH_351e") is Enchantment secret)
+                            secret[GameTag.HIDDEN_CHOICE] = 1;
+                    }
+                })) });
             R.Token(59847, "SCH_351e", new Power { Trigger = new Trigger(TriggerType.TAKE_DAMAGE)
             {
                 TriggerSource = TriggerSource.ENCHANTMENT_TARGET,
                 SingleTask = Do((game, me, source, target) =>
                 {
-                    if (source is Enchantment illusion && illusion.Target is Minion fake) fake.Destroy();
+                    if (source is Enchantment illusion && illusion[GameTag.HIDDEN_CHOICE] == 1 && illusion.Target is Minion fake) fake.Destroy();
                 })
             } });
 

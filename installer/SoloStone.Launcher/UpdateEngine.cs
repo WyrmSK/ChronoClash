@@ -27,8 +27,8 @@ namespace SoloStone
         public static string Problem(IEnumerable<string> payloadFiles,IEnumerable<string> recordedClientFiles) {
             var recorded=new HashSet<string>((recordedClientFiles??new string[0]).Concat(ClientIdentity.Paths),StringComparer.OrdinalIgnoreCase);
             foreach(string file in payloadFiles) {
-                if(file.EndsWith(".exe",StringComparison.OrdinalIgnoreCase)) return "The mod payload contains a program ("+file+"), which SoloStone never ships.";
-                if(recorded.Contains(file) || IsClientFile(file)) return "The mod payload contains a Hearthstone client file ("+file+"), which SoloStone never ships.";
+                if(file.EndsWith(".exe",StringComparison.OrdinalIgnoreCase)) return "The mod payload contains a program ("+file+"), which "+PublicNames.Product+" never ships.";
+                if(recorded.Contains(file) || IsClientFile(file)) return "The mod payload contains a Hearthstone client file ("+file+"), which "+PublicNames.Product+" never ships.";
             }
             return null;
         }
@@ -36,8 +36,8 @@ namespace SoloStone
         public static string AppProblem(IEnumerable<string> appFiles) {
             foreach(string file in appFiles) {
                 string name=Path.GetFileName(file);
-                if(IsClientFile(file)) return "The update contains a Hearthstone client file ("+file+"), which SoloStone never ships.";
-                if(name.StartsWith("unins",StringComparison.OrdinalIgnoreCase) || Safety.Same(name,".solostone-app") || Safety.Same(name,InstallRecord.Marker)) return "The update contains a file SoloStone manages itself ("+file+").";
+                if(IsClientFile(file)) return "The update contains a Hearthstone client file ("+file+"), which "+PublicNames.Product+" never ships.";
+                if(name.StartsWith("unins",StringComparison.OrdinalIgnoreCase) || Safety.Same(name,".solostone-app") || Safety.Same(name,InstallRecord.Marker)) return "The update contains a file "+PublicNames.Product+" manages itself ("+file+").";
                 if(name.EndsWith(".exe",StringComparison.OrdinalIgnoreCase) && !Safety.Same(file,"SoloStone.exe")) return "The update contains an unexpected program ("+file+").";
             }
             return null;
@@ -386,6 +386,7 @@ namespace SoloStone
     public sealed class UpdateResult
     {
         public UpdateOutcome Outcome; public string Version, Message; public Verdict Verdict;
+        public bool CheckFailed; // With Nothing: the check itself failed, so the installed version may not be the newest.
     }
     public enum ResumeOutcome { Nothing, HealthPending, Undone, HandedOff }
     // Failed: restore and hold for good. RetryLater: restore, hold a day, and for good the second time. NoEvidence: nothing changes and the check stays pending.
@@ -488,7 +489,7 @@ namespace SoloStone
             }
             catch(Exception e) when(e is IOException || e is UnauthorizedAccessException || e is InvalidOperationException) { InstallerLog.Write(root,"The failed-swap count could not be saved: "+e.GetType().Name); return 0; }
         }
-        static string WaitWords(int failures) => failures>=SwapAttempts.FailuresBeforeWait?" This was its second failure in a row, so SoloStone waits a day before trying again.":"";
+        static string WaitWords(int failures) => failures>=SwapAttempts.FailuresBeforeWait?" This was its second failure in a row, so "+PublicNames.Product+" waits a day before trying again.":"";
         // One backup per version and release while the saves stand still. Backups keep 3, so a retry on every start would push out the one a rollback needs.
         // Saves played since then need their own: a schema-bump rollback restores this backup, and must not lose that play.
         void BackUpOnce(string version,InstallRecord record,string staged) {
@@ -536,7 +537,7 @@ namespace SoloStone
                     cancel.ThrowIfCancellationRequested();
                     string name=entry.FullName;
                     int unixMode=(entry.ExternalAttributes>>16)&0xF000;
-                    if(unixMode==0xA000 || (entry.ExternalAttributes&0x400)!=0) throw new InvalidOperationException("The update contains a link, which SoloStone refuses.");
+                    if(unixMode==0xA000 || (entry.ExternalAttributes&0x400)!=0) throw new InvalidOperationException("The update contains a link, which "+PublicNames.Product+" refuses.");
                     bool directory=name.EndsWith("/",StringComparison.Ordinal);
                     string target=EntryPath(unpack,directory?name.Substring(0,name.Length-1):name);
                     if(!seen.Add(name.TrimEnd('/'))) throw new InvalidOperationException("The update lists a file twice.");
@@ -547,7 +548,7 @@ namespace SoloStone
                         var buffer=new byte[256*1024]; int read;
                         // Entry headers can lie, so the cap counts real bytes.
                         while((read=input.Read(buffer,0,buffer.Length))>0) {
-                            total+=read; if(total>MaxUnpacked) throw new InvalidOperationException("The update is larger than SoloStone allows.");
+                            total+=read; if(total>MaxUnpacked) throw new InvalidOperationException("The update is larger than "+PublicNames.Product+" allows.");
                             output.Write(buffer,0,read);
                         }
                     }
@@ -556,7 +557,7 @@ namespace SoloStone
         }
         // Everything here happens in Root\updates, so any refusal leaves the running version untouched.
         public string Stage(string zip,LatestRelease latest,CancellationToken cancel=default(CancellationToken)) {
-            if(!NoSwapInProgress) throw new InvalidOperationException("Another update is still finishing. Start SoloStone again.");
+            if(!NoSwapInProgress) throw new InvalidOperationException("Another update is still finishing. Start "+PublicNames.Product+" again.");
             if(!File.Exists(zip) || new FileInfo(zip).Length!=latest.Asset.Size || !Safety.Same(Hashes.FileHash(zip),latest.Asset.Sha256))
                 throw new InvalidOperationException("The downloaded update failed its size or hash check.");
             var record=InstallRecord.Load(root);
@@ -595,22 +596,22 @@ namespace SoloStone
         // Runs in the current launcher. It decides, then hands the swap to the new launcher, because a running exe cannot be replaced.
         public UpdateResult Apply(LatestRelease latest,bool acceptWarning,CancellationToken cancel=default(CancellationToken),Action committing=null,string source=null) {
             cancel.ThrowIfCancellationRequested();
-            if(!NoSwapInProgress) return new UpdateResult { Outcome=UpdateOutcome.Refused, Version=latest.Version, Message="Another update is still finishing. Start SoloStone again." };
+            if(!NoSwapInProgress) return new UpdateResult { Outcome=UpdateOutcome.Refused, Version=latest.Version, Message="Another update is still finishing. Start "+PublicNames.Product+" again." };
             string staged=StagedApp(latest.Version);
             if(!Directory.Exists(staged)) throw new InvalidOperationException("The update is not staged.");
             var installed=InstallRecord.Load(root);
-            if(!SemVer.Valid(installed.ReleaseVersion) || !SemVer.Newer(latest.Version,installed.ReleaseVersion)) throw new InvalidOperationException("SoloStone never installs a version that is not newer.");
+            if(!SemVer.Valid(installed.ReleaseVersion) || !SemVer.Newer(latest.Version,installed.ReleaseVersion)) throw new InvalidOperationException(PublicNames.Product+" never installs a version that is not newer.");
             Verdict verdict;
             try { verdict=host.CheckStaged(staged,root); }
             catch(Exception e) when(e is IOException || e is UnauthorizedAccessException || e is InvalidOperationException || e is System.ComponentModel.Win32Exception) { verdict=null; }
             cancel.ThrowIfCancellationRequested();
-            if(verdict==null) return new UpdateResult { Outcome=UpdateOutcome.Failed, Version=latest.Version, Message="The new version's client check could not run, so the update waits. SoloStone will try again next time." };
+            if(verdict==null) return new UpdateResult { Outcome=UpdateOutcome.Failed, Version=latest.Version, Message="The new version's client check could not run, so the update waits. "+PublicNames.Product+" will try again next time." };
             if(verdict.Kind==VerdictKind.Block && verdict.ClientMismatch && !verdict.RetryRunning) {
                 string busy=IdleProblem();
                 if(busy!=null) return new UpdateResult { Outcome=UpdateOutcome.Refused, Version=latest.Version, Verdict=verdict, Message=busy };
                 if(source==null)
                     return new UpdateResult { Outcome=UpdateOutcome.NeedsClientUpgrade, Version=latest.Version, Verdict=verdict,
-                        Message="SoloStone "+latest.Version+" needs an updated Hearthstone copy. Update Hearthstone in Battle.net, quit Battle.net, then check its folder." };
+                        Message=PublicNames.Product+" "+latest.Version+" needs an updated Hearthstone copy. Update Hearthstone in Battle.net, quit Battle.net, then check its folder." };
                 var plan=PlanClientUpgrade(latest.Version,source);
                 if(!plan.Ready || (plan.NeedsWarningConfirmation && !acceptWarning))
                     return new UpdateResult { Outcome=UpdateOutcome.Refused, Version=latest.Version, Verdict=plan.SourceVerdict, Message=plan.Problem??plan.SourceVerdict.Message };
@@ -618,7 +619,7 @@ namespace SoloStone
             } else if(verdict.Kind==VerdictKind.Block) {
                 string reason=verdict.Message;
                 Hold(latest.Version,reason); FsOps.DeleteTree(Path.Combine(Updates,latest.Version));
-                return new UpdateResult { Outcome=UpdateOutcome.Held, Version=latest.Version, Verdict=verdict, Message="SoloStone "+latest.Version+" was held back: "+reason+" Your current version keeps working." };
+                return new UpdateResult { Outcome=UpdateOutcome.Held, Version=latest.Version, Verdict=verdict, Message=PublicNames.Product+" "+latest.Version+" was held back: "+reason+" Your current version keeps working." };
             }
             else if(source!=null)
                 return new UpdateResult { Outcome=UpdateOutcome.Refused, Version=latest.Version, Verdict=verdict, Message="This update no longer requires a new copy. Choose Update now again." };
@@ -628,10 +629,10 @@ namespace SoloStone
             if(idle!=null) return new UpdateResult { Outcome=UpdateOutcome.Refused, Version=latest.Version, Verdict=verdict, Message=idle };
             committing?.Invoke();
             cancel.ThrowIfCancellationRequested();
-            Say("Installing SoloStone "+latest.Version+"…");
+            Say("Installing "+PublicNames.Product+" "+latest.Version+"…");
             ClearNote(); // From here on only this attempt's result may speak.
             host.HandOffSwap(staged,latest.Version,source,acceptWarning);
-            return new UpdateResult { Outcome=UpdateOutcome.Swapped, Version=latest.Version, Verdict=verdict, Message="Installing SoloStone "+latest.Version+". The launcher opens again when it finishes." };
+            return new UpdateResult { Outcome=UpdateOutcome.Swapped, Version=latest.Version, Verdict=verdict, Message="Installing "+PublicNames.Product+" "+latest.Version+". The launcher opens again when it finishes." };
         }
         public ClientUpgradePlan PlanClientUpgrade(string version,string source) {
             if(!SemVer.Valid(version) || !Directory.Exists(StagedApp(version)))
@@ -648,7 +649,7 @@ namespace SoloStone
             string staged=StagedApp(version);
             var info=ReleaseInfo.TryRead(staged);
             if(info==null || info.Version!=version) { int bad=CountFailure(version,null); return stop(UpdateOutcome.Failed,"The staged update is damaged, so the previous version stayed in place."+WaitWords(bad)); }
-            if(!NoSwapInProgress) return stop(UpdateOutcome.Refused,"Another update is still finishing. Start SoloStone again.");
+            if(!NoSwapInProgress) return stop(UpdateOutcome.Refused,"Another update is still finishing. Start "+PublicNames.Product+" again.");
             string idle=IdleProblem();
             if(idle!=null) return stop(UpdateOutcome.Refused,idle);
             SwapJournal journal=null;
@@ -687,7 +688,7 @@ namespace SoloStone
                         return stop(UpdateOutcome.Refused,plan.Problem??plan.SourceVerdict.Message);
                     ClientUpgrade.VerifyCopy(record.Client,record);
                     if(Directory.Exists(ClientUpgrade.PriorBackup(record)))
-                        throw new InvalidOperationException("A previous client backup is still being cleared. Start SoloStone again.");
+                        throw new InvalidOperationException("A previous client backup is still being cleared. Start "+PublicNames.Product+" again.");
                     client=ClientUpgrade.PrepareCoupled(record,plan.Source,staged,version,facts,progress);
                     try {
                         ClientUpgrade.VerifyCopy(record.Stage,client);
@@ -707,7 +708,7 @@ namespace SoloStone
                 journal=Plan(record,new LatestRelease { Version=version, SaveSchema=info.SaveSchema },staged,client);
                 BackUpOnce(version,record,staged);
                 Point("backup:done");
-                Say("Installing SoloStone "+version+"…");
+                Say("Installing "+PublicNames.Product+" "+version+"…");
                 Save(journal); Point("phase:"+journal.Phase);
                 for(int i=0;i<journal.Moves.Count;i++) {
                     journal.Started=i; Save(journal); Point("start:"+i);
@@ -725,12 +726,12 @@ namespace SoloStone
                 int failures=CountFailure(version,journal?.From);
                 if(journal==null) return stop(UpdateOutcome.Failed,"The update did not install, so the previous version stayed in place. "+FriendlyError(e)+WaitWords(failures));
                 if(journal.ClientSwap!=null && Committed(journal))
-                    return stop(UpdateOutcome.Failed,"The new release and client are installed. Start SoloStone again to finish the update.");
+                    return stop(UpdateOutcome.Failed,"The new release and client are installed. Start "+PublicNames.Product+" again to finish the update.");
                 Undo(journal);
                 return stop(UpdateOutcome.Failed,"The update could not be installed, so the previous version stayed in place. "+FriendlyError(e)+WaitWords(failures));
             }
             ClearNote();
-            return new UpdateResult { Outcome=UpdateOutcome.Swapped, Version=version, Message="SoloStone "+version+" is installed." };
+            return new UpdateResult { Outcome=UpdateOutcome.Swapped, Version=version, Message=PublicNames.Product+" "+version+" is installed." };
         }
         void Note(string version,string message) => Atomic.Save(NotePath,new UpdateNote { Version=version, Message=message });
         public void RecordNote(string version,string message) => Note(version,message);
@@ -755,7 +756,7 @@ namespace SoloStone
         static string ClientConfig(InstallRecord record) => Path.Combine(record.Client,"BepInEx","config");
         SwapJournal Plan(InstallRecord record,LatestRelease latest,string staged,InstallRecord client=null) {
             if(!SemVer.Valid(record.ReleaseVersion)) throw new InvalidOperationException("The installed version is unknown. "+InstallRecord.StartOver);
-            if(!SemVer.Newer(latest.Version,record.ReleaseVersion)) throw new InvalidOperationException("SoloStone never installs a version that is not newer.");
+            if(!SemVer.Newer(latest.Version,record.ReleaseVersion)) throw new InvalidOperationException(PublicNames.Product+" never installs a version that is not newer.");
             record.Payload.Verify(record.Client);
             string oldRelease=Path.Combine(Releases,record.ReleaseVersion);
             FsOps.DeleteTree(oldRelease);
@@ -870,7 +871,7 @@ namespace SoloStone
             Safety.NoLinks(from); Safety.NoLinks(to);
             if(!Directory.Exists(from) && !File.Exists(from) && Directory.Exists(to) && InstallRecord.OwnsCopy(to,installId)) return;
             if(!Directory.Exists(from) || !InstallRecord.OwnsCopy(from,installId) || Directory.Exists(to) || File.Exists(to))
-                throw new InvalidOperationException("The client paths changed during the update. Close SoloStone and start it again.");
+                throw new InvalidOperationException("The client paths changed during the update. Close "+PublicNames.Product+" and start it again.");
             Atomic.Transient(()=>Directory.Move(from,to));
         }
         void MoveClientForward(SwapJournal journal) {
@@ -1042,7 +1043,7 @@ namespace SoloStone
             }
             catch(Exception e) when(e is InvalidOperationException || e is IOException || e is UnauthorizedAccessException) {
                 LogFailure("The helper's "+command+" failed",Journal,e);
-                string message="SoloStone could not finish its update. "+FriendlyError(e)+" Close this window, then start SoloStone again to retry. Your saves are safe.";
+                string message=PublicNames.Product+" could not finish its update. "+FriendlyError(e)+" Close this window, then start "+PublicNames.Product+" again to retry. Your saves are safe.";
                 Note(version,message); Say(message);
                 throw new InvalidOperationException(message,e);
             }
@@ -1051,7 +1052,7 @@ namespace SoloStone
             if(!File.Exists(JournalPath)) return;
             var journal=LoadJournal();
             if(journal.ClientSwap!=null && journal.Phase!=SwapJournal.Swapped)
-                throw new InvalidOperationException("The update is still finishing. Start SoloStone again.");
+                throw new InvalidOperationException("The update is still finishing. Start "+PublicNames.Product+" again.");
         }
         // ---- Health ----
         public int MarkerSeconds() { var open=File.Exists(JournalPath)?Journal:null; return open!=null && open.Phase==SwapJournal.Swapped && open.Retries>=1?Health.RetryStartSeconds:Health.FirstStartSeconds; }
@@ -1071,16 +1072,16 @@ namespace SoloStone
             if(journal.ClientSwap!=null) {
                 try { CheckClientSwap(journal); ClientUpgrade.VerifyCopy(journal.Before.Backup,journal.Before); }
                 catch(Exception e) when(e is IOException || e is UnauthorizedAccessException || e is InvalidOperationException) {
-                    throw new InvalidOperationException("The previous client copy is missing or damaged. SoloStone kept the current release and client together.",e);
+                    throw new InvalidOperationException("The previous client copy is missing or damaged. "+PublicNames.Product+" kept the current release and client together.",e);
                 }
             }
             string why=reason??"The game did not start with this version.";
             if(CannotDowngrade(journal,out var scan)) {
                 string note=scan.Unreadable!=null
-                    ? "SoloStone "+journal.To+" failed its first start ("+why+"), and "+journal.From+" was not restored because a save could not be checked: "+scan.Unreadable
+                    ? PublicNames.Product+" "+journal.To+" failed its first start ("+why+"), and "+journal.From+" was not restored because a save could not be checked: "+scan.Unreadable
                     : scan.Pending!=null
-                    ? "SoloStone "+journal.To+" failed its first start ("+why+"), and "+journal.From+" was not restored because a save could not be checked: "+scan.Pending
-                    : "SoloStone "+journal.To+" failed its first start ("+why+"), but "+journal.From+" cannot read your current saves, so "+journal.To+" was kept. Use Rollback in the launcher if you want to restore a pre-update backup.";
+                    ? PublicNames.Product+" "+journal.To+" failed its first start ("+why+"), and "+journal.From+" was not restored because a save could not be checked: "+scan.Pending
+                    : PublicNames.Product+" "+journal.To+" failed its first start ("+why+"), but "+journal.From+" cannot read your current saves, so "+journal.To+" was kept. Use Rollback in the launcher if you want to restore a pre-update backup.";
                 Note(journal.To,note); Say(note);
                 return new HealthResult { Restored=false, Message=note };
             }
@@ -1091,7 +1092,7 @@ namespace SoloStone
             // Only in memory so far. The restore saves this as it starts, so a failed helper copy or a kill before then spends no try.
             Point("health:counted");
             BeginUndo(journal);
-            return new HealthResult { Restored=true, Message="SoloStone "+journal.To+" failed its first start, so "+journal.From+" is restored." };
+            return new HealthResult { Restored=true, Message=PublicNames.Product+" "+journal.To+" failed its first start, so "+journal.From+" is restored." };
         }
         bool CannotDowngrade(SwapJournal journal,out SaveScan scan) {
             scan=Saves.Scan(host.SaveRoot);
@@ -1130,8 +1131,8 @@ namespace SoloStone
                 // Only a backup the previous version can read helps.
                 var latest=new Backups(root).List().FirstOrDefault(b=>b.SaveSchema<=journal.FromSaveSchema);
                 return new RollbackResult { Outcome=RollbackOutcome.SaveSchemaTooNew, Version=journal.From, OffersBackup=latest!=null, BackupId=latest?.Id,
-                    Message=latest!=null?"SoloStone "+journal.From+" cannot read your current saves. Restoring the pre-update backup makes this possible, but progress since the update is lost."
-                        :"SoloStone "+journal.From+" cannot read your current saves, and no backup it can read remains." };
+                    Message=latest!=null?PublicNames.Product+" "+journal.From+" cannot read your current saves. Restoring the pre-update backup makes this possible, but progress since the update is lost."
+                        :PublicNames.Product+" "+journal.From+" cannot read your current saves, and no backup it can read remains." };
             }
             if(!ExeIs(journal.ExeNew)) return new RollbackResult { Outcome=RollbackOutcome.NoPrevious, Message="The current files changed since the update, so a rollback is not safe. "+InstallRecord.StartOver };
             foreach(var move in journal.Moves) {
@@ -1145,7 +1146,7 @@ namespace SoloStone
             }
             journal.HoldReason="You rolled back from this version."; journal.HoldRetryAfter=null;
             BeginUndo(journal);
-            return new RollbackResult { Outcome=RollbackOutcome.Done, Version=journal.From, Message="SoloStone "+journal.From+" is restored. The launcher opens again when it finishes." };
+            return new RollbackResult { Outcome=RollbackOutcome.Done, Version=journal.From, Message=PublicNames.Product+" "+journal.From+" is restored. The launcher opens again when it finishes." };
         }
         // ---- Restore ----
         public string BackupNow(InstallRecord record) => new Backups(root).Create(host.SaveRoot,ClientConfig(record),record.ReleaseVersion);

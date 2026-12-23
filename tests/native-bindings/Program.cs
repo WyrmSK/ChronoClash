@@ -464,6 +464,8 @@ var hooks = new[] {
     ("AdventureDungeonCrawlDisplay", "RunEndCompleted", "NativeRunRoute", "RunEndShown"),
     ("DeckPickerTrayDisplay", "OnNavigateBackImplementation", "NativeRunRoute", "PickerBackAsked"),
     ("LettuceMapDisplay", "OnBackButtonReady", "NativeRunRoute", "MapBackReady"),
+    // The boss's Hero Power card over the run map (plugin/NativeRunMapPower.cs).
+    ("LettuceMapCoin", "OnMapCoinEvent", "NativeRunMapPower", "CoinEvent"),
     ("AbsDeckPickerTrayDisplay", "SetBackButtonEnabled", "NativeRunRoute", "PickerBackTurnedOn"),
     ("CollectionPageManager", "ShouldShowTab", "NativeLooksScreen", "TabAsked"),
     ("CollectionCardVisual", "OnRelease", "NativeLooksScreen", "Clicked"),

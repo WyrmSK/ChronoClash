@@ -233,6 +233,17 @@ namespace SoloStone
         public string IdleProblem() => WindowsHost.IdleFailures(installRoot).FirstOrDefault();
         public IEnumerable<string> RegisteredFolders() => WindowsHost.RegisteredFolders();
         internal static bool HandedOff;
+        static Process helper;
+        // The helper only draws until this process exits, so the launcher leaves once its window is up: no empty screen between the two.
+        internal static void WaitForHelperWindow() {
+            try {
+                for(int i=0;i<60 && helper!=null && !helper.HasExited;i++) {
+                    helper.Refresh();
+                    if(helper.MainWindowHandle!=IntPtr.Zero) { Thread.Sleep(150); return; }
+                    Thread.Sleep(50);
+                }
+            } catch(Exception e) when(e is InvalidOperationException || e is Win32Exception) { }
+        }
         internal static string OwnFolder => AppDomain.CurrentDomain.BaseDirectory.TrimEnd(Path.DirectorySeparatorChar);
         public bool RunningFrom(string folder) => PhysicalPaths.SameFolder(OwnFolder,folder);
         readonly string installRoot;
@@ -240,7 +251,7 @@ namespace SoloStone
         void HandOff(string exe,string command,string version,string source=null,bool acceptWarning=false) {
             // It shows its own window and holds the instance, so a re-click while it runs does nothing but raise that window.
             var start=new ProcessStartInfo(exe,Options.HelperArguments(command,installRoot,version,Process.GetCurrentProcess().Id,source,acceptWarning)) { UseShellExecute=false, WorkingDirectory=Path.GetDirectoryName(exe) };
-            Process.Start(start).Dispose();
+            helper=Process.Start(start);
             HandedOff=true;
         }
         public void HandOffSwap(string stagedApp,string version,string source=null,bool acceptWarning=false) => HandOff(Path.Combine(stagedApp,"SoloStone.exe"),"finish-swap",version,source,source!=null && acceptWarning);

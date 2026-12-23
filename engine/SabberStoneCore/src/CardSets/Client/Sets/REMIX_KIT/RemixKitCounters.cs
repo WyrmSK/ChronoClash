@@ -100,6 +100,13 @@ namespace SabberStoneCore.CardSets.Client.Sets
             return power;
         }
 
+        /// <summary>A card printed Temporary (Deadline): it is, each time it comes to the hand.</summary>
+        internal static Power PrintedTemporary(Power power)
+        {
+            power.HandEntryTask = Run((game, controller, source, target, stack) => SabberStoneCore.Actions.TemporaryRules.Make((IPlayable)source));
+            return power;
+        }
+
         /// <summary>The cards its owner played while holding this card.</summary>
         internal static Card[] PlayedWhileHeld(IPlayable held) => Played(held.Controller)
             .Skip(held[GameTag.TAG_SCRIPT_DATA_NUM_2]).Where(p => p.EntityId != held.Id).Select(p => p.Card).ToArray();

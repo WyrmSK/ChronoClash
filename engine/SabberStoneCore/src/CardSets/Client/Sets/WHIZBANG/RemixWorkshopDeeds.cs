@@ -90,7 +90,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 me.Hero.Weapon.AttackDamage += 2;
                 GainDurability(me.Hero.Weapon, 2);
             }));
-            R.Card(110759, "WORK_007", Cry((game, me, source, target) => (target as Minion)?.Destroy()),
+            R.Card(110759, "WORK_007", PrintedTemporary(Cry((game, me, source, target) => (target as Minion)?.Destroy())),
                 Targets((PlayReq.REQ_TARGET_TO_PLAY, 0), (PlayReq.REQ_MINION_TARGET, 0)));
             R.Card(110760, "WORK_008", Cry((game, me, source, target) =>
             {

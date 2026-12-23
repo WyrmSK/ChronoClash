@@ -656,9 +656,11 @@ namespace SabberStoneCore.Kettle
         // Cards whose own play effect on the client is a deck-spawn spell: it reads the DECK FULL_ENTITYs of its own POWER
         // block (SpawnToDeckSpell.AddPowerTargets) and, with none there, never attaches, so the card's FX is lost (#153).
         // Their generated deck cards stay directly in the POWER block, as retail sends them (Marrowslicer), and keep the
-        // FULL/SHOW/HIDE/TARGET shape without the generic sub-spell scope. Chosen from each card's play effect name in the
-        // pinned effect census; a card that is wrongly here loses only the generic flight, a card wrongly left out keeps
-        // losing its own effect. Cards with another play effect (a missile, a deck swap) keep the generic scope.
+        // FULL/SHOW/HIDE/TARGET shape without the generic sub-spell scope. The running client says what the block plays
+        // (AuthoredSubSpells.StartsDeckSpawn); a card wrongly taken for one loses only the generic flight, a card wrongly left
+        // out loses its own effect, and a Hero Power's never ends (DALA_Warrior_HP2, Undermine). Cards with another play effect
+        // (a missile, a deck swap) keep the generic scope.
+        // This list only answers where there is no client to ask (tests, simulations): nobody sees that history. Do not add to it.
         private static readonly HashSet<string> deckSpawnPlaySpells = new HashSet<string> {
             "AT_035", "BOT_087", "BOT_288", "BOT_511", "BRM_007", "CFM_602b", "CFM_660", "DAL_010", "DAL_060", "DAL_565",
             "DAL_582", "GIL_815", "GVG_056", "ICC_091", "ICC_215", "JAIL_882", "LOE_002", "LOE_019t", "LOE_079", "LOE_110",
@@ -668,19 +670,21 @@ namespace SabberStoneCore.Kettle
             "TSC_039", "TSC_067", "TSC_772", "TSC_775", "TSC_776", "TSC_912", "TSC_927", "VAC_321", "YOP_003", "YOP_003t"
         };
 
-        public static bool IsDeckSpawnPlaySpell(string cardId) => cardId != null && deckSpawnPlaySpells.Contains(cardId);
+        public static bool IsDeckSpawnPlaySpell(string cardId) => cardId != null
+            && (AuthoredSubSpells.StartsDeckSpawn(cardId, -1, 0) ?? deckSpawnPlaySpells.Contains(cardId));
 
         private bool InOwnDeckSpawnSpell(IPlayable generated)
         {
             var block = CurrentBlock;
-            if (block == null || block.BlockType != BlockType.POWER || block.EffectIndex.GetValueOrDefault() != 0) return false;
+            if (block == null || block.BlockType != BlockType.POWER) return false;
             string source = block.EffectCardId;
             if (string.IsNullOrEmpty(source))
             {
                 if (!generated.Game.IdEntityDic.TryGetValue(block.Source, out var entity)) return false;
                 source = entity.Card.Id;
             }
-            return IsDeckSpawnPlaySpell(source);
+            int effect = block.EffectIndex.GetValueOrDefault();
+            return AuthoredSubSpells.StartsDeckSpawn(source, block.Index, effect) ?? effect == 0 && deckSpawnPlaySpells.Contains(source);
         }
 
         // quiet: the card takes the place of one that left the deck ("Replace your deck"): it is there, with nothing flying in.
@@ -1075,6 +1079,7 @@ namespace SabberStoneCore.Kettle
         internal void OpeningCue(Game game, IEntity source, PowerHistoryBlockStart block, string cardId, bool resumed = false)
         {
             if (!_enabled || AuthoredSubSpells.Client == null || block == null || source?.Card == null || !ReferenceEquals(CurrentBlock, block)) return;
+            if (source is Enchantment clock && CountdownCue(game, clock, block)) return;
             int last = Last.Count - 1, full = Full.Count - 1;
             bool ownDeck = false, rivalDeck = false;
             var weaker = new List<int>();
@@ -1143,6 +1148,34 @@ namespace SabberStoneCore.Kettle
                 ? block.Target : start.Source);
             var cue = new IPowerHistoryEntry[] { start, new PowerHistorySubSpellEnd() };
             Full.InsertRange(full, cue); Last.InsertRange(last, cue);
+        }
+
+        /// <summary>A countdown on a player (Aviana's Moon Cycle, Bonelord Frostwhisper's bargain) ticks as an enchantment the client has no
+        /// card for: the card that left it keeps what each turn left and the last one show (AuthoredSubSpells.FindCountdown). It opens the
+        /// block, from the player's hero.</summary>
+        private bool CountdownCue(Game game, Enchantment clock, PowerHistoryBlockStart block)
+        {
+            if (block.BlockType != BlockType.TRIGGER || !(clock.Target is Controller owner)) return false;
+            int last = Last.Count - 1, full = Full.Count - 1;
+            int? left = null;
+            for (; last >= 0 && full >= 0 && !ReferenceEquals(Last[last], block); last--, full--)
+            {
+                // As in OpeningCue: the same unflushed block in both histories, with no effect shown yet.
+                if (!ReferenceEquals(Last[last], Full[full]) || Last[last] is PowerHistoryResetGame || Last[last] is PowerHistorySubSpellStart) return false;
+                if (Last[last] is PowerHistoryTagChange tick && tick.EntityId == clock.Id && tick.Tag == GameTag.TAG_SCRIPT_DATA_NUM_1) left ??= tick.Value;
+            }
+            if (left == null || last < 0 || full < 0) return false;
+            var shown = AuthoredSubSpells.FindCountdown(clock.Card.Id, clock.Creator?.Card?.Id, left.Value, owner.HandZone.Count > 0, owner.DeckZone.Count > 0);
+            if (shown.Length == 0) return false;
+            // One effect for every turn left reads which one from its source, and with no number it never ends.
+            var cue = new List<IPowerHistoryEntry> { PowerHistoryBuilder.TagChange(owner.Hero.Id, GameTag.FX_DATANUM_1, Math.Max(0, left.Value)) };
+            foreach (string prefab in shown)
+            {
+                cue.Add(new PowerHistorySubSpellStart { SpellPrefabGuid = prefab, Source = owner.Hero.Id, Targets = new List<int> { owner.Hero.Id } });
+                cue.Add(new PowerHistorySubSpellEnd());
+            }
+            Full.InsertRange(full + 1, cue); Last.InsertRange(last + 1, cue);
+            return true;
         }
 
         // Whether this hit of a loop opens a wave of the block's area effect: the first one, and the first to come back around.

@@ -13,6 +13,7 @@
   <ItemGroup>
     <Compile Include="../../plugin/NativeStallClock.cs" Link="NativeStallClock.cs" />
     <Compile Include="../../plugin/NativeHeraldText.cs" Link="NativeHeraldText.cs" />
+    <Compile Include="../../plugin/RunRelicText.cs" Link="RunRelicText.cs" />
     <Compile Include="../shared/GroupProofs.cs" Link="GroupProofs.cs" />
     <EmbeddedResource Include="definition-fixtures/*.b64" LogicalName="DefinitionFixtures/%(Filename).b64" />
     <None Include="legacy-generation-v1.sha256" CopyToOutputDirectory="PreserveNewest" />

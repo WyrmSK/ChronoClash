@@ -1,5 +1,6 @@
 using System.Linq;
 using SabberStoneCore.Identity;
+using SabberStoneCore.Enums;
 using SabberStoneCore.Model;
 using SabberStoneCore.Model.Entities;
 
@@ -47,23 +48,23 @@ namespace SabberStoneCore.Actions
         /// <summary>A Deathrattle given to this minion runs a second time.</summary>
         internal static bool RepeatsGivenDeathrattles(Minion minion) => Stands(minion, "RLK_912");
 
-        /// <summary>With the trade-watcher in play, the card drawn for a trade is the dearest of three.</summary>
+        // Never the traded card: it still carries IS_USING_TRADE_OPTION while the offers are picked (DiscoverRealRules.Sample).
+        private static readonly Tasks.SuspendableTask TradeDiscover = Tasks.StateTaskList.Suspendable("client/SW_045/v1",
+            new Tasks.SimpleTasks.DiscoverThenContinueTask(DiscoverEntitySource.Deck, DiscoverEntityAction.Draw));
+
+        // With the cards, so that a game restored in a fresh process finds the recipe.
+        internal static void RegisterTradeDiscover() => _ = TradeDiscover;
+
+        /// <summary>Auctioneer Jaxon: the card drawn for a trade is one its owner Discovers from the deck.</summary>
         internal static bool DrawsForTrade(Controller controller, IPlayable traded)
         {
             var watcher = First(controller, "SW_045");
             if (watcher == null) return false;
-            var cards = controller.DeckZone.Where(card => card != traded).ToList();
-            if (cards.Count == 0) return false;
-            var game = controller.Game;
-            IPlayable best = null;
-            for (int i = 0; i < 3 && cards.Count > 0; i++)
-            {
-                game.OnRandomHappened(true);
-                var seen = cards[game.Random.Next(cards.Count)];
-                cards.Remove(seen);
-                if (best == null || seen.Cost > best.Cost) best = seen;
-            }
-            HandHistoryRules.Activation(watcher, () => Generic.Draw(controller, best));
+            if (controller.DeckZone.All(card => card == traded)) return false;
+            controller.Game.OnRandomHappened(true);
+            traded[GameTag.IS_USING_TRADE_OPTION] = 1;
+            HandHistoryRules.Activation(watcher, () => TradeDiscover.Process(controller.Game, controller, watcher, null));
+            traded[GameTag.IS_USING_TRADE_OPTION] = 0;
             return true;
         }
     }

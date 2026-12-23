@@ -81,6 +81,7 @@ internal static class NativeRunAffixDisplay
             var frames = (definition?.Relics.Classes ?? new Dictionary<string, IReadOnlyList<string>>())
                 .Select(p => RunAffixDisplay.RelicFrame(p.Key, p.Value, run.Class)).Where(f => f != null);
             var extra = (extras ?? Enumerable.Empty<CardDefOverride>()).Concat(faces.Select(Face)).Concat(frames)
+                .Concat(definition == null ? Enumerable.Empty<CardDefOverride>() : RunRelicText.Cards.Select(SpellDamageNote))
                 .Concat(BossFaces(definition)).ToList();
             string extraSignature = RunRemixScreen.ExtrasSignature(extra);
             string deckSignature = "";
@@ -134,6 +135,8 @@ internal static class NativeRunAffixDisplay
     };
 
     // remix 8.4: a remix treasure's face (RunRelicFace): its name and text over the client card it plays on, no cost shown.
+    private static CardDefOverride SpellDamageNote(string card) => new CardDefOverride { CardId = card, Lines = { RunRelicText.Note() } };
+
     private static CardDefOverride Face(RunRelicFace face) => RunAffixDisplay.RelicFace(face.Card, face.Name, face.Text, face.KeepCost);
 
     // The boss's cards on the run screen, where its Hero Power is read before the fight: the remix's text there too (the

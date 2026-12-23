@@ -105,7 +105,7 @@ namespace SabberStoneCore.Actions
                 spell.IsCountered = false;
                 // shortcut: overflow waits for space; replace when retail timing is pinned.
                 if (owner.HandZone.IsFull) { spell[RetainedWaiting] = 1; owner.SetasideZone.Add(spell); }
-                else owner.HandZone.Add(spell);
+                else owner.HandZone.Add(spell, StayInHandRules.TakeSlot(spell));
             }
             else if (spell.Zone != owner.GraveyardZone) owner.GraveyardZone.Add(spell);
         }

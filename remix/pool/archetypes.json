@@ -36,7 +36,7 @@
   "removal": {"match": [{"tags": ["removal"]}, {"text": "\\b[Dd]estroy\\s+(?:a|an|the)\\s+(?:random\\s+)?(?:enemy\\s+)?minion\\b"}], "want": [{"afterRound": 0, "cards": 1}, {"afterRound": 2, "cards": 2}, {"afterRound": 5, "cards": 3}]},
   "draw": {"match": [{"tags": ["draw"]}, {"text": "\\b[Dd]raw\\s+(?:a|an|\\d+|two|three)\\s+(?:\\w+\\s+)?cards?\\b"}], "want": [{"afterRound": 0, "cards": 1}, {"afterRound": 2, "cards": 2}, {"afterRound": 5, "cards": 3}]},
   "heal": {"match": [{"tags": ["heal"]}, {"tags": ["armor"]}, {"tags": ["lifesteal"]}], "want": [{"afterRound": 3, "cards": 1}, {"afterRound": 5, "cards": 2}], "notAggro": true},
-  "curve": {"low": 2, "lowShare": 25, "high": 6, "highShare": 30},
+  "curve": {"low": 2, "lowShare": 25, "high": 6, "highShare": 30, "fill": {"from": 3, "share": 35, "cost": 3, "draft": 75, "after": 0}},
   "aggro": {"cost": 2.5, "tags": ["aggro", "burn", "charge"], "share": 35}},
  "tagRules": {
   "quest": ["(?<![Ss]ide)\\b[Qq]uest(?:line)?\\s*:"],

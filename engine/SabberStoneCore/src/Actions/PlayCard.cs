@@ -89,6 +89,7 @@ namespace SabberStoneCore.Actions
                 OutcastRules.Capture(source);
                 CardSets.Client.Sets.DragonSoulShattered.Capture(source);
 				if (playedFromHand) HandHistoryRules.BeforePlayedFromHand(c, source);
+				if (playedFromHand) StayInHandRules.Capture(source);
 				if (!RemoveFromZone.Invoke(c, source))
                 {
                     OutcastRules.Clear(source);
@@ -178,6 +179,7 @@ namespace SabberStoneCore.Actions
         {
             PayloadRules.FinishPlay(c, source);
             OutcastRules.EndPrimary(source);
+            StayInHandRules.Finish(source);
             source[RepeatRules.PlayedCost] = 0;
             var game = c.Game;
             bool history = game.History;
@@ -359,6 +361,7 @@ namespace SabberStoneCore.Actions
             PlayerboundHeroTags.Give(hero, playerbound);
             CorpseRules.CarryPlayerDeathrattle(oldHero, hero);
             HeroSwapRules.RebindAuras(c, oldHero, hero);
+            HeroSwapRules.CarryEnchantments(oldHero, hero);
         }
 
         private static void FinishHeroPlay(Controller c,Game game,Hero hero)

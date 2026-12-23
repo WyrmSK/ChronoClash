@@ -127,6 +127,33 @@ namespace SabberStoneCore.Presentation
         public static bool StartsHandSpawn(string cardId, BlockType type, int option, int effect) =>
             (type == BlockType.POWER || type == BlockType.TRIGGER) && Slots(cardId) is string[][] slots && ToHand.IsMatch(StartedBy(slots, type, option, effect));
 
+        // The play effects that fly the cards their own block makes into a deck. The older ones are named after what they put there.
+        private static readonly Regex DeckSpawn = R("(?i:SpawnToDeck)|_Spawn(?:Ambushes|Mines|Monkey|Map|Curses|ForOpponent|CThun|CardPack)_|^GangUp_|^ForgottenTorch_"
+            + "|DeadMan_CopyHandToDeck|^(?:AcademicEspionage|ArchbishopBenedictus)_DeckAE|^JAILFX_RatCatcher_SpawnfromDeck");
+
+        /// <summary>Whether the effect the client starts by itself for a POWER block of the card is one of those; null with no client to ask.</summary>
+        public static bool? StartsDeckSpawn(string cardId, int option, int effect) =>
+            Slots(cardId) is string[][] slots ? DeckSpawn.IsMatch(StartedBy(slots, BlockType.POWER, option, effect)) : null;
+
+        /// <summary>What the card that left a countdown on a player shows as it ticks, with this many turns left: the effect named after that
+        /// number, or the one for every turn; with none left, the one that completes it and then its buffs, over the hand and the deck.
+        /// Empty when the card keeps none.</summary>
+        internal static string[] FindCountdown(string clockId, string giverId, int left, bool hand, bool deck)
+        {
+            var own = (Slots(giverId) ?? Slots(Regex.Replace(clockId, "[et][0-9]*$", "")))?[SubSpell]?.Where(prefab => !string.IsNullOrEmpty(prefab)).ToArray();
+            if (own == null) return Array.Empty<string>();
+            string[] First(Func<string, bool> named) => own.Where(prefab => named(Name(prefab))).Take(1).ToArray();
+            if (left > 0)
+            {
+                var numbered = First(name => name.Contains(left + "TurnsLeft_StartOfTurn"));
+                // The one for every turn knows only the last two (its TurnSelector): another number would leave it open for good.
+                return numbered.Length > 0 || left > 2 ? numbered : First(name => name.EndsWith("_StartOfTurn", StringComparison.Ordinal) && !name.Contains("TurnsLeft"));
+            }
+            var done = First(name => name.Contains("StartOfTurnComplete"));
+            return done.Length == 0 ? done : done.Concat(own.Where(prefab => Name(prefab) is string name && name.Contains("Buff")
+                && (name.Contains("Deck") ? deck : hand))).ToArray();
+        }
+
         // The client's shared effect for a drawn card that strikes at once (Shred of Time's own): shadow on the card held up from the draw.
         internal const string DrawnBlow = "ReuseFX_Shadow_DrawAndHold_Cast_Damage_Super:e6596bf1b5430d44ab78f3e608b081bd";
 

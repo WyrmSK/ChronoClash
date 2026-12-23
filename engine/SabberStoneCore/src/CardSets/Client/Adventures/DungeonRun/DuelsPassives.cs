@@ -118,8 +118,14 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
             // Special Delivery: After you play your first Rush minion in a turn, summon a copy with 1 Health.
             Register(register, "PVPDR_BAR_Passive11", card => Passive(card, s => PlayerEnchant(s, "PVPDR_BAR_Passive11e1")));
             Register(register, "PVPDR_BAR_Passive11e1", card => PlayerEnchantment(card, new Power {
-                Trigger = FirstEachTurn(TriggerType.AFTER_PLAY_MINION, c => c.Type == CardType.MINION && c[GameTag.RUSH] == 1, ComplexTask.Create(
-                    new SummonCopyTask(EntityType.TARGET, with: "PVPDR_BAR_Passive11e2"))) }));
+                // Rush given in play counts too (Rocket Backpacks, General Husam's Hero Power): asked of the minion once it is in play,
+                // so on the listener (a Condition is checked before the minion leaves the hand).
+                Trigger = new Trigger(TriggerType.AFTER_PLAY_MINION) { TriggerSource = TriggerSource.FRIENDLY,
+                    OwnerCondition = new SelfCondition(holder => holder[GameTag.TAG_SCRIPT_DATA_NUM_2] != holder.Game.Turn
+                        && holder.Game.CurrentEventData?.EventSource is Minion m && (m.IsRush || m.Card[GameTag.RUSH] == 1)),
+                    SingleTask = ComplexTask.Create(
+                        new CustomTask((game, controller, source, target, stack) => ((IPlayable)source)[GameTag.TAG_SCRIPT_DATA_NUM_2] = game.Turn),
+                        new SummonCopyTask(EntityType.TARGET, with: "PVPDR_BAR_Passive11e2")) } }));
             Register(register, "PVPDR_BAR_Passive11e2", card => Enchantment(card, Effects.SetMaxHealth(1)));
 
             // Hold the Line: Your Taunt minions have +3 Attack during your opponent's turn.

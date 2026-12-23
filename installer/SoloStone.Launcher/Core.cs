@@ -468,8 +468,8 @@ namespace SoloStone
         public static string StageOf(string client) => client+".solostone-staging";
         public static string BackupOf(string client) => client+".solostone-backup";
         // What a player can really do: setup refuses while an install record exists, so it is always uninstall first. Uninstall needs a readable install record.
-        public const string StartOver="Uninstall SoloStone from Windows Settings, keeping your saves, then run setup again.";
-        public const string DamagedStep=StartOver+" If it can't be uninstalled, close SoloStone, move its whole folder (your saves are in its saves folder: copy that folder out first, and back afterwards) to an unused sibling folder, and run setup again.";
+        public const string StartOver="Uninstall "+PublicNames.Product+" from Windows Settings, keeping your saves, then run setup again.";
+        public const string DamagedStep=StartOver+" If it can't be uninstalled, close "+PublicNames.Product+", move its whole folder (your saves are in its saves folder: copy that folder out first, and back afterwards) to an unused sibling folder, and run setup again.";
         public static string RecoveryStep(string root) => "Run SoloStone.exe recover --root " + FirewallPlan.Quote(root) + ". If no ownership record exists, close SoloStone, move the entire root (your saves are in its saves folder: copy that folder out first, and back afterwards) to an unused sibling folder, then rerun the installer at the original root (see INSTALL-prototype.md).";
         public static InstallRecord Load(string root) {
             root=Safety.Canonical(root); Safety.NoLinks(root);

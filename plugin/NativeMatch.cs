@@ -2883,7 +2883,7 @@ public sealed class NativeMatch
     {
         var tasks = Game.Player2.Options();
 #if ENGINE_SOURCE
-        tasks = tasks.Where(NativeActionEnabled).ToList();
+        tasks = SabberStoneCore.Actions.EchoLoopRules.ForBot(Game.Player2, tasks).Where(NativeActionEnabled).ToList();
 #endif
         return tasks;
     }
@@ -3274,7 +3274,7 @@ public sealed class NativeMatch
             if (end != null) return BotDriver.Timeout(end).Task;
         }
 #if ENGINE_SOURCE
-        tasks = tasks.Where(NativeActionEnabled).ToList();
+        tasks = SabberStoneCore.Actions.EchoLoopRules.ForBot(Game.Player2, tasks).Where(NativeActionEnabled).ToList();
         var forced = BotDriver.Forced(Game, tasks, out _);
         if (forced != null) return forced;
 #endif
@@ -4652,9 +4652,10 @@ public sealed class NativeMatch
         if (!entity.NativeTags.ContainsKey(tag) && HandBurnTag(entity.Card, tag, entity.Zone?.Type ?? (EngineZone)entity[GameTag.ZONE],
             entity[GameTag.TAG_SCRIPT_DATA_NUM_2]) is int burn) return burn;
         if (entity.Card.Id == "JAIL_EVENT_100t" && tag == GameTag.MODULAR_ENTITY_PART_1) return 0;
-        // What acts while its minion sleeps keeps the minion's lightning bolt on (DormantRules.Validate): an enchantment holds no such tag itself.
+        // A sleeper's own bolt is off; the client shows one for an enchantment on it that has it. Every sleep clock in its card data does
+        // ("Dormant. Awaken in 2 turns", "after 7 minions die"), and so does what acts meanwhile: an enchantment holds no such tag itself.
         if (tag == GameTag.TRIGGER_VISUAL && entity is SabberStoneCore.Model.Entities.Enchantment acting && acting.Target is Minion sleeper
-            && sleeper.IsDormant && SabberStoneCore.Actions.DormantRules.HelperIds(sleeper).Item2 == acting.Id) return 1;
+            && sleeper.IsDormant && SabberStoneCore.Actions.DormantRules.HelperIds(sleeper) is var asleep && (asleep.Helper == acting.Id || asleep.WhileDormant == acting.Id)) return 1;
 #endif
         // Elusive is an alias: Silence and targeting auras never write tag 1211.
         if ((int)tag == 1211 && entity is Character character)

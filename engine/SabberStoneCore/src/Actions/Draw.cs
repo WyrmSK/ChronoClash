@@ -149,13 +149,17 @@ namespace SabberStoneCore.Actions
                 _whenDrawnChain++;
                 try
                 {
+                    bool leaves = LeavesHandWhenDrawn(controller, playable);
                     if (game.History)
                         // Retail: TRIGGER, EffectIndex 0, TriggerKeyword TOPDECK. The keyword is what tells the client (through
                         // NativeMatch's ShowInHistory) that this is a card drawn and cast, so it gets a history tile.
+                        // The trigger FX of a Summoned When Drawn minion carries it out of the hand to the board. One that has no
+                        // room and stays in the hand plays no FX (-1): it was left invisible in the hand (run:7cca, an Illusion).
                         game.PowerHistory.Add(PowerHistoryBuilder.BlockStart(BlockType.TRIGGER, playable.Id, "", 0, 0,
-                            effectIndex: 0, triggerKeyword: (int)GameTag.TOPDECK));
+                            effectIndex: !leaves && playable is Minion && playable.Card[(GameTag)3128] != 0 ? -1 : 0,
+                            triggerKeyword: (int)GameTag.TOPDECK));
                     var block = game.History ? game.PowerHistory.CurrentBlock : null;
-                    if (LeavesHandWhenDrawn(controller, playable))
+                    if (leaves)
                     {
                         if (game.History) game.PowerHistory.RevealDrawShow(playable.Id);
                         // remix 8.49: a Summoned When Drawn minion goes from the hand straight to the board (its own task summons it

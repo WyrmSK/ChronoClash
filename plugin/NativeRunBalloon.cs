@@ -16,6 +16,10 @@ internal static class NativeRunBalloon
     internal static bool Shown => up != null && UnityEngine.Time.realtimeSinceStartup - toldAt < 9f;
     private static float toldAt;
 
+    // Whether the one up is drawn over `box` (screen pixels); one that could not be measured counts as over it.
+    internal static bool Over(RunVisitLayout.Box box) => Shown && !box.Empty
+        && (NativeRunMapCounters.Balloon.Empty || RunMapHover.Overlap(NativeRunMapCounters.Balloon, box) > 0);
+
     // `gone`: what its teller forgets when it closes before its time.
     internal static void Told(Notification balloon, Action gone, ManualLogSource logger)
     {

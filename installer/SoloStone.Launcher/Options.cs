@@ -8,6 +8,7 @@ namespace SoloStone
     {
         internal string Command="launch", Source, ClientPath, BackupId, UpdatesSwitch, Uninstaller, App, Version, Root=DefaultRoot();
         internal int WaitPid; internal bool StartAppAfter, HookBuild, NoSetup, AfterHelper; internal string ClientReference, OutFolder;
+        internal string ContinueUpdate; // not an argument: from the ChronoClash window to the classic one
         internal static string DefaultRoot() => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),PublicNames.Product);
         internal bool Quiet, Apply, Remove, DryRun, DeleteSaves, Inno, Json, CheckOnly, AcceptWarning, NoRollback, Prepared;
         // The command line a launcher hands its work to. Parse below is the other half; a test round-trips the two.

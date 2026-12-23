@@ -47,11 +47,11 @@ namespace SoloStone
         internal static void ReleaseInstance() { instance?.Dispose(); }
         // A launcher started while a helper runs must leave at once: its own image is the file being replaced. It only raises the helper's window, which says what is happening.
         internal static int RunHelper(Options options) {
-            using (SingleInstance.MarkHelper(options.Root)) {
+            using (var marker = SingleInstance.MarkHelper(options.Root)) {
                 instance = SingleInstance.Acquire(options.Root, TimeSpan.FromSeconds(150));
                 try {
                     using (var raise = SingleInstance.RaiseSignal(options.Root))
-                    using (var window = new ProgressWindow(options, true)) {
+                    using (var window = new ProgressWindow(options, true) { Release = () => { marker.Dispose(); instance?.Dispose(); } }) {
                         var listener = new Thread(() => { try { for (;;) { raise.WaitOne(); window.Raise(); } } catch (ObjectDisposedException) { } }) { IsBackground = true };
                         listener.Start();
                         Application.Run(window); return window.Result;
@@ -88,7 +88,7 @@ namespace SoloStone
                         }
                     }
                     if (WebLauncher.Wanted(options.Root) && WebLauncher.Run(options, out int code)) return code;
-                    using (var form = new LauncherForm(new WindowsLauncherOps(options.Root, options.AfterHelper), options.AcceptWarning)) {
+                    using (var form = new LauncherForm(new WindowsLauncherOps(options.Root, options.AfterHelper), options.AcceptWarning, options.ContinueUpdate)) {
                         Application.Run(form);
                         if (form.UninstallerPath != null) Program.StartUninstaller(form.UninstallerPath, form.DeleteSavesChosen);
                         return form.ExitCode;

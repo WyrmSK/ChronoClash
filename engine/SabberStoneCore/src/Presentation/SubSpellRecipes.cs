@@ -342,7 +342,7 @@ namespace SabberStoneCore.Presentation
             // A card that hits several at once fires one volley, as a stand-in does (PowerHistory.StandIn). The ones that split or repeat
             // their damage keep one missile after another, and Bola Shot its own slam on each minion.
             var inTurn = new HashSet<string>(("RLK_818 WW_006 WW_348 TTN_753t WW_427 VAC_520 VAC_520t VAC_520t2 TID_075 BE_258 JAM_002 BE_183 DMF_254t3 RLK_534 "
-                + "TTN_460 VAC_416 TOY_370 BE_327t2 TTN_458 TTN_458t TOY_606 WC_020 BE_223 TSC_211 RLK_570t3t YOP_027 TRL_127 AV_285 DMF_085 GDB_100b DED_525").Split(' '));
+                + "TTN_460 VAC_416 TOY_370 BE_327t2 TTN_458 TTN_458t TOY_606 WC_020 BE_223 TSC_211 RLK_570t3t YOP_027 TRL_127 AV_285 DMF_085 GDB_100b DED_525 TOY_101").Split(' '));
             void Shots(string cards, string prefab, VisualSource source, BlockType block = BlockType.POWER, int keyword = 0)
             {
                 foreach (string id in cards.Split(' '))
@@ -369,6 +369,9 @@ namespace SabberStoneCore.Presentation
             // Afflicted Devastator's Battlecry hits its own side, its Deathrattle the other one.
             add("EDR_459", VisualPhase.DamageGroup, shadowSide, VisualTargets.None, source: VisualSource.Rival, group: true);
 
+            // The user (23/12: "no se nota que hace nada"): Azari's Devour, the one damaging boss power the client keeps nothing for; the general
+            // stand-in leaves Hero Powers out (PowerHistory.BlankHere). A Shadow Bolt from the hero at each enemy it hits.
+            Spell("LOOTA_BOSS_34p", "ShadowBolt_FX:e6ce5b6e7e1250e4a92dac52a3508671");
             Spell("DED_518", cannon);
             Spell("BAR_032 RLK_818 WW_006 WW_348", arrow);
             Spell("REV_369", "ReuseFX_Generic_Missile_Arrow_Super:c831c89ee757a5f4cb01d1efa538d05d");

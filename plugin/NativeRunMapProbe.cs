@@ -123,6 +123,8 @@ internal static class NativeRunMapProbe
         }
         catch (Exception error) { log.LogWarning("MAPPROBE straight lines not patched: " + error.Message); }
         NativeRunMapArt.Bind(logger);
+        try { NativeRunMapPower.Install(harmony, logger); installed++; }
+        catch (Exception error) { log.LogWarning("MAPPROBE boss Hero Power cards not patched (the coins keep their texts): " + error.Message); }
         // The screen's own Play, Retire and pick handlers ask Network.IsLoggedIn first and show the "disconnected" popup when it is
         // false (offline it always is): each call site answers true while a probe map is open.
         foreach (string name in new[] { "ExecutePlayLogic", "OnRetireButtonRelease", "OnTreasureChosen", "OnVisitorChosen" })
@@ -166,7 +168,7 @@ internal static class NativeRunMapProbe
                 log.LogWarning("MAPPROBE the map scene never opened; the probe is off again");
             }
             if (pending != null && Time.realtimeSinceStartup >= deliverAt) Deliver();
-            if (active && runMode) NativeRunMapCounters.Tick(); else NativeRunMapCounters.Forget();
+            if (active && runMode) { NativeRunMapCounters.Tick(); NativeRunMapPower.Tick(); } else { NativeRunMapCounters.Forget(); NativeRunMapPower.Forget(); }
             if (auditCoins != null) AuditCoins();
             if (enabled && InputCollection.GetKeyDown(KeyCode.F9))
             {

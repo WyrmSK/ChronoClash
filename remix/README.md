@@ -593,12 +593,12 @@ python remix/tools/balance.py loot-v1.json balance-v1.json
   pagando su maná, a un personaje que entra como esbirro y hace una sola cosa. El tuyo es un héroe de otra clase, el mismo toda la
   run, sorteado con su semilla (un globo avisa quién se suma); el del jefe es un villano distinto en cada pelea, nunca él mismo, y lo
   llama solo, al empezar su turno, cuando puede pagarlo y lo necesita (remix 9.18): cuando lo que hace al entrar rinde (Hagatha espera
-  un esbirro grande, Cyanigosa varios chicos, Sharky uno dañado que valga), cuando tu mesa lo amenaza o lo supera, con un tercio de la
+  un esbirro grande, Cyanigosa varios chicos, Sharky uno que valga), cuando tu mesa lo amenaza o lo supera, con un tercio de la
   vida si le sirve, y con un cuarto sin esperar más. Su círculo está al lado del lugar del
   arma, en espejo del compañero; sin arma se ve el aro vacío, en gris.
   - Tuyos (maná, cuerpo): Illidan 6 5/3, Valeera 4 4/3, Jaina 6 4/4, Malfurion 7 3/5, Anduin 6 4/5, Thrall 6 3/4, Gul'dan 6 5/5,
     Garrosh 7 5/7, Rexxar 7 4/4, Uther 7 4/5, Poxi 8 5/5 (Caballero de la Muerte; hasta la 9.19 era Arthas, el Rey Exánime, enemigo de la run).
-  - De los jefes: Sharky McFin 5 5/4, S'thara 5 4/4, Lana'thel 6 4/5, Hagatha 6 3/4, Rafaam 6 4/4 (9.20: Arch-Villain, sus tres diablillos son 2/1 con Embestida), Gnomenapper 6 4/4, Baz'hial 6 4/4,
+  - De los jefes: Sharky McFin 7 5/4, S'thara 5 4/4, Lana'thel 6 4/5, Hagatha 6 3/4, Rafaam 6 4/4 (9.20: Arch-Villain, sus tres diablillos son 2/1 con Embestida), Gnomenapper 6 4/4, Baz'hial 6 4/4,
     Zaraam 6 3/5, Cyanigosa 7 5/5, los gemelos malvados (George 3/4 y Karl 3/5) 8.
 
   Reglas: `engine/SabberStoneCore/src/Actions/RunReinforcementRules.cs`; cartas: `RemixReinforcements.cs`; run:

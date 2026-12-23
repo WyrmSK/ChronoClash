@@ -46,6 +46,12 @@ internal static class RunAffixDisplayTests
         var plain = new CardDefOverride { CardId = "LOOTA_BOSS_34p" };
         Check(CardDefOverrideRules.Text(RunRemixScreen.Merge(new[] { plain, devour }).Single(), "frFR", "Ancienne règle.", tag => null) == "New rule.",
             "and still does after the table's merge");
+        var affixes = new CardDefOverride { CardId = "EX1_066" };
+        // The user (23/12): in a fight Azari's Hero Power, which holds no affix, kept the client's old rule.
+        Check(CardDefOverrideRules.ShowsOn(devour, plainCopy: true) && CardDefOverrideRules.ShowsOn(RunRemixScreen.Merge(new[] { plain, devour }).Single(), true),
+            "a changed rule shows on a copy with no affixes");
+        Check(!CardDefOverrideRules.ShowsOn(affixes, plainCopy: true) && CardDefOverrideRules.ShowsOn(affixes, plainCopy: false) && !CardDefOverrideRules.ShowsOn(null, false),
+            "affixes show only on the copies that hold them");
         // remix 8.44: the class frame. One class: that class's frame; two: the client's split frame (MULTIPLE_CLASSES); three or
         // more: the frame of the class the player plays; neutral: untouched.
         var one = RunAffixDisplay.RelicFrame("ULDA_036", new[] { "SHAMAN" }, "SHAMAN");

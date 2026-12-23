@@ -28,7 +28,6 @@ namespace SabberStoneCore.CardSets.Client.Sets
                     {
                         using var historyTransfer=g.Facts.CardTransfer(stolen,c.Opponent.Id,Zone.HAND,s);
                         using var temporaryTransfer = TemporaryRules.PreserveHandTransfer(stolen);
-                        if (stolen.OngoingEffect is AdaptiveCostEffect costEffect) costEffect.Remove();
                         // Hand-to-hand theft preserves permanent costs; normal Remove resets them.
                         c.Opponent.HandZone.RemoveForTrade(stolen);
                         stolen.Controller = c;

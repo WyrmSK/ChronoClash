@@ -17,6 +17,11 @@ internal static class HeroPowerInputTests
         Check(!HeroPowerInputRules.Stuck(true, true, false, true, false), "a target, sub-option or choice in progress is left alone");
         Check(!HeroPowerInputRules.Stuck(true, false, true, true, false), "game over is left alone");
         Check(!HeroPowerInputRules.Stuck(true, false, false, false, false), "a power the engine does not offer (used, no mana) is left alone");
+        Check(HeroPowerInputRules.Stuck(true, false, false, false, false, effectActive: true),
+            "a used power whose effect outlives its block is not left until the next offer");
+        Check(!HeroPowerInputRules.Stuck(false, false, false, false, false, true) && !HeroPowerInputRules.Stuck(true, true, false, false, false, true)
+            && !HeroPowerInputRules.Stuck(true, false, true, false, false, true) && !HeroPowerInputRules.Stuck(true, false, false, false, true, true),
+            "an effect whose block still runs, that still picks a target, or that holds no input is left alone");
         Check(!HeroPowerInputRules.Stuck(true, false, false, true, true), "a clickable power is left alone");
 
         var none = HeroPowerInputRules.Step.None;
@@ -37,7 +42,7 @@ internal static class HeroPowerInputTests
         Check(watchdog.Contains("UpdateHeroPowers(front, matchId, now, log)") && watchdog.Contains("stuckPowers.Clear();"),
             "the watchdog runs the hero power check every sample and forgets it outside a native match");
         Check(!hook.Contains("front.IsValidOption(") && hook.Contains("front.GetOptionsPacket()?.List") && hook.Contains("card.IsInputEnabled()")
-            && hook.Contains("processor.GetCurrentTaskList() == null") && hook.Contains("front.IsInTargetMode()")
+            && hook.Contains("Offered(front, entity), inputOn, active)") && hook.Contains("processor.GetCurrentTaskList() == null") && hook.Contains("front.IsInTargetMode()")
             && hook.Contains("card.DeactivatePlaySpell()") && hook.Contains("card.SetInputEnabled(true)")
             && hook.Contains("Record(\"HERO_POWER_INPUT_RELEASE\""),
             "the hook reads the engine's offer (never through the locked card), uses the client's own cleanup and logs each step");

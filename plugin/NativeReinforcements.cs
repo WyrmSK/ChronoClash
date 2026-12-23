@@ -60,7 +60,7 @@ internal static class NativeReinforcements
             En = "<b>Battlecry:</b> Destroy an enemy minion. Summon a 2/2 Ghoul.", Es = "<b>Grito de batalla:</b> Destruye a un esbirro enemigo. Invoca un necrófago 2/2." },
 
         new Who { Name = "Sharky McFin", Spanish = "Sharky McFin", Art = "DALA_BOSS_23h", Voice = "VO_DALA_BOSS_23h_SharkyMcFin_Intro.prefab:0ef7854270498b843825a831374135e7",
-            En = "<b>Battlecry:</b> Destroy the strongest damaged enemy minion.", Es = "<b>Grito de batalla:</b> Destruye al esbirro enemigo dañado más fuerte." },
+            En = "<b>Battlecry:</b> Destroy the strongest enemy minion.", Es = "<b>Grito de batalla:</b> Destruye al esbirro enemigo más fuerte." },
         new Who { Name = "Cultist S'thara", Spanish = "Cultista S'thara", Art = "GILA_BOSS_45h", Voice = "VO_GILA_BOSS_45h_Female_Human_Intro_01.prefab:5cbaf2dc51852e24dbd17bbbdf87cf8f",
             En = "Whenever your opponent draws a card, deal 1 damage to them.", Es = "Cada vez que tu oponente roba una carta, le inflige 1 p. de daño." },
         new Who { Name = "Blood-Queen Lana'thel", Spanish = "Reina de sangre Lana'thel", Art = "ICC_841",

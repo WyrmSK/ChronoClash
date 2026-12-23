@@ -49,11 +49,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 Damage(source, struck, 3, true);
                 if (struck.Health <= 0) Summon(game, me, source, Cards.FromId("CS2_033"));
             }), Aim(PlayReq.REQ_TARGET_TO_PLAY));
-            R.Card(109165, "TOY_101", Cry((game, me, source, target) =>
-            {
-                foreach (var foe in Some(game, Foes(me).Cast<ICharacter>().Append(me.Opponent.Hero).ToArray(), 3))
-                    Damage(source, foe, 3);
-            }));
+            R.Card(109165, "TOY_101", new Power { PowerTask = AimedHits("client/TOY_101/v1", 3, 3, heroes: true, different: true) });
             R.Card(104977, "TOY_531", When(TriggerType.AFTER_CAST, TriggerSource.FRIENDLY, (game, me, source, target) =>
             {
                 if (!(game.CurrentEventData?.EventSource is Spell spell)) return;

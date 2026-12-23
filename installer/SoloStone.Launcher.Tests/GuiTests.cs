@@ -71,8 +71,11 @@ sealed class FakeLauncherOps : ILauncherOps
     public UpdateResult Apply(bool acceptWarning, CancellationToken cancel, string offeredVersion, Action committing, string source = null) {
         Calls.Add("Apply"); AppliedAccepting = acceptWarning; AppliedOffered = offeredVersion; AppliedSource = source; cancel.ThrowIfCancellationRequested();
         if (LatestNow != null && offeredVersion != null && LatestNow != offeredVersion) return new UpdateResult { Outcome = UpdateOutcome.NewerOffered, Version = LatestNow, Message = "SoloStone " + LatestNow + " is available" };
+        DuringApply?.Invoke();
+        if (Applied.Outcome == UpdateOutcome.Swapped) committing?.Invoke();
         return Applied;
     }
+    public Action DuringApply;
     public void Restart() { Calls.Add("Restart:leases=" + OpenLeases); }
     public int Launch(bool acceptWarning, Action<string> progress) {
         Calls.Add("Launch"); AcceptedWarning = acceptWarning;
@@ -138,6 +141,7 @@ static partial class Program
         FirewallBatchWizardTests();
         LauncherStart();
         LauncherButtons();
+        PageUpdate();
         CoupledUpgradeWindow();
         GuiWording();
     }
@@ -558,6 +562,57 @@ static partial class Program
         // Not installed.
         ops = new FakeLauncherOps { Report = new StatusReport { Installed = false, InstallProblem = "SoloStone is not installed here." } };
         m = Started(ops); Check(m.Phase == LauncherPhase.NotInstalled && !ops.Calls.Contains("Check") && !m.CanPlay, "no install record: no update, no play");
+    }
+    // ChronoClash's window runs the whole update after one press of UPDATE. The classic window gets only what needs an answer.
+    static void PageUpdate() {
+        string window = Source("Gui/WebLauncher.cs"), page = Source("index.html"), start = Body(window, "void StartUpdate()", "void LeavePicture()");
+        Check(window.Contains("case \"update\": StartUpdate(); break;"), "UPDATE runs in the window it was pressed in");
+        Check(Regex.Matches(start, @"ToClassic\(").Count == 1 && start.Contains("if (model.UpdateNeedsClassic) { ContinueUpdate = model.ChosenUpdate; ToClassic(null); }"), "and leaves for the classic one only with a question");
+        Check(Source("Gui/GuiHost.cs").Contains("options.ContinueUpdate") && Source("Gui/LauncherForm.cs").Contains("model.CanOffer && model.OfferedVersion == continueUpdate"), "which opens on that release, with no second Update now");
+        Check(page.IndexOf("if(st.updating)return set('search',", StringComparison.Ordinal) > 0 && page.IndexOf("if(st.updating)return set('search',", StringComparison.Ordinal) < page.IndexOf("if(ED[P.ed].soon)return set(", StringComparison.Ordinal)
+            && page.Contains("if(st.updating)return toast("), "the bar shows the update before anything else, and the modes wait");
+        var offer = new UpdateStatus { State = UpdateState.Available, Latest = new LatestRelease { Version = "0.3.0" }, Message = "SoloStone 0.3.0 is available" };
+        Func<UpdateResult, (FakeLauncherOps, LauncherModel, LauncherRunner)> chosen = result => {
+            var o = new FakeLauncherOps { Checked = offer, Applied = result }; var started = Started(o); return (o, started, new LauncherRunner(started, o, Inline));
+        };
+        // Offered, applying, committing, swapped: never playable or closable, no mode change, one press.
+        var (ops, m, runner) = chosen(new UpdateResult { Outcome = UpdateOutcome.Swapped, Version = "0.3.0", Message = "installed" });
+        Check(m.CanOffer && !m.UpdateRunning && m.CanChangeMode && m.ChosenUpdate == null, "the offer waits for the press");
+        Check(m.ChooseUpdate() && !m.ChooseUpdate() && m.ChosenUpdate == "0.3.0" && m.UpdateRunning && !m.CanPlay && !m.CanClose && !m.CanChangeMode && !m.CanOffer, "one press starts it, a second does nothing");
+        int applying = 0, committing = 0;
+        ops.DuringApply = () => { applying++; Check(m.Update == UpdateUi.Applying && m.UpdateRunning && m.CanSkip && !m.CanPlay && !m.CanClose && !m.CanChangeMode, "while it downloads: skip only"); };
+        Check(runner.UpdateNow(CancellationToken.None, () => { m.UpdateCommitting(); committing++; Check(m.UpdateRunning && !m.CanSkip && !m.CanPlay && !m.CanClose && !m.CanChangeMode, "while it installs: nothing"); }), "it ends in a restart");
+        Check(applying == 1 && committing == 1 && ops.AppliedOffered == "0.3.0" && ops.AppliedAccepting == false && ops.Calls.Last() == "Restart:leases=0", "the chosen release, no warning accepted, restart after the lease");
+        Check(m.Phase == LauncherPhase.Restarting && m.UpdateRunning && !m.UpdateNeedsClassic && m.UpdateProblem == null && !m.CanPlay && !m.CanClose && !m.CanChangeMode, "the bar keeps its words until the window closes");
+        // A failure is said in the bar and the installed version plays.
+        foreach (var failed in new[] { new UpdateResult { Outcome = UpdateOutcome.Failed, Message = "bad download" }, new UpdateResult { Outcome = UpdateOutcome.Refused, Message = "game running" }, new UpdateResult { Outcome = UpdateOutcome.Nothing, CheckFailed = true, Message = "Couldn't check for updates." } }) {
+            (ops, m, runner) = chosen(failed); m.ChooseUpdate();
+            Check(!runner.UpdateNow(CancellationToken.None) && m.UpdateProblem == failed.Message && !m.UpdateNeedsClassic && !m.UpdateRunning && m.CanPlay && m.CanClose && m.CanChangeMode && m.Report.ReleaseVersion == "0.1.0" && !ops.Calls.Any(c => c.StartsWith("Restart")), "in the bar, START on: " + failed.Message);
+        }
+        (ops, m, runner) = chosen(null); ops.DuringApply = () => throw new IOException("x"); m.ChooseUpdate(); runner.UpdateNow(CancellationToken.None);
+        Check(m.UpdateProblem.StartsWith("The update did not install, so the current version stays.") && m.CanPlay && ops.OpenLeases == 0, "an error is said the same way");
+        ops = new FakeLauncherOps { CheckFails = new IOException("offline") }; m = Started(ops);
+        Check(m.Update == UpdateUi.Failed && m.UpdateProblem == null && m.CanPlay, "a failed check at the start stays quiet: nobody pressed UPDATE");
+        // What needs an answer goes to the classic window, at rest first.
+        foreach (var asks in new[] { UpdateOutcome.NeedsConfirmation, UpdateOutcome.NeedsClientUpgrade, UpdateOutcome.Held }) {
+            (ops, m, runner) = chosen(new UpdateResult { Outcome = asks, Version = "0.3.0", Message = "?" }); m.ChooseUpdate();
+            Check(!runner.UpdateNow(CancellationToken.None) && m.UpdateNeedsClassic && m.Idle && m.UpdateProblem == null && !m.UpdateRunning, "goes to the classic window: " + asks);
+        }
+        Check(!Started(new FakeLauncherOps { Checked = new UpdateStatus { State = UpdateState.Held, Message = "on hold" } }).UpdateNeedsClassic, "a hold found at the start opens nothing");
+        // Skipping the download, and a newer release than the one chosen.
+        (ops, m, runner) = chosen(new UpdateResult { Outcome = UpdateOutcome.Swapped }); m.ChooseUpdate(); var skip = new CancellationTokenSource(); skip.Cancel();
+        Check(!runner.UpdateNow(skip.Token) && m.Update == UpdateUi.Skipped && m.CanPlay && m.CanClose && !m.UpdateRunning && !m.UpdateNeedsClassic && m.UpdateProblem == null, "skipping ends it and START is on");
+        (ops, m, runner) = chosen(null); ops.LatestNow = "0.3.5"; m.ChooseUpdate();
+        Check(!runner.UpdateNow(CancellationToken.None) && m.CanOffer && m.OfferedVersion == "0.3.5" && !m.UpdateNeedsClassic && m.CanPlay, "a newer one is offered in the bar, not installed");
+        // The words of an update name the product: SoloStone here, ChronoClash in its own build.
+        foreach (string part in new[] { Body(Source("UpdateEngine.cs"), "public UpdateResult Apply(", "SwapJournal Plan("), Body(Source("LaunchGate.cs"), "public sealed class UpdateService", null), Body(Source("Program.cs"), "static int FinishInHelper(", "static int UninstallAppOnly("), Body(Source("Program.cs"), "internal ProgressWindow(", "void Progress(") })
+            Check(!Regex.IsMatch(part, "\"[^\"\\n]*\\bSoloStone\\b(?!\\.exe)[^\"\\n]*\""), "no fixed name in: " + part.Substring(0, 60));
+        Check(PublicNames.Product == "SoloStone" && Texts.AppName == "SoloStone" && Messages.UpdateFinishing == "SoloStone is finishing an update. The launcher opens by itself when it is done." && Texts.SoloStoneLine("1") == "SoloStone: 1", "SoloStone's own build says what it said");
+        // The helper's picture belongs to the launcher that left it, and a problem brings the plain window back.
+        string cover = Body(window, "internal sealed class UpdateCover", "internal abstract class WebPageForm");
+        Check(!cover.Contains("CoreWebView2") && !cover.Contains("WebView2 ") && cover.Contains("cover.Pid != pid") && Source("Program.cs").Contains("cover?.Remove(); cover=null; status.Text=Program.Friendly(e)"), "the picture needs no browser and never hides a failure");
+        string handOver = Body(Source("Program.cs"), "async Task HandOver()", null);
+        Check(handOver.IndexOf("Release();", StringComparison.Ordinal) > 0 && handOver.IndexOf("Release();", StringComparison.Ordinal) < handOver.IndexOf("Program.StartApp(options)", StringComparison.Ordinal) && Source("Gui/GuiHost.cs").Contains("marker.Dispose(); instance?.Dispose();"), "the helper gives up its marks before it opens the launcher under its picture");
     }
     static void LauncherButtons() {
         // Block.

@@ -33,17 +33,18 @@ internal static partial class NativeSpellWatchdog
             var entity = card?.GetEntity();
             if (entity == null || !seen.Add(entity.GetEntityId())) continue;
             int id = entity.GetEntityId();
-            if (!HeroPowerInputRules.Stuck(queueIdle, selecting, front.IsGameOver(), Offered(front, entity), card.IsInputEnabled()))
+            bool inputOn = card.IsInputEnabled();
+            // Spell's base type lives in an assembly the plugin does not reference: reach it as the other watchdogs do.
+            object spell = inputOn ? null : PlaySpell?.Invoke(card, new object[] { 0, false });
+            bool alive = spell != null && (Component)spell != null;
+            string state = alive ? BlockingDiagnostics.Get(spell, "m_activeStateType")?.ToString() : null;
+            bool active = state != null && !string.Equals(state, "NONE", System.StringComparison.OrdinalIgnoreCase);
+            if (!HeroPowerInputRules.Stuck(queueIdle, selecting, front.IsGameOver(), Offered(front, entity), inputOn, active))
             {
                 stuckPowers.Remove(id);
                 continue;
             }
             if (!stuckPowers.TryGetValue(id, out var stuck)) stuckPowers[id] = stuck = new StuckPower { Since = now };
-            // Spell's base type lives in an assembly the plugin does not reference: reach it as the other watchdogs do.
-            object spell = PlaySpell?.Invoke(card, new object[] { 0, false });
-            bool alive = spell != null && (Component)spell != null;
-            string state = alive ? BlockingDiagnostics.Get(spell, "m_activeStateType")?.ToString() : null;
-            bool active = state != null && !string.Equals(state, "NONE", System.StringComparison.OrdinalIgnoreCase);
             var step = HeroPowerInputRules.Next(now - stuck.Since, now - stuck.LastStep, stuck.Last, active);
             if (step == HeroPowerInputRules.Step.None) continue;
             var detail = new JsonNode

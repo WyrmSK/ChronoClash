@@ -46,6 +46,7 @@ internal static class ReprintIdentitySourceCheck
         ("Actions/FatigueImmunityRules.cs", "PlayerEnchantments.Contains(e.Card.AssetId)", "catalog of player-enchantment dbfs, a lookup by id"),
         ("Actions/AssembleRules.cs", "result.Card.Id != definition.Id", "payload summon: the exact generated definition"),
         ("Actions/ImbueRules.cs", "power.Card.Id == id", "hero power id lookup"),
+        ("Actions/GeneratedDefinitionRules.cs", "Composed.Contains(source.Card.Id)", "catalog of the tokens composed of two parts, a lookup by id"),
         ("Actions/CthunRules.cs", "Catalog.Contains(e.Card.Id)", "catalog of C'Thun ability tokens"),
         ("Actions/CthunRules.cs", "ability.Card.Id != Catalog[2]", "one exact C'Thun ability token"),
         ("CardSets/Client/Sets/DRAGONS/RemixInvokeFx.cs", "Rituals.Contains(source.Card.Id)", "catalog of the Invoke cards, a lookup by id; none has a reprint"),

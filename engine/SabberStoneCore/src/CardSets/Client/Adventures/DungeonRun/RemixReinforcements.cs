@@ -60,7 +60,7 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
             Of(56021, "DALA_BOSS_42px", 52040, "TRLA_148", 7, 4, 4, enters: true),
             Of(56023, "DALA_BOSS_44px", 52041, "TRLA_149", 7, 4, 5, dies: true, has: new[] { GameTag.TAUNT, GameTag.DIVINE_SHIELD }),
             Of(56025, "DALA_BOSS_45px", 52042, "TRLA_150", 8, 5, 5, enters: true),
-            Of(56026, "DALA_BOSS_46px", 52044, "TRLA_152", 5, 5, 4, enters: true),
+            Of(56026, "DALA_BOSS_46px", 52044, "TRLA_152", 7, 5, 4, enters: true),
             Of(56028, "DALA_BOSS_49px", 52861, "TRLA_157", 5, 4, 4, watches: true),
             Of(56029, "DALA_BOSS_50px", 52843, "TRLA_156", 6, 4, 5, enters: true, has: GameTag.LIFESTEAL),
             Of(56030, "DALA_BOSS_52px", 52844, "TRLA_164", 6, 3, 4, enters: true),
@@ -169,8 +169,7 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
         {
             switch (kind)
             {
-                case ReinforcementKind.Sharky: return Hurt(me).Length > 0;
-                case ReinforcementKind.Hagatha: case ReinforcementKind.Gnomenapper: case ReinforcementKind.Cyanigosa: case ReinforcementKind.Thrall: return RemixKit.Foes(me).Length > 0;
+                case ReinforcementKind.Sharky: case ReinforcementKind.Hagatha: case ReinforcementKind.Gnomenapper: case ReinforcementKind.Cyanigosa: case ReinforcementKind.Thrall: return RemixKit.Foes(me).Length > 0;
                 default: return true;
             }
         }
@@ -186,7 +185,7 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
             if (foes.Length >= 2 && foes.Sum(Stats) >= mine.Sum(Stats) + 12) return true;
             switch (kind)
             {
-                case ReinforcementKind.Sharky: return Strongest(Hurt(me)) is Minion hurt && (Stats(hurt) >= 8 || hurt.AttackDamage >= 5);
+                case ReinforcementKind.Sharky: return Strongest(foes) is Minion prey && (Stats(prey) >= 8 || prey.AttackDamage >= 5);
                 case ReinforcementKind.Hagatha: return Strongest(foes) is Minion big && (Stats(big) >= 10 || big.AttackDamage >= 6);
                 case ReinforcementKind.Gnomenapper: return foes.Average(Stats) >= 7;
                 case ReinforcementKind.Cyanigosa: case ReinforcementKind.Thrall: return foes.Count(m => m.Health <= 2 && !m.HasDivineShield) >= 2 || foes.Length >= 4;
@@ -199,7 +198,6 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
         }
 
         private static int Stats(Minion m) => m.AttackDamage + m.Health;
-        private static Minion[] Hurt(Controller me) => RemixKit.Foes(me).Where(m => m.Damage > 0).ToArray();
         private static Minion Strongest(IEnumerable<Minion> of) => of.OrderByDescending(m => m.AttackDamage + m.Health).ThenBy(m => m.OrderOfPlay).FirstOrDefault();
         private static Minion[] Others(Controller me, IEntity source) => RemixKit.Mine(me).Where(m => m != source && m.Health > 0 && !m.ToBeDestroyed).ToArray();
 
@@ -258,7 +256,8 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
                     RemixKit.Summon(game, me, source, Cards.FromId(Ghoul));
                     break;
                 case ReinforcementKind.Sharky:
-                    if (Strongest(Hurt(me)) is Minion bitten) Slay(source, bitten);
+                    // The user, 23/12: the strongest of all, damaged or not.
+                    if (Strongest(foes) is Minion bitten) Slay(source, bitten);
                     break;
                 case ReinforcementKind.Lanathel:
                     using (Fx("ReuseFX_Shadow_Missile_Blast_Small_Super_Simultaneous:e39b07044149c034d9b1d70182afe5b0", source, me.Opponent.Hero)) RemixKit.Damage(source, me.Opponent.Hero, Struck);

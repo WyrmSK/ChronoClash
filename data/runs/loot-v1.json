@@ -93125,7 +93125,14 @@
     "low": 2,
     "lowShare": 25,
     "high": 6,
-    "highShare": 30
+    "highShare": 30,
+    "fill": {
+     "from": 3,
+     "share": 35,
+     "cost": 3,
+     "draft": 75,
+     "after": 0
+    }
    },
    "aggro": {
     "cost": 2.5,

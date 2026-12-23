@@ -233,6 +233,10 @@ internal static class CardDefOverrideRules
         return awake.StartsWith("[x]", StringComparison.Ordinal) ? "[x]" + line + "\n" + awake.Substring(3) : line + "\n" + awake;
     }
 
+    // Whether a copy that plays the plain card (it holds no affix) shows the entry: only what states a changed rule (EnglishElsewhere, a
+    // face), which is true of every copy; an entry of affixes is not.
+    internal static bool ShowsOn(CardDefOverride entry, bool plainCopy) => entry != null && (!plainCopy || entry.EnglishElsewhere);
+
     internal static string Text(CardDefOverride entry, string locale, string clientText, Func<int, string> keywordName, bool plated = false)
     {
         string key = string.IsNullOrEmpty(locale) ? "enUS" : locale;

@@ -1756,13 +1756,25 @@ namespace SabberStoneCore.Model
             using var resolution = Resolution.Enter(ResolutionKind.AuraUpdate);
 			List<IAura> auras = Auras;
 			for (int i = auras.Count - 1; i >= 0; i--)
-				auras[i].Update();
+				UpdateAura(auras[i]);
 
             Actions.Generic.RefreshRetainedSpells(this);
             CardSets.Client.Sets.Isiset.Refresh(this);
             Actions.DormantRules.CheckConditions(this);
             Actions.CombatRules.RefreshIgnoreTaunt(this);
             RefreshHistoryDisplays();
+        }
+
+        // In a live match (EffectFailed) an aura that throws ends there: it would throw again at every later update, the one that
+        // settles a failed action included, and no play would ever finish (issue #8).
+        private void UpdateAura(IAura aura)
+        {
+            try { aura.Update(); }
+            catch (Exception error) when (EffectFailed != null && State != State.COMPLETE)
+            {
+                Auras.Remove(aura);
+                EffectFailed(aura.Owner, error);
+            }
         }
 
         // Resolve hand-state transformations before publishing derived displays; no RNG.
@@ -1857,7 +1869,7 @@ namespace SabberStoneCore.Model
 				{
 					using var auraRemoval = Resolution.Enter(ResolutionKind.AuraUpdate);
 					for (int i = removedAuras.Length - 1; i >= 0; i--)
-						removedAuras[i].Update();
+						UpdateAura(removedAuras[i]);
 				}
 
 				using (Resolution.Enter(ResolutionKind.DeathResolution))

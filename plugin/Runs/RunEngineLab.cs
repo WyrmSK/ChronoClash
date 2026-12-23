@@ -68,7 +68,7 @@ public sealed partial class RunEngine
                 break;
             case RunShopTab.Duplicate:
                 // remix 8.43: the copy carries the copied copy's affixes (Duplicate), so one option per different copy.
-                foreach (var copy in DuplicateKinds(state, Admission.Removable(state.Deck)))
+                foreach (var copy in Dealt(state, tab, DuplicateKinds(state, Admission.Removable(state.Deck))))
                     entries.Add(new RunShopEntry { Tab = tab, Card = copy.Key, Copy = copy.Value, Price = DuplicatePrice(state, copy.Key, copy.Value), Currency = RunCurrency.Gold });
                 break;
         }
@@ -164,10 +164,13 @@ public sealed partial class RunEngine
                 // A card removal that pays: the copy the option shows leaves the deck.
                 RunCopies.Remove(state, entry.Card, entry.Copy);
                 shop.Disenchanted++;
+                // Its last copy may have been one of the dealt cards: another takes its place.
+                DealCards(state, RunShopTab.Duplicate, keep: true);
                 break;
             case RunShopTab.Duplicate:
                 Duplicate(state, entry.Card, entry.Copy);
                 state.Remix.Duplicated[entry.Card] = (state.Remix.Duplicated.TryGetValue(entry.Card, out int paid) ? paid : 0) + 1;
+                DealCards(state, RunShopTab.Duplicate);
                 break;
         }
     }

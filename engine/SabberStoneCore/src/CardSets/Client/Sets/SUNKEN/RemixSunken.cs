@@ -6,6 +6,7 @@ using SabberStoneCore.Conditions;
 using SabberStoneCore.Enchants;
 using SabberStoneCore.Enums;
 using SabberStoneCore.Model;
+using SabberStoneCore.Model.Effects;
 using SabberStoneCore.Model.Entities;
 using SabberStoneCore.Tasks;
 using SabberStoneCore.Tasks.SimpleTasks;
@@ -159,13 +160,19 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 foreach (var minion in Everywhere(controller, c => c is Minion)) Buff(game, source, minion, 1, 1);
             });
-            HeldAt(R, 71709, "TSC_023", (game, controller, source, target) =>
-            {
-                bool naga = RemixIf.NagaWhileHeld(source);
-                if (target is ICharacter first) Damage(source, first, 2, true);
-                var others = Enemies(controller).Where(c => c != target && c.Health > 0).ToArray();
-                if (naga && others.Length > 0) Damage(source, Pick(game, others), 2, true);
-            }, RemixKit.GlowsWhen(RemixIf.NagaWhileHeld, Targets((PlayReq.REQ_TARGET_TO_PLAY, 0), (PlayReq.REQ_ENEMY_TARGET, 0))));
+            R.Card(71709, "TSC_023", Holding(new Power { PowerTask = new DecisionSpellTask("client/TSC_023/v1",
+                Run((game, controller, source, target, stack) =>
+                {
+                    if (target is ICharacter first) Damage(source, first, 2, true);
+                }),
+                EffectSystem.EffectContext.Task(ctx =>
+                {
+                    bool naga = false;
+                    ctx.RunLegacy(Run((game, controller, source, target, stack) => naga = RemixIf.NagaWhileHeld(source)));
+                    return naga ? TaskState.COMPLETE : TaskState.STOP;
+                }),
+                new SelectEntityThenContinueTask(new SelectorSpec(SelectorSource.Board, SelectorSide.Enemy, includeHeroes: true, excludePlayTarget: true)),
+                AtChosen((game, controller, source, second) => Damage(source, (ICharacter)second, 2, true))) }), RemixKit.GlowsWhen(RemixIf.NagaWhileHeld, Targets((PlayReq.REQ_TARGET_TO_PLAY, 0), (PlayReq.REQ_ENEMY_TARGET, 0))));
             R.Card(74755, "TSC_070", new Power { Trigger = new Trigger(TriggerType.AFTER_ATTACK)
             {
                 TriggerSource = TriggerSource.HERO,

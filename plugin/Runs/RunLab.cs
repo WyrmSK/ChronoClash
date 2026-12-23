@@ -20,6 +20,10 @@ public sealed class RunLabOptions
     public const int Unlimited = -1;
     public int PerRarity = 3, Crafts = Unlimited, Disenchants = 1;
     public bool CraftsCapped => Crafts >= 0;
+    // Balance (the user, 23/12: "como la herrería"): Duplicate offers this many cards of the deck, drawn at random; duplicating one
+    // deals others. 0: every card that can be copied.
+    public int Offer;
+    public bool Deals(RunShopTab tab) => Offer > 0 && tab == RunShopTab.Duplicate;
     // Prices in the run's gold: crafting a card by rarity (duplicating a card costs its craft price, remix 8.15, and once more for each earlier copy, 8.94); what
     // disenchanting pays by rarity, plus Affix for each affix the card held; Tier: an affix by tier (read, no price uses it
     // since 8.15). The dust numbers halved (DustRate), so a lab visit costs what it did against the run's income.
@@ -64,6 +68,7 @@ public sealed class RunLabOptions
             lab.PerRarity = Read(s, "perRarity", lab.PerRarity, 0, 6, "lab.stock");
             lab.Crafts = Read(s, "crafts", lab.Crafts, Unlimited, 10, "lab.stock");
             lab.Disenchants = Read(s, "disenchants", lab.Disenchants, 0, 10, "lab.stock");
+            lab.Offer = Read(s, "offer", lab.Offer, 0, RunShopPages.PerPage, "lab.stock");
         }
         if (row.TryGetValue("prices", out object prices) && prices != null)
         {

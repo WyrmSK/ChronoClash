@@ -150,8 +150,8 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 var shadows = Remix2019.Pool(game, source, c => c.Type == CardType.SPELL && School(c, 6));
                 if (shadows.Length > 0) Discover(game, me, source, shadows, ChoiceAction.HAND);
-                Hold(me, source, Cards.FromId("RLK_816t3"));
-            }));
+                StayInHandRules.Return(me, (IPlayable)source);
+            }), StayInHandRules.Declare);
         }
     }
 }

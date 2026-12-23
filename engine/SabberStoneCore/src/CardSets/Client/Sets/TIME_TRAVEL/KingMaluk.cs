@@ -31,11 +31,11 @@ namespace SabberStoneCore.CardSets.Client.Sets
             card.ExcludeFromLegacyRandomPools = true;
             card.SetPlayRequirements(new System.Collections.Generic.Dictionary<PlayReq,int> {
                 [PlayReq.REQ_TARGET_TO_PLAY] = 0, [PlayReq.REQ_MINION_TARGET] = 0 });
+            StayInHandRules.Declare(card);
             card.Power = new Power { PowerTask = new CustomTask((g,c,s,t,stack) => {
                 if (t is Minion minion && minion.Zone == minion.Controller.BoardZone && !minion.ToBeDestroyed)
                     Generic.AddEnchantmentBlock(g, Cards.FromId("TIME_042te"), (IPlayable)s, minion);
-                Generic.AddHandPhase(c, Entity.FromCard(c, Cards.FromId("TIME_042t"),
-                    new EntityData { [GameTag.DISPLAYED_CREATOR] = s.Id }));
+                StayInHandRules.Return(c, (IPlayable)s);
             }) };
         }
         [StandardCard("TIME_042te", 120796)]

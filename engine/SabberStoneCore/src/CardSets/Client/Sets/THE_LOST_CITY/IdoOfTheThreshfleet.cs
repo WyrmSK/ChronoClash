@@ -18,6 +18,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
         [StandardCard("TLC_241t", 117953)]
         internal static void ConfigureSpell(Card card)
         {
+            StayInHandRules.Declare(card);
             card.Implemented = true; card.ExcludeFromLegacyRandomPools = true;
             card.SetPlayRequirements(new System.Collections.Generic.Dictionary<PlayReq,int> {
                 [PlayReq.REQ_TARGET_TO_PLAY] = 0, [PlayReq.REQ_MINION_TARGET] = 0 });

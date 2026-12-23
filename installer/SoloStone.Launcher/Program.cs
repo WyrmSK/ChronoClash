@@ -49,8 +49,12 @@ namespace SoloStone
             // Start app removal only after the progress window closes and the lifecycle lease is released.
             if(code==0 && options.Uninstaller!=null) StartUninstaller(options.Uninstaller,options.DeleteSaves);
             // A helper's last act, after its lease is released: open the launcher it just put in place.
-            if(options.StartAppAfter) { string exe=Path.Combine(options.Root,"app","SoloStone.exe"); Process.Start(new ProcessStartInfo(exe,"launch --after-helper --root "+FirewallPlan.Quote(options.Root)) { UseShellExecute=false, WorkingDirectory=Path.GetDirectoryName(exe) }).Dispose(); }
+            if(options.StartAppAfter) StartApp(options).Dispose();
             return code;
+        }
+        internal static Process StartApp(Options options) {
+            options.StartAppAfter=false; string exe=Path.Combine(options.Root,"app","SoloStone.exe");
+            return Process.Start(new ProcessStartInfo(exe,"launch --after-helper --root "+FirewallPlan.Quote(options.Root)) { UseShellExecute=false, WorkingDirectory=Path.GetDirectoryName(exe) });
         }
         internal static void StartUninstaller(string path,bool deleteSaves)
             => Process.Start(new ProcessStartInfo(path,"/SILENT"+(deleteSaves?" /DELETESAVES=1":"")) { UseShellExecute=true });
@@ -183,7 +187,7 @@ namespace SoloStone
         // A launcher outside the app folder, started by the one in it. It waits for that one to exit, because only then can its exe be replaced.
         static int FinishInHelper(Options o,WindowsUpdateHost host,Action<string> progress) {
             if(o.WaitPid!=0) {
-                try { using(var old=Process.GetProcessById(o.WaitPid)) if(!old.WaitForExit(120000)) throw new InvalidOperationException("The previous launcher did not exit, so the update waits. Start SoloStone again."); }
+                try { using(var old=Process.GetProcessById(o.WaitPid)) if(!old.WaitForExit(120000)) throw new InvalidOperationException("The previous launcher did not exit, so the update waits. Start "+PublicNames.Product+" again."); }
                 catch(ArgumentException) { } // Already gone.
             }
             Action<string> logged=line=>{ InstallerLog.Write(o.Root,line); progress(line); };
@@ -231,16 +235,18 @@ namespace SoloStone
     internal sealed class ProgressWindow : Form
     {
         readonly Options options;
-        readonly Label status=new Label { Left=20,Top=20,Width=500,Height=80,Text="SoloStone",AccessibleName="Installation progress" };
+        readonly Label status=new Label { Left=20,Top=20,Width=500,Height=80,Text=PublicNames.Product,AccessibleName="Installation progress" };
         readonly ProgressBar bar=new ProgressBar { Left=20,Top=110,Width=500,Style=ProgressBarStyle.Marquee };
         readonly Button close=new Button { Left=420,Top=160,Width=100,Text="Close",Enabled=false };
         bool running; readonly bool helper;
+        UpdateCover cover; // the ChronoClash window's own picture over this one, while all goes well
         internal int Result=1;
         internal ProgressWindow(Options options,bool helper=false) {
             this.options=options; this.helper=helper;
             if(helper) { TopMost=true; status.Text=Messages.UpdateFinishing; }
-            Text="SoloStone"; Width=560; Height=250; FormBorderStyle=FormBorderStyle.FixedDialog; MaximizeBox=false; StartPosition=FormStartPosition.CenterScreen;
+            Text=PublicNames.Product; Width=560; Height=250; FormBorderStyle=FormBorderStyle.FixedDialog; MaximizeBox=false; StartPosition=FormStartPosition.CenterScreen;
             Controls.AddRange(new Control[]{status,bar,close}); close.Click+=(s,e)=>Close();
+            if(helper && options.Command=="finish-swap") cover=UpdateCover.Put(this,options.Root,options.WaitPid);
             FormClosing+=(s,e)=> { if(running) e.Cancel=true; };
             Shown+=async(s,e)=>await Start();
         }
@@ -258,10 +264,20 @@ namespace SoloStone
             if(options.DeleteSaves && MessageBox.Show(this,"Permanently delete all saves in "+WindowsHost.SaveRoot+"?","Delete saves",MessageBoxButtons.YesNo,MessageBoxIcon.Warning)!=DialogResult.Yes) { Close(); return; }
             running=true;
             try { Result=await Task.Run(()=>Program.Execute(options,Progress)); }
-            catch(Exception e) { status.Text=Program.Friendly(e); Result=1; }
+            catch(Exception e) { cover?.Remove(); cover=null; status.Text=Program.Friendly(e); Result=1; }
             finally { running=false; bar.Style=ProgressBarStyle.Continuous; bar.Value=Result==0?100:0; close.Enabled=true; close.Focus(); }
             // A helper that finished opens the launcher; one that failed stays, because nothing else can say why.
-            if(helper && Result==0) Close();
+            if(helper && Result==0) { if(cover!=null) await HandOver(); Close(); }
+        }
+        // The picture stays until the new launcher's window is over it. By now the lease is released; the marks must go first, or that launcher would leave at once.
+        internal Action Release;
+        async Task HandOver() {
+            if(Release==null || !options.StartAppAfter) return;
+            Release();
+            try {
+                using(var app=Program.StartApp(options))
+                    for(int i=0;i<100 && !app.HasExited;i++) { app.Refresh(); if(app.MainWindowHandle!=IntPtr.Zero) { await Task.Delay(100); return; } await Task.Delay(50); }
+            } catch(Exception e) when(e is InvalidOperationException || e is System.ComponentModel.Win32Exception) { InstallerLog.Write(options.Root,"The launcher did not open after the update: "+e.Message); }
         }
     }
 }

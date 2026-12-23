@@ -169,6 +169,8 @@ namespace SabberStoneCore.Actions
 				if (summoner != null)
 					g.CurrentEventData = new EventMetaData(summoner as IPlayable, minion);
 				g.TriggerManager.OnAfterSummonTrigger(minion);
+				// A minion a relic turns into another one first does its own "when summoned", while it still is that minion.
+				if (CardSets.Client.Adventures.DungeonRun.RemixTreasures.BecomesOnSummon(minion)) g.TaskQueue.OwnTasksFirst(minion);
 				g.ProcessTasks();
 				g.CurrentEventData = temp;
 				g.TaskQueue.EndEvent();

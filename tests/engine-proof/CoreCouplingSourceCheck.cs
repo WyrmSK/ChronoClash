@@ -27,8 +27,10 @@ internal static class CoreCouplingSourceCheck
     // the remix's own card list (RemixCodeCards).
     // +7 (remix 8.99 and 9.2): the faces and enchantments of the Mage and Druid relics and Overtime, in that same card list.
     // +5 (Demon Hunter and Death Knight): the stand-in rows of five silent Death Knight cards in the recipe table.
+    // +1 (0.1.4): Azari's Devour, a silent boss power, in the same table.
+    // +7 (0.1.4): the Golem, the potion and the weapon a player crafts, among the cards composed of two parts (GeneratedDefinitionRules).
     // Client set references +1 (remix 9.14): the companions' rules use RemixKit's board helpers (RunCompanionRules).
-    private const int CardIdLimit = 1773;
+    private const int CardIdLimit = 1781;
     private const int ClientSetReferenceLimit = 41;
     private static readonly Regex ClientSetReference = new(@"\bCardSets\s*\.\s*Client\s*\.\s*Sets\s*[.;]");
 

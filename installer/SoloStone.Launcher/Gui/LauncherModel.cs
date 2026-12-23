@@ -64,6 +64,18 @@ namespace SoloStone
         public bool CanPlay => Idle && Installed && Kind != VerdictKind.Block && (Kind != VerdictKind.Warning || WarningConfirmed) && !UpdateBusy && !UpgradeOpen;
         public bool ShowWarning => Installed && Kind == VerdictKind.Warning;
         public bool CanConfirmWarning => ShowWarning && Idle;
+        // The ChronoClash window's UPDATE: one press runs the whole update there. The release it was pressed for, or null.
+        public string ChosenUpdate { get; private set; }
+        public bool ChooseUpdate() {
+            if (!CanOffer) return false;
+            ChosenUpdate = OfferedVersion ?? ""; Busy("Installing the update…"); return true;
+        }
+        public bool UpdateRunning => ChosenUpdate != null && (Phase == LauncherPhase.Working || Update == UpdateUi.Applying || Update == UpdateUi.Committing || Update == UpdateUi.Swapped);
+        // It ended in a question, or in something only the classic window can settle.
+        public bool UpdateNeedsClassic => ChosenUpdate != null && Idle && (Update == UpdateUi.NeedsConfirmation || Update == UpdateUi.Held || CoupledRelease != null);
+        // It failed: why, for the bar. The installed version stays playable.
+        public string UpdateProblem => ChosenUpdate != null && Idle && Update == UpdateUi.Failed && Notice.Length == 0 ? UpdateText : null;
+        public bool CanChangeMode => Phase != LauncherPhase.Launching && Phase != LauncherPhase.Running && Phase != LauncherPhase.Working && Phase != LauncherPhase.Restarting && !UpdateRunning;
         public bool CanSkip => Update == UpdateUi.Checking || Update == UpdateUi.Applying;
         public bool CanOffer => Idle && Update == UpdateUi.Offered;
         public bool CanSkipVersion => CanOffer && !string.IsNullOrEmpty(OfferedVersion);
@@ -74,13 +86,13 @@ namespace SoloStone
         public bool CanDeleteClientBackup => Idle && HasClientBackup && !UpdateBusy;
         public bool CanRunClientUpgrade => Idle && UpgradeOpen && !UpgradeChecking && UpgradePlan != null && UpgradePlan.Ready
             && (!UpgradePlan.NeedsWarningConfirmation || UpgradeWarningConfirmed);
-        public string UpgradeGoText => CoupledRelease != null ? "Update SoloStone and client copy" : UpgradePlan?.Space == UpgradeSpaceKind.NoRollbackOnly ? Texts.UpgradeClientNoRollback : Texts.UpgradeClientGo;
+        public string UpgradeGoText => CoupledRelease != null ? "Update "+PublicNames.Product+" and client copy" : UpgradePlan?.Space == UpgradeSpaceKind.NoRollbackOnly ? Texts.UpgradeClientNoRollback : Texts.UpgradeClientGo;
         public string UpgradeStatusText {
             get {
                 if (UpgradeChecking) return "Checking Hearthstone folder and disk space…";
                 if (UpgradePlan == null) return CoupledRelease == null
                     ? "Update Hearthstone in Battle.net, quit Battle.net, then check your folder."
-                    : "SoloStone " + CoupledRelease + " needs a new Hearthstone copy. Update Hearthstone in Battle.net, quit Battle.net, then check its folder.";
+                    : PublicNames.Product+" " + CoupledRelease + " needs a new Hearthstone copy. Update Hearthstone in Battle.net, quit Battle.net, then check its folder.";
                 if (UpgradePlan.Problem != null) return UpgradePlan.Problem;
                 string found = UpgradePlan.SourceVerdict?.FoundVersion ?? "unknown";
                 string lead = UpgradePlan.NeedsWarningConfirmation
@@ -131,10 +143,10 @@ namespace SoloStone
         // The newest release is the one the player skipped: say so, offer nothing.
         public void UpdateVersionSkipped(string version) {
             Update = UpdateUi.Declined; OfferedVersion = null;
-            UpdateText = "SoloStone " + version + " is available, but you skipped it.";
+            UpdateText = PublicNames.Product+" " + version + " is available, but you skipped it.";
         }
-        public void UpdateLater() { Update = UpdateUi.Declined; OfferedVersion = null; UpdateText = "No update this time. SoloStone will ask again next time."; }
-        public void VersionSkipped(string version) { Notice = ""; NoticeIsProblem = false; Update = UpdateUi.Declined; OfferedVersion = null; UpdateText = "Skipped SoloStone " + version + ". SoloStone will ask again when a newer version is out."; }
+        public void UpdateLater() { Update = UpdateUi.Declined; OfferedVersion = null; UpdateText = "No update this time. "+PublicNames.Product+" will ask again next time."; }
+        public void VersionSkipped(string version) { Notice = ""; NoticeIsProblem = false; Update = UpdateUi.Declined; OfferedVersion = null; UpdateText = "Skipped "+PublicNames.Product+" " + version + ". "+PublicNames.Product+" will ask again when a newer version is out."; }
         public void UpdateApplying() { Notice = ""; NoticeIsProblem = false; Update = UpdateUi.Applying; UpdateText = "Downloading and checking the update…"; }
         public void UpdateCommitting() { Update = UpdateUi.Committing; UpdateText = "Installing the update…"; }
         public void UpdateApplied(UpdateResult result) {
@@ -149,11 +161,11 @@ namespace SoloStone
                     break;
                 case UpdateOutcome.Held: Update = UpdateUi.Held; break;
                 case UpdateOutcome.NewerOffered: Update = UpdateUi.Offered; OfferedVersion = result.Version; break;
-                case UpdateOutcome.Nothing: Update = UpdateUi.UpToDate; break;
+                case UpdateOutcome.Nothing: Update = result.CheckFailed ? UpdateUi.Failed : UpdateUi.UpToDate; break;
                 default: Update = UpdateUi.Failed; break;
             }
         }
-        public void UpdateSkipped() { Update = UpdateUi.Skipped; UpdateText = "Update skipped. You can play now. SoloStone will look again next time."; }
+        public void UpdateSkipped() { Update = UpdateUi.Skipped; UpdateText = "Update skipped. You can play now. "+PublicNames.Product+" will look again next time."; }
         public void UpdateFailed(string message) { Update = UpdateUi.Failed; UpdateText = "The update did not install, so the current version stays. " + message; }
         public void Ready() { Phase = LauncherPhase.Ready; }
         public void Restarting() { Phase = LauncherPhase.Restarting; }
@@ -446,7 +458,7 @@ namespace SoloStone
                     post(() => { model.CloseUpgrade(); model.UpdateApplied(result); model.Ready(); });
                 else post(() => model.Failure(result.Message));
             }
-            catch (OperationCanceledException) { post(() => model.Failure("Client and SoloStone update cancelled.")); }
+            catch (OperationCanceledException) { post(() => model.Failure("Client and "+PublicNames.Product+" update cancelled.")); }
             catch (Exception e) when (Messages.Expected(e)) { string message = Messages.Friendly(e); post(() => model.Failure(message)); }
         }
         public void DeleteClientBackup() {

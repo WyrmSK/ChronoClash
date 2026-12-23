@@ -114,7 +114,7 @@ public sealed partial class RunEngine
         var shown = offer.Options.Select(o => o.Cards[0]).ToList();
         if (profile == null && !clear && lacking == null && echo == null && need == null)
         {
-            SteerLast(state, shown, clear, profile, echo, pool, random, weight, sideOf);
+            SteerLast(state, offer.Kind, shown, clear, profile, echo, pool, random, weight, sideOf);
             for (int i = 0; i < shown.Count; i++) offer.Options[i].Cards[0] = shown[i];
             return;
         }
@@ -122,7 +122,7 @@ public sealed partial class RunEngine
         // remix 8.65: an offer to a deck that follows an archetype comes from the bag (RunEngineBag.cs).
         if (DealBag(state, shown, profile, pool, random, weight, sideOf, clear, lacking, echo))
         {
-            SteerLast(state, shown, clear, profile, echo, pool, random, weight, sideOf);
+            SteerLast(state, offer.Kind, shown, clear, profile, echo, pool, random, weight, sideOf);
             for (int i = 0; i < shown.Count; i++) offer.Options[i].Cards[0] = shown[i];
             NoteEchoShown(state, offer, echo);
             return;
@@ -149,17 +149,18 @@ public sealed partial class RunEngine
                 Replace(shown, new HashSet<int>(Enumerable.Range(0, shown.Count).Where(i => i != typed)),
                     off.Where(card => Admission.AffixCards.TypeOf(card) == lacking).ToList(), sideOf, random, weight);
         }
-        SteerLast(state, shown, clear, profile, echo, pool, random, weight, sideOf);
+        SteerLast(state, offer.Kind, shown, clear, profile, echo, pool, random, weight, sideOf);
         for (int i = 0; i < shown.Count; i++) offer.Options[i].Cards[0] = shown[i];
         NoteEchoShown(state, offer, echo);
     }
 
-    // What has the last word on an offer, once every other draw is made: the class's base, then the Quest the deck calls for.
-    private void SteerLast(RunState state, List<string> shown, bool clear, RunDeckProfile profile, string echo, IReadOnlyList<string> pool,
+    // What has the last word on an offer, once every other draw is made: the class's base, the Quest the deck calls for, then a cheap card for a draft short of them (a Quest is one).
+    private void SteerLast(RunState state, RunRewardKind kind, List<string> shown, bool clear, RunDeckProfile profile, string echo, IReadOnlyList<string> pool,
         Random random, Func<string, int> weight, Func<string, int> sideOf)
     {
         SteerBase(state, shown, clear, profile, echo, pool, random, weight, sideOf);
         SteerQuest(state, shown, clear, profile, echo, pool, random, weight, sideOf);
+        SteerCurve(state, kind, shown, clear, profile, echo, pool, random, weight, sideOf);
     }
 
     // remix 9.01 (the user: a Warlock's deck of cards that hurt him should be offered The Demon Seed): the Quest the deck calls for
@@ -233,14 +234,44 @@ public sealed partial class RunEngine
         if (percent <= 0 || random.Next(100) >= percent) return;
         if (shown.Any(card => basis.IsBase(rules, cards, card))) return;
         var mine = pool.Where(card => !shown.Contains(card) && (sideOf == null || sideOf(card) == ClassSide) && basis.IsBase(rules, cards, card)).Distinct().ToList();
-        var courses = new[] { profile?.Dominant ?? state.Remix.EchoTag, echo }.Where(tag => tag != null).Distinct().ToList();
-        bool Stands(string card, string old) => courses.All(tag => Of(state, card, tag) == Of(state, old, tag))
-            && (profile == null || profile.OnArchetype(card) == profile.OnArchetype(old))
-            && (OwnArchetypes(card, new string[0], state.Class).Count > 0 || OwnArchetypes(old, new string[0], state.Class).Count == 0);
+        bool Stands(string card, string old) => StandsAs(state, profile, echo, card, old);
         foreach (int i in Enumerable.Range(0, shown.Count).Where(i => (sideOf == null || sideOf(shown[i]) == ClassSide) && !(clear && rules.IsBoardClear(cards, shown[i])))
             .OrderBy(i => profile != null && profile.OnArchetype(shown[i]) ? 1 : 0).ThenByDescending(i => i))
         {
             var from = mine.Where(card => cards.TypeOf(card) == cards.TypeOf(shown[i]) && Stands(card, shown[i])).ToList();
+            if (from.Count == 0) continue;
+            shown[i] = One(from, random, weight);
+            return;
+        }
+    }
+
+    // Whether `card` stands to the deck's course and archetypes as `old` does, so it can take its place in an offer already dealt.
+    private bool StandsAs(RunState state, RunDeckProfile profile, string echo, string card, string old) =>
+        new[] { profile?.Dominant ?? state.Remix.EchoTag, echo }.Where(tag => tag != null).Distinct().All(tag => Of(state, card, tag) == Of(state, old, tag))
+        && (profile == null || profile.OnArchetype(card) == profile.OnArchetype(old))
+        && (OwnArchetypes(card, new string[0], state.Class).Count > 0 || OwnArchetypes(old, new string[0], state.Class).Count == 0);
+
+    // The user (the draft left him short of cheap cards; "not EXTREMELY pushy", and later: it starts as it always did, and only a draft that
+    // keeps running dear gets an option of 1, 2 or 3 now and then; the offers after the fights stay as they were): a deck short of cheap cards (RunOfferNeeds "fill")
+    // shown none is, now and then, shown one: one card, never more, and only the offers that had none. It has the side, the type and
+    // the standing of the card it replaces, so the offer keeps its mix, its card of the archetype and its way out. Never in the place of
+    // the board clear the deck needs, of a card a key card is there for, nor of the class's base. A deck with enough draws nothing.
+    private void SteerCurve(RunState state, RunRewardKind kind, List<string> shown, bool clear, RunDeckProfile profile, string echo, IReadOnlyList<string> pool,
+        Random random, Func<string, int> weight, Func<string, int> sideOf)
+    {
+        RunArchetypes rules = Definition.Remix.Archetypes;
+        IRunAffixCards cards = Admission.AffixCards;
+        int percent = rules?.Needs?.FillChance(cards, state.Deck, kind == RunRewardKind.Draft) ?? 0;
+        bool Cheap(string card) => rules.Needs.Fills(cards, card);
+        if (percent <= 0 || shown.Any(Cheap) || random.Next(100) >= percent) return;
+        rules.ClassBase.TryGetValue(state.Class, out RunClassBase basis);
+        bool Free(int i) => (sideOf == null || sideOf(shown[i]) < OtherSide) && !(clear && rules.IsBoardClear(cards, shown[i])) && basis?.IsBase(rules, cards, shown[i]) != true
+            && profile?.Needed.Any(key => profile.Is(key, shown[i])) != true && profile?.Held.Any(h => !h.Key.WeighOnly && profile.Supports(h, shown[i])) != true;
+        // The dearest one first: it is what the deck has least use for.
+        foreach (int i in Enumerable.Range(0, shown.Count).Where(Free).OrderByDescending(i => cards.CostOf(shown[i])))
+        {
+            var from = pool.Where(card => !shown.Contains(card) && Cheap(card) && (sideOf == null || sideOf(card) == sideOf(shown[i]))
+                && cards.TypeOf(card) == cards.TypeOf(shown[i]) && StandsAs(state, profile, echo, card, shown[i]) && !Dead(state, card)).Distinct().ToList();
             if (from.Count == 0) continue;
             shown[i] = One(from, random, weight);
             return;

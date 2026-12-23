@@ -550,6 +550,32 @@ internal static class RunOffers853Tests
         var fast = Deck(Three(removal).Concat(Three(draw)).Where(c => cards.CostOf(c) <= 3), 1, 2);
         Check(needs.Aggressive(rules, cards, fast) && Urgent(fast, 6) != "heal", "an aggressive deck is not pushed to healing");
 
+        // The curve's fill: a cheap card to a deck short of them, one at most, and only where the offer had none.
+        RunEngine unfilled = make(Definition(r => ((Dictionary<string, object>)((Dictionary<string, object>)((Dictionary<string, object>)r["archetypes"])["needs"])["curve"]).Remove("fill")));
+        bool Low(string c) => cards.CostOf(c) <= needs.FillCost;
+        Check(needs.FillAfter == 0 && needs.FillFrom >= 3 && needs.FillDraft < 100 && needs.FillCost == 3, "the fill is the draft's alone, never its first picks' nor certain");
+        var dear = Deck(Three(removal).Concat(Three(draw)).Where(c => cards.CostOf(c) > 3), 4, 7).Take(6).ToList();
+        int filled = 0, had = 0;
+        for (long seed = 1; seed <= 400; seed++)
+        {
+            var on = Cards(RunArchetypeTests.Offer(engine, "MAGE", dear, RunRewardKind.Draft, seed)).ToList();
+            var off = Cards(RunArchetypeTests.Offer(unfilled, "MAGE", dear, RunRewardKind.Draft, seed)).ToList();
+            if (off.Any(Low)) { had++; Check(on.SequenceEqual(off), "seed " + seed + ": an offer with a cheap card stays as it was"); continue; }
+            int changed = Enumerable.Range(0, on.Count).Count(i => on[i] != off[i]);
+            Check(changed <= 1 && on.Count(Low) == changed, "seed " + seed + ": one cheap card at most");
+            filled += changed;
+        }
+        Check(filled * 100 >= (400 - had) * 50 && filled * 100 <= (400 - had) * 90, "a cheap card in about " + needs.FillDraft + " % of the offers without one (" + filled + " of " + (400 - had) + ")");
+        // The first picks, a deck with enough cheap ones and every offer after the draft are dealt as before.
+        var light = dear.Take(4).Concat(Deck(new string[0], 1, 2).Take(2)).Concat(none.Where(c => cards.CostOf(c) == 3).Take(1)).ToList();
+        for (long seed = 1; seed <= 60; seed++)
+            Check(Cards(RunArchetypeTests.Offer(engine, "MAGE", dear, RunRewardKind.CardPick, seed)).SequenceEqual(Cards(RunArchetypeTests.Offer(unfilled, "MAGE", dear, RunRewardKind.CardPick, seed)))
+                && Cards(RunArchetypeTests.Offer(engine, "MAGE", dear.Take(2), RunRewardKind.Draft, seed)).SequenceEqual(Cards(RunArchetypeTests.Offer(unfilled, "MAGE", dear.Take(2), RunRewardKind.Draft, seed))),
+                "seed " + seed + ": the first picks and the offers after the fights are dealt as before");
+        for (long seed = 1; seed <= 60; seed++)
+            Check(Cards(RunArchetypeTests.Offer(engine, "MAGE", light, RunRewardKind.Draft, seed)).SequenceEqual(Cards(RunArchetypeTests.Offer(unfilled, "MAGE", light, RunRewardKind.Draft, seed))),
+                "seed " + seed + ": a deck with enough cheap cards is dealt as before");
+
         // The push: a deck with draw missing, with the rule and without it.
         RunEngine without = make(Definition(r => ((Dictionary<string, object>)r["archetypes"]).Remove("needs")));
         var deck = cheap.Concat(Three(removal)).Concat(none.Where(c => cards.TypeOf(c) == "SPELL").Take(2)).Concat(none.Where(c => cards.TypeOf(c) == "MINION" && (cards.CostOf(c) == 4 || cards.CostOf(c) == 5)).Take(2)).ToList();
@@ -568,10 +594,10 @@ internal static class RunOffers853Tests
         Check(rules.LackingType(deck, cards) == null && rules.Profile(deck, cards)?.Dominant == null && Urgent(deck, 0) == "draw", "the deck lacks draw alone (" + Urgent(deck, 0) + ", type " + rules.LackingType(deck, cards) + ", " + rules.Profile(deck, cards)?.Dominant + ")");
         int with = Shown(engine, out _), bare = Shown(without, out _);
         Check(with > bare && with < 600 * 3 / 4, "a moderate push: draw in " + with + " of 600 offers, " + bare + " without it");
-        // Nothing to push while the offer has its board clear or card type to bring.
+        // Nothing to push while the offer has its board clear or card type to bring (the curve's fill, above, is a rule of its own).
         var minions = engine.Admission.PickPool("MAGE").Where(c => IsType(c, CardType.MINION)).Take(10).ToList();
         for (long seed = 1; seed <= 60; seed++)
-            Check(Cards(RunArchetypeTests.Offer(engine, "MAGE", minions, RunRewardKind.CardPick, seed)).SequenceEqual(Cards(RunArchetypeTests.Offer(without, "MAGE", minions, RunRewardKind.CardPick, seed))),
+            Check(Cards(RunArchetypeTests.Offer(unfilled, "MAGE", minions, RunRewardKind.CardPick, seed)).SequenceEqual(Cards(RunArchetypeTests.Offer(without, "MAGE", minions, RunRewardKind.CardPick, seed))),
                 "seed " + seed + ": the type mix is the one need of the offer");
         return "needs: draw in " + with + " of 600 offers to a deck with none, " + bare + " without the rule";
     }

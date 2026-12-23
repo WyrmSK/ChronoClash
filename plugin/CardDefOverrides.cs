@@ -341,10 +341,11 @@ internal static class CardDefOverrides
             CardDefOverride entry;
             // remix 8.8: a match entity that plays the plain card (a Twinspell's copy, a copy another effect made) shows no
             // affixes, though its card id has some: the table is per id, the engine's affixes are per entity.
-            if (building.Count > 0 && building[building.Count - 1] is Entity built && ClientBridge.PlaysPlainCard(built.GetEntityId())) return;
+            // The user (23/12): a boss's Hero Power holds none either, so Azari's changed rule never showed in a fight (ShowsOn).
+            bool plain = building.Count > 0 && building[building.Count - 1] is Entity built && ClientBridge.PlaysPlainCard(built.GetEntityId());
             if (building.Count > 0 && building[building.Count - 1] is Entity owner && owner.IsControlledByOpposingSidePlayer())
             {
-                if (!OpponentEntry(owner, __0, out entry)) return;
+                if (!OpponentEntry(owner, __0, out entry) || !CardDefOverrideRules.ShowsOn(entry, plain)) return;
                 if (Plated(entry, __0))
                 {
                     __result = AffixColors(CardDefOverrideRules.Text(entry, LocalNativeText.ClientLocale(), __result, KeywordName, plated: true));
@@ -354,7 +355,7 @@ internal static class CardDefOverrides
             // remix 8.16: the run's deck list beside an offer shows what the deck's copies hold (its own definition), maybe nothing.
             else if (DeckListEntry(__0, out entry))
             {
-                if (entry == null) return;
+                if (entry == null || !CardDefOverrideRules.ShowsOn(entry, plain)) return;
                 if (Plated(entry, __0))
                 {
                     __result = AffixColors(CardDefOverrideRules.Text(entry, LocalNativeText.ClientLocale(), __result, KeywordName, plated: true));
@@ -364,6 +365,7 @@ internal static class CardDefOverrides
             // remix 8.15: the player's entity in a match shows its own copy's affixes (Own); otherwise the table by card id.
             else if ((entry = Own(__0) ?? (written.TryGetValue(__0, out Written record) ? record.Entry : null)) != null)
             {
+                if (!CardDefOverrideRules.ShowsOn(entry, plain)) return;
                 // An actor that shows this card's affixes on plates (the run screens; from 8.12 a match's cards too) leaves
                 // their names out of its text.
                 if (Plated(entry, __0))

@@ -171,7 +171,8 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 })
             });
 
-            // Trading lets you see more of the deck.
+            // Whenever you Trade, the card drawn is one you Discover from the deck: RemixCardRules.DrawsForTrade runs this in place of the draw.
+            RemixCardRules.RegisterTradeDiscover();
             R.Card(64487, "SW_045", new Power());
 
             // Flightmaster Dungar: the longer the path, the bigger its landing.
@@ -243,13 +244,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 + p.Controller.HandZone.Count(c => c.Card.Class != CardClass.ROGUE && c.Card.Class != CardClass.NEUTRAL)) });
             R.Card(97404, "TTN_088", new Power { Aura = new AdaptiveCostEffect(p => RevealedSecrets(p.Controller).Length) });
 
-            // Kazakusan: a deck of Treasures, played here by random Legendaries.
-            R.Card(71684, "ONY_005", Cry((game, me, source, target) =>
-            {
-                if (!RemixIf.FourOtherDragons(source)) return;
-                Redeck(game, me, source, Remix2019.Pool(game, source, c => c.Rarity == Rarity.LEGENDARY
-                    && c.Type != CardType.HERO), 10, 2);
-            }), RemixKit.GlowsWhen(RemixIf.FourOtherDragons, Shows(OtherDragonsPlayed)));
+            RemixCrafts.Kazakusan(R, RemixIf.FourOtherDragons, RemixKit.GlowsWhen(RemixIf.FourOtherDragons, Shows(OtherDragonsPlayed)));
             R.Card(72495, "TSC_934", Cry((game, me, source, target) =>
             {
                 if (!SevenPirates(source)) return;
@@ -499,15 +494,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
             {
                 if (me.DeckCards.Count > 0) Hold(me, source, Pick(game, me.DeckCards));
             }));
-            R.Card(98520, "TTN_751", Cry((game, me, source, target) =>
-            {
-                if (!Forged(source)) return;
-                var pool = Remix2019.Pool(game, source, c => c.Type == CardType.WEAPON);
-                if (pool.Length == 0) return;
-                var weapon = (Weapon)Entity.FromCard(me, Pick(game, pool), creator: source);
-                weapon.AttackDamage += 2;
-                Equip(me, weapon);
-            }), RemixKit.GlowsWhen(Forged));
+            RemixCrafts.Ignis(R, Forged);
 
             // Your next healing effect turns into damage, whenever it comes: HealingRules.Heal spends the marker on the first
             // heal, as it does Ruby Sanctum's. Writing RestoreToDamage switched off an Auchenai Soulpriest's aura too.
@@ -672,35 +659,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 marker.Remove();
             }) });
 
-            // A custom 1-Cost Potion with two random effects.
-            R.Card(106374, "VAC_523", Cry((game, me, source, target) =>
-            {
-                var potion = Hold(me, source, Cards.FromId("VAC_523t"));
-                if (potion == null) return;
-                var parts = Some(game, new[] { 1, 2, 3, 4, 5, 6 }, 2).ToArray();
-                potion[GameTag.TAG_SCRIPT_DATA_NUM_1] = parts[0];
-                potion[GameTag.TAG_SCRIPT_DATA_NUM_2] = parts[1];
-            }));
-            R.Card(109439, "VAC_523t", Cry((game, me, source, target) =>
-            {
-                var potion = (IPlayable)source;
-                foreach (int part in new[] { potion[GameTag.TAG_SCRIPT_DATA_NUM_1], potion[GameTag.TAG_SCRIPT_DATA_NUM_2] })
-                    switch (part)
-                    {
-                        case 1:
-                            foreach (var foe in Alive(me.Opponent)) Damage(source, foe, 1, spell: true);
-                            break;
-                        case 2: Damage(source, me.Opponent.Hero, 3, spell: true); break;
-                        case 3: me.Hero.TakeHeal(potion, Math.Min(4, me.Hero.BaseHealth - me.Hero.Health)); break;
-                        case 4: Generic.Draw(me); break;
-                        case 5:
-                            foreach (var friend in Alive(me)) Buff(game, source, friend, 1, 1);
-                            break;
-                        case 6:
-                            foreach (var foe in Some(game, Alive(me.Opponent), 2).ToArray()) foe.IsFrozen = true;
-                            break;
-                    }
-            }));
+            RemixCrafts.Mixologist(R);
 
             // Two slices of bread make a sandwich of every minion in play.
             var tags = new[] { GameTag.TAG_SCRIPT_DATA_NUM_1, GameTag.TAG_SCRIPT_DATA_NUM_2,

@@ -112,7 +112,33 @@ internal static class KaraLoeBossesProof
         End(curator);
         var attacks = curator.Player1.Options().Where(t => t.PlayerTaskType == PlayerTaskType.MINION_ATTACK && t.Source?.Id == attacker.Id).ToList();
         Check(attacks.Count == 1 && attacks[0].Target?.Id == curator.Player2.Hero.Id, "Gallery Protection: the options agree");
-        Kill(curator, guard);
+        // A player's report: a minion with Rush can't attack his hero, so it goes past him to his minions, but not past a Taunt minion.
+        var rusher = (Minion)Entity.FromCard(curator.Player1, Cards.All.First(c => c.Type == CardType.MINION && c.Rush && !c.Taunt && c.Cost <= 3 && c.Implemented), zone: curator.Player1.HandZone);
+        Mana(curator);
+        Check(curator.Process(PlayCardTask.Any(curator.Player1, rusher)) && rusher.AttackableByRush, "a Rush minion is played: " + rusher.Card.Id);
+        int[] Rushes() => curator.Player1.Options().Where(t => t.PlayerTaskType == PlayerTaskType.MINION_ATTACK && t.Source?.Id == rusher.Id).Select(t => t.Target.Id).OrderBy(id => id).ToArray();
+        Check(Rushes().SequenceEqual(new[] { guard.Id }) && Rushes().SequenceEqual(rusher.ValidAttackTargets.Select(t => t.Id)), "Rush goes past a hero with Taunt to his minion");
+        guard.HasTaunt = false; var plain = guard; var wall = Summon(curator.Player2, Croc); wall.HasTaunt = true;
+        Check(Rushes().SequenceEqual(new[] { wall.Id }) && plain.Zone == curator.Player2.BoardZone, "but not past a Taunt minion");
+        Kill(curator, wall);
+        Check(curator.Process(MinionAttackTask.Any(curator.Player1, rusher, guard)), "and the attack goes through");
+        if (guard.Zone == curator.Player2.BoardZone) Kill(curator, guard);
+        // A player's report: with Kayn Sunfury his Taunt is ignored; once Kayn is gone it is back.
+        foreach (string kaynId in new[] { "BT_187", "CORE_BT_187" })
+        {
+            var prey = Summon(curator.Player2, Croc); var plainOne = Summon(curator.Player1, Yeti); plainOne.IsExhausted = false;
+            int[] Attacks() => curator.Player1.Options().Where(t => t.PlayerTaskType == PlayerTaskType.MINION_ATTACK && t.Source?.Id == plainOne.Id).Select(t => t.Target.Id).OrderBy(id => id).ToArray();
+            int[] hero = { curator.Player2.Hero.Id }, both = new[] { curator.Player2.Hero.Id, prey.Id }.OrderBy(id => id).ToArray();
+            Check(Attacks().SequenceEqual(hero), "without Kayn only his hero, " + kaynId);
+            Mana(curator); curator.Player1.BaseMana = 10; curator.Player1.UsedMana = 0;
+            var kayn = (Minion)Entity.FromCard(curator.Player1, Cards.FromId(kaynId), zone: curator.Player1.HandZone);
+            Check(curator.Process(PlayCardTask.Any(curator.Player1, kayn)) && Attacks().SequenceEqual(both), "with Kayn, anyone");
+            Check(curator.Process(MinionAttackTask.Any(curator.Player1, kayn, prey)), "Kayn attacks past his hero");
+            if (kayn.Zone == curator.Player1.BoardZone) Kill(curator, kayn);
+            if (prey.Zone != curator.Player2.BoardZone) prey = Summon(curator.Player2, Croc);
+            Check(Attacks().SequenceEqual(hero) && plainOne.ValidAttackTargets.Single() == curator.Player2.Hero, "Kayn dead: only his hero again");
+            Kill(curator, prey); Kill(curator, plainOne);
+        }
         End(curator);
         Mana(curator);
         Play(curator, curator.Player2, "KARA_07_03");

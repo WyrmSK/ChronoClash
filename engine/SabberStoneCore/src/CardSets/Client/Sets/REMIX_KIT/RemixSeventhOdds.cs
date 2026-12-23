@@ -280,55 +280,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 deck.Add(top, 0);
             }) });
 
-            // Kazakus, Golem Shaper: a Golem of a random size with two random parts.
-            var golems = new (int Dbf, string Id, string Parts)[]
-                { (63666, "BAR_079_m1", ""), (63667, "BAR_079_m2", "b"), (63668, "BAR_079_m3", "c") };
-            R.Card(62588, "BAR_079", Cry((game, me, source, target) =>
-            {
-                if (!RemixIf.NoFourCostInDeck(source)) return;
-                var golem = Pick(game, golems);
-                var made = Hold(me, source, Cards.FromId(golem.Id));
-                if (made == null) return;
-                var parts = Some(game, new[] { 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 }, 2);
-                made[GameTag.TAG_SCRIPT_DATA_NUM_1] = parts[0];
-                made[GameTag.TAG_SCRIPT_DATA_NUM_2] = parts[1];
-            }), RemixKit.GlowsWhen(RemixIf.NoFourCostInDeck));
-            foreach (var golem in golems)
-            {
-                var (dbf, id, size) = golem;
-                R.Card(dbf, id, Cry((game, me, source, target) =>
-                {
-                    if (!(source is Minion self)) return;
-                    int strength = size == "" ? 1 : size == "b" ? 2 : 3;
-                    foreach (int part in new[] { self[GameTag.TAG_SCRIPT_DATA_NUM_1], self[GameTag.TAG_SCRIPT_DATA_NUM_2] })
-                        switch (part)
-                        {
-                            case 4: GainRush(self); break;
-                            case 5: self.HasTaunt = true; break;
-                            case 6: self.HasDivineShield = true; break;
-                            case 7: self.HasLifeSteal = true; break;
-                            case 8: self[GameTag.STEALTH] = 1; break;
-                            case 9: self[GameTag.POISONOUS] = 1; break;
-                            case 10:
-                                foreach (var other in Mine(me).Where(m => m != self))
-                                    Buff(game, source, other, strength > 1 ? 2 : 1, strength > 1 ? 2 : 1);
-                                break;
-                            case 11: if (!me.BoardZone.IsFull) Generic.Copy(me, source, self, Zone.PLAY); break;
-                            case 12:
-                                foreach (var foe in strength == 3 ? Alive(me.Opponent)
-                                             : Some(game, Alive(me.Opponent), strength).ToArray()) foe.IsFrozen = true;
-                                break;
-                            case 13:
-                                foreach (var foe in strength == 3 ? Alive(me.Opponent)
-                                             : Some(game, Alive(me.Opponent), strength).ToArray()) Damage(source, foe, 3);
-                                break;
-                            case 14: self[GameTag.SPELLPOWER] = strength == 3 ? 4 : strength; break;
-                            case 15:
-                                for (int i = 0; i < (strength == 3 ? 4 : strength); i++) Generic.Draw(me);
-                                break;
-                        }
-                }));
-            }
+            RemixCrafts.Golems(R);
 
             // The Queensguard: cast three spells while holding it, then an Ancient Relic is yours.
             R.Card(72923, "TSC_641", Holding(new Power
@@ -486,17 +438,12 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 Pocket(game, me, source, ClassPool(game, source, me.HeroClass, Spell), Array.Empty<Card>());
             }));
 
-            // Zombeast: one Beast with another's stats stitched on.
-            R.Card(84274, "RLK_821", Cry((game, me, source, target) =>
-            {
-                var beasts = Remix2019.Pool(game, source, c => c.Type == CardType.MINION && c.IsRace(Race.BEAST) && c.Cost <= 5);
-                if (beasts.Length == 0) return;
-                var head = Hold(me, source, Pick(game, beasts)) as Minion;
-                if (head == null) return;
-                var body = Pick(game, beasts);
-                Buff(game, source, head, body.ATK, body.Health);
-                head.Cost = Math.Min(10, head.Cost + body.Cost);
-            }));
+            // Scourge Tamer: Deathstalker Rexxar's Zombeast, with his two choices.
+            CraftOffers Beasts(string half) => (game, me, source, picks) =>
+                Some(game, LegacyGenerationV1.Get(LegacyGenerationV1.Format(game.FormatType) + "/Beasts/" + half), 3);
+            R.Card(84274, "RLK_821", new Power { PowerTask = Craft("client/RLK_821/v1",
+                (game, me, source, picks) => Deliver(me, source, Card.CreateZombeastCard(picks[0], picks[1], false)),
+                Beasts("First"), Beasts("Second")) });
 
             // Career-minded treasures: one is taken, three go into the deck.
             var treasures = new (int Dbf, string Id, Act Play)[]

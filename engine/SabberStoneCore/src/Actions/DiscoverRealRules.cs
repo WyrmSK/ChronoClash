@@ -195,7 +195,7 @@ namespace SabberStoneCore.Actions
         internal static IPlayable[] Sample(Controller chooser, DiscoverEntitySource source, int count)
         {
             IEnumerable<IPlayable> pool = source switch {
-                DiscoverEntitySource.Deck => chooser.DeckZone,
+                DiscoverEntitySource.Deck => chooser.DeckZone.Where(p => p[GameTag.IS_USING_TRADE_OPTION] == 0),
                 DiscoverEntitySource.DeckMinions => chooser.DeckZone.Where(p => p is Minion),
                 DiscoverEntitySource.EnemyDeckMinions => chooser.Opponent.DeckZone.Where(p => p is Minion),
                 DiscoverEntitySource.EnemyDeck => chooser.Opponent.DeckZone,

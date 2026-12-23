@@ -9,8 +9,8 @@ release carries in --update (build.ps1 -MediaUpdate) what changed --since then: 
 
 Pictures, sounds and Microsoft's WebView2 libraries are not in the repository; they are read from an installation that has them. Only the
 files named here go in, and a missing one stops the build. The page comes from this checkout. The pictures cut from Hearthstone
-(juego-*.webp) are never in the repository; those the ChronoClash cards show go into the package (the user's decision, 22/12), and
-launcher/ART-NOTICE.txt says whose they are. The others stay out, with the project's own art in their place.
+(juego-*.webp) are never in the repository; those the page shows go into the package (the user's decision, 22/12), and
+launcher/ART-NOTICE.txt says whose they are.
 """
 import argparse
 import hashlib
@@ -21,11 +21,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-LAUNCHER = ["Microsoft.Web.WebView2.Core.dll", "Microsoft.Web.WebView2.WinForms.dll", "WebView2Loader.dll", "WebView2-LICENSE.txt", "WebView2-NOTICE.txt",
-            "arte-2.webp", "arte-3.webp", "arte-5.webp", "solo-1.webp", "solo-2.webp", "solo-3.webp", "logo-2.webp", "gigante-6.mp4"]
-# A picture from the game in the page's table, and the own one that takes its place.
-OWN = {"taller": "heroes", "muneco": "knight", "cristal": "goblin", "mapa": "demon", "patron": "fish", "murozond": "demon", "boom": "goblin",
-       "tinkmaster": "rat", "cho": "hearth", "biblioteca": "table", "bebidas": "stone"}
+LAUNCHER = ["Microsoft.Web.WebView2.Core.dll", "Microsoft.Web.WebView2.WinForms.dll", "WebView2Loader.dll", "WebView2-LICENSE.txt", "WebView2-NOTICE.txt", "logo-2.webp"]
 
 
 ART_NOTICE = """The files juego-*.webp in this folder are card art from Hearthstone, (c) Blizzard Entertainment, Inc.
@@ -42,17 +38,9 @@ def shown_pictures(page):
     return sorted({name for name in names if name.startswith("juego-")})
 
 
-def own_pictures(page, shown):
-    """The launcher page with every picture from the game that no ChronoClash card shows replaced by one of the project's."""
-    match = re.search(r"const PIC=(\{.*?\]\});", page)
-    if not match:
-        sys.exit("The page's picture table was not found")
-    table = json.loads(match.group(1))
-    for key, row in table.items():
-        if str(row[1]).startswith("juego-") and row[1] not in shown:
-            table[key] = table[OWN[key]]
-    page = page[:match.start(1)] + json.dumps(table) + page[match.end(1):]
-    if set(re.findall(r'"(juego-[a-z]+)"', page)) != set(shown):
+def checked(page, shown):
+    """The page, once every picture from the game it names is one of those that go into the package."""
+    if set(re.findall(r"[\"'](juego-[a-z]+)(?:\.webp)?[\"']", page)) != set(shown):
         sys.exit("The page names a picture from the game that is not in the package")
     return page
 
@@ -101,7 +89,7 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(args.source / name, target)
     (args.out / "launcher" / "ART-NOTICE.txt").write_text(ART_NOTICE, encoding="ascii", newline="\r\n")
-    (args.out / "launcher" / "index.html").write_text(own_pictures(page, shown), encoding="utf-8", newline="\n")
+    (args.out / "launcher" / "index.html").write_text(checked(page, shown), encoding="utf-8", newline="\n")
     (args.out / "launcher" / "install.html").write_text((REPO / "remix" / "launcher" / "install.html").read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
     print("%d files, %.1f MB" % (len(files) + 3, sum(path.stat().st_size for path in args.out.rglob("*") if path.is_file()) / 1e6))
     now = hashes(args.out)

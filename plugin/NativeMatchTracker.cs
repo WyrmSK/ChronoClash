@@ -117,11 +117,20 @@ internal static class NativeMatchTracker
 #if ENGINE_SOURCE
     // ChronoClash 0.1.2 (a player: "would be cool to see our deck before choosing to go to a shop or a lab"; the user: the deck tracker, no new
     // panel): on a Dungeon Run's map the same deck tracker lists the run's deck, down the left edge, where neither the encounter panel
-    // nor its Enter button is, and like in a match it stays under no condition but the T key's; only the run's own balloons, in the same corner, hide it.
+    // nor its Enter button is, and like in a match it stays under no condition but the T key's; only a balloon of the run
+    // that is really drawn over it hides it (the user, 23/12: it went for every one, though the companion stood clear of it).
     private static bool onRunMap;
     private static string mapDeck;
     private static float nextMapLook;
     private static string mapDrawn;
+    private static Rect mapPanel;
+    private static int mapPanelFrame = -10;
+
+    // Where the run map's deck list is drawn, in screen pixels (y up); empty while it is not.
+    internal static RunVisitLayout.Box MapPanel => Time.frameCount - mapPanelFrame > 2 ? default : MapPlace;
+
+    // And where it was last drawn, also while it is hidden.
+    private static RunVisitLayout.Box MapPlace => new RunVisitLayout.Box(mapPanel.x, Screen.height - mapPanel.yMax, mapPanel.width, mapPanel.height);
 
     internal static bool RunMapShown()
     {
@@ -135,7 +144,7 @@ internal static class NativeMatchTracker
         bool shown = settings.DeckTracker && RunMapShown();
         if (shown && mapDeck != null)
         {
-            onRunMap = !NativeRunBalloon.Shown;
+            onRunMap = !NativeRunBalloon.Over(MapPlace);
             if (Time.realtimeSinceStartup < nextMapLook) return true;
         }
         nextMapLook = Time.realtimeSinceStartup + .5f;
@@ -155,7 +164,7 @@ internal static class NativeMatchTracker
             view = DeckTrackerRows.Decklist(run.Deck, Describe);
             log.LogInfo("DECK_TRACKER run map " + view.Summary);
         }
-        onRunMap = !NativeRunBalloon.Shown;
+        onRunMap = !NativeRunBalloon.Over(MapPlace);
         return true;
     }
 
@@ -396,6 +405,7 @@ internal static class NativeMatchTracker
             handleRect = minimized || map ? Rect.zero : new Rect(x, panelTop, handleSize + pad * 2, handleSize + pad * 2);
             if (!minimized && !map) Grip(x + pad, panelTop + pad, handleSize);
 #if ENGINE_SOURCE
+            if (map) { mapPanel = panelArea; mapPanelFrame = Time.frameCount; }
             if (map && mapDrawn != mapDeck) { mapDrawn = mapDeck; log.LogInfo("DECK_TRACKER run map drawn at " + panelArea + " of " + width + "x" + height); }
 #endif
             panelShown = true; panelRect = panelArea; shownDefaultWidth = defaultWidth; shownDefaultHeight = defaultHeight;

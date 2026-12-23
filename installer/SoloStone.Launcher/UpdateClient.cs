@@ -44,7 +44,7 @@ namespace SoloStone
         }
         // The proxy answered 407: it wants a sign-in SoloStone never sends. One sentence for both shapes it
         // arrives in: a WebException from the transport, and the HttpReply WebHttp.Get returns for it.
-        public const string ProxySignInRequired="The system proxy refused the update check without a sign-in (407). Download the update from the SoloStone releases page, or exempt SoloStone in the proxy.";
+        public const string ProxySignInRequired="The system proxy refused the update check without a sign-in (407). Download the update from the "+PublicNames.Product+" releases page, or exempt "+PublicNames.Product+" in the proxy.";
     }
     public sealed class WebHttp : IHttp
     {
@@ -138,7 +138,7 @@ namespace SoloStone
         HttpReply Follow(Uri url,long max,Stream sink,CancellationToken cancel) {
             for(int hops=0;;hops++) {
                 cancel.ThrowIfCancellationRequested();
-                if(!Allowed(url)) throw new InvalidOperationException("Update download tried to use a host SoloStone does not trust.");
+                if(!Allowed(url)) throw new InvalidOperationException("Update download tried to use a host "+PublicNames.Product+" does not trust.");
                 HttpReply reply;
                 try { reply=http.Get(url,max,sink,cancel); }
                 catch(WebException) { cancel.ThrowIfCancellationRequested(); throw; }

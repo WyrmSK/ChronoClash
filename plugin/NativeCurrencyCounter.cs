@@ -470,6 +470,9 @@ internal static class NativeRunMapCounters
 {
     private static readonly System.Reflection.FieldInfo PlayField = AccessTools.Field(typeof(LettuceMapDisplay), "m_playButton");
     private static ScreenBox partyBox;
+    // Two opposite corners of VIEW PARTY's box, on the button itself: the map may still be sliding in when it is first seen.
+    private static Vector3 partyLow, partyHigh;
+    private static bool partyMeasured;
     private static GameObject partyButton;
     private static Transform partyParent;
     private static bool partyMissLogged;
@@ -479,6 +482,11 @@ internal static class NativeRunMapCounters
     private static float nextAt, nextFindAt;
     // What is seen of the map, as last measured (empty off the map).
     private static ScreenBox seen;
+    internal static ScreenBox SeenMap => seen;
+    // The map's camera, its Play button's layer and how near the counter stands, for what else is shown over the map (NativeRunMapPower).
+    internal static Camera View { get; private set; }
+    internal static int Layer { get; private set; }
+    internal static float Near { get; private set; }
 
     // Every frame while the run's map is up (NativeRunMapProbe.Tick).
     internal static void Tick()
@@ -510,6 +518,10 @@ internal static class NativeRunMapCounters
             // panels when they stand in front (8.18 at 3440x1440: placed at x=69 by the screen's edge, they were not seen).
             ScreenBox visible = Visible(view, out string from);
             seen = visible;
+            View = view;
+            Layer = play.gameObject.layer;
+            // Nearer than the Play button (half its distance, never nearer than twice the near plane): in front of the map.
+            Near = Math.Max(view.nearClipPlane * 2f, z * 0.5f);
             from += "; cameras of its layer: " + cameras;
             ScreenBox[] boxes = RunVisitLayout.MapCounters(visible, Screen.height);
             if (boxes.Length < 1) return;
@@ -517,8 +529,7 @@ internal static class NativeRunMapCounters
             ScreenBox party = PutAwayParty(view, play);
             ScreenBox want = party.Empty ? boxes[0] : RunVisitLayout.MapGoldOnParty(party);
             if (!party.Empty) from += "; in VIEW PARTY's place " + party;
-            // Nearer than the Play button (half its distance, never nearer than twice the near plane): in front of the map.
-            float near = Math.Max(view.nearClipPlane * 2f, z * 0.5f);
+            float near = Near;
             Show(ref gold, engine.Balance(run), play, view, want, near, visible, from, party);
         }
         catch (Exception error) { NativeCurrencyCounter.Log?.LogWarning(NativeCurrencyCounter.Tag + " map counters: " + error.Message); nextAt = Time.realtimeSinceStartup + 5f; }
@@ -527,7 +538,8 @@ internal static class NativeRunMapCounters
     private static readonly Dictionary<string, string> checkedAt = new Dictionary<string, string>(StringComparer.Ordinal);
 
     // VIEW PARTY off the map (again, if the client shows it again): its box measured the first time it is seen, then the
-    // button put away. Returns that box (empty while it has not been seen).
+    // button put away. Returns where that box is now (empty while it has not been seen): the button put away still moves with
+    // its bar, and a box kept from the middle of the map's slide left the gold over the first boss (the user, 23/12).
     // remix 8.48: 8.43 put away LettuceMapDisplay.m_teamPreviewVisualController ('MercenaryTeam'), which is the party panel
     // the button opens (it drew nothing: "box not usable none"), not the button; the button stayed and the gold stayed
     // bottom-left. The button has no field of its own: it is the clickable part around the label that reads the client's
@@ -554,8 +566,16 @@ internal static class NativeRunMapCounters
                 Camera own = NativeRunScreenKit.CameraOf(partyButton.transform) ?? view;
                 Rect hit = NativeRematchUI.ScreenRect(own, partyButton);
                 ScreenBox box = NativeRunScreenKit.Of(hit.width > 0 ? hit : NativeRunScreenKit.Drawn(own, partyButton));
-                bool sane = !box.Empty && !RunVisitLayout.Absurd(box, Screen.width, Screen.height) && box.W < Screen.width * 0.4f && box.H < Screen.height * 0.25f;
+                bool sane = SaneParty(box);
                 if (sane) partyBox = box;
+                if (!box.Empty)
+                {
+                    Transform button = partyButton.transform;
+                    float depth = own.WorldToScreenPoint(button.position).z;
+                    partyLow = button.InverseTransformPoint(own.ScreenToWorldPoint(new Vector3(box.X, box.Y, depth)));
+                    partyHigh = button.InverseTransformPoint(own.ScreenToWorldPoint(new Vector3(box.X + box.W, box.Y + box.H, depth)));
+                    partyMeasured = true;
+                }
                 ScreenBox parentBox = partyParent == null ? default : NativeRunScreenKit.Of(NativeRunScreenKit.Drawn(own, partyParent.gameObject));
                 NativeCurrencyCounter.Log?.LogInfo(NativeCurrencyCounter.Tag + " map: VIEW PARTY found: '" + Path(partyButton.transform) + "' (" + how + "), "
                     + (sane ? "box " + box : "box not usable " + box) + ", its parent '" + (partyParent == null ? "none" : partyParent.name) + "' " + parentBox);
@@ -567,8 +587,18 @@ internal static class NativeRunMapCounters
             }
         }
         catch (Exception error) { NativeCurrencyCounter.Log?.LogWarning(NativeCurrencyCounter.Tag + " map: VIEW PARTY not put away: " + error.Message); }
+        if (partyMeasured && partyButton != null)
+        {
+            Camera own = NativeRunScreenKit.CameraOf(partyButton.transform) ?? view;
+            Vector3 low = own.WorldToScreenPoint(partyButton.transform.TransformPoint(partyLow)), high = own.WorldToScreenPoint(partyButton.transform.TransformPoint(partyHigh));
+            var now = new ScreenBox(Math.Min(low.x, high.x), Math.Min(low.y, high.y), Math.Abs(high.x - low.x), Math.Abs(high.y - low.y));
+            if (SaneParty(now)) partyBox = now;
+        }
         return partyBox;
     }
+
+    private static bool SaneParty(ScreenBox box) => !box.Empty && !RunVisitLayout.Absurd(box, Screen.width, Screen.height)
+        && box.W < Screen.width * 0.4f && box.H < Screen.height * 0.25f;
 
     // The label that reads VIEW PARTY under the map display (else anywhere loaded), and its button: the nearest parent with a
     // click (a PegUIElement, the widgets' Clickable, or a collider), never one that holds Play or the map display.
@@ -685,6 +715,7 @@ internal static class NativeRunMapCounters
     // a layer the overlay's camera does not draw goes to the balloon's own. The holder goes with the balloon.
     internal static string Place(Component quote, float full)
     {
+        Balloon = default;
         if (quote == null) return "none to place";
         Transform it = quote.transform;
         Vector3 small = it.localScale;
@@ -711,12 +742,16 @@ internal static class NativeRunMapCounters
             it.SetParent(holder.transform, false);
             it.localPosition = Vector3.zero;
             quote.gameObject.AddComponent<BalloonHolder>().Holder = holder;
+            Balloon = NativeRunScreenKit.Of(NativeRunScreenKit.Drawn(view, quote.gameObject));
             return "of " + got + " x" + fit.Scale.ToString("0.##", System.Globalization.CultureInfo.InvariantCulture) + " placed at "
-                + NativeRunScreenKit.Of(NativeRunScreenKit.Drawn(view, quote.gameObject)) + " in " + (onMap ? "the seen map " : "the screen ") + room + ", " + view.name + ", " + moved + " parts to its layer";
+                + Balloon + " in " + (onMap ? "the seen map " : "the screen ") + room + ", " + view.name + ", " + moved + " parts to its layer";
         }
         catch (Exception error) { return "not placed: " + error.Message; }
         finally { if (it != null) it.localScale = small; }
     }
+
+    // Where the last balloon was put, in screen pixels; empty when it could not be measured.
+    internal static ScreenBox Balloon { get; private set; }
 
     private sealed class BalloonHolder : MonoBehaviour
     {
@@ -764,8 +799,9 @@ internal static class NativeRunMapCounters
     // The map scene is gone (its objects with it, ours too).
     internal static void Forget()
     {
-        display = null; gold = null;
+        display = null; gold = null; View = null;
         partyBox = default; seen = default;
+        partyMeasured = false;
         partyButton = null; partyParent = null; partyMissLogged = false; mapSince = -1f;
         checkedAt.Clear();
     }

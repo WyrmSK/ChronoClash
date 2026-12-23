@@ -413,9 +413,13 @@ public sealed class RunBossPower
 // gives one card it helps ("value") or the whole deck ("base"); its score is that over the deck, plus "own" when it is one of the boss's
 // own relics, plus "powerValue" when the boss's Hero Power reads as "power". The highest scores win, ties by the rows' order, with at
 // most "loudMax" of the "loud" rows (they fire effects during play) and one of treasureSustain. The same deck always takes the same.
+// The user, 23/12 (the late bosses need more): "extra" is how many more a boss takes on top of those, by round, from the "extra" rows
+// (they press the player), best score first and at most "extraLoudMax" loud ones in all, unless nothing else suits its deck. "extraOnly": a row only for that; it starts at
+// "fromRound". "notWith": never added beside one of these; "extraNot": nor to a boss whose Hero Power reads so (it gives the same).
 public sealed class RunBossTreasureFit
 {
     public IReadOnlyList<KeyValuePair<int, int>> Total = new KeyValuePair<int, int>[0];
+    public IReadOnlyList<KeyValuePair<int, int>> Extra = new KeyValuePair<int, int>[0], ExtraLoudMax = new KeyValuePair<int, int>[0];
     public int LoudMax = 1, Own;
     public IReadOnlyList<Row> Rows = new Row[0];
 
@@ -423,13 +427,14 @@ public sealed class RunBossTreasureFit
     {
         public string Id;
         public RunCardMatch Match;
-        public bool Neutral, Loud, OwnOnly;
-        public int Value, Base, Min, PowerValue;
-        public Regex Power, PowerNot;
+        public IReadOnlyList<string> NotWith = new string[0];
+        public bool Neutral, Legendary, Loud, OwnOnly, Extra, ExtraOnly;
+        public int Value, Base, Min, PowerValue, FromRound;
+        public Regex Power, PowerNot, ExtraNot;
     }
 
-    private static readonly string[] Keys = { "about", "total", "loudMax", "own", "rows" };
-    private static readonly string[] RowKeys = { "id", "name", "match", "neutral", "loud", "ownOnly", "value", "base", "min", "power", "powerValue", "powerNot" };
+    private static readonly string[] Keys = { "about", "total", "loudMax", "extra", "extraLoudMax", "own", "rows" };
+    private static readonly string[] RowKeys = { "id", "name", "match", "neutral", "legendary", "loud", "ownOnly", "extra", "extraOnly", "fromRound", "notWith", "extraNot", "value", "base", "min", "power", "powerValue", "powerNot" };
 
     internal static RunBossTreasureFit Parse(IDictionary<string, object> block, int rounds)
     {
@@ -448,6 +453,9 @@ public sealed class RunBossTreasureFit
             var read = new Row {
                 Id = id, Match = row.ContainsKey("match") ? RunCardMatch.Parse(row["match"], what + "." + id) : null,
                 Neutral = NpcWorldJson.Boolean(row, "neutral", false), Loud = NpcWorldJson.Boolean(row, "loud", false), OwnOnly = NpcWorldJson.Boolean(row, "ownOnly", false),
+                Legendary = NpcWorldJson.Boolean(row, "legendary", false), ExtraOnly = NpcWorldJson.Boolean(row, "extraOnly", false),
+                Extra = NpcWorldJson.Boolean(row, "extra", false) || NpcWorldJson.Boolean(row, "extraOnly", false), NotWith = NpcWorldJson.Strings(row, "notWith"),
+                FromRound = row.ContainsKey("fromRound") ? RunRemixOptions.Int(row, "fromRound", 1, rounds, what + "." + id) : 1, ExtraNot = Pattern("extraNot"),
                 Value = Number("value"), Base = Number("base"), Min = Number("min"), PowerValue = Number("powerValue"), Power = Pattern("power"), PowerNot = Pattern("powerNot"),
             };
             if (read.Value > 0 && read.Match == null) throw new InvalidDataException(what + "." + id + ": \"value\" needs the cards of \"match\"");
@@ -456,6 +464,7 @@ public sealed class RunBossTreasureFit
         }
         return new RunBossTreasureFit {
             Total = RunSchedule.Parse(block, "total", "cards", 0, 10, rounds, what + ".total"), Rows = rows,
+            Extra = RunSchedule.Parse(block, "extra", "cards", 0, 10, rounds, what + ".extra"), ExtraLoudMax = RunSchedule.Parse(block, "extraLoudMax", "cards", 0, 10, rounds, what + ".extraLoudMax"),
             LoudMax = block.ContainsKey("loudMax") ? RunRemixOptions.Int(block, "loudMax", 0, 10, what) : 1,
             Own = block.ContainsKey("own") ? RunRemixOptions.Int(block, "own", 0, 100, what) : 0,
         };
@@ -474,7 +483,7 @@ public sealed class RunBossTreasureFit
         var taken = new List<string>();
         int loud = 0;
         bool sustain = false;
-        foreach (var x in scored)
+        foreach (var x in scored.Where(x => !x.Row.ExtraOnly))
         {
             if (taken.Count == count) break;
             if (x.Row.Loud && loud == LoudMax || sustain && power.TreasureSustain.Contains(x.Row.Id)) continue;
@@ -482,17 +491,34 @@ public sealed class RunBossTreasureFit
             sustain |= power.TreasureSustain.Contains(x.Row.Id);
             taken.Add(x.Row.Id);
         }
+        count = taken.Count + RunSchedule.At(Extra, round);
+        int extraLoud = RunSchedule.At(ExtraLoudMax, round);
+        string hero = HeroText(admission, boss);
+        var extras = scored.Where(x => x.Row.Extra && round >= x.Row.FromRound).ToList();
+        foreach (var (x, past) in extras.Select(x => (x, false)).Concat(extras.Select(x => (x, true))))
+        {
+            if (taken.Count >= count) break;
+            if (taken.Contains(x.Row.Id) || !past && x.Row.Loud && loud >= extraLoud || sustain && power.TreasureSustain.Contains(x.Row.Id)
+                || x.Row.NotWith.Any(taken.Contains) || x.Row.ExtraNot != null && x.Row.ExtraNot.IsMatch(hero)) continue;
+            if (x.Row.Loud) loud++;
+            sustain |= power.TreasureSustain.Contains(x.Row.Id);
+            taken.Add(x.Row.Id);
+        }
         return taken;
     }
+
+    private static string HeroText(RunAdmission admission, RunBoss boss) =>
+        boss.HeroPower == null ? "" : Regex.Replace(admission.AffixCards?.TextOf(boss.HeroPower) ?? "", "<[^>]*>|[\\[\\]$#@_]", " ");
 
     // Hundredths of "value" per card of the deck; 0: the relic does nothing for this boss.
     internal int Score(Row row, RunDefinition definition, RunAdmission admission, RunBoss boss, IReadOnlyList<string> deck, IReadOnlyList<string> own)
     {
         IRunAffixCards cards = admission.AffixCards;
-        string hero = boss.HeroPower == null ? "" : Regex.Replace(cards?.TextOf(boss.HeroPower) ?? "", "<[^>]*>|[\\[\\]$#@_]", " ");
+        string hero = HeroText(admission, boss);
         if (row.PowerNot != null && row.PowerNot.IsMatch(hero)) return 0;
         int helped = row.Match == null ? 0 : deck.Count(c => row.Match.Matches(definition.Remix.Archetypes ?? NoArchetypes, cards, c, null, null)
-            && (!row.Neutral || (cards as IRunCardClasses)?.ClassOf(c) == "NEUTRAL"));
+            && (!row.Neutral || (cards as IRunCardClasses)?.ClassOf(c) == "NEUTRAL")
+            && (!row.Legendary || (cards as IRunCardRarity)?.RarityOf(c) == "LEGENDARY"));
         if (row.Match != null && helped < Math.Max(1, row.Min)) return 0;
         return row.Base * 100 + row.Value * 100 * helped / deck.Count + (row.Power != null && row.Power.IsMatch(hero) ? row.PowerValue * 100 : 0)
             + (own != null && own.Contains(row.Id) ? Own * 100 : 0);

@@ -207,6 +207,9 @@ public static class BotDriver
         // The game's own legal moves, before the native filter: the search root keeps to these (FairBotState.RestrictRoot),
         // and a move the client cannot show still ends in the fallback below.
         var legal = tasks;
+#if ENGINE_SOURCE
+        tasks = SabberStoneCore.Actions.EchoLoopRules.ForBot(bot, tasks);
+#endif
         if (nativeActionEnabled != null) tasks = tasks.Where(nativeActionEnabled).ToList();
         FairBotState state = null;
         try

@@ -43,7 +43,13 @@ internal static class DungeonRunFinalsProof
         var prey = Summon(azari.Player1, "EX1_298");
         var beside = Summon(azari.Player2, "EX1_298");
         int Hurt() => azari.Player1.Hero.Damage + prey.Damage;
+        azari.PowerHistory.Last.Clear();
         Use(azari);
+        // The user (23/12): the damage showed nothing carrying it. A Shadow Bolt flies from him to the one it hits, and ends before what follows.
+        var bolts = azari.PowerHistory.Last.OfType<SabberStoneCore.Kettle.PowerHistorySubSpellStart>().ToArray();
+        Check(bolts.Length == 1 && bolts[0].SpellPrefabGuid.StartsWith("ShadowBolt_FX:") && bolts[0].Source == azari.Player2.Hero.Id
+            && bolts[0].Targets.SequenceEqual(new[] { prey.Damage > 0 ? prey.Id : azari.Player1.Hero.Id })
+            && azari.PowerHistory.Last.OfType<SabberStoneCore.Kettle.PowerHistorySubSpellEnd>().Count() == 1, "Devour: a Shadow Bolt at the one it hits (" + bolts.Length + ")");
         Check(azari.Player2.DeckZone.Count == own - 1 && azari.Player1.DeckZone.Count == deck, "Devour: his own top card, never the player's");
         Check(cost > 0 && Hurt() == cost && beside.Damage == 0 && azari.Player2.Hero.Damage == 0, "Devour: its Cost to one enemy (" + Hurt() + " of " + cost + ")");
         while (azari.Player2.DeckZone.Count > 0) azari.Player2.SetasideZone.Add(azari.Player2.DeckZone.Remove(azari.Player2.DeckZone[0]));
