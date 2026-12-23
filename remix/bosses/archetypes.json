@@ -2121,8 +2121,8 @@
    "relics": ["LOOTA_818"],
    "extra": true,
    "plan": "Pirate's Mark: cada hechizo que lanza se lanza otra vez, sobre el mismo objetivo. Arranca con el santuario dormido: despierta al empezar su tercer turno, y si muere vuelve igual a los 3 turnos suyos. Mazo curado: Arsenal pirata, Siempre con un arma en la mano, y piratas que la afilan.",
-   "core": [{"id": "AT_029", "count": 2}, {"id": "ICC_850", "count": 2}, {"id": "AT_070", "count": 1}, {"id": "NEW1_024", "count": 1}, {"id": "TRL_126", "count": 1}, {"id": "TRL_071", "count": 2}, {"id": "NX2_006", "count": 2}, {"id": "OG_267", "count": 2}, {"id": "CS2_077", "count": 2}, {"id": "LOOT_033", "count": 2}, {"id": "OG_161", "count": 1}, {"id": "BRM_008", "count": 1}],
-   "rest": [{"id": "GIL_902", "count": 2}, {"id": "DAL_416", "count": 1}, {"id": "TRL_124", "count": 2}, {"id": "DAL_366", "count": 1}, {"id": "CFM_651", "count": 1}, {"id": "TSC_932", "count": 2}, {"id": "TSC_085", "count": 2}]
+   "core": [{"id": "DED_006", "count": 1}, {"id": "TOY_511", "count": 1}, {"id": "AT_029", "count": 2}, {"id": "ICC_850", "count": 2}, {"id": "AT_070", "count": 1}, {"id": "NEW1_024", "count": 1}, {"id": "TRL_126", "count": 1}, {"id": "TRL_071", "count": 2}, {"id": "NX2_006", "count": 2}, {"id": "OG_267", "count": 2}, {"id": "CS2_077", "count": 2}, {"id": "LOOT_033", "count": 2}, {"id": "OG_161", "count": 1}, {"id": "BRM_008", "count": 1}],
+   "rest": [{"id": "CORE_NEW1_027", "count": 2}, {"id": "TRL_124", "count": 2}, {"id": "CFM_651", "count": 1}, {"id": "TSC_932", "count": 2}, {"id": "TSC_085", "count": 2}]
   },
   {
    "id": "ragnaros-the-firelord",
@@ -2131,9 +2131,9 @@
    "rounds": [8],
    "relics": ["GILA_805", "LOOTA_846"],
    "extra": true,
-   "plan": "Un elemental por turno: cada uno despierta al siguiente (Gyreworm, Steam Surger, Blazecaller) y DIE, INSECT! pega 8 al azar cada turno. Mesa con Provocar y fuego que limpia.",
-   "core": [{"id": "DMF_062", "count": 2}, {"id": "UNG_021", "count": 2}, {"id": "UNG_070", "count": 2}, {"id": "CORE_UNG_084", "count": 2}, {"id": "CORE_CS2_029", "count": 2}, {"id": "GIL_645", "count": 2}, {"id": "UNG_816", "count": 2}, {"id": "UNG_847", "count": 2}],
-   "rest": [{"id": "UNG_018", "count": 2}, {"id": "CORE_UNG_809", "count": 2}, {"id": "LOOT_117", "count": 2}, {"id": "DMF_100", "count": 2}, {"id": "CORE_UNG_928", "count": 2}, {"id": "DAL_548", "count": 1}, {"id": "DMF_101", "count": 1}, {"id": "DMF_190", "count": 1}, {"id": "LOE_002", "count": 1}]
+   "plan": "Un elemental por turno: cada uno despierta al siguiente (Gyreworm, Bonfire Elemental, Blazecaller) y DIE, INSECT! pega 8 al azar cada turno. Mesa con Provocar y fuego que limpia, y arriba los grandes: Ragnaros, Baron Geddon, Animated Avalanche y Therazane.",
+   "core": [{"id": "DMF_062", "count": 2}, {"id": "EX1_298", "count": 1}, {"id": "YOD_007", "count": 1}, {"id": "DEEP_036", "count": 1}, {"id": "EX1_249", "count": 1}, {"id": "UNG_070", "count": 2}, {"id": "CORE_UNG_084", "count": 2}, {"id": "CORE_CS2_029", "count": 2}, {"id": "GIL_645", "count": 2}, {"id": "UNG_816", "count": 2}, {"id": "UNG_847", "count": 2}],
+   "rest": [{"id": "UNG_018", "count": 1}, {"id": "CORE_UNG_809", "count": 2}, {"id": "LOOT_117", "count": 2}, {"id": "DMF_100", "count": 2}, {"id": "CORE_UNG_928", "count": 2}, {"id": "DAL_548", "count": 1}, {"id": "DMF_101", "count": 1}, {"id": "DMF_190", "count": 1}]
   },
   {
    "id": "the-lich-king",

@@ -49,26 +49,27 @@ internal static class RunRouteChecks
         const string relative = "data/runs/loot-v1.json";
         var definition = RunDefinition.Parse(File.ReadAllText(Path.Combine(RepoRoot.Find(relative), relative)));
         var engine = new RunEngine(RunAdmission.Evaluate(definition, _ => true, _ => true, null, RunAffixCards.Engine));
-        (long Gold, long Dust, int Packs, int Receipts, int Xp) Paid(bool off)
+        (long Gold, long Dust, int Packs, int Receipts, int Xp) Paid(bool off, bool gold = false)
         {
-            LocalProfile.RunRewardsOff = off;
+            LocalProfile.RunRewardsOff = off; LocalProfile.RunGoldOnly = gold;
             try
             {
-                using var profile = new LocalProfile(Path.Combine(root, "run-route-" + off + ".xml"));
-                long gold = profile.Gold, dust = profile.DustBalance; int packs = profile.UnopenedPacks;
+                using var profile = new LocalProfile(Path.Combine(root, "run-route-" + off + gold + ".xml"));
+                long before = profile.Gold, dust = profile.DustBalance; int packs = profile.UnopenedPacks;
                 var state = profile.StartRun(engine, "MAGE", "HERO_08", 5);
                 while (state.Offer != null) state = RunPicks.Pick(profile, engine, 0);
                 state = profile.ResolveRunFight(engine, profile.BeginRunFight(engine).Id, RunFightResult.Won, out RunFightXp xp);
                 while (state.Offer != null) state = RunPicks.Pick(profile, engine, 0);
                 int gained = xp.ClassXpAfter - xp.ClassXpBefore;
                 profile.RetireRun(engine);
-                return (profile.Gold - gold, profile.DustBalance - dust, profile.UnopenedPacks - packs, profile.UnshownRunRewards(definition).Count, gained);
+                return (profile.Gold - before, profile.DustBalance - dust, profile.UnopenedPacks - packs, profile.UnshownRunRewards(definition).Count, gained);
             }
-            finally { LocalProfile.RunRewardsOff = false; }
+            finally { LocalProfile.RunRewardsOff = LocalProfile.RunGoldOnly = false; }
         }
         var full = Paid(false);
         Check(full.Receipts == 1 && full.Xp > 0 && full.Gold + full.Dust + full.Packs > 0, "the full game pays a run: " + full);
         Check(Paid(true) == (0L, 0L, 0, 0, 0), "the standalone game pays nothing");
+        Check(Paid(true, gold: true) == ((long)LocalProfile.RunFightGold, 0L, 0, 1, 0), "with a home screen and its shop it pays gold for each fight won, and nothing else");
         Console.WriteLine("PASS run route: first screen, ways out, standalone without rewards");
     }
 }

@@ -55,7 +55,7 @@ internal static class NativeModesMenu
     // The box's fourth slot shows the Modes face, pressable, instead of the empty plate (home screen setup, while enabled).
     internal static void ShowModesButton(Box box)
     {
-        if (!Enabled || box == null || box.m_GameModesButton == null) return;
+        if (!Enabled || NativeHomeUI.RunHome || box == null || box.m_GameModesButton == null) return;
         AccessTools.Method(typeof(Box), "ShowGameModesButton").Invoke(box, null);
         BoxMenuButton button = box.m_GameModesButton;
         box.SetBoxButtonInteractions(true, button, true);
@@ -76,6 +76,7 @@ internal static class NativeModesMenu
 
     internal static void Open()
     {
+        if (NativeRunRoute.HomeMenu) { log?.LogInfo("MODES not shown: the home screen"); NativeUIProbe.Navigate(SceneMgr.Mode.HUB); return; }
         // remix 9.4: the standalone game has no Modes screen: whatever leads to it leads to the run.
         if (NativeRunRoute.Standalone) { log?.LogInfo("MODES not shown (standalone): the run opens"); NativeRunModes.Open(); return; }
         log?.LogInfo("MODES open: " + string.Join(", ", Shown.Select(entry => entry.Name)));

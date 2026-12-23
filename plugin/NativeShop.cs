@@ -97,7 +97,7 @@ internal sealed class NativeShopPurchase
     {
         var map = new Dictionary<long, LocalShopProduct>();
         var offered = new List<LocalShopProduct>();
-        foreach (var product in LocalShop.Default.Products.Where(p => !p.verify && !LocalShop.Default.Withheld(p)))
+        foreach (var product in LocalShop.Default.Products.Where(p => !p.verify && !LocalShop.Default.Withheld(p) && LocalShop.Sells(p)))
         {
             try {
                 NativeItemId(product);
@@ -509,7 +509,11 @@ internal static class NativeShopLayout
 internal static class NativeShopTabs
 {
     internal const string Cards = "cards", Decks1 = "decks_1", Decks2 = "decks_2", Classic = "classic", Cosmetics = "cosmetics";
-    internal static readonly string[] Ids = { Cards, Decks1, Decks2, Classic, Cosmetics };
+    // The run's shop (LocalShop.RunShop): hero skins by class, six and five as the decks are, since a category holds six sub-tabs.
+    internal const string Skins1 = "skins_1", Skins2 = "skins_2";
+    internal static readonly string[] Ids = { Cards, Decks1, Decks2, Classic, Skins1, Skins2, Cosmetics };
+    internal static string SkinTab(string deckTab) => deckTab == Decks1 ? Skins1 : Skins2;
+    internal static string SkinId(string deckId) => "skins_" + deckId.Substring("deck_".Length);
     internal static readonly (string Tab, string Id, string Hero, string Label)[] DeckClasses = {
         (Decks1, "deck_deathknight", "HERO_11", "Death Knight"),
         (Decks1, "deck_demonhunter", "HERO_10", "Demon Hunter"),
@@ -524,11 +528,12 @@ internal static class NativeShopTabs
         (Decks2, "deck_warrior", "HERO_01", "Warrior")
     };
     internal static readonly string[] SubTabs = new[] { "packs" }.Concat(DeckClasses.Select(c => c.Id))
-        .Concat(new[] { "classic_decks", "hero_skins", "card_backs", "coin_list", "pet_list", "board_list", "theme_list" }).ToArray();
+        .Concat(new[] { "classic_decks", "hero_skins", "card_backs", "coin_list", "pet_list", "board_list", "theme_list" })
+        .Concat(DeckClasses.Select(c => SkinId(c.Id))).ToArray();
     internal static readonly HashSet<string> KitBadgeTabs = new HashSet<string> { Decks1, Decks2, Classic }; // #57: category badges only
     // Five distinct framed atlas glyphs (live 2026-10-29: loaded non-atlas icons lose the frame). Cards: Hearthstone
     // swirl. Decks I: Battlegrounds glyph. Decks II: Runestones glyph. Classic: crossed weapons (Modes). Cosmetics: star (Featured).
-    internal static string Icon(string tab) => tab == Cards ? "hs" : tab == Decks1 ? "bg" : tab == Decks2 ? "rs" : tab == Classic ? "other" : "featured";
+    internal static string Icon(string tab) => tab == Cards ? "hs" : tab == Decks1 || tab == Skins1 ? "bg" : tab == Decks2 || tab == Skins2 ? "rs" : tab == Classic ? "other" : "featured";
     // The category the shop opens on: the first one with products (BuildSections omits empty ones). deckHeroes: heroes of
     // the offered Standard decks and recipes; without them a deck offer is assumed to fill Decks I.
     internal static string OpenTab(IEnumerable<string> kinds, IEnumerable<string> deckHeroes = null, bool hasClassicDeck = false)
@@ -544,6 +549,7 @@ internal static class NativeShopTabs
             if (hasClassicDeck) return Classic;
             return Decks2;
         }
+        if (LocalShop.RunShop && present.Contains("HeroSkin")) return Skins1;
         return present.Overlaps(new[] { "HeroSkin", "CardBack", "Coin", "Pet", "Board", "HubTheme" }) ? Cosmetics : Cards;
     }
 }
@@ -1675,12 +1681,13 @@ internal static class NativeShop
     {
         if (seeded) return;
         bool needSeed;
-        try { needSeed = !NativeShopPurchase.Products.Any(p => p.Kind == "Pack") || NativeShopPurchase.Products.Any(p => !NativeEntryValid(p)); }
+        try { needSeed = !NativeShopPurchase.Products.Any(p => LocalShop.RunShop || p.Kind == "Pack") || NativeShopPurchase.Products.Any(p => !NativeEntryValid(p)); }
         catch (Exception) { needSeed = true; }
         if (needSeed) NativeShopPurchase.Seed(NativeEntryValid, Refuse);
     }
     private static string EvaluatePackPrerequisite()
     {
+        if (LocalShop.RunShop) return NativeShopPurchase.Products.Count != 0 ? null : "no usable offers available"; // It sells no packs.
         bool anyPack = false;
         foreach (var product in NativeShopPurchase.Products.Where(p => p.Kind == "Pack"))
         {
@@ -1830,12 +1837,13 @@ internal static class NativeShop
         Items = new List<Network.BundleItem> { new Network.BundleItem {
             ItemType = ItemType(product), ProductData = NativeShopPurchase.NativeItemId(product), Quantity = 1, BaseQuantity = 1 } }
     };
+    private static string Game => LocalShop.RunShop ? "ChronoClash" : "SoloStone";
     internal static string Description(LocalShopProduct product, int price) => (product.Kind == "Pack"
         ? "One local " + product.PackType + " pack."
         : product.Kind == "Recipe" ? (product.Format == LocalProfile.ClassicFormat ? "Recipe only — cards not included; build this Classic deck in Collection." : "Recipe only — cards not included; build it in the deck builder.")
         : product.Kind == "Deck" ? (product.Format == LocalProfile.ClassicFormat ? "Recipe plus missing Classic cards and a saved, ready-to-play Classic deck." : "Recipe plus missing cards (Core cards not yet unlocked included) and a saved, ready-to-play deck.")
-        : product.Kind == "HubTheme" ? (product.HubTheme == LocalHubCosmetics.RandomTheme ? "Random owned main menu theme, rolled at each start of SoloStone."
-            : "Main menu theme: " + Sentence(product.Description) + " Click to equip; shown from the next start of SoloStone.")
+        : product.Kind == "HubTheme" ? (product.HubTheme == LocalHubCosmetics.RandomTheme ? "Random owned main menu theme, rolled at each start of " + Game + "."
+            : "Main menu theme: " + Sentence(product.Description) + " Click to equip; shown from the next start of " + Game + ".")
         : product.Kind == "Board" ? (product.Board == LocalHubCosmetics.RandomBoard ? "Random owned game board, picked for each match."
             : "Game board: " + Sentence(product.Description) + " Click to equip; used from your next match.")
         : product.Kind == "Pet" ? (product.Pet == null ? "No pet in your matches. Click to unequip." : Sentence(product.Description) + " Includes its starting form. Finish matches of at least four turns without conceding for 100 pet XP. Forms unlock at 750, 2,750 and 6,750 total XP. Buying equips it for your next match.")
@@ -1937,11 +1945,21 @@ internal static class NativeShop
                 NativeShopDecks.ShopOrder(shopRecipes.Where(r => r.IsClassic && r.Tag == group.Item1))
                     .SelectMany(r => offered.Where(p => p.RecipeId == r.Id && (p.Kind == "Deck" || p.Kind == "Recipe")
                         && !NativeShopDecks.PageVariant(p))));
+        Action<string> skins = hero => section("local-skins-" + hero.ToLowerInvariant(), NativeStrings.ClassName(NativeShopTabs.DeckClasses.Single(c => c.Hero == hero).Label),
+            "standardsingle", offered.Where(p => p.Kind == "HeroSkin" && p.Class == hero));
+        if (LocalShop.RunShop)
+            foreach (var part in new[] { Tuple.Create(NativeShopTabs.Decks1, "Hero Skins I"), Tuple.Create(NativeShopTabs.Decks2, "Hero Skins II") }) {
+                string id = NativeShopTabs.SkinTab(part.Item1);
+                category(id, part.Item2, NativeShopTabs.Icon(id));
+                foreach (var hero in NativeShopTabs.DeckClasses.Where(c => c.Tab == part.Item1)) {
+                    begin(NativeShopTabs.SkinId(hero.Id), NativeStrings.ClassName(hero.Label));
+                    skins(hero.Hero);
+                }
+            }
         // Cosmetics: hero skins, card backs, coins, pets, game boards, main-menu themes (exact 6 sub-tabs).
         category(NativeShopTabs.Cosmetics, "Cosmetics", NativeShopTabs.Icon(NativeShopTabs.Cosmetics));
         begin("hero_skins", "Hero Skins");
-        foreach (var hero in NativeShopTabs.DeckClasses)
-            section("local-skins-" + hero.Hero.ToLowerInvariant(), NativeStrings.ClassName(hero.Label), "standardsingle", offered.Where(p => p.Kind == "HeroSkin" && p.Class == hero.Hero));
+        if (!LocalShop.RunShop) foreach (var hero in NativeShopTabs.DeckClasses) skins(hero.Hero);
         begin("card_backs", NativeStrings.Get("GLUE_COLLECTION_MANAGER_CARD_BACKS_TITLE", "Card Backs"));
         section("local-card-backs", NativeStrings.Get("GLUE_COLLECTION_MANAGER_CARD_BACKS_TITLE", "Card Backs"), "standardsingle", offered.Where(p => p.Kind == "CardBack"));
         begin("coin_list", NativeStrings.Get("GLUE_COLLECTION_MANAGER_COINS_TITLE", "Coins"));

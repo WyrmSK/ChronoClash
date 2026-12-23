@@ -74,7 +74,7 @@ Estado: **sí** = implementado en esta rama; **ya** = ya estaba; **no** = no se 
 |---|---|---|---|---|
 | LOOTA_800 | Potion of Vitality | Vida inicial doble | ya | fácil |
 | LOOTA_801 | Crystal Gem | Un cristal de maná extra al empezar | ya | fácil |
-| LOOTA_802 | Justicar's Ring | Poder mejorado y a (1) | ya | media |
+| LOOTA_802 | Justicar's Ring | El poder cuesta (1) menos | ya | media |
 | LOOTA_803 | Scepter of Summoning | Esbirros de 5+ cuestan (5) | ya | fácil |
 | LOOTA_804 | Small Backpacks | Roba 2 al empezar | ya | fácil |
 | LOOTA_818 | Grommash's Armguards | Armas cuestan (1) | ya | fácil |

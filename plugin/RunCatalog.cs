@@ -30,7 +30,9 @@ internal static class RunCatalog
         var definitions = new List<RunDefinition>();
         var saveKeys = new HashSet<int>();
         var scenarios = new HashSet<int>();
-        foreach (string name in assembly.GetManifestResourceNames().Where(n => n.StartsWith(Prefix, StringComparison.Ordinal)).OrderBy(n => n, StringComparer.Ordinal))
+        var names = assembly.GetManifestResourceNames().Where(n => n.StartsWith(Prefix, StringComparison.Ordinal)).OrderBy(n => n, StringComparer.Ordinal).ToList();
+        if (!names.Any(n => n.StartsWith(Prefix + RemixMode.Balance + "-", StringComparison.Ordinal))) RemixMode.Balanced = false;
+        foreach (string name in names.Where(n => !n.StartsWith(Prefix + RemixMode.Unused + "-", StringComparison.Ordinal)))
         {
             using (Stream stream = assembly.GetManifestResourceStream(name))
             using (var reader = new StreamReader(stream))

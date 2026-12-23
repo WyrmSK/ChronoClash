@@ -1,6 +1,9 @@
 using System;
 using SabberStoneCore.Enchants;
+using SabberStoneCore.Enums;
 using SabberStoneCore.Model;
+using SabberStoneCore.Tasks;
+using SabberStoneCore.Tasks.SimpleTasks;
 
 namespace SabberStoneCore.CardSets.Client.Sets
 {
@@ -14,6 +17,10 @@ namespace SabberStoneCore.CardSets.Client.Sets
         // A collectible card with the behaviour given here.
         internal void Card(int dbfId, string id, Power power, Action<Card> more = null) => _register(dbfId, id, card =>
         {
+            // A Battlecry that asks waits as a decision play: a doubled one asks again after the first answer (Battle Totem),
+            // and what happens after the play waits for the last one.
+            if (card.Type != CardType.SPELL && power?.PowerTask is SuspendableTask battlecry)
+                power.PowerTask = new DecisionBattlecryTask(battlecry);
             card.Power = power;
             card.Implemented = true;
             card.ExcludeFromLegacyRandomPools = true;

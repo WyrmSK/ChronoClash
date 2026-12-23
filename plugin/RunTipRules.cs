@@ -35,5 +35,11 @@ internal static class RunTipRules
     /// <summary>The first tip not told yet whose moment is on, or null. `now` is not asked about one already told.</summary>
     internal static string Due(string seen, Func<string, bool> now) => All.Select(t => t.Key).FirstOrDefault(id => !Seen(seen, id) && now(id));
 
-    internal static string Text(string id) => All.First(t => t.Key == id).Value;
+    // What Balance tells otherwise: its elites give no relic of their own, and its lab crafts nothing.
+    internal static readonly IReadOnlyDictionary<string, string> Balanced = new Dictionary<string, string> {
+        { EliteWon, "You beat an elite! They always pay an active relic. When the fight gives a passive one too, it's a Legendary." },
+        { Lab, "Duplicate as much as your gold allows. But you can only disenchant one card per visit!" },
+    };
+
+    internal static string Text(string id) => RemixMode.Balanced && Balanced.TryGetValue(id, out string own) ? own : All.First(t => t.Key == id).Value;
 }

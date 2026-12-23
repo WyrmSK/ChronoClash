@@ -58,6 +58,8 @@ public sealed class RunBossPower
     // hold a treasure ("treasureMinRound", boss-power.json "minRound"); before it, the treasure is not in the boss's pool. Only
     // the bosses' draw (TakeTreasures) reads it, never the player's relic offers.
     public IReadOnlyDictionary<string, int> TreasureMinRound = new Dictionary<string, int>();
+    // Balance: every relic a boss carries, the ones its own deck gains most from (RunBossTreasureFit); null: the draw above.
+    public RunBossTreasureFit Fit;
     // remix 8.37: which card a trade takes (RunBossPlan); null: the trades as before.
     public RunBossPlan Plan;
     public RunBossCurveFix CurveFix;
@@ -71,7 +73,7 @@ public sealed class RunBossPower
 
     private const long ShapeDraw = 0x53484150, HandDraw = 0x48414E44, TreasureDraw = 0x54524553;
     private static readonly string[] Keys = { "about", "hand", "comeback", "treasures", "treasureWithheld", "curveFix", "tags", "manaSpread", "noHandDiscount", "refill",
-        "treasurePrefer", "finalTreasures", "plan", "treasureSustain", "treasureSwarm", "treasureMinRound" };
+        "treasurePrefer", "finalTreasures", "plan", "treasureSustain", "treasureSwarm", "treasureMinRound", "treasureFit" };
     private const long HandAffixDraw = 0x48414658;
 
     public int HandAt(int round) => RunSchedule.At(Hand, round);
@@ -129,6 +131,7 @@ public sealed class RunBossPower
             FinalTreasures = row.ContainsKey("finalTreasures") ? RunRemixOptions.Int(row, "finalTreasures", 0, 10, "bossPower") : 0,
         };
         if (row.TryGetValue("plan", out object plan) && plan != null) power.Plan = RunBossPlan.Parse(NpcWorldJson.Object(plan));
+        if (row.TryGetValue("treasureFit", out object fit) && fit != null) power.Fit = RunBossTreasureFit.Parse(NpcWorldJson.Object(fit), rounds);
         if (row.TryGetValue("treasureMinRound", out object minRound) && minRound != null)
         {
             var block = NpcWorldJson.Object(minRound);
@@ -367,6 +370,7 @@ public sealed class RunBossPower
     public List<string> TakeTreasures(RunDefinition definition, RunAdmission admission, RunBoss boss, IEnumerable<string> exclude, int round, long seed,
         bool final = false, IReadOnlyList<string> deck = null)
     {
+        if (Fit != null) return Fit.Take(this, definition, admission, boss, round, deck ?? boss?.Deck);
         int count = TreasuresAt(round) + (final ? FinalTreasures : 0);
         if (count == 0 || boss == null) return new List<string>();
         var excluded = new HashSet<string>(exclude ?? new string[0], StringComparer.Ordinal);
@@ -402,6 +406,99 @@ public sealed class RunBossPower
         if (SwarmTags.Count == 0 || archetypes == null || deck == null || deck.Count == 0) return false;
         return archetypes.Profile(deck, admission.AffixCards).Active.Any(SwarmTags.Contains);
     }
+}
+
+// "bossPower.treasureFit" (Balance, the user 22/12: fewer relics, and each boss the ones that make its own deck stronger, never a
+// draw): from a round on, how many relics a boss carries in all ("total"), its own relics among them. Each row is a relic with what it
+// gives one card it helps ("value") or the whole deck ("base"); its score is that over the deck, plus "own" when it is one of the boss's
+// own relics, plus "powerValue" when the boss's Hero Power reads as "power". The highest scores win, ties by the rows' order, with at
+// most "loudMax" of the "loud" rows (they fire effects during play) and one of treasureSustain. The same deck always takes the same.
+public sealed class RunBossTreasureFit
+{
+    public IReadOnlyList<KeyValuePair<int, int>> Total = new KeyValuePair<int, int>[0];
+    public int LoudMax = 1, Own;
+    public IReadOnlyList<Row> Rows = new Row[0];
+
+    public sealed class Row
+    {
+        public string Id;
+        public RunCardMatch Match;
+        public bool Neutral, Loud, OwnOnly;
+        public int Value, Base, Min, PowerValue;
+        public Regex Power, PowerNot;
+    }
+
+    private static readonly string[] Keys = { "about", "total", "loudMax", "own", "rows" };
+    private static readonly string[] RowKeys = { "id", "name", "match", "neutral", "loud", "ownOnly", "value", "base", "min", "power", "powerValue", "powerNot" };
+
+    internal static RunBossTreasureFit Parse(IDictionary<string, object> block, int rounds)
+    {
+        const string what = "bossPower.treasureFit";
+        string unknown = block.Keys.FirstOrDefault(k => !Keys.Contains(k));
+        if (unknown != null) throw new InvalidDataException(what + ": unknown key \"" + unknown + "\"");
+        var rows = new List<Row>();
+        foreach (object item in NpcWorldJson.List(block, "rows"))
+        {
+            var row = NpcWorldJson.Object(item);
+            string bad = row.Keys.FirstOrDefault(k => !RowKeys.Contains(k));
+            if (bad != null) throw new InvalidDataException(what + ".rows: unknown key \"" + bad + "\"");
+            string id = NpcWorldJson.Text(row, "id");
+            int Number(string key) => row.ContainsKey(key) ? RunRemixOptions.Int(row, key, 0, 100, what + "." + id) : 0;
+            Regex Pattern(string key) => row.ContainsKey(key) ? new Regex(NpcWorldJson.Text(row, key), RegexOptions.IgnoreCase | RegexOptions.CultureInvariant) : null;
+            var read = new Row {
+                Id = id, Match = row.ContainsKey("match") ? RunCardMatch.Parse(row["match"], what + "." + id) : null,
+                Neutral = NpcWorldJson.Boolean(row, "neutral", false), Loud = NpcWorldJson.Boolean(row, "loud", false), OwnOnly = NpcWorldJson.Boolean(row, "ownOnly", false),
+                Value = Number("value"), Base = Number("base"), Min = Number("min"), PowerValue = Number("powerValue"), Power = Pattern("power"), PowerNot = Pattern("powerNot"),
+            };
+            if (read.Value > 0 && read.Match == null) throw new InvalidDataException(what + "." + id + ": \"value\" needs the cards of \"match\"");
+            if (rows.Any(r => r.Id == id)) throw new InvalidDataException(what + ": " + id + " is listed twice");
+            rows.Add(read);
+        }
+        return new RunBossTreasureFit {
+            Total = RunSchedule.Parse(block, "total", "cards", 0, 10, rounds, what + ".total"), Rows = rows,
+            LoudMax = block.ContainsKey("loudMax") ? RunRemixOptions.Int(block, "loudMax", 0, 10, what) : 1,
+            Own = block.ContainsKey("own") ? RunRemixOptions.Int(block, "own", 0, 100, what) : 0,
+        };
+    }
+
+    public List<string> Take(RunBossPower power, RunDefinition definition, RunAdmission admission, RunBoss boss, int round, IReadOnlyList<string> deck)
+    {
+        int count = RunSchedule.At(Total, round);
+        if (count == 0 || boss == null || deck == null || deck.Count == 0) return new List<string>();
+        definition.Remix.BossRelics.TryGetValue(boss.Id, out var own);
+        bool swarm = power.IsSwarm(definition, admission, deck), loops = RunDeathrattleLoops.HasLoop(deck);
+        var scored = Rows.Where(r => admission.CanPlay(r.Id) && (!r.OwnOnly || own != null && own.Contains(r.Id))
+                && !(swarm && power.SwarmWithheld.Contains(r.Id)) && !(loops && RunDeathrattleLoops.Doublers.Contains(r.Id)))
+            .Select(r => new { Row = r, Score = Score(r, definition, admission, boss, deck, own) })
+            .Where(x => x.Score > 0).OrderByDescending(x => x.Score).ToList();
+        var taken = new List<string>();
+        int loud = 0;
+        bool sustain = false;
+        foreach (var x in scored)
+        {
+            if (taken.Count == count) break;
+            if (x.Row.Loud && loud == LoudMax || sustain && power.TreasureSustain.Contains(x.Row.Id)) continue;
+            if (x.Row.Loud) loud++;
+            sustain |= power.TreasureSustain.Contains(x.Row.Id);
+            taken.Add(x.Row.Id);
+        }
+        return taken;
+    }
+
+    // Hundredths of "value" per card of the deck; 0: the relic does nothing for this boss.
+    internal int Score(Row row, RunDefinition definition, RunAdmission admission, RunBoss boss, IReadOnlyList<string> deck, IReadOnlyList<string> own)
+    {
+        IRunAffixCards cards = admission.AffixCards;
+        string hero = boss.HeroPower == null ? "" : Regex.Replace(cards?.TextOf(boss.HeroPower) ?? "", "<[^>]*>|[\\[\\]$#@_]", " ");
+        if (row.PowerNot != null && row.PowerNot.IsMatch(hero)) return 0;
+        int helped = row.Match == null ? 0 : deck.Count(c => row.Match.Matches(definition.Remix.Archetypes ?? NoArchetypes, cards, c, null, null)
+            && (!row.Neutral || (cards as IRunCardClasses)?.ClassOf(c) == "NEUTRAL"));
+        if (row.Match != null && helped < Math.Max(1, row.Min)) return 0;
+        return row.Base * 100 + row.Value * 100 * helped / deck.Count + (row.Power != null && row.Power.IsMatch(hero) ? row.PowerValue * 100 : 0)
+            + (own != null && own.Contains(row.Id) ? Own * 100 : 0);
+    }
+
+    private static readonly RunArchetypes NoArchetypes = new RunArchetypes();
 }
 
 // "bossPower.refill": from FromRound on, a boss holding Hand cards or fewer after its draw draws Cards more (RunBossPower).

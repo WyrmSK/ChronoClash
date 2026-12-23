@@ -136,7 +136,7 @@ namespace SoloStone
                 LaunchGrant.Write(reports,run,grant,facts.Version);
                 var start=new ProcessStartInfo(Path.Combine(record.Client,"Hearthstone.exe")) {
                     UseShellExecute=false, WorkingDirectory=record.Client,
-                    Arguments="-launch -force-d3d11 -uid "+ClientIdentity.GameUid+" -hs-native-ui-run "+run
+                    Arguments="-launch -force-d3d11 -uid "+ClientIdentity.GameUid+" -hs-native-ui-run "+run+Settings.ModeArgument(record.Root)
                         +" -hs-installer-root "+FirewallPlan.Quote(record.Root)
                         +(previous==null?"":" -hs-profile-previous-run "+previous+" -hs-profile-relaunch-token "+token)
                         +" -logFile "+FirewallPlan.Quote(Path.Combine(reports,"Unity.log"))

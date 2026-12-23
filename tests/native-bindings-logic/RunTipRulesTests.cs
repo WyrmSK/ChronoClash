@@ -19,6 +19,15 @@ internal static class RunTipRulesTests
         Check(RunTipRules.Due("elite-won", id => id == RunTipRules.EliteAhead) == RunTipRules.EliteAhead, "one id is not part of another");
         Check(RunTipRules.Due("lab", id => id == RunTipRules.Lab ? throw new Exception("asked about a told one") : false) == null, "a told one is not asked about");
         Check(RunTipRules.All.All(t => t.Value.Length <= 120 && !t.Value.Contains("Chrono Action")) && RunTipRules.Text(RunTipRules.EliteWon).Contains("Legendary relic and an active relic"), "short texts");
+        Check(RemixMode.Asked(new[] { "Hearthstone.exe", "-launch", "-chronoclash-mode", "balance" }) && !RemixMode.Asked(new[] { "Hearthstone.exe", "-launch" })
+            && !RemixMode.Asked(new[] { "-chronoclash-mode" }) && !RemixMode.Asked(new[] { "-chronoclash-mode", "other" }) && !RemixMode.Asked(null), "the normal mode unless the launcher asks for Balance");
+        try
+        {
+            RemixMode.Balanced = true;
+            Check(RemixMode.Definition == "balance" && RunTipRules.Balanced.Values.All(t => t.Length <= 120) && RunTipRules.Text(RunTipRules.EliteWon).Contains("always pay an active relic")
+                && !RunTipRules.Text(RunTipRules.Lab).Contains("Craft") && RunTipRules.Text(RunTipRules.Defeat).StartsWith("Don't give up"), "Balance's own tips");
+        }
+        finally { RemixMode.Balanced = false; }
         // remix 9.21 (the user: the companion's balloon did not show on the map; at 3440x1440 the corner is behind the box's frame):
         // the companions' and reinforcements' balloon and the innkeeper's tips go inside what is seen of the map, and only on it.
         string tips = File.ReadAllText(Path.Combine(root, "plugin", "NativeRunTips.cs"));

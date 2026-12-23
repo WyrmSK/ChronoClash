@@ -105,6 +105,15 @@ internal static class RunMapScreenTests
             && RunMapScreen.Play(RunMapKind.Enhanced, "esES") == "" && RunMapScreen.Header(RunMapKind.Enhanced, "esES") == "Élite" && RunMapScreen.Header(RunMapKind.Enhanced, "enUS") == "Elite"
             && RunMapScreen.Body(RunMapKind.Enhanced, "esES").Contains("reliquia legendaria") && RunMapScreen.Body(RunMapKind.Enhanced, "enUS").Contains("Legendary and an active relic"),
             "the enhanced boss is a gameplay node with the elite coin, and its tooltip says it pays a legendary and an active relic (9.16)");
+        try
+        {
+            RemixMode.Balanced = true;
+            foreach (string locale in new[] { "esES", "enUS" })
+                Check(RunMapScreen.Body(RunMapKind.Enhanced, locale).Length <= 60 && RunMapScreen.Body(RunMapKind.Lab, locale).Length <= 60
+                    && !RunMapScreen.Body(RunMapKind.Lab, locale).Contains("Craft") && !RunMapScreen.Body(RunMapKind.Lab, locale).Contains("Fabric"), "Balance: short texts, and its lab crafts nothing");
+            Check(RunMapScreen.Body(RunMapKind.Enhanced, "enUS").Contains("active relic; its relics are Legendary"), "Balance: an elite pays an active relic, and its relics are Legendary");
+        }
+        finally { RemixMode.Balanced = false; }
         Check(RunMapScreen.RouteTypeOffset > 50 && map.Contains("bool fights = RunMapKinds.IsFight(kind);"), "the route types stay clear of the kinds to come; a fight's coin shows its boss, whatever fight kind it is");
         CoinPortraits(root, kinds, probe, map);
         string ui = File.ReadAllText(Path.Combine(root, "plugin", "NativeRunRemixUI.cs"));

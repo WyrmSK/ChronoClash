@@ -1539,6 +1539,7 @@ internal static partial class NativeUIProbe
     {
         if (NativeRewardUI.BlocksHome || NativeAchievements.Active || NativeProfileSelector.BlocksHome) return false;
         if (!AtHome()) return true;
+        if (NativeHomeUI.RunHome) return false;
         __instance.FireButtonPressEvent(Box.ButtonType.OPEN_PACKS); return false;
     }
     private static bool AtHome() => active && ready && SceneMgr.IsInitialized() && SceneMgr.Get().GetMode() == SceneMgr.Mode.HUB;
@@ -1590,6 +1591,12 @@ internal static partial class NativeUIProbe
             : button == Box.ButtonType.GAME_MODES && NativeModesMenu.Enabled ? NativeHomeControl.Modes
             : NativeHomeControl.Unsupported;
         NativeMenuTarget route = NativeMenuFlow.HomeRoute(control);
+        // ChronoClash's home screen: Play is the run; the packs, Arena and Modes are not on it.
+        if (NativeHomeUI.RunHome && route != NativeMenuTarget.Collection && route != NativeMenuTarget.LocalShop)
+        {
+            if (route == NativeMenuTarget.Picker) NativeRunModes.Open();
+            return;
+        }
         if (route == NativeMenuTarget.Picker) Navigate(SceneMgr.Mode.TOURNAMENT);
         else if (route == NativeMenuTarget.Collection)
         {
@@ -1633,7 +1640,7 @@ internal static partial class NativeUIProbe
         if (!AtHome() || __instance == null) return;
         __instance.DisableAllButtons();
         __instance.SetBoxButtonInteractions(true, __instance.m_PlayButton, true);
-        __instance.SetBoxButtonInteractions(NativeArena.HomeEntryAvailable, __instance.m_ArenaButton, true);
+        __instance.SetBoxButtonInteractions(NativeArena.HomeEntryAvailable && !NativeHomeUI.RunHome, __instance.m_ArenaButton, true);
         __instance.SetButtonEnabled(true, __instance.m_OpenPacksButton);
         __instance.SetButtonEnabled(true, __instance.m_CollectionButton);
         NativeModesMenu.ShowModesButton(__instance);

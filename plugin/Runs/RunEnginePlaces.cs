@@ -254,22 +254,42 @@ public sealed partial class RunEngine
         var shown = only == null && !again ? new List<string>() : state.Remix.Shop.Items.Where(i => i.Tab == RunShopTab.Library).Select(i => i.Card).ToList();
         var byRarity = LibraryCards(state).Where(card => !shown.Contains(card)).ToLookup(card => RunLabOptions.RarityKey(RarityOf(card)), StringComparer.Ordinal);
         var pages = LibraryPages(state, profile, random);
+        // Balance: the mixed counter draws from every rarity at once, a page at a time.
+        if (library.Mixed > 0 && only == null)
+        {
+            var left = byRarity.SelectMany(g => g).ToList();
+            while (items.Count < library.Mixed)
+            {
+                int count = Math.Min(RunShopPages.PerPage, library.Mixed - items.Count);
+                var page = pages != null ? pages(left, count) : Pushes(profile) ? Pushed(profile, left, count, (cards, n) => Take(cards, n, random, Leaning(profile)), (cards, n) => LibraryDraw(cards, n, random))
+                    : LibraryDraw(left, count, random);
+                if (page.Count == 0) break;
+                foreach (string card in page) items.Add(LibraryItem(state, library, card, round, random));
+                left.RemoveAll(page.Contains);
+            }
+            return items;
+        }
         foreach (string rarity in RunLabOptions.Rarities.Where(r => only == null || r == only))
         {
             List<string> Spread(List<string> cards, int count) => LibraryDraw(cards, count, random);
             var pool = byRarity[rarity].ToList();
             var drawn = pages != null ? pages(pool, library.PerRarity) : Pushes(profile) ? Pushed(profile, pool, library.PerRarity, (cards, count) => Take(cards, count, random, Leaning(profile)), Spread)
                 : Spread(pool, library.PerRarity);
-            foreach (string card in drawn)
-            {
-                var item = new RunShopItem { Tab = RunShopTab.Library, Choice = RunPlaceChoices.Card, Card = card };
-                item.Affixes.AddRange(NewAffixes(state, card, library.Affixes, round, random));
-                item.Price = library.RarityPrice(rarity) + TierPrice(card, item.Affixes);
-                items.Add(item);
-            }
+            foreach (string card in drawn) items.Add(LibraryItem(state, library, card, round, random));
         }
         return items;
     }
+
+    private RunShopItem LibraryItem(RunState state, RunLibraryOptions library, string card, int round, Random random)
+    {
+        var item = new RunShopItem { Tab = RunShopTab.Library, Choice = RunPlaceChoices.Card, Card = card };
+        item.Affixes.AddRange(NewAffixes(state, card, library.Affixes, round, random));
+        item.Price = library.RarityPrice(RunLabOptions.RarityKey(RarityOf(card))) + TierPrice(card, item.Affixes);
+        return item;
+    }
+
+    // Whether the library's counter mixes the rarities (no page nor button per rarity).
+    public bool LibraryMixed => Definition.Remix.Places.Library?.Mixed > 0;
 
     // ---- The tavern.
 
@@ -421,7 +441,7 @@ public sealed partial class RunEngine
             case RunPlaceChoices.Card:
                 // A new copy with its affixes (a card of another class is the black market's: the run plays it all the same).
                 if (!Admission.CanPlay(item.Card)) throw new InvalidOperationException("Place card refused: " + item.Card);
-                RunCopies.Add(state, item.Card, NewCopyAffixes(state, item.Card, RunShopPages.Pack(item.Affixes)));
+                AddCard(state, item.Card, NewCopyAffixes(state, item.Card, RunShopPages.Pack(item.Affixes)));
                 break;
             case RunPlaceChoices.Relic:
                 state.Passives.Add(item.Card);
@@ -440,7 +460,7 @@ public sealed partial class RunEngine
                 if (item.Target == RunEventChoices.Double) state.Remix.Earn(RunCurrency.Gold, item.Price * 2);
                 else if (item.Target == RunEventChoices.Prize)
                 {
-                    if (item.Affix != null && Admission.CanPlay(item.Affix) && MayAddCopy(state, item.Affix)) RunCopies.Add(state, item.Affix);
+                    if (item.Affix != null && Admission.CanPlay(item.Affix) && MayAddCopy(state, item.Affix)) AddCard(state, item.Affix);
                     else report?.Invoke("RUN_TAVERN the bet's card cannot join the deck: " + item.Affix);
                 }
                 else if (item.Target == RunEventChoices.Golden && !GoldenCardsOff && item.Affix != null && state.Deck.Contains(item.Affix)) RunCopies.Gild(state, item.Affix);
@@ -449,7 +469,7 @@ public sealed partial class RunEngine
             {
                 // The deck card (a plain copy first) becomes the new one; the new copy takes the old one's affixes it can hold.
                 RunCopy old = RunCopies.Remove(state, item.Target) ?? throw new InvalidOperationException("No " + item.Target + " in the deck.");
-                RunCopies.Add(state, item.Card, NewCopyAffixes(state, item.Card, RunShopPages.Pack(old.Affixes)));
+                AddCard(state, item.Card, NewCopyAffixes(state, item.Card, RunShopPages.Pack(old.Affixes)));
                 break;
             }
             case RunPlaceChoices.Blessing:

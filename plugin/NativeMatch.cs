@@ -5985,6 +5985,13 @@ public sealed class NativeMatch
         int sourceId = segment.Sub?.Start.SourceEntityId is > 0 ? segment.Sub.Start.SourceEntityId : start.Source;
         if (segment.Sub == null && (int)start.Type != (int)BlockType.POWER && (int)start.Type != (int)BlockType.TRIGGER
             || !wireEntities.TryGetValue(sourceId, out var source) || source.CardType is 1 or 2) return null;
+        // 0.1.3 (a player: Abyssal Curse leaves a tiny portrait on the board): an effect that sends new cards to a hand shrinks what it is
+        // given and moves it to where they start. Only a card this segment creates may be named for it, never another one the block
+        // touched (a hero's counter, its Armor).
+        bool handSpawn = segment.Sub != null ? SabberStoneCore.Presentation.AuthoredSubSpells.IsHandSpawn(segment.Sub.Start.SpellPrefabGuid)
+            : SabberStoneCore.Presentation.AuthoredSubSpells.StartsHandSpawn(string.IsNullOrEmpty(start.EffectCardId) ? source.Card : start.EffectCardId,
+                (BlockType)(int)start.Type, start.SubOption, start.EffectIndex);
+        var made = handSpawn ? (segment.Sub?.Tasks ?? segment.Tasks).Where(t => t.HasFullEntity).Select(t => t.FullEntity.Entity).ToHashSet() : null;
         bool Typed(int id) => wireEntities.TryGetValue(id, out var entity) && entity.CardType is not (0 or 1 or 2 or 6)
             && entity.Zone != (int)EngineZone.REMOVEDFROMGAME
             && (segment.Sub == null || !retiring.Contains(id));
@@ -6012,9 +6019,10 @@ public sealed class NativeMatch
             if (id == sourceId || !seen.Add(id) || !wireEntities.TryGetValue(id, out var target)
                 || segment.Sub == null && target.Zone == (int)EngineZone.SETASIDE || target.CardType is 1 or 2 or 6) continue;
             if (target.CardType == 0) untyped = true;
-            else if (Typed(id)) typed.Add(id);
+            else if (Typed(id) && made?.Contains(id) != false) typed.Add(id);
         }
         // Spawn-to-hand FX can animate this anchor itself. Invent one only for proven no-INVALID-exit impacts.
+        if (typed.Count == 0 && handSpawn) return null;
         if (typed.Count == 0 && !RequiresTypedImpactTarget(start, source.Card, segment.Sub?.Start)) return null;
         var safe = typed.Count > 0 ? typed : Typed(sourceId) ? new List<int> { sourceId }
             : Typed(source.Attached) ? new List<int> { source.Attached } : new List<int>();

@@ -1046,7 +1046,7 @@
      "count": 2
     },
     {
-     "id": "GIL_902",
+     "id": "CORE_NEW1_027",
      "count": 2
     },
     {
@@ -1066,10 +1066,6 @@
      "count": 1
     },
     {
-     "id": "DAL_416",
-     "count": 1
-    },
-    {
      "id": "OG_267",
      "count": 2
     },
@@ -1086,7 +1082,7 @@
      "count": 1
     },
     {
-     "id": "DAL_366",
+     "id": "TOY_511",
      "count": 1
     },
     {
@@ -1102,6 +1098,10 @@
      "count": 1
     },
     {
+     "id": "DED_006",
+     "count": 1
+    },
+    {
      "id": "TRL_126",
      "count": 1
     }
@@ -1109,6 +1109,14 @@
    "curated": true,
    "archetype": "rogue-armas",
    "core": [
+    {
+     "id": "DED_006",
+     "count": 1
+    },
+    {
+     "id": "TOY_511",
+     "count": 1
+    },
     {
      "id": "AT_029",
      "count": 2

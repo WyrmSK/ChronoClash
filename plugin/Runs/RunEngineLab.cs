@@ -108,6 +108,9 @@ public sealed partial class RunEngine
         return tab == RunShopTab.Duplicate ? -1 : 0;
     }
 
+    // Whether the lab crafts at all (Balance: "perRarity" 0 leaves disenchanting and duplicating).
+    public bool LabCrafts => LabRules.PerRarity > 0;
+
     public string LabBlocked(RunState state, RunShopTab tab)
     {
         if (!RunShopTabs.IsLab(tab) || state?.Remix.Shop == null || !state.Remix.Shop.Lab || ShopEntries(state, tab).Count > 0) return null;
@@ -127,6 +130,12 @@ public sealed partial class RunEngine
         var old = shop.Items.Where(i => i.Tab == tab).ToList();
         List<RunShopItem> fresh = tab == RunShopTab.Library ? LibraryStock(state, Draw(state, PlaceDraw), again: true)
             : LabStock(state, LabRules, Draw(state, ShopDraw), null, old.Select(i => i.Card).ToList());
+        if (tab == RunShopTab.Library && LibraryMixed)
+        {
+            if (fresh.Count > 0) { shop.Items.RemoveAll(old.Contains); shop.Items.AddRange(fresh); }
+            shop.Page = 0;
+            return new RunOffer { Kind = RunRewardKind.Shop, Options = Options(state, ShopPage(state)) };
+        }
         ILookup<string, RunShopItem> ByRarity(List<RunShopItem> items) => items.ToLookup(i => RunLabOptions.RarityKey(RarityOf(i.Card)), StringComparer.Ordinal);
         ILookup<string, RunShopItem> were = ByRarity(old), are = ByRarity(fresh);
         int at = shop.Items.IndexOf(old[0]);
@@ -146,7 +155,7 @@ public sealed partial class RunEngine
             case RunShopTab.Craft:
                 // A card pick: the crafted card joins the deck with the affixes its offer showed.
                 if (!Admission.CanPlay(entry.Card)) throw new InvalidOperationException("Lab card refused: " + entry.Card);
-                RunCopies.Add(state, entry.Card, NewCopyAffixes(state, entry.Card, RunShopPages.Pack(entry.Item.Affixes)));
+                AddCard(state, entry.Card, NewCopyAffixes(state, entry.Card, RunShopPages.Pack(entry.Item.Affixes)));
                 entry.Item.Sold = true;
                 // Counted only against a cap (the save keeps Crafted within 0..10).
                 if (lab.CraftsCapped) shop.Crafted++;

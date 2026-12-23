@@ -208,7 +208,11 @@ static partial class Program
         Settings.Save(root,new Settings { CheckForUpdates=true }); Check(Settings.Load(root).CheckForUpdates,"on switch persists");
         Settings.SaveSkipped(root,"0.3.0"); Check(Settings.Load(root).SkippedVersion=="0.3.0" && Settings.Load(root).CheckForUpdates,"a skipped version persists");
         Settings.SaveChecks(root,false); Check(Settings.Load(root).SkippedVersion=="0.3.0" && !Settings.Load(root).CheckForUpdates,"the switch keeps the skipped version");
-        Settings.SaveChecks(root,true);
+        // ChronoClash's two modes: the normal one passes nothing to the game (plugin/RemixMode.cs).
+        Check(Settings.ModeArgument(root)=="","the normal mode by default");
+        Settings.SaveMode(root,true); Check(Settings.ModeArgument(root)==" -chronoclash-mode balance" && Settings.Load(root).SkippedVersion=="0.3.0" && !Settings.Load(root).CheckForUpdates,"Balance persists and changes nothing else");
+        Settings.SaveChecks(root,true); Check(Settings.Load(root).Mode==Settings.Balance,"another setting keeps the mode");
+        Settings.SaveMode(root,false); Check(Settings.ModeArgument(root)=="" && !File.ReadAllText(Path.Combine(root,"state","settings.json")).Contains("mode"),"back to the normal mode");
         File.WriteAllText(Path.Combine(root,"state","settings.json"),"garbage"); Check(!Settings.Load(root).CheckForUpdates,"damaged settings never turn checks on");
     }
 }

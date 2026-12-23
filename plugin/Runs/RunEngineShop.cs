@@ -83,7 +83,7 @@ public sealed partial class RunEngine
         string shown = null;
         foreach (RunShopEntry entry in ShopEntries(state, tab))
         {
-            string rarity = tab == RunShopTab.Library || tab == RunShopTab.Craft ? RunLabOptions.RarityKey(RarityOf(entry.Card)) : null;
+            string rarity = tab == RunShopTab.Library && !LibraryMixed || tab == RunShopTab.Craft ? RunLabOptions.RarityKey(RarityOf(entry.Card)) : null;
             if (pages.Count == 0 || pages[pages.Count - 1].Count >= size || rarity != shown) pages.Add(new List<RunShopEntry>());
             pages[pages.Count - 1].Add(entry);
             shown = rarity;
@@ -169,7 +169,7 @@ public sealed partial class RunEngine
                 // A card pick: the card joins the deck as a new copy with its affixes (remix 8.15: that copy only), a golden one as
                 // a golden copy (its affixes in their "+" version).
                 if (!Admission.CanPlay(entry.Card)) throw new InvalidOperationException("Shop card refused: " + entry.Card);
-                RunCopies.Add(state, entry.Card, NewCopyAffixes(state, entry.Card, RunShopPages.Pack(entry.Item.Affixes)), entry.Item.Golden && !GoldenCardsOff);
+                AddCard(state, entry.Card, NewCopyAffixes(state, entry.Card, RunShopPages.Pack(entry.Item.Affixes)), entry.Item.Golden && !GoldenCardsOff);
                 entry.Item.Sold = true;
                 break;
             case RunShopTab.Affixes:

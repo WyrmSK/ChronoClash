@@ -19,6 +19,9 @@ internal static class NativeHomeUI
     private static float nextJournalScan, summaryAt;
     private static bool journalSlotReported;
     private static bool summaryPending;
+    // ChronoClash's home screen (NativeRunRoute.HomeMenu): Play on the disk with the other three plates blank, the shop and the collection
+    // in the drawer.
+    internal static bool RunHome;
 
     internal static void BeginHub()
     {
@@ -221,9 +224,27 @@ internal static class NativeHomeUI
     internal static void ApplyModePolicy(Box box, Action<string> report, Func<string, bool> active = null)
     {
         if (box == null) return;
+        if (RunHome) { RunHomeDisk(box, report); return; }
         bool campaigns = active == null || active(FanModesEntry);
         if (campaigns) LabelFanModes(box, report); // Box.SetupButtonText rewrites the face on every HUB load
         if (campaigns) SwapModeSlots(box, report); // native re-layout restores the authored slots
+    }
+
+    // The client writes the faces again on every load of the home screen, so this runs with every refresh and only touches what differs.
+    private static void RunHomeDisk(Box box, Action<string> report)
+    {
+        string play = NativeStrings.Get("GLOBAL_PLAY", "Play");
+        if (box.m_PlayButton != null && box.m_PlayButton.GetText() != play)
+        {
+            box.m_PlayButton.SetText(play);
+            report?.Invoke("NATIVE_MENU the run's home: " + play + ", shop, collection");
+        }
+        foreach (var button in new[] { box.m_ArenaButton, box.m_BattleGroundsButton, box.m_GameModesButton })
+        {
+            if (button == null) continue;
+            if (!string.IsNullOrEmpty(button.GetText())) button.SetText("");
+            DisableMode(box, button);
+        }
     }
 
     private static void LabelFanModes(Box box, Action<string> report)
@@ -327,12 +348,12 @@ internal static class NativeHomeUI
     internal static Func<bool> ModesAvailable = () => false;
 
     private static bool IsUnavailableMode(Box box, PegUIElement button) => box != null && button != null
-        && (button == box.m_BattleGroundsButton || button == box.m_GameModesButton && !ModesAvailable());
+        && (RunHome && button == box.m_ArenaButton || button == box.m_BattleGroundsButton || button == box.m_GameModesButton && (RunHome || !ModesAvailable()));
 
     internal static bool ShowModeTooltip(Box box, PegUIElement button)
     {
         if (!IsUnavailableMode(box, button)) return true;
-        if (box.IsInStateWithButtons())
+        if (!RunHome && box.IsInStateWithButtons())
             button.GetComponent<TooltipZone>()?.ShowBoxTooltip(((BoxMenuButton)button).GetText(), "Not done yet! In the backlog");
         return false;
     }
@@ -361,6 +382,19 @@ internal static class NativeHomeUI
         var packs = box?.m_OpenPacksButton?.transform.parent;
         var collection = box?.m_CollectionButton?.transform.parent;
         if (store == null || packs == null || collection == null || store == packs || store == collection || packs == collection) return;
+        if (RunHome)
+        {
+            // The drawer has five places engraved: the shop's bag is the first and the collection's swords the last, two slots either side of
+            // its middle. The packs have no place in the run's game.
+            float width = Math.Abs(collection.position.x - packs.position.x);
+            if (packs.gameObject.activeSelf) packs.gameObject.SetActive(false);
+            var drawer = box.m_Drawer?.GetDrawerMesh();
+            if (width <= 0 || drawer == null || drawer.bounds.size.x <= 0) return;
+            if (!runHomeSteps.TryGetValue(box, out var kept)) runHomeSteps.Add(box, kept = new DrawerStep { Width = width });
+            MoveX(store, drawer.bounds.center.x - 2 * kept.Width);
+            MoveX(collection, drawer.bounds.center.x + 2 * kept.Width);
+            return;
+        }
         // Live: the Journal slot is BoxButtonParent/Box_Button_Journal (it carries the label), while the widget itself
         // lives at RootObject/JournalButton, parked off screen at scale 0 until retail journal data arrives (never offline).
         Transform journal = NativeAchievements.HomeJournalReady ? store.parent?.Find(JournalSlotName) : null;
@@ -391,6 +425,11 @@ internal static class NativeHomeUI
         }
         PlaceJournalWidget(box, journal, store);
     }
+
+    // The slots' authored distance, read before they are moved.
+    private sealed class DrawerStep { internal float Width; }
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Box, DrawerStep> runHomeSteps =
+        new System.Runtime.CompilerServices.ConditionalWeakTable<Box, DrawerStep>();
 
     internal const string JournalSlotName = "Box_Button_Journal";
     // The Phone prefab draws the quill larger relative to its neighbouring drawer icons.

@@ -45,7 +45,7 @@ namespace SabberStoneCore.Actions
             return power;
         }
 
-        /// <summary>A Hero Power a run's treasure or relic gives in place of the class one (A Prince's Ring, Justicar's Ring,
+        /// <summary>A Hero Power a run's treasure or relic gives in place of the class one (A Prince's Ring,
         /// the power-shuffling relic) works as one a played hero card brings (PlayCard.InstallPlayedHero, PlayHeroCore): its own
         /// trigger is active, and a Passive Hero Power given during its owner's turn runs its entry effect (one given at the
         /// start of the game gets it from its own start-of-turn trigger). ReplaceHeroPower itself leaves triggers to its

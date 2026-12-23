@@ -14,6 +14,12 @@ internal static class NativeLoadingScreen
     private static ManualLogSource log;
 
     internal static bool Up => screen != null;
+    // 0.1.3: "music.wav" in the same folder plays under the screen instead of the menu's music, which begins once the screen goes.
+    private static LoadingScreenMusic music;
+    private static float musicLevel = 1;
+    internal static bool OwnMusic => music != null;
+
+    private static string LastLevel => Path.Combine(Paths.CachePath, "solostone-loading-volume.txt");
 
     private static string LastStart => Path.Combine(Paths.CachePath, "solostone-loading-seconds.txt");
 
@@ -32,6 +38,11 @@ internal static class NativeLoadingScreen
                 LoadingScreenRules.Estimate(File.Exists(LastStart) ? File.ReadAllText(LastStart) : null), text => log.LogInfo(text));
             UnityEngine.Application.quitting += Stop;
             NativeLoadingSound.Silence(log);
+            string track = RemixMedia.Loading("music.wav");
+            LoadingScreenRules.Loop loop = File.Exists(track) ? LoadingScreenRules.ReadLoop(File.ReadAllBytes(track)) : null;
+            if (loop == null) { log.LogInfo("LOADING_MUSIC off: no music in the loading folder"); return; }
+            musicLevel = LoadingScreenRules.SavedLevel(File.Exists(LastLevel) ? File.ReadAllText(LastLevel) : null);
+            music = new LoadingScreenMusic(loop, musicLevel, text => log.LogInfo(text));
         }
         catch (Exception error) { log.LogWarning("LOADING_SCREEN not shown: " + error.Message); }
     }
@@ -41,7 +52,8 @@ internal static class NativeLoadingScreen
     {
         NativeLoadingSound.Update();
         if (screen == null) return;
-        if (!screen.Running) { screen = null; NativeLoadingSound.Return(); return; }
+        if (!screen.Running) { screen = null; EndMusic(); NativeLoadingSound.Return(); return; }
+        FollowVolume();
         try
         {
             bool asks = DialogManager.Get()?.ShowingDialog() == true || NativeProfileSelector.PickerShown;
@@ -51,6 +63,25 @@ internal static class NativeLoadingScreen
         catch (Exception error) { Close(error.Message); }
     }
 
+    // As loud as the player has the game's music, or not at all.
+    private static void FollowVolume()
+    {
+        if (music == null) return;
+        try
+        {
+            Options options = Options.Get();
+            if (options == null || SoundManager.Get()?.IsInitialized() != true) return;
+            float level = LaneMute.Active || !options.GetBool(Option.SOUND) || !options.GetBool(Option.MUSIC) ? 0
+                : UnityEngine.Mathf.Pow(UnityEngine.Mathf.Clamp01(options.GetFloat(Option.SOUND_VOLUME)), 1.75f) * UnityEngine.Mathf.Clamp01(options.GetFloat(Option.MUSIC_VOLUME));
+            if (level == musicLevel) return;
+            music.Level = musicLevel = level;
+            File.WriteAllText(LastLevel, level.ToString("0.###", CultureInfo.InvariantCulture));
+        }
+        catch (Exception error) { log.LogInfo("LOADING_MUSIC volume not read: " + error.Message); }
+    }
+
+    private static void EndMusic() { music?.Leave(); music = null; }
+
     internal static void Close(string why, bool started = false)
     {
         LoadingScreenWindow closing = screen;
@@ -58,6 +89,7 @@ internal static class NativeLoadingScreen
         screen = null;
         string seconds = closing.Seconds.ToString("0.0", CultureInfo.InvariantCulture);
         closing.Close();
+        EndMusic();
         NativeLoadingSound.Return();
         log.LogInfo("LOADING_SCREEN closed after " + seconds + " s: " + why);
         if (!started) return;

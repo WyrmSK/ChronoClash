@@ -54,6 +54,11 @@ internal static partial class NativeAdmission
             || (int)start.Type == (int)BlockType.TRIGGER && card is "CORE_BT_351" or "RLK_708");
     }
 
+    internal static bool HandSpawn(PowerHistoryStart start, string card, PowerHistorySubSpellStart sub = null) => sub != null
+        ? SabberStoneCore.Presentation.AuthoredSubSpells.IsHandSpawn(sub.SpellPrefabGuid)
+        : SabberStoneCore.Presentation.AuthoredSubSpells.StartsHandSpawn(string.IsNullOrEmpty(start.EffectCardId) ? card : start.EffectCardId,
+            (BlockType)(int)start.Type, start.SubOption, start.EffectIndex);
+
     internal static List<Fault> Validate(IReadOnlyList<PowerHistoryData> rows) => ValidatePackets(new[] { rows });
 
     internal static List<Fault> ValidatePackets(IEnumerable<IReadOnlyList<PowerHistoryData>> packets)
@@ -156,6 +161,8 @@ internal static partial class NativeAdmission
             }
             // Unknown FX may intentionally consume hidden cards (e.g. Vanessa's spawn-to-hand).
             // Mixed typed/untyped inference still admits unnecessary hidden targets; explicit IDs remain checked above.
+            // A hand spawn infers nothing from TAG_CHANGEs: it takes the cards created into the hand.
+            if (HandSpawn(start, source.Card, segment.SubSpell)) return;
             if (inferred.Any(id => state[id].Type != 0) || requiresTyped)
                 foreach (int id in inferred.Where(id => state[id].Type == 0)) CheckTarget(id, "inferred");
         }

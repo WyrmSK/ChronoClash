@@ -32,11 +32,33 @@ public sealed partial class RunEngine
         shop.Disenchanted = 0;
         shop.Items = new List<RunShopItem>();
         shop.Page = 0;
+        if (place == RunPlaces.Smithy) { DealSmithy(state, RunShopTab.Innate); DealSmithy(state, RunShopTab.Lighten); }
         var tabs = ShopTabs(state);
         if (tabs.Count == 0) { CloseShop(state); return offer; }
         shop.Tab = tabs[0];
         offer.Options = Options(state, ShopPage(state));
         return offer;
+    }
+
+    // Whether the smithy's tab offers a few dealt cards (RunSmithyOptions.Offer): the deck column is then only to look at.
+    public bool SmithyDeals(RunShopTab tab) => Definition.Remix.Smithy?.Deals(tab) == true;
+
+    // Deals the tab's cards: Offer different ones of the deck that can take the job, none of those on offer until now while there are
+    // enough others. Seeded by the run, the visit and the marks the deck holds, so each job done deals again.
+    private void DealSmithy(RunState state, RunShopTab tab)
+    {
+        if (!SmithyDeals(tab)) return;
+        RunShopState shop = state.Remix.Shop;
+        int offer = Definition.Remix.Smithy.Offer;
+        var shown = shop.Items.Where(i => i.Tab == tab).Select(i => i.Card).ToList();
+        shop.Items.RemoveAll(i => i.Tab == tab);
+        var takes = RunCopies.Kinds(state, Admission.Removable(state.Deck)).Where(copy => SmithyTakes(state, tab, copy.Key, copy.Value))
+            .Select(copy => copy.Key).Distinct().OrderBy(id => id, StringComparer.Ordinal).ToList();
+        int marks = RunCopies.DeckAffixes(state).Sum(held => held.Count(RunPlaces.IsMark));
+        var random = new Random(StableSeed.Derive(state.Seed, SmithyDraw, shop.Visit, state.Remix.MapPath.Count, (int)tab, marks));
+        var dealt = Take(takes.Where(card => !shown.Contains(card)).ToList(), offer, random);
+        if (dealt.Count < offer) dealt.AddRange(Take(takes.Where(shown.Contains).ToList(), offer - dealt.Count, random));
+        shop.Items.AddRange(dealt.Select(card => new RunShopItem { Tab = tab, Card = card, Currency = RunCurrency.Gold }));
     }
 
     private List<RunShopEntry> SmithyCampEntries(RunState state, RunShopTab tab)
@@ -52,6 +74,10 @@ public sealed partial class RunEngine
             // remix 8.78 (the user): one Lighten is for every copy of the card, so each card is one option: its most lightened copy.
             if (tab == RunShopTab.Lighten)
                 copies = copies.GroupBy(copy => copy.Key).Select(kinds => kinds.OrderByDescending(copy => RunCopies.Lightened(state, copy.Key, copy.Value)).First());
+            // Balance: the dealt cards alone, one option each. A visit saved before it dealt any lists the deck as before.
+            var dealt = SmithyDeals(tab) ? shop.Items.Where(i => i.Tab == tab).Select(i => i.Card).ToList() : new List<string>();
+            if (dealt.Count > 0)
+                copies = copies.Where(copy => dealt.Contains(copy.Key)).GroupBy(copy => copy.Key).Select(kinds => kinds.First()).OrderBy(copy => dealt.IndexOf(copy.Key));
             foreach (var copy in copies.ToList())
             {
                 var entry = new RunShopEntry { Tab = tab, Card = copy.Key, Copy = copy.Value, Currency = job.Currency,
@@ -219,5 +245,6 @@ public sealed partial class RunEngine
                 break;
         }
         shop.Jobs |= RunPlaces.Bit(entry.Tab);
+        DealSmithy(state, entry.Tab);
     }
 }

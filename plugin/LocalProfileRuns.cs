@@ -166,7 +166,7 @@ public sealed partial class LocalProfile
                 {
                     // remix.8 Ascension: a won run (not a debug one) unlocks the next level.
                     if (!state.DebugRun)
-                        slot.AscensionUnlocked = Math.Max(engine.Definition.Remix.AscensionOf(slot.AscensionUnlocked), Math.Min(state.Remix.Ascension + 1, engine.Definition.Remix.MaxAscension));
+                        if (engine.Definition.Remix.MaxAscension > 0) slot.AscensionUnlocked = Math.Max(engine.Definition.Remix.AscensionOf(slot.AscensionUnlocked), Math.Min(state.Remix.Ascension + 1, engine.Definition.Remix.MaxAscension));
                     wins.Runs++;
                     if (state.DebugRun) wins.DebugRuns++;
                     if (!RunRewardsOff) foreach (int back in engine.Definition.EarnedCardBacks(cls => slot.Wins.FirstOrDefault(w => w.Class == cls)?.Runs ?? 0))
@@ -257,6 +257,9 @@ public sealed partial class LocalProfile
     // remix 9.4: the standalone Dungeon Run (NativeRunRoute) has no collection or account to pay into: a run gives the profile no
     // gold, dust, packs, card backs, feats or XP. The run's own gold, its class wins and Ascension are the run mode's and stay.
     internal static bool RunRewardsOff;
+    // 0.1.3: with a home screen and its shop it does pay gold, and only gold: for each fight won, and more for a run won.
+    internal static bool RunGoldOnly;
+    internal const int RunFightGold = 25, RunWinGold = 200;
 
     private static RunFightXp AwardRunFightXp(LocalProfileData next, string hero, string heroClass, int round, RunFightResult result, bool conceded)
     {
@@ -387,16 +390,17 @@ public sealed partial class LocalProfile
     // rewrite it; a boss-less run pays nothing and stores nothing (start-and-retire cannot farm the mode).
     private static void PayRunReward(LocalProfileData next, LocalRunSlot slot, RunState state, RunDefinition definition)
     {
-        if (RunRewardsOff) return;
+        if (RunRewardsOff && !RunGoldOnly) return;
         if (state.BossesDefeated <= 0) return;
         RunRewardTable table = RunRewardTable.Rewards();
         table.Pay(state.BossesDefeated, out int gold, out int dust, out int packs);
+        if (RunGoldOnly) { gold = RunFightGold * state.BossesDefeated + (state.Status == RunStatus.Won ? RunWinGold : 0); dust = packs = 0; }
         GrindTier tier = GrindTiers.Find(next.GrindTier);
         string id = Guid.NewGuid().ToString("D");
         var receipt = new LocalRunRewardReceipt {
             Id = id, Definition = definition.Id, Class = state.Class, Status = state.Status.ToString(),
             BossesDefeated = state.BossesDefeated, TableVersion = table.Version, GrindTier = tier.Id,
-            Gold = tier.Gold(gold), Dust = tier.Dust(dust),
+            Gold = RunGoldOnly ? gold : tier.Gold(gold), Dust = tier.Dust(dust),
             PackTypes = Enumerable.Repeat(RewardPackSet(next, new LocalMatchRecord { Id = id, Seed = unchecked((int)state.Seed) }), packs).ToList() };
         next.GoldBalance = checked(next.GoldBalance + receipt.Gold);
         next.DustBalance = checked(next.DustBalance + receipt.Dust);

@@ -36,7 +36,9 @@ internal sealed class CardDefOverride
     // Whether the added keywords are named in bold on the keyword line; false when a Lead line already names them.
     internal bool NameKeywords = true;
     // Full replacement text per client locale ("enUS", "esES", ...), in the client's raw markup (<b>, $, #, [x]).
-    // A locale with no entry keeps the client's text with the keywords in front and the lines after.
+    // A locale with no entry keeps the client's text with the keywords in front and the lines after, unless EnglishElsewhere:
+    // the replacement states a changed rule, so it reads the English one.
+    internal bool EnglishElsewhere;
     internal Dictionary<string, string> Text = new Dictionary<string, string>(StringComparer.Ordinal);
     // The card's name per client locale ("enUS" is the fallback); empty keeps the client's name.
     internal Dictionary<string, string> Name = new Dictionary<string, string>(StringComparer.Ordinal);
@@ -234,7 +236,8 @@ internal static class CardDefOverrideRules
     internal static string Text(CardDefOverride entry, string locale, string clientText, Func<int, string> keywordName, bool plated = false)
     {
         string key = string.IsNullOrEmpty(locale) ? "enUS" : locale;
-        if (entry.Text != null && entry.Text.TryGetValue(key, out string replaced) && !string.IsNullOrEmpty(replaced)) return replaced;
+        if (entry.Text != null && (entry.Text.TryGetValue(key, out string replaced) || entry.EnglishElsewhere && entry.Text.TryGetValue("enUS", out replaced))
+            && !string.IsNullOrEmpty(replaced)) return replaced;
         string text = clientText ?? "";
         var names = new List<string>();
         foreach (int keyword in entry.NameKeywords ? (entry.AddKeywords ?? new int[0]).Distinct() : Enumerable.Empty<int>())

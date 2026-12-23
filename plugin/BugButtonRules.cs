@@ -4,16 +4,16 @@ using System;
 // file and how the bug takes the gear's place on the client's own button.
 internal static class BugButtonRules
 {
-    // The report form, a Google Form; each word in capitals is a field the game fills in (Filled). Without a form (or with another one in
-    // the config) the button opens that, or the Report Issue window, which saves a zip.
-    internal const string BuiltInForm = "https://docs.google.com/forms/d/e/1FAIpQLSfC6vVT8oKWZkPZeaHC0Rl6uQp76Xn1hDTIRXFpbvtvKbfehg/viewform?usp=pp_url"
+    // The button opens SoloStone's own Report Issue window (a zip for the bug section on Discord), as its players are used to. A form in
+    // the config is opened instead; each word in capitals of an address like this one is a field the game fills in (Filled).
+    internal const string ReportForm = "https://docs.google.com/forms/d/e/1FAIpQLSfC6vVT8oKWZkPZeaHC0Rl6uQp76Xn1hDTIRXFpbvtvKbfehg/viewform?usp=pp_url"
         + "&entry.1872577047=VERSION&entry.886385218=CLASS&entry.1678101168=BOSS&entry.544583690=RELICS";
     // Windows hands an address to the browser only up to about this long.
     internal const int LongestForm = 2000;
     internal const string Row = "Report Bug", TipHeader = "Report Bug", TipText = "Something went wrong? Tell me what happened.";
 
     // Only a web address over https ever reaches the browser.
-    internal static string Form(string configured, string builtIn = BuiltInForm)
+    internal static string Form(string configured, string builtIn = null)
     {
         foreach (string one in new[] { configured, builtIn })
             if (!string.IsNullOrWhiteSpace(one) && Uri.TryCreate(one.Trim(), UriKind.Absolute, out Uri address)
@@ -35,6 +35,24 @@ internal static class BugButtonRules
             foreach (var (mark, value) in new[] { ("=VERSION", version), ("=CLASS", hero), ("=BOSS", boss), ("=RELICS", list) })
                 filled = filled.Replace(mark, "=" + Uri.EscapeDataString(value ?? ""));
             if (filled.Length <= LongestForm || told == 0) return filled;
+        }
+    }
+
+    // The post for the bug section on Discord, in the form SoloStone's players fill in, with what the game knows already in it. Open Discord
+    // copies it; the player pastes it and writes the first three. Discord takes 2000 characters, and the player needs room to write.
+    internal const int LongestReport = 1200;
+    internal static string Report(string version, string mode, string hero, string boss, System.Collections.Generic.IReadOnlyList<string> relics)
+    {
+        int all = relics?.Count ?? 0;
+        string Or(string value) => string.IsNullOrWhiteSpace(value) ? "-" : value;
+        for (int told = all; ; told--)
+        {
+            string list = told == 0 ? "" : string.Join(", ", System.Linq.Enumerable.Take(relics, told));
+            if (told < all) list += (told == 0 ? "" : ", ") + "+" + (all - told) + " more";
+            string post = "**What happened:**\n\n**What you expected:**\n\n**Steps to reproduce:**\n\n"
+                + "**ChronoClash version:** " + Or(version) + "\n**Mode:** " + Or(mode) + "\n**Class:** " + Or(hero) + "\n**Boss:** " + Or(boss)
+                + "\n**Relics:** " + Or(list) + "\n**Screenshot, clip or zip:** ";
+            if (post.Length <= LongestReport || told == 0) return post;
         }
     }
 

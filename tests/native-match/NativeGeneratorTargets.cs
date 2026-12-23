@@ -61,7 +61,7 @@ internal static partial class Program
         foreach (string card in new[] { "JAIL_407", "CS2_023", "CORE_BT_035", "CORE_BT_491", "CORE_BT_351", "RLK_708" })
         foreach (BlockType kind in new[] { BlockType.POWER, BlockType.TRIGGER })
         foreach (bool typedCandidate in new[] { false, true })
-        foreach (string prefab in new[] { "", "unknown-spawn-to-hand", "4694fc2ee619cd54c9352938dbf84940", "2084d102cd356b04ca792130b749cc21" })
+        foreach (string prefab in new[] { "", "unknown-spawn-to-hand", "Own_SpawnToHand_Super.prefab:0123", "4694fc2ee619cd54c9352938dbf84940", "2084d102cd356b04ca792130b749cc21" })
         {
             var capture = new Capture(); var match = new NativeMatch(capture.Send);
             void Send(PowerHistory packet) => typeof(NativeMatch).GetMethod("SendPowerHistory", BindingFlags.Instance | BindingFlags.NonPublic)
@@ -79,17 +79,19 @@ internal static partial class Program
             if (sub != null) packet.List.Add(new() { SubSpellEnd = new() });
             packet.List.Add(new() { PowerEnd = new() });
             bool risky = NativeAdmission.RequiresTypedImpact(start, card, sub);
+            bool handSpawn = NativeAdmission.HandSpawn(start, card, sub);
+            Check(handSpawn == prefab.Contains("SpawnToHand"), "only the hand spawn is one: " + prefab);
             var original = packet.List.ToArray();
             // Negative R1 control: only unknown, untyped-only inference is allowed.
             Check(NativeAdmission.ValidatePackets(capture.HistorySnapshots().Select(p => (IReadOnlyList<PowerHistoryData>)p.List)
-                .Append(original)).Any(f => f.Rule == "R1") == (risky || typedCandidate), "R1 distinguishes inferred-target risk");
+                .Append(original)).Any(f => f.Rule == "R1") == (risky || typedCandidate && !handSpawn), "R1 distinguishes inferred-target risk");
             Send(packet);
             int[] targets = sub != null ? sub.TargetEntityIds.ToArray()
                 : packet.List.Where(e => !original.Any(old => ReferenceEquals(old, e)) && e.HasMetaData && (int)e.MetaData.Type == 0)
                     .SelectMany(e => e.MetaData.Info).ToArray();
             string label = card + "/" + kind + "/" + prefab + "/typed=" + typedCandidate;
             if (targets.Contains(start.Source) && !risky) failures.Add("inserted TARGET names non-risky block source: " + label);
-            int[] expected = typedCandidate ? new[] { 73 } : risky ? new[] { 71 } : Array.Empty<int>();
+            int[] expected = handSpawn ? Array.Empty<int>() : typedCandidate ? new[] { 73 } : risky ? new[] { 71 } : Array.Empty<int>();
             if (!targets.SequenceEqual(expected)) failures.Add("wrong inserted targets: " + label);
             Check(!NativeAdmission.ValidatePackets(capture.HistorySnapshots().Select(p => (IReadOnlyList<PowerHistoryData>)p.List))
                 .Any(f => f.Rule == "R1"), "repaired or native-inference segment admitted: " + label);

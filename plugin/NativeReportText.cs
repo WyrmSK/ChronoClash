@@ -3,10 +3,19 @@ using System.Text.RegularExpressions;
 
 internal static class NativeReportText
 {
+#if CHRONOCLASH
+    // The ChronoClash bug section of the SoloStone server (it opens for its members; the invite is on the Help screen).
+    internal const string BugReportsUrl = "https://discord.com/channels/1563953693739458660/1585037352684888234";
+#else
     internal const string BugReportsUrl = NativeHelpText.DiscordUrl;
+#endif
     internal const string Header = "REPORT AN ISSUE";
     // Short lines: the native label shrinks one long line to fit its width, which made it unreadable.
+#if CHRONOCLASH
+    internal const string Guidance = "OPEN DISCORD copies your report: paste it in\n#chronoclash-feedback and attach the zip.";
+#else
     internal const string Guidance = "Attach the zip to a post\nin #bug-reports on Discord.";
+#endif
     // Plain ASCII: native Hearthstone fonts lack checkbox glyphs.
     // The preview step (I2d): what the zip holds, before anything is saved. Names are already redacted. Short enough for the native popup.
     internal const string PreviewLabel = "PREVIEW REPORT", SaveLabel = "SAVE ZIP";

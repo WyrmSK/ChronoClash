@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
@@ -11,7 +12,7 @@ using UnityEngine;
 // Remix 9.9: the standalone game's bug button, a twin of the bottom bar's gear at its left (rules: BugButtonRules). It is a copy of the
 // client's own button, so its frame, glow, sound and tooltip are the gear's; only the gear inside is painted over with the bug, whose
 // picture (bug.tga) is in the "loading" folder next to the client. The gear and what it does are not touched. The bar's currency
-// counters move left to make room. Pressing it, or Report Bug in the game menu, opens the report form in the browser.
+// counters move left to make room. Pressing it, or Report Bug in the game menu, opens the Report Issue window (or the form the config names).
 internal static class NativeRunBugButton
 {
     private static readonly FieldInfo Face = AccessTools.Field(typeof(BnetBarMenuButton), "m_defaultBackground");
@@ -32,7 +33,7 @@ internal static class NativeRunBugButton
         try
         {
             form = BugButtonRules.Form(config.Bind("Remix", "BugForm", "",
-                "The web address (https) the bug button opens. Empty: the one the game came with, or the Report Issue window if it has none.").Value);
+                "The web address (https) the bug button opens. Empty: the Report Issue window, which saves a zip for Discord.").Value);
             string file = RemixMedia.Loading("bug.tga");
             if (!File.Exists(file)) { log.LogInfo("BUG_BUTTON only in the game menu: no bug.tga in the loading folder"); return; }
             picture = BugButtonRules.ReadTga(File.ReadAllBytes(file));
@@ -169,22 +170,30 @@ internal static class NativeRunBugButton
     }
 
     // The form with the version, class, boss and relics of the run under way (or the last one); as it is if any of it cannot be read.
-    private static string Filled()
+    private static string Filled() => Told((version, hero, boss, relics) => BugButtonRules.Filled(form, version, hero, boss, relics));
+
+    // The same as a post for Discord (BugButtonRules.Report).
+    internal static string Report() => Told((version, hero, boss, relics) =>
+        BugButtonRules.Report(version, RemixMode.Balanced ? "Balance" : "Madness", hero, boss, relics));
+
+    private static string Told(Func<string, string, string, List<string>, string> tell)
     {
+        string version = null;
         try
         {
+            version = NativeRunTelemetry.Version();
             RunDefinition definition = NativeRunModes.Current;
             RunState run = definition == null ? null : LocalLadder.Profile?.RunOf(definition);
             string at = run?.NextBoss ?? run?.LostTo ?? run?.BossesFought?.LastOrDefault();
             string boss = at == null ? null : NativeRunTelemetry.CardName(definition.Boss(at)?.Hero) ?? at;
-            return BugButtonRules.Filled(form, NativeRunTelemetry.Version(), run?.Class,
+            return tell(version, run?.Class,
                 run == null ? null : (boss == null ? "" : boss + ", ") + "round " + run.Round + (run.Remix?.Ascension > 0 ? ", Ascension " + run.Remix.Ascension : ""),
                 run?.Passives?.Select(id => NativeRunTelemetry.CardName(id) ?? id).ToList());
         }
         catch (Exception error)
         {
-            log?.LogInfo("BUG_BUTTON the run is not told in the form: " + error.Message);
-            return BugButtonRules.Filled(form, null, null, null, null);
+            log?.LogInfo("BUG_BUTTON the run is not told: " + error.Message);
+            return tell(version, null, null, null);
         }
     }
 

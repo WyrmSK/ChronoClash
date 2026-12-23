@@ -141,6 +141,15 @@ internal static class Program
         var raw = Obj(MiniJSON.Json.Deserialize(text));
         RunAdmission admission = RunAdmission.Evaluate(def, Playable, Labelled, ClassCards, RunAffixCards.Engine);
 
+        // --balance-only: its check alone, with every boss's relics.
+        bool only = args.Contains("--balance-only");
+        RunDefinition balance = RunDefinition.Parse(File.ReadAllText(PathOf("variant", "balance.json")));
+        Balance.Run(balance, RunAdmission.Evaluate(balance, Playable, Labelled, ClassCards, RunAffixCards.Engine), id => Find(id)?.Name ?? id, (condition, message) => Check(condition, "balance", message), only);
+        if (only)
+        {
+            foreach (var p in problems) Console.WriteLine("PROBLEM [" + p.Key + "] " + p.Value);
+            return problems.Count == 0 ? 0 : 1;
+        }
         Options(def, raw);
         Withheld(def, raw, admission);
         Admission(def, admission);

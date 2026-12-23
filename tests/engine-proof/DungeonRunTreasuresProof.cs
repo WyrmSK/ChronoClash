@@ -131,37 +131,24 @@ internal static class DungeonRunTreasuresProof
         Check(all.Where(p => p.Card.Id == "EX1_620" || p.Card.Id == "CS2_200").All(p => p.Cost == 5) && all.Where(p => p.Card.Id == "CS2_182").All(p => p.Cost == 4),
             "Scepter of Summoning: big minions cost (5)");
 
-        // Justicar's Ring: the Hero Power is the upgraded one and costs (1) less (remix 9.22).
-        foreach (var (cls, upgraded) in new[] { (CardClass.MAGE, "AT_132_MAGE"), (CardClass.WARRIOR, "AT_132_WARRIOR"), (CardClass.PRIEST, "AT_132_PRIEST") })
+        // Justicar's Ring: the Hero Power costs (1) less and stays the one it was, basic, alternative or already upgraded, also after a reload.
+        foreach (string power in new[] { "TRLA_065p", "HERO_08bp", "HERO_01bp", "DALA_Mage_HP1", "ICC_833h", "AT_132_MAGE" })
         {
-            Game ring = Fight("LOOTA_802", hero: cls);
-            Check(ring.Player1.Hero.HeroPower.Card.Id == upgraded && ring.Player1.Hero.HeroPower.Cost == Cards.FromId(upgraded).Cost - 1, "Justicar's Ring: " + upgraded + " for (1) less");
-        }
-        // The three paths for a run's alternative power (remix/heropowers/heropowers.json): the client's upgrade (tag 1086),
-        // the mapped upgrade (DungeonRunTreasures.Upgrades), and no upgrade at all, which keeps the power. Each costs (1) less, also
-        // after a reload (remix 9.22: a power with no upgrade used to cost (0)).
-        foreach (var (power, expected, path) in new[] {
-            ("TRLA_065p", "AT_132_HUNTER", "tag 1086"), ("HERO_08bp", "AT_132_MAGE", "mapped"),
-            ("DALA_Mage_HP1", "DALA_Mage_HP1", "none"), ("ICC_833h", "ICC_833h", "none"), ("AT_132_MAGE", "AT_132_MAGE", "none, already upgraded") })
-        {
-            int cost = Math.Max(0, Cards.FromId(expected).Cost - 1);
+            int cost = Math.Max(0, Cards.FromId(power).Cost - 1);
             Game first = Fight("LOOTA_802", power: power);
             foreach (Game ring in new[] { first, Reload(first) })
             {
                 var hp = ring.Player1.Hero.HeroPower;
-                Check(hp.Card.Id == expected && hp.Cost == cost, $"Justicar's Ring ({path}): {power} becomes {expected} for ({cost}), got {hp.Card.Id} for ({hp.Cost})");
-                Check(ring.Player2.Hero.HeroPower.Cost == ring.Player2.Hero.HeroPower.Card.Cost, "Justicar's Ring (" + path + "): the boss's power keeps its cost");
+                Check(hp.Card.Id == power && hp.Cost == cost, $"Justicar's Ring: {power} stays for ({cost}), got {hp.Card.Id} for ({hp.Cost})");
+                Check(ring.Player2.Hero.HeroPower.Cost == ring.Player2.Hero.HeroPower.Card.Cost, "Justicar's Ring: the boss's power keeps its cost");
             }
         }
-        // A power with no upgrade stays (1) less the next turn.
+        foreach (CardClass cls in new[] { CardClass.MAGE, CardClass.WARRIOR, CardClass.PRIEST })
+            Check(Fight("LOOTA_802", hero: cls).Player1.Hero.HeroPower is var own && own.Card.Id == Fight("LOOTA_804", hero: cls).Player1.Hero.HeroPower.Card.Id
+                && own.Cost == own.Card.Cost - 1, "Justicar's Ring: " + cls + " keeps its class power for (1) less");
         Game kept = Fight("LOOTA_802", deck: new[] { "CS2_182", "CS2_182", "CS2_182", "CS2_182", "CS2_182" }, power: "DALA_Mage_HP1");
         End(kept); End(kept);
-        Check(kept.Player1.Hero.HeroPower.Cost == Math.Max(0, Cards.FromId("DALA_Mage_HP1").Cost - 1), "Justicar's Ring (none): still (1) less next turn");
-        // The ring's lookup agrees with the client data: every basic power upgrades, every mapped id points at a real power.
-        foreach (string basic in new[] { "CS2_017", "DS1h_292", "CS2_034", "CS2_101", "CS1h_001", "CS2_083b", "CS2_049", "CS2_056", "CS2_102", "TRLA_065p" })
-            Check(SabberStoneCore.CardSets.Client.Adventures.DungeonRun.DungeonRunTreasures.RingUpgrade(Cards.FromId(basic)) != null, "Justicar's Ring: " + basic + " upgrades");
-        foreach (var pair in SabberStoneCore.CardSets.Client.Adventures.DungeonRun.DungeonRunTreasures.Upgrades)
-            Check(Cards.FromId(pair.Value)?.Type == CardType.HERO_POWER && Cards.FromId(pair.Key)?.Type == CardType.HERO_POWER, "Justicar's Ring: mapping " + pair.Key + " -> " + pair.Value);
+        Check(kept.Player1.Hero.HeroPower.Cost == Math.Max(0, Cards.FromId("DALA_Mage_HP1").Cost - 1), "Justicar's Ring: still (1) less next turn");
 
         // Mysterious Tome: three different Secrets in play.
         foreach (Game tome in Both("LOOTA_833"))

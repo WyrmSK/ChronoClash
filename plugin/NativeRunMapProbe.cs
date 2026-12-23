@@ -764,6 +764,13 @@ internal static class NativeRunMapProbe
         if (!active) return true;
         // remix 9.4: the run's map goes back to the Modes screen (the run screen behind it is no stop of its own); the standalone game
         // has no way back: its map has no Back button, and what else asks for it changes nothing.
+        if (runMode && NativeRunRoute.HomeMenu)
+        {
+            log.LogInfo("RUNMAP leaving the map: home");
+            Release();
+            NativeUIProbe.Navigate(SceneMgr.Mode.HUB);
+            return false;
+        }
         if (runMode && NativeRunRoute.Standalone) { log.LogInfo("RUNMAP back: the standalone game stays on the map"); return false; }
         if (runMode)
         {

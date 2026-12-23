@@ -72,7 +72,7 @@ internal static class NativeRunClassicLab
 
     // The tabs this screen lays out: the lab's and the library's. The ones of them with a page per rarity.
     internal static bool Shows(RunShopTab tab) => RunShopTabs.IsLab(tab) || tab == RunShopTab.Library;
-    private static bool ByRarity(RunShopTab tab) => tab == RunShopTab.Craft || tab == RunShopTab.Library;
+    private static bool ByRarity(RunEngine engine, RunShopTab tab) => tab == RunShopTab.Craft || tab == RunShopTab.Library && !engine.LibraryMixed;
 
     // The rarity the page on screen starts with. A page of the library never mixes two (RunEngine.Pages).
     private static RunLabRarity Current(List<RunLabRarity> rarities, RunShopTab tab, int page) =>
@@ -94,14 +94,18 @@ internal static class NativeRunClassicLab
             foreach (RunShopTab tab in LabTabs) Hide(Find(parent, "SoloStoneRunShopTab" + tab));
             Hide(Find(parent, "SoloStoneRunShopTab" + RunShopTab.Library));
             UIBButton group = Shown(Find(parent, "SoloStoneRunShopGroup"));
-            List<RunLabRarity> rarities = ByRarity(shop.Tab) ? engine.LabRarities(run, shop.Tab) : new List<RunLabRarity>();
+            List<RunLabRarity> rarities = ByRarity(engine, shop.Tab) ? engine.LabRarities(run, shop.Tab) : new List<RunLabRarity>();
             int pages = engine.ShopPages(run);
             bool rowCovers = rarities.Count > 0 && rarities.Select(r => r.Page).Distinct().Count() >= pages;
             if (rowCovers) NativeRunPageArrows.HideClassic();
             bool arrows = NativeRunPageArrows.Before != null && NativeRunPageArrows.After != null;
             var states = new List<string>();
             var row = new List<UIBButton>();
-            if (lab) foreach (RunShopTab tab in LabTabs) states.Add(ShowMarker(back, engine, run, tab, row));
+            if (lab) foreach (RunShopTab tab in LabTabs)
+            {
+                if (tab != RunShopTab.Craft || engine.LabCrafts) states.Add(ShowMarker(back, engine, run, tab, row));
+                else if (markers.TryGetValue(tab, out UIBButton none)) Hide(none);
+            }
             else foreach (UIBButton marker in markers.Values) Hide(marker);
             if (group != null)
             {
@@ -180,7 +184,7 @@ internal static class NativeRunClassicLab
         // remix 8.48: on the client's gold counter, with its coin (NativeRunScreenFrame; the plate while it is being made).
         if (back != null) spec.Gold = gold;
         if (markerRow.Count > 0) spec.Rows.Add(new KeyValuePair<string, List<UIBButton>>("marker", markerRow));
-        if (ByRarity(shop.Tab)) spec.Rows.Add(new KeyValuePair<string, List<UIBButton>>("rarity", rarityRow));
+        if (ByRarity(engine, shop.Tab)) spec.Rows.Add(new KeyValuePair<string, List<UIBButton>>("rarity", rarityRow));
         // remix 8.43: what the tab asks is on the header line (RunLabScreen.Header), no hint line under the rows.
         spec.Secondary = NativeRunScreenFrame.Reroll(engine, run, back, Locale);
         NativeRunPageArrows.Fill(spec, back, engine, run);
@@ -204,7 +208,7 @@ internal static class NativeRunClassicLab
     private static void PressRarity(string rarity)
     {
         if (!rarityPages.TryGetValue(rarity, out int page)) return;
-        Press("rarity " + rarity + " (page " + (page + 1) + ")", () => NativeRunShop.Open(out _, out RunState run) && ByRarity(run.Remix.Shop.Tab)
+        Press("rarity " + rarity + " (page " + (page + 1) + ")", () => NativeRunShop.Open(out RunEngine engine, out RunState run) && ByRarity(engine, run.Remix.Shop.Tab)
             && NativeRunShop.Actions?.ShowPage?.Invoke(run.Remix.Shop.Tab, page) == true);
     }
 

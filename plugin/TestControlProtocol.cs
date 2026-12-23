@@ -843,7 +843,9 @@ internal static class UiRules
         "shop.tab.cards", "shop.tab.decks_1", "shop.tab.decks_2", "shop.tab.classic", "shop.tab.cosmetics", // Categories (NativeShopTabs.Ids), then their sub-tabs.
         "shop.tab.packs", "shop.tab.deck_deathknight", "shop.tab.deck_demonhunter", "shop.tab.deck_druid", "shop.tab.deck_hunter", "shop.tab.deck_mage", "shop.tab.deck_paladin",
         "shop.tab.deck_priest", "shop.tab.deck_rogue", "shop.tab.deck_shaman", "shop.tab.deck_warlock", "shop.tab.deck_warrior", "shop.tab.classic_decks", "shop.tab.hero_skins", "shop.tab.card_backs",
-        "shop.tab.coin_list", "shop.tab.pet_list", "shop.tab.board_list", "shop.tab.theme_list"
+        "shop.tab.coin_list", "shop.tab.pet_list", "shop.tab.board_list", "shop.tab.theme_list",
+        "shop.tab.skins_1", "shop.tab.skins_2", "shop.tab.skins_deathknight", "shop.tab.skins_demonhunter", "shop.tab.skins_druid", "shop.tab.skins_hunter", "shop.tab.skins_mage",
+        "shop.tab.skins_paladin", "shop.tab.skins_priest", "shop.tab.skins_rogue", "shop.tab.skins_shaman", "shop.tab.skins_warlock", "shop.tab.skins_warrior"
     };
     // Products: exactly the reserved local PMT ranges (packs, card backs, hero skins, recipes, decks) in canonical form.
     internal static bool IsLocalShopId(string id) => id != null && (LocalShopIds.Contains(id)

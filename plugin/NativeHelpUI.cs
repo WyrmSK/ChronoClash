@@ -183,7 +183,10 @@ internal static class NativeHelpUI
 
     private static void TickHelp(bool atHome)
     {
-        bool want = HomeReady(atHome, out BnetBar bar, out BnetBarMenuButton gear);
+        BnetBar bar = null;
+        BnetBarMenuButton gear = null;
+        // Both are about SoloStone's matches: ChronoClash's home screen has neither.
+        bool want = !NativeHomeUI.RunHome && HomeReady(atHome, out bar, out gear);
         if (!want)
         {
             if (homeButton != null && homeButton.gameObject.activeSelf) homeButton.gameObject.SetActive(false);

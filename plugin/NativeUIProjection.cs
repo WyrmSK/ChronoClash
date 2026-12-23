@@ -61,7 +61,8 @@ internal static class NativeUIProjection
     internal static void SelectCardBack(LocalProfile profile, int id, bool favorite)
     {
         if (!profile.OwnedCardBacks.Contains(id)) throw new InvalidOperationException("Card back is not owned.");
-        profile.SetCardBackFavorite(id, favorite);
+        if (favorite && LocalShop.RunShop) profile.SelectCardBack(id);
+        else profile.SetCardBackFavorite(id, favorite);
     }
 
     // Only the vanilla hero has a premium version, and only an owned one can be chosen. The profile stores the

@@ -30,6 +30,51 @@ internal static class LoadingScreenRules
     internal const double SoundRise = 0.8;
     internal static float SoundLevel(double seconds) => (float)Math.Max(0, Math.Min(1, seconds / SoundRise));
 
+    // 0.1.3: the loading screen's own music (LoadingScreenMusic): a loop in a plain wave file, 16 bits, played over and over.
+    internal sealed class Loop { internal int Rate, Channels; internal short[] Samples; }
+    internal const float MusicGain = 0.5f;   // as loud as it was in the launcher
+
+    internal static Loop ReadLoop(byte[] file)
+    {
+        if (file == null || file.Length < 44 || BitConverter.ToInt32(file, 0) != 0x46464952 || BitConverter.ToInt32(file, 8) != 0x45564157) return null;
+        var loop = new Loop();
+        for (long at = 12; at + 8 <= file.Length;)
+        {
+            int start = (int)at + 8, name = BitConverter.ToInt32(file, (int)at), size = BitConverter.ToInt32(file, (int)at + 4);
+            if (size < 0 || size > file.Length - start) return null;
+            if (name == 0x20746d66)
+            {
+                if (size < 16 || BitConverter.ToInt16(file, start) != 1 || BitConverter.ToInt16(file, start + 14) != 16) return null;
+                loop.Channels = BitConverter.ToInt16(file, start + 2); loop.Rate = BitConverter.ToInt32(file, start + 4);
+            }
+            else if (name == 0x61746164)
+            {
+                if (loop.Channels < 1 || loop.Channels > 2 || loop.Rate < 8000 || loop.Rate > 96000 || size < loop.Channels * 2) return null;
+                loop.Samples = new short[size / (loop.Channels * 2) * loop.Channels];
+                Buffer.BlockCopy(file, start, loop.Samples, 0, loop.Samples.Length * 2);
+                return loop;
+            }
+            at = start + (long)size + (size & 1);
+        }
+        return null;
+    }
+
+    // The next stretch of the loop; the level walks to where it should be, one step a frame, so nothing clicks.
+    internal static void Fill(Loop loop, short[] into, ref int at, ref float level, float target, float step)
+    {
+        for (int i = 0; i + loop.Channels <= into.Length; i += loop.Channels)
+        {
+            level = level < target ? Math.Min(target, level + step) : Math.Max(target, level - step);
+            for (int c = 0; c < loop.Channels; c++) into[i + c] = (short)(loop.Samples[at + c] * level);
+            at += loop.Channels;
+            if (at >= loop.Samples.Length) at = 0;
+        }
+    }
+
+    // The player's own music volume, kept from the last start: the first seconds come before the game can say it.
+    internal static float SavedLevel(string saved) => float.TryParse(saved?.Trim(), System.Globalization.NumberStyles.Float,
+        System.Globalization.CultureInfo.InvariantCulture, out float level) && level >= 0 && level <= 1 ? level : 1;
+
     internal static Box Logo(int width, int height, int imageWidth, int imageHeight)
     {
         int w = (int)Math.Round(Unit(width, height) * 42), h = (int)Math.Round((double)w * imageHeight / imageWidth);

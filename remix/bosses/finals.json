@@ -223,7 +223,7 @@
     "GILA_805",
     "LOOTA_846"
    ],
-   "why": "Un elemental por turno: cada uno despierta al siguiente (Gyreworm, Steam Surger, Blazecaller) y DIE, INSECT! pega 8 al azar cada turno. Mesa con Provocar y fuego que limpia.",
+   "why": "Un elemental por turno: cada uno despierta al siguiente (Gyreworm, Bonfire Elemental, Blazecaller) y DIE, INSECT! pega 8 al azar cada turno. Mesa con Provocar y fuego que limpia, y arriba los grandes: Ragnaros, Baron Geddon, Animated Avalanche y Therazane.",
    "deck": [
     {
      "id": "CORE_UNG_809",
@@ -235,7 +235,7 @@
     },
     {
      "id": "UNG_018",
-     "count": 2
+     "count": 1
     },
     {
      "id": "DMF_100",
@@ -250,10 +250,6 @@
      "count": 2
     },
     {
-     "id": "LOE_002",
-     "count": 1
-    },
-    {
      "id": "CORE_CS2_029",
      "count": 2
     },
@@ -264,10 +260,6 @@
     {
      "id": "DMF_190",
      "count": 1
-    },
-    {
-     "id": "UNG_021",
-     "count": 2
     },
     {
      "id": "UNG_070",
@@ -292,6 +284,22 @@
     {
      "id": "UNG_847",
      "count": 2
+    },
+    {
+     "id": "DEEP_036",
+     "count": 1
+    },
+    {
+     "id": "EX1_249",
+     "count": 1
+    },
+    {
+     "id": "YOD_007",
+     "count": 1
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
     }
    ],
    "curated": true,
@@ -302,8 +310,20 @@
      "count": 2
     },
     {
-     "id": "UNG_021",
-     "count": 2
+     "id": "EX1_298",
+     "count": 1
+    },
+    {
+     "id": "YOD_007",
+     "count": 1
+    },
+    {
+     "id": "DEEP_036",
+     "count": 1
+    },
+    {
+     "id": "EX1_249",
+     "count": 1
     },
     {
      "id": "UNG_070",
@@ -753,7 +773,7 @@
      "count": 2
     },
     {
-     "id": "GIL_902",
+     "id": "CORE_NEW1_027",
      "count": 2
     },
     {
@@ -773,10 +793,6 @@
      "count": 1
     },
     {
-     "id": "DAL_416",
-     "count": 1
-    },
-    {
      "id": "OG_267",
      "count": 2
     },
@@ -793,7 +809,7 @@
      "count": 1
     },
     {
-     "id": "DAL_366",
+     "id": "TOY_511",
      "count": 1
     },
     {
@@ -809,6 +825,10 @@
      "count": 1
     },
     {
+     "id": "DED_006",
+     "count": 1
+    },
+    {
      "id": "TRL_126",
      "count": 1
     }
@@ -816,6 +836,14 @@
    "curated": true,
    "archetype": "rogue-armas",
    "core": [
+    {
+     "id": "DED_006",
+     "count": 1
+    },
+    {
+     "id": "TOY_511",
+     "count": 1
+    },
     {
      "id": "AT_029",
      "count": 2

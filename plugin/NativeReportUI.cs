@@ -244,6 +244,9 @@ internal static class NativeReportUI
     internal static void CopyPath() => Guard(() => { if (CopyVisible) GUIUtility.systemCopyBuffer = displayPath ?? result.ZipPath; });
     internal static void Discord() => Guard(() => {
         if (!NativeReportText.DiscordEnabled) return;
+#if CHRONOCLASH
+        GUIUtility.systemCopyBuffer = NativeRunBugButton.Report();
+#endif
         if (!NativeHelpText.OpensBrowser(launch.LaneId)) log?.LogInfo("REPORT_ISSUE dry-run OpenURL " + NativeReportText.BugReportsUrl);
         else Application.OpenURL(NativeReportText.BugReportsUrl);
     });
@@ -275,6 +278,7 @@ internal static class NativeReportUI
             Metadata = new Dictionary<string, object> {
                 { "buildVersion", typeof(OfflineProbe).Assembly.GetName().Version.ToString() },
                 { "buildLabel", launch.SnapshotId ?? "SoloStone" }, { "os", Environment.OSVersion.ToString() },
+                { "chronoClash", NativeRunTelemetry.Version() }, { "mode", RemixMode.Definition },
                 { "unityOs", SystemInfo.operatingSystem }, { "deck", launch.Deck }, { "lane", launch.LaneId }
             }
         };

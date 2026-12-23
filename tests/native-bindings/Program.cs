@@ -464,6 +464,11 @@ var hooks = new[] {
     ("AdventureDungeonCrawlDisplay", "RunEndCompleted", "NativeRunRoute", "RunEndShown"),
     ("DeckPickerTrayDisplay", "OnNavigateBackImplementation", "NativeRunRoute", "PickerBackAsked"),
     ("LettuceMapDisplay", "OnBackButtonReady", "NativeRunRoute", "MapBackReady"),
+    ("AbsDeckPickerTrayDisplay", "SetBackButtonEnabled", "NativeRunRoute", "PickerBackTurnedOn"),
+    ("CollectionPageManager", "ShouldShowTab", "NativeLooksScreen", "TabAsked"),
+    ("CollectionCardVisual", "OnRelease", "NativeLooksScreen", "Clicked"),
+    ("Actor", "GhostCardEffect", "NativeLooksScreen", "Ghosted"),
+    ("Actor", "MissingCardEffect", "NativeLooksScreen", "Missing"),
     // Remix 9.23: the curtain over the way to the map (plugin/NativeRunCurtain.cs).
     ("CameraFade", "Update", "NativeRunCurtain", "FadeDrawing"),
     ("CameraFade", "Update", "NativeRunCurtain", "FadeDrawn"),

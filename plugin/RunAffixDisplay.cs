@@ -517,7 +517,8 @@ internal static class RunAffixDisplay
     internal static CardDefOverride RelicFace(string card, IReadOnlyDictionary<string, string> names, IReadOnlyDictionary<string, string> texts,
         bool keepCost = false)
     {
-        var entry = new CardDefOverride { CardId = card, Cost = keepCost ? (int?)null : 0 };
+        // A face says what the card does here: a language it has no text for reads the English one, not the client's own rule.
+        var entry = new CardDefOverride { CardId = card, Cost = keepCost ? (int?)null : 0, EnglishElsewhere = true };
         if (!keepCost) entry.SetTags[CardDefOverrideRules.HideCost] = 1;
         foreach (var name in names ?? new Dictionary<string, string>()) entry.Name[name.Key] = name.Value;
         foreach (var text in texts ?? new Dictionary<string, string>()) entry.Text[text.Key] = text.Value;

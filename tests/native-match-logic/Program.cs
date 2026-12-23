@@ -57,6 +57,7 @@ internal static partial class Program
             ["--fx-845-only"] = Fx845Proof.Run,
             ["--fx-855-only"] = Fx855Proof.Run,
             ["--fx-858-only"] = Fx858Proof.Run,
+            ["--hand-spawn-target-only"] = HandSpawnTargetProof.Run,
         };
         var unknown = args.Where(arg => !slices.ContainsKey(arg)).ToArray();
         if (unknown.Length != 0) throw new ArgumentException("Unknown argument: " + string.Join(" ", unknown));

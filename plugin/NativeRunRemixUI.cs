@@ -40,7 +40,8 @@ internal static class NativeRunRemixUI
 {
     private static ManualLogSource log;
     private static UIBButton ascensionButton;
-    private static int goldenBefore = -1;
+    // The run before the choice under way: its golden copies and the cards its deck list shows (-1: not a run choice).
+    private static int goldenBefore = -1, listedBefore = -1;
     private const float MergeRebuildDelay = 1.5f;
     // The longest the plugin waits for the options' own outros before it shows the next offer.
     private const float OutroTimeout = 3f;
@@ -508,11 +509,12 @@ internal static class NativeRunRemixUI
     private static bool BeforeChoice(AdventureDungeonCrawlDisplay __instance, AdventureDungeonCrawlRewardOption.OptionData __0)
     {
         ownChoice = false;
-        goldenBefore = -1;
+        goldenBefore = listedBefore = -1;
         try
         {
             if (!RunScreen(out _, out RunState run) || run == null) return true;
             goldenBefore = GoldenCopies(run);
+            listedBefore = Listed(run);
             // The shop asks first: its prices stay through the question (a cancelled purchase lost them) and through the purchase (Choose).
             if (!NativeRunShop.IsOpen) HideArchetypes();
             RunOffer offer = run.Offer;
@@ -823,7 +825,7 @@ internal static class NativeRunRemixUI
     private static Exception AfterChoice(Exception __exception, AdventureDungeonCrawlDisplay __instance)
     {
         optionClicks++;
-        goldenBefore = -1;
+        goldenBefore = listedBefore = -1;
         bool own = ownChoice;
         ownChoice = false;
         if (__exception == null) return null;
@@ -879,24 +881,31 @@ internal static class NativeRunRemixUI
     }
 
     private static int GoldenCopies(RunState run) => run.Remix.Golden.Values.Sum();
+    private static int Listed(RunState run) => run.Deck.Count + run.Passives.Count;
 
     // The choice is saved in place (the client's save request is answered at once), so the run already holds a merge here.
-    private static void Chosen(AdventureDungeonCrawlDisplay __instance)
+    // The client adds only the picked option's own cards to the list: when the run gained more with it (a Fabled card's
+    // companions, a relic's curse), the list is rebuilt too.
+    private static void Chosen(AdventureDungeonCrawlDisplay __instance, AdventureDungeonCrawlRewardOption.OptionData __0)
     {
         try
         {
             if (ownChoice || goldenBefore < 0 || SetUpDeckList == null || !RunScreen(out _, out RunState run) || run == null) return;
-            if (GoldenCopies(run) <= goldenBefore) return;
-            log?.LogInfo("RUN_REMIX_UI triple merge: the deck list is rebuilt");
-            __instance.StartCoroutine(RebuildDeckList(__instance));
+            bool merged = GoldenCopies(run) > goldenBefore;
+            if (!merged && !RunRemixScreen.GainedMoreThanPicked(listedBefore, Listed(run), __0.options?.Count ?? 0,
+                __0.optionType == AdventureDungeonCrawlPlayMat.OptionType.LOOT)) return;
+            string why = merged ? "merge" : "cards that came with the pick";
+            log?.LogInfo("RUN_REMIX_UI " + why + ": the deck list is rebuilt");
+            __instance.StartCoroutine(RebuildAfterPick(__instance, why));
         }
-        catch (Exception error) { log?.LogWarning("RUN_REMIX_UI deck list not rebuilt after a merge: " + error.Message); }
+        catch (Exception error) { log?.LogWarning("RUN_REMIX_UI deck list not rebuilt after a choice: " + error.Message); }
     }
 
-    private static System.Collections.IEnumerator RebuildDeckList(AdventureDungeonCrawlDisplay display)
+    // Once the picked card has flown into the tray.
+    private static System.Collections.IEnumerator RebuildAfterPick(AdventureDungeonCrawlDisplay display, string why)
     {
         yield return new WaitForSeconds(MergeRebuildDelay);
-        RebuildDeckListNow(display, "merge");
+        RebuildDeckListNow(display, why);
     }
 
     // The deck list as the display builds it from the save (DeckListing gives the copies their looks and adds the accepted

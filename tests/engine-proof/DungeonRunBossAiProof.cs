@@ -303,6 +303,40 @@ internal static class DungeonRunBossAiProof
         return tallies;
     }
 
+    // A player's report (22/12): the boss filled its hand with Abyssal Curses and never played one.
+    [GroupProof("remix-013-curses")]
+    internal static void Curses()
+    {
+        var skills = ReadSkills();
+        // The first and the last boss of a run, which play with different skill tiers, on every difficulty a player can choose.
+        foreach (string id in new[] { "TSC_955t", "LOE_007t" })
+        foreach (var (difficulty, won) in new[] { ("hard", 0), ("hard", 7), ("easy", 0), ("easy", 7), ("medium", 7) })
+        {
+            Game game = DungeonRunRound1Proof.Fight("LOOTA_BOSS_18h");
+            Core2026Proof.End(game);
+            foreach (var held in game.Player2.HandZone.ToArray()) game.Player2.HandZone.Remove(held);
+            game.Player2.BaseMana = 4;
+            game.Player2.UsedMana = 0;
+            for (int i = 1; i <= 2; i++)
+            {
+                var curse = SabberStoneCore.Actions.Generic.DrawCard(game.Player2, Cards.FromId(id));
+                ((Entity)curse)[GameTag.TAG_SCRIPT_DATA_NUM_1] = i;
+            }
+            var encounter = new EncounterSpec { NpcHero = game.Player2.Hero.Card.Id, NpcDeck = game.Player2.DeckZone.Select(card => card.Card.Id).ToArray(),
+                PlayerBossesDefeated = won };
+            var pilot = RunBossPilot.Create(encounter, 11, difficulty, skills, out var profile);
+            int decision = 0, played = 0;
+            for (int i = 0; i < 6 && game.CurrentPlayer == game.Player2; i++)
+            {
+                var (action, trace) = DecideBoss(game, pilot, (IGoldenPilotHost)pilot, profile, ref decision);
+                Check(trace.Kind != "fallback", "the boss decides with a curse in hand");
+                if (action is PlayCardTask && action.Source.Card.Id == id) played++;
+                Check(game.Process(action), "the boss's move with a curse in hand is accepted");
+            }
+            Check(played >= 1, "the boss spends its spare mana on " + id + " instead of holding it (" + difficulty + ", " + won + " bosses beaten; played " + played + ")");
+        }
+    }
+
     private static void WaxRager()
     {
         var skills = ReadSkills();

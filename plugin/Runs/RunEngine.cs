@@ -243,6 +243,8 @@ public sealed partial class RunEngine
             modifiers.BossAffixPointsAt(round) + (enhanced ? map.EnhancedAffixPoints : 0));
         IReadOnlyList<string> bossRelics = modifiers.BossRelics(relics, round, Definition.Rounds.Count, remix.BossRelicCount);
         if (enhanced && relics != null && map.EnhancedRelics > bossRelics.Count) bossRelics = relics.Take(map.EnhancedRelics).ToList();
+        // Balance: the fit below counts the boss's own relics in its total, so none comes on top.
+        if (remix.BossPower?.Fit != null) bossRelics = new string[0];
         var bossAffixes = draw?.Affixes;
         // The deck match keeps the budget's affixed cards first; the floor's (every other card) would keep the deck's order.
         var budgetAffixes = draw?.Affixes.Where(p => draw.Tiers[p.Key] != RunBossAffixRules.Floor).ToDictionary(p => p.Key, p => p.Value, StringComparer.Ordinal);
@@ -473,7 +475,7 @@ public sealed partial class RunEngine
                 // whatever treasures the round itself offers (13/12, by the user's rule: two passives and an active were too many).
                 if (node?.Kind == RunMapKind.Elite && Definition.Remix.Map.EliteRelic) EliteTreasures(state.PendingRewards);
                 // An enhanced boss (layout 6) pays a boss relic pick.
-                if (node?.Kind == RunMapKind.Enhanced && Definition.Remix.Map.EnhancedRelic) EnhancedRelic(state.PendingRewards);
+                if (node?.Kind == RunMapKind.Enhanced && Definition.Remix.Map.EnhancedRelic) EnhancedRelic(state.PendingRewards, Definition.Remix.Map.EnhancedRelicExtra);
                 // A challenge met: its gift comes first. Without the shop (whose gold is the challenge's extra), a relic offer follows
                 // it ("challenges.relic").
                 if (gift)
@@ -505,7 +507,8 @@ public sealed partial class RunEngine
     }
 
     // The cards a won fight added to the run deck ("Add it to your Dungeon Deck"): each one the run can play, and (remix 8.32)
-    // never a second copy of a legendary while the run makes no golden cards (MayAddCopy).
+    // never a second copy of a legendary while the run makes no golden cards (MayAddCopy). The card says "add it": it alone, a copy of a
+    // minion in play, so a Fabled one brings no companions (AddCard).
     private void AddFromFight(RunState state, IReadOnlyList<string> deckAdditions)
     {
         if (deckAdditions == null) return;
@@ -515,6 +518,19 @@ public sealed partial class RunEngine
             else if (!MayAddCopy(state, id)) report?.Invoke("Run deck addition refused, a legendary the deck holds: " + id);
             else RunCopies.Add(state, id);
         }
+    }
+
+    // A card the player gets joins the deck, with the cards that come with it (Fabled). A player's report (22/12): Timethief Rafaam came
+    // alone, and wins only once the other nine were played. Each companion is a plain card of the deck from there on: it stays when the
+    // Fabled card leaves. A copy of a card (a duplicate, the copy an affix buys, a fight's) brings none, and a companion the deck holds
+    // does not come twice.
+    private int AddCard(RunState state, string card, IEnumerable<string> affixes = null, bool golden = false)
+    {
+        int index = RunCopies.Add(state, card, affixes, golden);
+        foreach (string companion in (Admission.AffixCards as IRunCardCompanions)?.CompanionsOf(card) ?? Array.Empty<string>())
+            if (!Admission.CanPlay(companion)) report?.Invoke("Run deck companion refused: " + companion + " of " + card);
+            else if (!state.Deck.Contains(companion)) RunCopies.Add(state, companion);
+        return index;
     }
 
     // index is 0-based (the client's PLAYER_CHOSEN_* values are 1-based; the save-data bridge converts).
@@ -552,7 +568,7 @@ public sealed partial class RunEngine
             for (int i = 0; i < option.Cards.Count; i++)
             {
                 if (!MayAddCopy(state, option.Cards[i])) { report?.Invoke("Run offer card refused, a legendary the deck holds: " + option.Cards[i]); continue; }
-                RunCopies.Add(state, option.Cards[i], NewCopyAffixes(state, option.Cards[i], option.Affixes != null && i < option.Affixes.Count ? option.Affixes[i] : null));
+                AddCard(state, option.Cards[i], NewCopyAffixes(state, option.Cards[i], option.Affixes != null && i < option.Affixes.Count ? option.Affixes[i] : null));
                 NoteOtherClass(state, offer.Kind, option.Cards[i]);
             }
         // Upstream: a loot bundle's bucket is remembered (RunState.ChosenBuckets) to weight later bundle offers.

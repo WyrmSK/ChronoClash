@@ -21,6 +21,13 @@ public interface IRunCardRarity
     string RarityOf(string cardId);
 }
 
+// An optional card answer (like IRunCardRarity): the cards that come with this one into a deck (Fabled: Timethief Rafaam brings the other
+// nine Rafaams), none for any other card.
+public interface IRunCardCompanions
+{
+    IReadOnlyList<string> CompanionsOf(string cardId);
+}
+
 public static class RunCurrency
 {
     public const string Gold = "gold";

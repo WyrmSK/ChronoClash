@@ -219,10 +219,24 @@ public sealed class LocalShop
             ["Legend"] = 5, ["Elite"] = 553, ["Champion"] = 500 });
     // Flat cosmetic prices before the 2026-10-25 price tiers (tools/gen_shop_cosmetics.py LEGACY_PRICES).
     internal const int LegacyHeroSkinPrice = 1000, LegacyCardBackPrice = 500;
+    // ChronoClash's shop: what a run or its home screen shows (boards follow the boss, and a run has no packs, decks or pets of the
+    // profile's). What is bought is put on at once. CosmeticsFree: at 0 gold, until runs pay gold.
+    internal static bool RunShop, CosmeticsFree;
+    // A receipt of 0 gold for one of those looks is valid: by the product and not by a setting, so no setting ever makes a save invalid.
+    // SoloStone never sold them for nothing and refuses it.
+    internal static bool FreeReceipts =
+#if CHRONOCLASH
+        true;
+#else
+        false;
+#endif
+    private static readonly string[] runShopKinds = { "HeroSkin", "CardBack", "Coin", "HubTheme" };
+    internal static bool RunShopKind(string kind) => Array.IndexOf(runShopKinds, kind) >= 0;
+    internal static bool Sells(LocalShopProduct product) => !RunShop || RunShopKind(product.Kind);
     // Past purchases keep the price they paid: a cosmetic receipt at the flat price or at any price its kind ever sold
     // at stays valid after the item moved tier or left the curated sale.
     internal bool IsHistoricCosmeticPrice(string kind, int price) =>
-        (kind == "HeroSkin" && price == LegacyHeroSkinPrice) || (kind == "CardBack" && price == LegacyCardBackPrice)
+        (price == 0 && FreeReceipts && RunShopKind(kind)) || (kind == "HeroSkin" && price == LegacyHeroSkinPrice) || (kind == "CardBack" && price == LegacyCardBackPrice)
         || (kind != null && catalog.CosmeticPriceHistory.TryGetValue(kind, out var prices) && prices.Contains(price));
     private readonly LocalShopCatalog catalog;
     private readonly Dictionary<string, LocalShopProduct> productsById;
@@ -806,6 +820,7 @@ public sealed partial class LocalProfile
         if (product.verify) throw new InvalidOperationException("pending native check");
         if (quantity < product.MinQuantity || quantity > product.MaxQuantity) throw new InvalidOperationException("Invalid purchase quantity.");
         if (product.Kind == "Recipe") shop.RecipeRef(product.RecipeId);
+        if (LocalShop.CosmeticsFree && LocalShop.RunShopKind(product.Kind)) return 0;
         if (product.Kind != "Deck") return checked(product.Price * quantity);
         var recipe = shop.RecipeRef(product.RecipeId);
         var missing = quotes != null ? quotes.Missing(recipe)
@@ -898,12 +913,24 @@ public sealed partial class LocalProfile
             case "Board": next.OwnedBoards.Add(product.Board.Value); next.SelectedBoard = product.Board.Value; receipt.Granted.Board = product.Board; break;
             case "Pet": next.OwnedPets.Add(product.Pet); next.PetProgress.Add(new LocalPetProgress { Pet = product.Pet }); next.SelectedPet = product.Pet; receipt.Granted.Pet = product.Pet; break;
         }
+        if (LocalShop.RunShop) PutOn(next, product);
         next.PurchaseSequence = receipt.Sequence;
         next.Purchases.Add(receipt);
         ReconcileCollectionAchievement(next);
         Commit(next);
         Backup("purchase");
         return Clone(receipt);
+    }
+
+    // ChronoClash: what was just bought is what the next fight shows (themes are put on by the purchase itself).
+    private static void PutOn(LocalProfileData next, LocalShopProduct product) {
+        if (product.Kind == "CardBack") next.FavoriteCardBacks = new List<int> { product.CardBack.Value };
+        else if (product.Kind == "Coin") next.FavoriteCoins = new List<int> { product.Coin.Value };
+        else if (product.Kind == "HeroSkin") {
+            string hero = LocalShop.Default.HeroSkinClass(product.HeroSkin);
+            next.FavoriteHeroSkins.RemoveAll(row => row.Class == hero);
+            next.FavoriteHeroSkins.Add(new LocalHeroFavorite { Class = hero, HeroCardId = product.HeroSkin });
+        }
     }
 
     // What buying a ready-made deck grants (shared by Purchase and the Sandbox All decks creation option): the missing Normal
@@ -970,7 +997,11 @@ public sealed partial class LocalProfile
     private static string DeckBoardSignature(IEnumerable<LocalSideboard> boards) => string.Join(";", boards
         .OrderBy(board => board.Source, StringComparer.Ordinal).Select(board => board.Source + ":" + DeckCardSignature(board.Cards)));
 
-    // Test fixture: replaces the whole favourite set; native toggles use SetCardBackFavorite.
+    // Replaces the whole favourite set: ChronoClash's collection, where one look is worn. SoloStone's toggles use Set...Favorite.
+    internal void SelectCoin(int id) {
+        if (!OwnsCoin(id)) throw new InvalidOperationException("Coin is not owned.");
+        var next = Snapshot(); next.FavoriteCoins = new List<int> { id }; Commit(next);
+    }
     internal void SelectCardBack(int id) {
         if (!OwnsCardBack(id)) throw new InvalidOperationException("Card back is not owned.");
         var next = Snapshot(); next.FavoriteCardBacks = new List<int> { id }; Commit(next);
@@ -1377,7 +1408,7 @@ public sealed partial class LocalProfile
                 || (r.Kind != "Deck" && g.Cards.Count != 0) || g.RecipeId != product.RecipeId
                 || g.CardBack != product.CardBack || g.Coin != product.Coin || g.HeroSkin != product.HeroSkin || g.DeckId.HasValue != (r.Kind == "Deck")
                 || g.HubTheme != product.HubTheme || g.Board != product.Board || g.Pet != product.Pet
-                || (r.Kind == "Coin" && r.PriceBeforeKit <= 0)
+                || (r.Kind == "Coin" && r.PriceBeforeKit <= 0 && !LocalShop.FreeReceipts)
                 || (r.Kind == "Pet" && p.Version < 14)
                 || ((r.Kind == "HubTheme" || r.Kind == "Board") && p.Version < 12))
                 throw new InvalidOperationException("Purchase grants do not match the product.");

@@ -16,6 +16,10 @@ internal static class RunRemixScreenTests
     {
         // Save subkeys: DUNGEON_CRAWL_HERO_POWER, DUNGEON_CRAWL_IS_ANOMALY_MODE, DUNGEON_CRAWL_CURRENT_ANOMALY_MODE_CARD.
         Func<string, int> dbf = id => id == "HP" ? 100 : id == "DALA_852" ? 200 : 0;
+        Check(!RunRemixScreen.GainedMoreThanPicked(10, 13, 4, true) && RunRemixScreen.GainedMoreThanPicked(10, 15, 4, true)
+            && !RunRemixScreen.GainedMoreThanPicked(10, 11, 1, false) && RunRemixScreen.GainedMoreThanPicked(10, 13, 1, false)
+            && !RunRemixScreen.GainedMoreThanPicked(10, 9, 1, false) && !RunRemixScreen.GainedMoreThanPicked(-1, 13, 1, false),
+            "the deck list is rebuilt when a pick brought more cards than its own (a loot bucket's title is no card)");
         Check(Values(RunRemixScreen.SaveValues(true, "HP", "DALA_852", dbf)) == "376=100 377=1 243=200",
             "an active run shows its hero power and its anomaly");
         Check(Values(RunRemixScreen.SaveValues(true, null, null, dbf)) == "376= 377=0 243=",

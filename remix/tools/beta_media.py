@@ -22,8 +22,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 LAUNCHER = ["Microsoft.Web.WebView2.Core.dll", "Microsoft.Web.WebView2.WinForms.dll", "WebView2Loader.dll", "WebView2-LICENSE.txt", "WebView2-NOTICE.txt",
-            "arte-2.webp", "arte-3.webp", "arte-5.webp", "solo-1.webp", "solo-2.webp", "solo-3.webp", "logo-2.webp", "logo-solo.webp",
-            "gigante-6.mp4", "solo-6.mp4", "musica-11.mp3", "musica-12.mp3"]
+            "arte-2.webp", "arte-3.webp", "arte-5.webp", "solo-1.webp", "solo-2.webp", "solo-3.webp", "logo-2.webp", "gigante-6.mp4"]
 # A picture from the game in the page's table, and the own one that takes its place.
 OWN = {"taller": "heroes", "muneco": "knight", "cristal": "goblin", "mapa": "demon", "patron": "fish", "murozond": "demon", "boom": "goblin",
        "tinkmaster": "rat", "cho": "hearth", "biblioteca": "table", "bebidas": "stone"}
@@ -36,10 +35,10 @@ These pictures are not covered by this project's licences.
 
 
 def shown_pictures(page):
-    """The game pictures the ChronoClash cards show, as file names."""
-    match = re.search(r"cards:(\[\{.*?\}\])\}", page)
+    """The game pictures the cards of both modes and their backgrounds show, as file names."""
+    cards = [card for match in re.finditer(r"cards:(\[\{.*?\}\])\}", page) for card in json.loads(match.group(1))]
     table = json.loads(re.search(r"const PIC=(\{.*?\]\});", page).group(1))
-    names = [str(table[card["p"]][1]) for card in json.loads(match.group(1))]
+    names = [str(table[card["p"]][1]) for card in cards] + list(json.loads(re.search(r"const ART=(\{.*?\]\});", page).group(1)))
     return sorted({name for name in names if name.startswith("juego-")})
 
 
@@ -88,7 +87,7 @@ def main():
     loading = args.source / "loading"
     page = (REPO / "remix" / "launcher" / "index.html").read_text(encoding="utf-8")
     shown = shown_pictures(page)
-    files = ["chronoclash.ico"] + ["launcher/" + name for name in LAUNCHER + [name + ".webp" for name in shown]] + ["loading/" + name for name in ("background.jpg", "logo.png", "bug.tga")]
+    files = ["chronoclash.ico"] + ["launcher/" + name for name in LAUNCHER + [name + ".webp" for name in shown]] + ["loading/" + name for name in ("background.jpg", "logo.png", "bug.tga", "music.wav")]
     for folder, pattern, count in (("chronos", "*.tga", 12), ("companions", "*.tga", 30), ("companions", "*.wav", 30), ("reinforcements", "*.tga", 3)):
         found = sorted(path.name for path in (loading / folder).glob(pattern))
         if len(found) != count:

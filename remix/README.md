@@ -246,6 +246,12 @@ ronda 8). La suite `remix-variant` arma esta misma variante en su carpeta `obj/`
 python remix/tools/make_remix.py --affixes --legendary-affixes --draft-start --boss-curve full --adventure-files dalaran,icc,kara-loe,monster-hunt,naxx-brm,rastakhan,tombs-of-terror --boss-relics --ascension --boss-affixes --triple-merge --hero-powers choose --relic-every-round --loot-picks 3 --pick-rounds none --affix-chance 100 --draft-affixes --class-share 0.66 --class-mix 2:1 --other-classes --boss-deck-size 10,14,18,22,26 --boss-affix-floor --boss-deck-upgrade --places --midrange-finals --remix-relics --relic-list --shop --lab --events --events-retired --training --training --map-rules --map-enhanced --rerolls 3 --rerolls-per-win 1 --boss-golden 3:1,4:2,5:3,6:4,7:5,8:6 --boss-comeback 4:1,6:2 --boss-treasures 4:2,5:3,6:4,7:5,8:6 --boss-mana 1:-1,2:0,7:1 --boss-mana-even --boss-curve-fix 4 --boss-mana-cap 3 --boss-no-hand-discount --boss-refill 3:2:1 --chronos 5:2 --companions 2,5,7:2,5,7 --reinforcements 3:3 --smithy --camp
 ```
 
+El segundo modo, Balance, sale de esa misma variante y va en la misma versión, como `data/runs/balance-v1.json`:
+
+```powershell
+python remix/tools/balance.py loot-v1.json balance-v1.json
+```
+
 - **La lista de reliquias (remix 8.44, `--relic-list`).** Los pools de tesoros son exactamente las 167 reliquias de
   `remix/treasures/relics.json` (137 pasivas, 30 activas, con las nueve de Demon Hunter y Death Knight; 160 hasta la 8.83, que sacó Lucky Pouch y le dio Sticky Fingers a Pícaro; la 8.88 cambió Cloak of Invisibility por Radiant Aegis; la 8.99 rehizo las de Mago, una por arquetipo: Fuego, Arcano, Elementales, Secretos, Congelar y hechizos caros; la 9.2 sacó Iron Roots, Mending Pools y The Hand of Rafaam y puso Jade Reflection, Ancient Bark y Overtime; `remix/tools/relic_list.py`), cada una con su rareza (común, rara,
   épica, legendaria: el aura blanca, azul, violeta o dorada de la oferta) y las probabilidades por ronda (R1-2 65/25/8/2,

@@ -110,6 +110,10 @@ public sealed class RunSmithyOptions
     public const int LightenStep = 3;
     // The affixes (marks aside) a copy made golden reaches, rolling the missing ones.
     public int GoldenAffixes = 3;
+    // Balance (the user, 22/12): Innate and Lighten offer this many cards of the deck, drawn at random; doing the job deals others.
+    // 0: every card that can take it.
+    public int Offer;
+    public bool Deals(RunShopTab tab) => Offer > 0 && (tab == RunShopTab.Innate || tab == RunShopTab.Lighten);
 
     public RunSmithyJob Job(RunShopTab tab) => tab == RunShopTab.Golden ? Golden : tab == RunShopTab.Innate ? Innate : tab == RunShopTab.Lighten ? Lighten
         : tab == RunShopTab.CampDiscount ? Discount : null;
@@ -118,7 +122,7 @@ public sealed class RunSmithyOptions
     internal static RunSmithyOptions Parse(IDictionary<string, object> row, bool shop)
     {
         var smithy = new RunSmithyOptions();
-        string unknown = row.Keys.FirstOrDefault(k => k != "golden" && k != "innate" && k != "lighten" && k != "discount" && k != "goldenAffixes");
+        string unknown = row.Keys.FirstOrDefault(k => k != "golden" && k != "innate" && k != "lighten" && k != "discount" && k != "goldenAffixes" && k != "offer");
         if (unknown != null) throw new InvalidDataException("smithy: unknown key \"" + unknown + "\"");
         RunSmithyJob Read(string key, RunSmithyJob fallback) =>
             row.TryGetValue(key, out object value) && value != null ? RunSmithyJob.Parse(NpcWorldJson.Object(value), fallback, "smithy." + key) : fallback;
@@ -127,6 +131,7 @@ public sealed class RunSmithyOptions
         smithy.Lighten = Read("lighten", smithy.Lighten);
         smithy.Discount = Read("discount", smithy.Discount);
         smithy.GoldenAffixes = NpcWorldJson.Integer(row, "goldenAffixes", smithy.GoldenAffixes);
+        smithy.Offer = row.ContainsKey("offer") ? RunRemixOptions.Int(row, "offer", 0, RunShopPages.PerPage, "smithy") : 0;
         if (smithy.GoldenAffixes < 0 || smithy.GoldenAffixes > 10) throw new InvalidDataException("smithy.goldenAffixes must be 0..10: " + smithy.GoldenAffixes);
         void Paid(string key, RunSmithyJob job)
         {

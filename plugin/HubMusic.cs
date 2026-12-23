@@ -38,6 +38,12 @@ internal static class HubMusic
             if (scene == null) return;
             var mode = scene.GetMode();
             bool run = NativeRunRoute.Standalone && (NativeLoadingScreen.Up || mode == SceneMgr.Mode.ADVENTURE || mode == SceneMgr.Mode.LETTUCE_MAP);
+            // The loading screen plays its own: the menu's begins as it goes, and the theme's wait is spent meanwhile.
+            if (NativeLoadingScreen.OwnMusic)
+            {
+                if (mode == SceneMgr.Mode.HUB && themeWaitUntil < 0f) themeWaitUntil = now + ThemeGraceSeconds;
+                return;
+            }
             if (mode != SceneMgr.Mode.HUB && !run) return;
             var box = Box.Get();
             if (box == null) return;

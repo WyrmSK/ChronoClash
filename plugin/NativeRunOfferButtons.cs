@@ -101,7 +101,7 @@ internal static class NativeRunOfferButtons
             // remix UI v2: a shop, lab or event visit has its own Leave and Reroll on its grid.
             if (offer && NativeRunShop.IsOpen && !NativeRunVisitScreens.FellBack) { HideAll(); return; }
             bool reroll = offer && Actions.Reroll != null && (rerolls > 0 || Safe(() => Actions.Rerolls?.Invoke() ?? false, false));
-            var (skipSlot, rerollSlot) = RunRouteRules.OfferButtonSlots(NativeRunRoute.Standalone, skip, reroll);
+            var (skipSlot, rerollSlot) = RunRouteRules.OfferButtonSlots(NativeRunRoute.NoHome, skip, reroll);
             skipButton = Show(skipButton, skip, back, "SoloStoneRunSkipButton", SkipLabel, skipSlot, DoSkip);
             rerollButton = Show(rerollButton, reroll, back, "SoloStoneRunRerollButton",
                 RerollLabel + " (" + rerolls + ")", rerollSlot, DoReroll);

@@ -10,14 +10,17 @@
 body{margin:0;background:#1b1d24;color:#eef1f6;font:500 16px/1.4 Manrope,"Segoe UI Variable","Segoe UI",sans-serif;overflow:hidden}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #fff;outline-offset:3px}
-#win{--card:#100d1b;--ink:#0a0616;--a:#9a3cff;--b:#d24dff;--ease:cubic-bezier(.2,.75,.15,1);position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;background:var(--bar);overflow:hidden;user-select:none;font-family:var(--ff),"Segoe UI Variable","Segoe UI",sans-serif}
+#win{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;background:var(--bar);overflow:hidden;user-select:none;font-family:var(--ff),"Segoe UI Variable","Segoe UI",sans-serif}
 #art{isolation:isolate;position:absolute;inset:0 0 var(--bh);overflow:hidden;background:var(--ink)}
 #bg{position:absolute;inset:0;background-size:cover;background-position:40% 30%;filter:blur(var(--blur)) brightness(var(--dim))}
-#art::after{content:"";position:absolute;inset:0;background:radial-gradient(calc(var(--lw)*.5 + 150px) 220px at calc(30px + var(--lw)/2) 58%,color-mix(in srgb,var(--ink) 60%,transparent),transparent),linear-gradient(0deg,color-mix(in srgb,var(--ink) 40%,transparent),transparent 14%)}
+#art::after{content:"";position:absolute;inset:0;background:radial-gradient(calc(var(--lw)*.5 + 150px) 220px at calc(254px + var(--lw)/2) 58%,color-mix(in srgb,var(--ink) 60%,transparent),transparent),linear-gradient(0deg,color-mix(in srgb,var(--ink) 40%,transparent),transparent 14%)}
 #vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(var(--blur)) brightness(var(--dim));opacity:0;transition:opacity .7s}#vid.si{opacity:1}
-#win.cut #vid{transition:none}#veil{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .28s;z-index:5}#win.swap #veil{opacity:1}#win.solo{--card:#1a110a;--ink:#100803}
+#win.cut #vid{transition:none}#veil{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .28s;z-index:5}#win.swap #veil{opacity:1}#win.tranq{--card:#1a110a;--ink:#100803}
 #brand{position:absolute;left:30px;top:calc((100% - var(--bh))/2 + 8px);transform:translateY(-50%);width:var(--lw)}
-#brand{min-width:210px;text-align:center}#brand img{width:var(--lw);display:block;margin:0 auto}.solo #brand img{filter:drop-shadow(0 3px 2px #1c0b02) drop-shadow(0 0 16px #1c0b02cc);margin-bottom:-6px}
+#brand{min-width:210px;text-align:center}#brand img{width:var(--lw);display:block;margin:0 auto}
+#mode{display:none;align-items:center;gap:12px;margin:6px auto 0;max-width:330px}.tranq #mode{display:flex}
+#mode i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--b))}#mode i:last-child{transform:scaleX(-1)}
+#mode b{font:700 27px/1.1 "Belwe Bd BT",Belwe,"Bookman Old Style",Georgia,serif;letter-spacing:.02em;color:#fff3d6;text-shadow:0 2px 3px #000,0 0 18px color-mix(in srgb,var(--b) 65%,transparent)}
 #desc{text-wrap:balance;margin:10px auto 0;font-weight:500;font-size:16px;line-height:1.5;color:#e4e2f0;max-width:min(100%,310px);text-shadow:0 1px 3px #000,0 0 14px #000c}
 #news{position:absolute;right:26px;top:52px;bottom:var(--bh);width:var(--cw)}
 #list{height:100%;overflow-y:auto;scrollbar-width:none;display:grid;gap:14px;align-content:start;padding-bottom:26px}#list::-webkit-scrollbar{display:none}
@@ -37,7 +40,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .card:not(.sel):hover{background:#ffffffb0}.card:hover i{transform:scale(1.07);filter:brightness(calc(1.08*var(--lum,1)))}
 .Event{background:#8b35e8}.Update{background:#0c8f86}.News{background:#a8690c}.Guide{background:#2b62d9}
 #art::before{content:"";position:absolute;inset:0;z-index:1;background:#07050f66;opacity:0;transition:opacity .35s}#win.open #art::before{opacity:1}
-#sheet{position:absolute;left:calc(max(310px,var(--lw)) + 44px);right:calc(44px + var(--cw));top:52px;bottom:calc(var(--bh) + 26px);padding:1px;background:linear-gradient(135deg,color-mix(in srgb,var(--a) 70%,#fff),#ffffff30 30%,#ffffff30 70%,var(--b));clip-path:polygon(22px 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%,0 22px);opacity:0;visibility:hidden;transform:translateX(18px);transition:opacity .3s,transform .45s var(--ease),visibility 0s .3s}
+#sheet{position:absolute;left:calc(max(310px,var(--lw)) + 268px);right:calc(44px + var(--cw));top:52px;bottom:calc(var(--bh) + 26px);padding:1px;background:linear-gradient(135deg,color-mix(in srgb,var(--a) 70%,#fff),#ffffff30 30%,#ffffff30 70%,var(--b));clip-path:polygon(22px 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%,0 22px);opacity:0;visibility:hidden;transform:translateX(18px);transition:opacity .3s,transform .45s var(--ease),visibility 0s .3s}
 #win.open #sheet{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .45s var(--ease)}
 #sheet>div{height:100%;display:flex;flex-direction:column;background:var(--card);clip-path:polygon(21.5px 0,100% 0,100% calc(100% - 21.5px),calc(100% - 21.5px) 100%,0 100%,0 21.5px)}
 #hero{flex:none;height:150px;position:relative;background-repeat:no-repeat}#hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 20%,var(--card))}
@@ -87,15 +90,34 @@ body:not(.on) #start{cursor:default}body:not(.on) #start svg{filter:grayscale(1)
 #vb svg{width:18px;height:18px;margin-right:3px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#vb path{transition:transform .3s var(--ease)}#vb:hover .va{transform:translateX(1.5px)}#vb:hover .vz{transform:translateX(-1.5px)}
 .top{z-index:4}.top .sep{width:1px;height:18px;margin:7px 6px;background:#ffffff40}.top .no{opacity:0}.top [aria-pressed=false] .no{opacity:1}.top [aria-pressed=false]{color:#ffffff9e}
 @media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
-</style></head><body class="search">
-<main><div id="win" lang="en">
- <div id="art"><div id="bg"></div><video id="vid" muted loop playsinline aria-hidden="true" tabindex="-1"></video></div>
- <div id="brand"><img id="logo" src="logo-2.webp" alt="SoloStone ChronoClash, a Dungeon Run remix"><p id="desc"></p></div>
+#shell{--card:#100d1b;--ink:#0a0616;--a:#9a3cff;--b:#d24dff;--ease:cubic-bezier(.2,.75,.15,1);position:absolute;left:0;top:0;width:1504px;height:720px;transform-origin:0 0;overflow:hidden;background:#0d0b14;font-family:Outfit,"Segoe UI",sans-serif;transition:background .3s}
+#win{width:1504px!important}#brand{left:254px!important}
+#rail{position:absolute;z-index:6;left:0;top:0;width:224px;height:628px}
+#bg,#vid{left:110px;width:auto;right:0}#vid{width:1394px}
+/* The picture runs under the modes and sinks into black there: no edge between them. */
+#fade{position:absolute;inset:0 auto 0 0;width:640px;background:linear-gradient(90deg,#07060c 0,#07060cf5 14%,#07060ce0 28%,#07060cb0 42%,#07060c70 58%,#07060c38 74%,#07060c12 88%,#07060c00)}
+#rail h2{margin:0;position:absolute;left:18px;right:18px;top:0;height:52px;display:grid;place-items:center;font-size:15px;font-weight:600;color:#cfccdc}
+#modes{position:absolute;left:18px;right:18px;top:52px;display:grid;gap:14px}
+.m{--c:#45eb9c;position:relative;height:174px;padding:0;border-radius:8px;overflow:hidden;background:#15121d;box-shadow:inset 0 0 0 1px #ffffff2e;transition:box-shadow .25s}
+.m i{position:absolute;inset:0;background-size:cover;filter:brightness(.62) saturate(.75);transition:filter .25s}
+.m::after{content:"";position:absolute;inset:0;border-radius:8px;background:linear-gradient(0deg,#07050c 8%,#07050ccc 34%,transparent 68%);box-shadow:inset 0 0 0 1px #ffffff2e}
+.m:hover i{filter:brightness(.85) saturate(.95)}.m.on i{filter:none}
+.m.on::after{box-shadow:inset 0 0 0 2px var(--c),inset 0 0 22px color-mix(in srgb,var(--c) 40%,transparent)}
+.m span{position:absolute;z-index:1;left:10px;right:10px;bottom:12px;text-align:center;text-shadow:0 1px 3px #000}
+.m b{display:block;font:700 21px/1.15 "Belwe Bd BT",Belwe,"Bookman Old Style",Georgia,serif;color:#fff}.m.on b{color:color-mix(in srgb,var(--c) 45%,#fff)}
+.m small{display:block;margin-top:4px;font-size:13.5px;line-height:1.3;color:#d6d3e2}
+.m em{position:absolute;z-index:1;top:10px;left:50%;transform:translateX(-50%);white-space:nowrap;font-style:normal;font-size:12px;font-weight:600;padding:3px 9px;border-radius:5px;background:#000000b3;color:#ffe2a6}
+#mode{display:flex!important}#desc{min-height:72px}
+/* What the player can press sits together on the right; the state has the left to itself. */
+#bar{justify-content:flex-end!important}
+#shell>#state{position:absolute;left:20px;bottom:0;height:92px;width:620px;display:grid;align-content:center;margin:0}</style></head><body class="search">
+<main><div id="shell"><div id="rail"><h2>Choose your mode</h2><div id="modes" role="radiogroup"></div></div><div id="win" lang="en">
+ <div id="art"><div id="bg"></div><video id="vid" muted loop playsinline aria-hidden="true" tabindex="-1"></video><div id="fade"></div></div>
+ <div id="brand"><img id="logo" src="logo-2.webp" alt="SoloStone ChronoClash, a Dungeon Run remix"><div id="mode" aria-hidden="true"><i></i><b id="mn"></b><i></i></div><p id="desc"></p></div>
  <div id="sheet" role="dialog" aria-labelledby="stt"><div><div id="hero"></div><button id="shut" aria-label="Close"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13"/></svg></button><div id="sh"><em id="stg"></em><h2 id="stt"></h2></div><div id="sb" tabindex="0"></div></div></div>
  <div id="news"><div id="list"></div><button id="down" aria-label="More news"><svg viewBox="0 0 22 22"><path d="M5 5l6 6 6-6M5 11l6 6 6-6"/></svg></button></div>
  <div id="toast" role="status"></div>
  <div id="veil"></div><div id="grip"></div>
- <div id="ver"><button id="vb"><svg viewBox="0 0 18 18" aria-hidden="true"><path class="va" d="M3 6h12M11.500 2.500L15 6l-3.500 3.500"/><path class="vz" d="M15 12H3M6.500 8.500L3 12l3.500 3.500"/></svg><span>Switch to</span><b id="vn"></b></button></div>
  <div class="top"><button id="t-mus"><svg viewBox="0 0 16 16"><path d="M6 12V3.500l7-1.500v8.500"/><circle cx="4.300" cy="12" r="1.700"/><circle cx="11.300" cy="10.500" r="1.700"/><path class="no" d="M2 2l12 12"/></svg></button><button id="t-mov"><svg viewBox="0 0 16 16"><rect x="1.800" y="3" width="12.400" height="10" rx="1.500"/><path d="M6.700 5.800v4.400l3.600-2.200z"/><path class="no" d="M1.500 1.500l13 13"/></svg></button><span class="sep"></span><button id="t-min" aria-label="Minimize" title="Minimize"><svg viewBox="0 0 16 16"><path d="M3 8h10"/></svg></button><button id="t-x" class="x" aria-label="Close" title="Close"><svg viewBox="0 0 16 16"><path d="M3.500 3.500l9 9M12.500 3.500l-9 9"/></svg></button></div>
  <div id="bar"><div id="state" role="status"><div id="row"><i id="tick"><svg viewBox="0 0 12 12"><path d="M2.500 6.300l2.400 2.400 4.600-5"/></svg></i><span id="msg"></span><span id="sub"></span></div><div id="track"><div id="fill"></div></div></div>
   <button id="skip">Play without updating</button>
@@ -114,29 +136,34 @@ body:not(.on) #start{cursor:default}body:not(.on) #start svg{filter:grayscale(1)
    <g id="spark" fill="none" stroke-linecap="round"><path class="pi" pathLength="100" stroke-width="5" opacity=".5" filter="url(#b2)"/><path class="pi" pathLength="100" stroke-width="1.800"/><path class="pj" pathLength="100" stroke-width="5" opacity=".5" filter="url(#b2)"/><path class="pj" pathLength="100" stroke-width="1.800"/></g>
    <path id="chev" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="square"/>
   </svg><span class="lab" id="lab"></span></button></div>
-</div></main>
+</div></div></main>
 <script>{
 const $=i=>document.getElementById(i),B=document.body,E=(t,o)=>Object.assign(document.createElement(t),o);
-const G={violeta:['Violeta','#8a2cff','#cf4dff'],azul:['Azul','#1c62ff','#35b4ff'],portal:['Portal','#7b35ff','#1fd0c6'],verde:['Verde','#0c9c78','#45eb9c'],fuego:['Fuego','#c8480c','#ffb42e'],propia:['Mis colores']};
+const G={violeta:['Violeta','#8a2cff','#cf4dff'],azul:['Azul','#1c62ff','#35b4ff'],portal:['Portal','#7b35ff','#1fd0c6'],verde:['Verde','#0c9c78','#45eb9c'],noche:['Noche','#1b5fd6','#5fd0ff'],otono:['Otoño','#c2560f','#ffbe4d'],propia:['Mis colores']};
 const TAGS=['New','Event','Update','News','Guide'];
 const D0={art:'a3',g:'verde',ca:'#0c9c78',cb:'#45eb9c',txt:'START',bw:264,ht:62,cut:18,fs:21,gl:60,lw:350,cw:226,dim:110,blur:0,bar:'#0d0b14',bh:92,tr:5,ff:'Outfit',mus:'12',
  desc:'Pick a class, gather relics and fight your way down a dungeon where every timeline collides.',
- cards:[{"t": "New", "n": "Version 0.1: First release", "m": "in", "u": "", "p": "taller", "b": "The first version of ChronoClash, a Dungeon Run remix you play on your own PC.\n# What's in it\n- Eleven classes and eight boss fights in every run.\n- A map where you choose the path: shops, the smithy, the library and other stops between fights.\n- Relics that last the whole run and change how your deck plays.\n- Training: pick one of three special Hero Powers for your class, 33 in all.\n# Good to know\n- This is a beta. If something breaks, press the bug button beside the gear: it opens a report with your class, boss and relics already filled in.\n- Runs give no account gold, packs or chests for now. Gold inside a run works as always."}, {"t": "Guide", "n": "Your first run", "m": "in", "u": "", "b": "Every run starts small. You win by building a deck the bosses can't answer.\n# Start\n- Pick a class and fight the first boss with a small deck.\n- After each win you choose new cards for your deck.\n# On the map\n- Choose your path. Shops, the smithy, the library and other stops change your deck between fights.\n- Relics last the whole run. Look for ones that push the same plan.\n# Bosses\n- Each boss has its own Hero Power and deck. Check it on the map before you choose a path.", "p": "mapa"}, {"t": "News", "n": "Join us on Discord", "m": "link", "u": "https://discord.gg/e45QgKHmC2", "b": "", "p": "patron"}]};
-const PIC={"demon": ["", 3, "220% auto|46% 25%", "125% auto|50% 28%"], "heroes": ["", 3, "240% auto|45% 95%", "115% auto|35% 98%"], "goblin": ["", 5, "300% auto|70% 61%", "150% auto|80% 67%"], "rat": ["", 5, "300% auto|22% 61%", "150% auto|5% 64%"], "fish": ["", 2, "230% auto|59% 28%", "120% auto|80% 37%"], "stone": ["", "s2", "300% auto|76% 45%", "150% auto|88% 42%"], "hearth": ["", "s2", "420% auto|42% 62%", "190% auto|40% 70%"], "foes": ["", "s3", "270% auto|48% 27%", "125% auto|50% 24%", 2.1], "knight": ["", "s3", "300% auto|88% 36%", "150% auto|95% 38%", 2.1], "table": ["", "s1", "330% auto|84% 78%", "160% auto|90% 82%"], "taller": ["", "juego-taller", "cover|50% 32%", "cover|50% 4%"], "muneco": ["", "juego-muneco", "cover|50% 10%", "cover|50% 8%"], "cristal": ["", "juego-cristal", "cover|50% 38%", "cover|50% 30%"], "mapa": ["", "juego-mapa", "cover|50% 45%", "cover|50% 45%"], "patron": ["", "juego-patron", "cover|50% 18%", "cover|50% 17%"], "murozond": ["", "juego-murozond", "cover|50% 26%", "cover|50% 30%"], "boom": ["", "juego-boom", "cover|50% 30%", "cover|50% 34%"], "tinkmaster": ["", "juego-tinkmaster", "cover|50% 24%", "cover|50% 24%"], "cho": ["", "juego-cho", "cover|50% 12%", "cover|50% 12%"], "biblioteca": ["", "juego-biblioteca", "cover|50% 36%", "cover|50% 36%"], "bebidas": ["", "juego-bebidas", "cover|50% 25%", "cover|50% 25%"]};const copy=o=>JSON.parse(JSON.stringify(o));
-const ED={solo:{name:'SoloStone',sub:'The original',logo:'logo-solo.webp',alt:'SoloStone',thumb:'solo-2.webp',pos:'72% 40%'},
- chrono:{name:'ChronoClash',sub:'Dungeon Run remix',logo:'logo-2.webp',alt:'SoloStone ChronoClash, a Dungeon Run remix',thumb:'arte-3.webp',pos:'46% 20%'}};
-const DS={...copy(D0),art:'s2',g:'fuego',ca:'#c8480c',cb:'#ffb42e',lw:400,dim:100,bar:'#140d08',mus:'11',
- desc:'Play Hearthstone offline against computer opponents. Build decks, open packs and climb the ladder.',
- cards:[{"t": "New", "n": "ChronoClash is available!", "m": "ver", "u": "", "b": "", "p": "murozond"}, {"t": "Update", "n": "0.7.0: Wild mode", "m": "in", "u": "", "p": "boom", "b": "Wild, three kinds of Arena and the Witchwood Monster Hunt.\n# Wild\n- Play Wild offline in Ranked and Casual.\n- 1,642 Wild cards, 51 ladder opponents and 37 decks in the shop.\n- Wild packs and a shop with four tabs: Standard, Wild, Classic and Cosmetics.\n# Arena\n- Shorter Regular runs, each mode with its own saved progress.\n- Classic Arena: 200 drafted opponents.\n- Underground Arena: redraft after a loss.\n# Monster Hunt\n- The full Witchwood adventure, under Solo Adventures."}, {"t": "Guide", "n": "Getting started", "m": "in", "u": "", "p": "cho", "b": "SoloStone plays on a separate copy of your own game. Your normal folder is only read.\n# Before you play\n- Quit Battle.net from the tray icon. Do it every time.\n- Press Start.\n# What to do first\n- Build a deck, or pick one in the shop.\n- Climb the local ladder: every opponent has its own deck, skill and personality.\n- Open packs with the gold you earn. Everything stays on your PC."}, {"t": "Update", "n": "0.6.0: Classic mode", "m": "in", "u": "", "p": "tinkmaster", "b": "The 2014 Classic format, offline.\n# Classic\n- Ranked and Casual, with its own opponents, packs and shop decks.\n- The original card rules.\n- Paste a deck code to import a Classic deck.\n# Trackers\n- Optional deck tracker, opponent hand, turn clock and mulligan guide.\n- A new Stats screen in the Hub."}, {"t": "News", "n": "Join us on Discord", "m": "link", "u": "https://discord.gg/e45QgKHmC2", "b": "", "p": "bebidas"}, {"t": "News", "n": "All release notes", "m": "link", "u": "https://github.com/KeyStarr/SoloStone/releases", "b": "", "p": "biblioteca"}]};
-const BASE={chrono:D0,solo:DS},P={ed:'chrono',mov:true,son:true,vol:60},W={chrono:copy(D0),solo:copy(DS)},IMG={chrono:'',solo:''};
-let V=W.chrono,open=-1,drawn='',lab='';
+ cards:[{"t": "New", "n": "New: three ways to play", "m": "in", "u": "", "b": "Pick a mode on the left. Each one keeps its own run.\n# Madness\n- ChronoClash as you know it: 7 relics, big combos and Ascension levels.\n# Balance\n- 4 relics, fewer offers and tougher bosses from the start.\n# Tranquility\n- Coming later: no relics, just your deck.\n# Also in 0.1.3\n- Ragnaros and Captain Hooktusk have stronger decks.\n- Justicar's Ring only makes your Hero Power cost (1) less.\n- Timethief Rafaam and other Fabled cards bring their full set.\n- Bosses play their Abyssal Curses.\n- The bug button saves a report you can paste on Discord.", "p": "luna"}, {"t": "Update", "n": "Version 0.1: First release", "m": "in", "u": "", "p": "taller", "b": "The first version of ChronoClash, a Dungeon Run remix you play on your own PC.\n# What's in it\n- Eleven classes and eight boss fights in every run.\n- A map where you choose the path: shops, the smithy, the library and other stops between fights.\n- Relics that last the whole run and change how your deck plays.\n- Training: pick one of three special Hero Powers for your class, 33 in all.\n# Good to know\n- This is a beta. If something breaks, press the bug button beside the gear: it saves a zip and copies a report with your class, boss and relics, ready to paste on Discord.\n- Runs give no account gold, packs or chests for now. Gold inside a run works as always."}, {"t": "Guide", "n": "Your first run", "m": "in", "u": "", "b": "Every run starts small. You win by building a deck the bosses can't answer.\n# Start\n- Pick a class and fight the first boss with a small deck.\n- After each win you choose new cards for your deck.\n# On the map\n- Choose your path. Shops, the smithy, the library and other stops change your deck between fights.\n- Relics last the whole run. Look for ones that push the same plan.\n# Bosses\n- Each boss has its own Hero Power and deck. Check it on the map before you choose a path.", "p": "mapa"}, {"t": "News", "n": "Join us on Discord", "m": "link", "u": "https://discord.gg/e45QgKHmC2", "b": "", "p": "patron"}]};
+const PIC={"luna": ["", "juego-luna", "cover|50% 45%", "cover|50% 14%"], "arbol": ["", "juego-arbol", "cover|50% 22%", "cover|50% 22%"], "brote": ["", "juego-brote", "cover|50% 30%", "cover|50% 30%"], "demon": ["", 3, "220% auto|46% 25%", "125% auto|50% 28%"], "heroes": ["", 3, "240% auto|45% 95%", "115% auto|35% 98%"], "goblin": ["", 5, "300% auto|70% 61%", "150% auto|80% 67%"], "rat": ["", 5, "300% auto|22% 61%", "150% auto|5% 64%"], "fish": ["", 2, "230% auto|59% 28%", "120% auto|80% 37%"], "stone": ["", "s2", "300% auto|76% 45%", "150% auto|88% 42%"], "hearth": ["", "s2", "420% auto|42% 62%", "190% auto|40% 70%"], "foes": ["", "s3", "270% auto|48% 27%", "125% auto|50% 24%", 2.1], "knight": ["", "s3", "300% auto|88% 36%", "150% auto|95% 38%", 2.1], "table": ["", "s1", "330% auto|84% 78%", "160% auto|90% 82%"], "taller": ["", "juego-taller", "cover|50% 32%", "cover|50% 4%"], "muneco": ["", "juego-muneco", "cover|50% 10%", "cover|50% 8%"], "cristal": ["", "juego-cristal", "cover|50% 38%", "cover|50% 30%"], "mapa": ["", "juego-mapa", "cover|50% 45%", "cover|50% 45%"], "patron": ["", "juego-patron", "cover|50% 18%", "cover|50% 17%"], "murozond": ["", "juego-murozond", "cover|50% 26%", "cover|50% 30%"], "boom": ["", "juego-boom", "cover|50% 30%", "cover|50% 34%"], "tinkmaster": ["", "juego-tinkmaster", "cover|50% 24%", "cover|50% 24%"], "cho": ["", "juego-cho", "cover|50% 12%", "cover|50% 12%"], "biblioteca": ["", "juego-biblioteca", "cover|50% 36%", "cover|50% 36%"], "bebidas": ["", "juego-bebidas", "cover|50% 25%", "cover|50% 25%"]};const copy=o=>JSON.parse(JSON.stringify(o));
+const LG={logo:'logo-2.webp',alt:'SoloStone ChronoClash'};
+const ED={chrono:{...LG,name:'Madness',line:'7 relics. Anything goes.',c:'#45eb9c',pic:'arte-3.webp',at:'50% 12%'},
+ balance:{...LG,name:'Balance',line:'4 relics. Hard but fair.',c:'#5fd0ff',pic:'juego-luna.webp',at:'52% 35%'},
+ tranq:{...LG,name:'Tranquility',line:'No relics. Just your deck.',c:'#ffbe4d',pic:'juego-arbol.webp',at:'50% 22%',soon:1}};
+const DM={...copy(D0),art:'juego-noche',g:'noche',dim:104,bar:'#080d1c',
+ desc:'Fewer relics, fewer offers, tougher bosses from the start. Every pick matters.',
+ cards:[{"t": "New", "n": "Balance is here", "m": "in", "u": "", "p": "luna", "b": "A more measured way to play ChronoClash, made from your feedback.\n# What changes\n- You get 4 relics per run instead of 7, so each pick matters more.\n- The final boss has 4 relics instead of 9, picked to fit its deck.\n- The Library shows 6 mixed cards. The Lab only duplicates and disenchants.\n- Innate and Lighten offer 3 random cards from your deck at a time.\n- Making your Hero Power cheaper costs 30 gold.\n# What stays\n- Chrono Events, companions, elites and the map."}, {"t": "Guide", "n": "Which mode should I play?", "m": "in", "u": "", "p": "brote", "b": "All modes come with the same game. Close the game to switch.\n# Madness\n- More relics, bigger combos and Ascension levels to climb.\n# Balance\n- Less going on, tougher bosses from the start and one difficulty.\n# Tranquility\n- Coming later: no relics, just your deck.\n# Good to know\n- Each mode keeps its own run, so you can have one going in each."}, {"t": "News", "n": "Join us on Discord", "m": "link", "u": "https://discord.gg/e45QgKHmC2", "b": "", "p": "patron"}]};
+const DT={...copy(D0),art:'juego-calma',g:'otono',dim:104,bar:'#140d08',txt:'COMING SOON',
+ desc:'No relics, no surprises. Just your deck against theirs.',
+ cards:[{"t": "News", "n": "Coming soon", "m": "in", "u": "", "p": "arbol", "b": "The plain Dungeon Run: no relics for you, no relics for the bosses. Just your deck against theirs.\nStill being built."}, {"t": "News", "n": "Join us on Discord", "m": "link", "u": "https://discord.gg/e45QgKHmC2", "b": "", "p": "patron"}]};
+const BASE={chrono:D0,balance:DM,tranq:DT},MUSIC=false,P={ed:'chrono',mov:true,son:MUSIC,vol:60},W={chrono:copy(D0),balance:copy(DM),tranq:copy(DT)},IMG={chrono:'',balance:'',tranq:''};
+let told=false,V=W.chrono,open=-1,drawn='',lab='';
 const set=(cls,msg,sub,o={})=>{B.className=cls;$('msg').textContent=msg;$('sub').textContent=sub;$('tick').style.display=o.ok?'grid':'none';$('track').style.display=o.p==null?'none':'';$('row').classList.toggle('split',o.p!=null);$('fill').style.width=(o.p||0)+'%';lab=o.lab||'';$('lab').textContent=lab||V.txt;$('skip').style.display=o.skip?'block':'none'};
 // The program behind the page: it says how things stand, the page asks. Opened in a plain browser the page just stands ready.
 const app=window.chrome?.webview,say=m=>app?.postMessage(m);let st={phase:app?'Starting':'Ready',update:'NotConfigured',canPlay:!app,version:'',notice:''};
 const short=v=>(v||'').replace(/^.*remix\./,''),ready=n=>set('on','Ready to play',n?'Version '+n:'',{ok:1});
 const go=()=>{
+ if(ED[P.ed].soon)return set('','Not playable yet','');
  if(st.phase==='Launching'||st.phase==='Running')return set(st.phase==='Running'?'':'search',st.phase==='Running'?'ChronoClash is running':'Starting ChronoClash','',{lab:st.phase==='Running'?'RUNNING':'STARTING',p:st.phase==='Running'?null:26});
- if(P.ed==='solo')return st.original?ready(st.original):set('','SoloStone is not installed','Get it from its release notes',{lab:'START'});
  if(st.classic)return set('on',st.notice||'SoloStone needs your attention','',{lab:'FIX'});
  if(st.phase==='Starting'&&st.update!=='Checking')return set('search','Getting ready','',{p:26});
  if(st.update==='Checking')return set('search','Checking for updates','',{p:26,skip:1});
@@ -145,9 +172,9 @@ const go=()=>{
  if(st.update==='Offered')return set('on',`Version ${short(st.offered)} is available`,'You have '+short(st.version),{lab:'UPDATE',skip:1});
  if(st.update==='UpToDate')return set('on','Up to date','Version '+short(st.version),{ok:1});
  ready(short(st.version))};
-app?.addEventListener('message',e=>{st=e.data;go();tune()});
-const ART={"s2": ["", "100% 50%", "solo-6.mp4"], "a3": ["", "50% 50%", "gigante-6.mp4"]};
-const file=k=>k.startsWith('juego-')?k+'.webp':(k[0]==='s'?'solo-':'arte-')+k.slice(1).replace('q','')+'.webp',mine=k=>(k[0]==='s')===(P.ed==='solo');
+app?.addEventListener('message',e=>{st=e.data;if(!told){told=true;if(BASE[st.mode]&&st.mode!==P.ed)use(st.mode);requestAnimationFrame(()=>$('win').classList.remove('swap','cut'))}go();tune()});
+const ART={"juego-noche": ["", "50% 50%", ""], "juego-calma": ["", "50% 50%", ""], "a3": ["", "50% 78%", "gigante-6.mp4"]};
+const file=k=>k.startsWith('juego-')?k+'.webp':(k[0]==='s'?'solo-':'arte-')+k.slice(1).replace('q','')+'.webp',mine=k=>k===BASE[P.ed].art;
 const SVG=d=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg'),q=document.createElementNS('http://www.w3.org/2000/svg','path');s.setAttribute('viewBox','0 0 14 14');q.setAttribute('d',d);s.append(q);return s};
 const paintPic=(el,k,n=2)=>{const x=PIC[k]||PIC.demon;el.style.setProperty('--lum',x[4]||1);el.style.backgroundImage=`url("${file(typeof x[1]==='number'?'a'+x[1]:x[1])}")`;[el.style.backgroundSize,el.style.backgroundPosition]=x[n].split('|')};
 const tagOf=c=>c.t!=='New'&&TAGS.includes(c.t)?c.t:'News';
@@ -162,7 +189,7 @@ $('shut').onclick=()=>shut();addEventListener('keydown',e=>{if(e.key==='Escape'&
 const ends=()=>{const l=$('list'),m=l.scrollHeight-l.clientHeight;$('news').classList.toggle('end',m>0&&l.scrollTop>m-6)};
 const cards=()=>{const key=JSON.stringify([V.cards,V.cw,V.bh]);if(key===drawn)return;drawn=key;const l=$('list'),y=l.scrollTop,n=V.cards.length,room=720-V.bh-52-26;
  const h=n<=3?Math.min(260,(room-14*(n-1))/n):Math.round(Math.min(V.cw*.67,(room-60)/3-14));
- l.replaceChildren(...V.cards.map((c,i)=>{const out=c.m==='link',u=out&&web(c.u),e=E(u?'a':'button',{className:'card'+(out?' out':'')});if(u){e.href=c.u;e.target='_blank';e.rel='noopener'}else{e.type='button';e.onclick=()=>c.m==='ver'?turn(other()):show(i)}
+ l.replaceChildren(...V.cards.map((c,i)=>{const out=c.m==='link',u=out&&web(c.u),e=E(u?'a':'button',{className:'card'+(out?' out':'')});if(u){e.href=c.u;e.target='_blank';e.rel='noopener'}else{e.type='button';e.onclick=()=>show(i)}
   const s=E('span',{}),pi=E('i',{});paintPic(pi,c.p);s.append(pi,E('em',{className:tagOf(c),textContent:c.t}),E('b',{textContent:c.n}),SVG(out?'M4 10L10.500 3.500M5 3.500h5.500V9':'M5 3l4 4-4 4'));e.append(s);e.style.height=h+'px';return e}));
  $('news').classList.toggle('more',n*(h+14)-14>720-V.bh-52-10);l.scrollTop=y;ends();if(open>=n||V.cards[open]?.m!=='in')shut();else if(open>=0)fillSheet();sel()};
 $('list').onscroll=ends;$('down').onclick=()=>{const l=$('list'),st=l.children[0].offsetHeight+14;l.scrollTo({top:$('news').classList.contains('end')?0:l.scrollTop+st,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
@@ -182,12 +209,12 @@ const tune=async()=>{const on=P.son&&!playing(),k=V.mus in MUS?V.mus:BASE[P.ed].
  try{const b=await(bufs[k]??=ring(k));if(live!==me)return;s.buffer=b;s.loop=true;s.connect(g);me.s=s;s.start();g.gain.linearRampToValueAtTime(MUS[k][2],ac.currentTime+.8)}catch(e){delete bufs[k];if(live===me)live=null;toast('The music could not load')}};
 const wake=()=>{if(!ac){ac=new AudioContext();out=ac.createGain();out.gain.value=(P.vol/100)**2;const c=ac.createDynamicsCompressor();c.threshold.value=-3;c.ratio.value=12;out.connect(c).connect(ac.destination)}if(ac.state!=='running')ac.resume().catch(()=>{})};
 const tops=()=>{for(const [id,on,a,b] of [['t-mus',P.son,'Music on','Music off'],['t-mov',P.mov&&!calm.matches,'Moving background','Still background']]){const x=$(id);x.setAttribute('aria-pressed',on);x.title=on?a:b;x.setAttribute('aria-label',id==='t-mus'?'Music':'Moving background')}};
-$('t-mus').onclick=()=>{if(!P.son||ac?.state==='running')P.son=!P.son;if(P.son)wake();tops();tune()};$('t-mov').onclick=()=>{if(calm.matches)return toast('Your system asks for less motion');P.mov=!P.mov;tops();apply()};
+// The launcher is silent (the user, 22/12): its music plays under the game's loading screen.
+$('t-mus').hidden=!MUSIC;$('t-mus').onclick=()=>{if(!P.son||ac?.state==='running')P.son=!P.son;if(P.son)wake();tops();tune()};$('t-mov').onclick=()=>{if(calm.matches)return toast('Your system asks for less motion');P.mov=!P.mov;tops();apply()};
 calm.addEventListener('change',()=>{tops();apply()});
 for(const g of ['pointerdown','pointerup','click','keydown'])addEventListener(g,e=>{if(P.son&&ac?.state!=='running'&&!e.target.closest?.('#t-mus')){wake();tune()}},true);
 document.addEventListener('visibilitychange',()=>{const h=document.hidden,v=$('vid');if(ac&&P.son)h?ac.suspend():ac.resume();if(v.classList.contains('si'))h?v.pause():v.play().catch(()=>{})});
 let sw=0,moving;
-const other=()=>P.ed==='solo'?'chrono':'solo';
 // First all black, then everything changes behind it, then the light again: the pictures are read meanwhile, and nothing of the other side is left to fade.
 const wait=ms=>new Promise(ok=>setTimeout(ok,ms)),frame=()=>new Promise(ok=>requestAnimationFrame(ok)),read=u=>{const i=new Image();i.src=u;return i.decode().catch(()=>{})};
 const dark=()=>{const v=$('veil');if(calm.matches||getComputedStyle(v).opacity==='1')return;return Promise.race([new Promise(ok=>v.addEventListener('transitionend',ok,{once:true})),wait(700)])};
@@ -196,23 +223,25 @@ const turn=async k=>{const me=++sw,w=$('win').classList;if(k===P.ed)return w.rem
  await Promise.all([dark(),Promise.race([Promise.all(pics.map(read)),wait(900)])]);if(me!==sw)return;
  w.add('cut');use(k);await Promise.race([moving,wait(500)]);await frame();await frame();if(me===sw)w.remove('swap','cut')};
 const use=k=>{P.ed=k;V=W[k];shut();drawn='';go();apply();$('list').scrollTop=0;ends()};
-// The way to SoloStone is off for now (the user, 22/12): true brings the button back.
-const SWITCH=false;$('ver').hidden=!SWITCH;$('vb').onclick=()=>SWITCH&&turn(other());
+// The modes (the user, 22/12). The launcher keeps the one chosen, and START opens the game in it; a game already open keeps its own.
+const swap=k=>{if(k===P.ed)return;if(playing())return toast('Close the game to switch');if(!ED[k].soon)say('mode:'+k);turn(k)};
+// A mode still to come can be looked at, not chosen: the launcher keeps the last playable one.
+for(const k in ED){const e=ED[k],b=E('button',{className:'m',type:'button'}),p=E('i',{}),t=E('span',{});b.setAttribute('role','radio');b.style.setProperty('--c',e.c);p.style.backgroundImage=`url("${e.pic}")`;p.style.backgroundPosition=e.at;t.append(E('b',{textContent:e.name}),E('small',{textContent:e.line}));b.append(p,t);if(e.soon)b.append(E('em',{textContent:'Coming soon'}));b.onclick=()=>swap(k);b.dataset.k=k;$('modes').append(b)}
 
 
-function apply(){const s=$('win').style,g=G[V.g]||G.violeta;if(g[1]){V.ca=g[1];V.cb=g[2]}V.ht=Math.min(V.ht,V.bh-8);V.cut=Math.min(V.cut,V.ht-8);
+function apply(){const s=$('shell').style,g=G[V.g]||G.violeta;if(g[1]){V.ca=g[1];V.cb=g[2]}V.ht=Math.min(V.ht,V.bh-8);V.cut=Math.min(V.cut,V.ht-8);
  for(const k of ['bw','ht','fs','lw','cw','blur','bh','tr'])s.setProperty('--'+k,V[k]+'px');s.setProperty('--gl',V.gl/100);s.setProperty('--dim',V.dim/100);s.setProperty('--bar',V.bar);s.setProperty('--a',V.ca);s.setProperty('--b',V.cb);s.setProperty('--ff','"'+V.ff+'"');
  const w=V.bw,h=V.ht;$('sv').setAttribute('viewBox',`0 0 ${w} ${h}`);for(const [q,m,f] of [['.po',.5],['.pi',4],['.pj',4,1]])for(const p of document.querySelectorAll('#sv '+q))p.setAttribute('d',shape(w,h,V.cut,m,f));
  $('chev').setAttribute('d',`M${w-32} ${h/2-7}l7 7l-7 7`);
  if(!ART[V.art]||!mine(V.art))V.art=BASE[P.ed].art;if(!(V.mus in MUS))V.mus=BASE[P.ed].mus;const A=ART[V.art],img=IMG[P.ed];$('bg').style.backgroundImage=`url("${img||file(V.art)}")`;$('bg').style.backgroundPosition=$('vid').style.objectPosition=img?'50%':A[1];
- moving=clip(img?'':A[2]);const e=ED[P.ed];$('win').classList.toggle('solo',P.ed==='solo');$('vn').textContent=ED[other()].name;if($('logo').getAttribute('src')!==e.logo){$('logo').src=e.logo;$('logo').alt=e.alt}tune();
+ moving=clip(img?'':A[2]);const e=ED[P.ed];$('win').classList.toggle('tranq',P.ed==='tranq');$('mn').textContent=e.name;$('shell').style.background=V.bar;$('start').style.opacity=e.soon?.55:1;for(const b of $('modes').children){const o=b.dataset.k===P.ed;b.classList.toggle('on',o);b.setAttribute('aria-checked',o)}if($('logo').getAttribute('src')!==e.logo){$('logo').src=e.logo;$('logo').alt=e.alt}tune();
  cards();
  $('desc').textContent=V.desc;
  if(!lab)$('lab').textContent=V.txt}
-$('skip').onclick=()=>say('skip');$('start').onclick=()=>{if(!B.classList.contains('on'))return;say(P.ed==='solo'?'original':st.classic?'classic':lab==='UPDATE'?'update':'play')};
+$('skip').onclick=()=>say('skip');$('start').onclick=()=>{if(ED[P.ed].soon||!B.classList.contains('on'))return;say(st.classic?'classic':lab==='UPDATE'?'update':'play')};
 $('t-min').onclick=()=>say('minimize');$('t-x').onclick=()=>say('close');
-const fit=()=>{const z=Math.min(innerWidth/1280,innerHeight/720);$('win').style.transform=`translate(${(innerWidth-1280*z)/2}px,${(innerHeight-720*z)/2}px) scale(${z})`};
-addEventListener('resize',fit);fit();
+const fit=()=>{const z=Math.min(innerWidth/1504,innerHeight/720);$('shell').style.transform=`translate(${(innerWidth-1504*z)/2}px,${(innerHeight-720*z)/2}px) scale(${z})`};
+$('shell').append($('state'));addEventListener('resize',fit);fit();
 for(const x of ['dragstart','drop','dragover'])addEventListener(x,e=>e.preventDefault());
-if(P.son)wake();tops();use(P.ed);say('ready');
+if(app)$('win').classList.add('cut','swap');if(P.son)wake();tops();use(P.ed);say('ready');
 }</script></body></html>

@@ -171,6 +171,11 @@ internal static class RunRemixScreen
     internal static bool OwnsChoice(string kind) => kind == "HeroPower" || kind == "Training" || kind == "Challenge" || kind == "Anomaly" || kind == "LegendaryGift"
         || kind == "CardRemove" || kind == "Shop";
 
+    // Whether the run's deck list grew by more cards than the option picked shows. A loot option's first entry is its
+    // bucket's title card, which the client does not add.
+    internal static bool GainedMoreThanPicked(int before, int after, int optionCards, bool loot) =>
+        before >= 0 && after - before > (loot ? Math.Max(0, optionCards - 1) : optionCards);
+
     // The treasure screen's Skip button on an anomaly offer: declining it plays the run with none.
     internal static string NoAnomalyLabel(string locale) => IsSpanish(locale) ? "Sin anomalía" : "No anomaly";
 
@@ -344,6 +349,7 @@ internal static class RunRemixScreen
             foreach (var text in entry.Text ?? new Dictionary<string, string>()) if (!into.Text.ContainsKey(text.Key)) into.Text[text.Key] = text.Value;
             foreach (var name in entry.Name ?? new Dictionary<string, string>()) if (!into.Name.ContainsKey(name.Key)) into.Name[name.Key] = name.Value;
             if (into.Cost == null) into.Cost = entry.Cost;
+            into.EnglishElsewhere |= entry.EnglishElsewhere;
             // remix 8.44: a relic's frame tags join its face (the first entry's tags stay).
             foreach (var tag in entry.SetTags ?? new Dictionary<int, int>()) if (!into.SetTags.ContainsKey(tag.Key)) into.SetTags[tag.Key] = tag.Value;
         }

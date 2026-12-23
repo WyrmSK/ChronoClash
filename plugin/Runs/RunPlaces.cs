@@ -172,6 +172,8 @@ public sealed class RunLibraryOptions
 {
     // PerRarity: at most a page (RunShopPages.PerPage), so each rarity is one.
     public int PerRarity = 3, Affixes = 1;
+    // Balance (the user, 22/12): this many cards of any rarity in all, as the shop's counter, instead of PerRarity of each. 0: off.
+    public int Mixed;
     public IReadOnlyDictionary<string, int> Rarity = new Dictionary<string, int>(StringComparer.Ordinal) {
         { "COMMON", 5 }, { "RARE", 7 }, { "EPIC", 10 }, { "LEGENDARY", 20 } };
 
@@ -180,8 +182,9 @@ public sealed class RunLibraryOptions
     internal static RunLibraryOptions Parse(IDictionary<string, object> row)
     {
         const string block = "library";
-        RunPlaceOptions.Known(row, block, "perRarity", "affixes", "rarity");
+        RunPlaceOptions.Known(row, block, "perRarity", "affixes", "rarity", "mixed");
         var library = new RunLibraryOptions();
+        library.Mixed = RunPlaceOptions.Read(row, "mixed", library.Mixed, 0, 6, block);
         library.PerRarity = RunPlaceOptions.Read(row, "perRarity", library.PerRarity, 1, 3, block);
         library.Affixes = RunPlaceOptions.Read(row, "affixes", library.Affixes, 0, 3, block);
         if (row.TryGetValue("rarity", out object rarity) && rarity != null)

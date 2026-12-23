@@ -59,7 +59,7 @@ internal static class NativeAchievements
 
     internal static bool Active => active;
     // The drawer Journal slot shows as Feats unless a native failure retired it for the session.
-    internal static bool HomeJournalReady => !disabled;
+    internal static bool HomeJournalReady => !disabled && !NativeHomeUI.RunHome;
     internal static LocalAchievementFeats Snapshot => feats;
 
     private static FieldInfo Field(string name) => AccessTools.Field(typeof(AchievementManager), name);

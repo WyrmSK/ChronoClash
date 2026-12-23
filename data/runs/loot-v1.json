@@ -50186,7 +50186,7 @@
     },
     {
      "id": "UNG_018",
-     "count": 2
+     "count": 1
     },
     {
      "id": "DMF_100",
@@ -50201,10 +50201,6 @@
      "count": 2
     },
     {
-     "id": "LOE_002",
-     "count": 1
-    },
-    {
      "id": "CORE_CS2_029",
      "count": 2
     },
@@ -50215,10 +50211,6 @@
     {
      "id": "DMF_190",
      "count": 1
-    },
-    {
-     "id": "UNG_021",
-     "count": 2
     },
     {
      "id": "UNG_070",
@@ -50243,11 +50235,30 @@
     {
      "id": "UNG_847",
      "count": 2
+    },
+    {
+     "id": "DEEP_036",
+     "count": 1
+    },
+    {
+     "id": "EX1_249",
+     "count": 1
+    },
+    {
+     "id": "YOD_007",
+     "count": 1
+    },
+    {
+     "id": "EX1_298",
+     "count": 1
     }
    ],
    "core": [
     "DMF_062",
-    "UNG_021",
+    "EX1_298",
+    "YOD_007",
+    "DEEP_036",
+    "EX1_249",
     "UNG_070",
     "CORE_UNG_084",
     "CORE_CS2_029",
@@ -50582,7 +50593,7 @@
      "count": 2
     },
     {
-     "id": "GIL_902",
+     "id": "CORE_NEW1_027",
      "count": 2
     },
     {
@@ -50602,10 +50613,6 @@
      "count": 1
     },
     {
-     "id": "DAL_416",
-     "count": 1
-    },
-    {
      "id": "OG_267",
      "count": 2
     },
@@ -50622,7 +50629,7 @@
      "count": 1
     },
     {
-     "id": "DAL_366",
+     "id": "TOY_511",
      "count": 1
     },
     {
@@ -50638,11 +50645,17 @@
      "count": 1
     },
     {
+     "id": "DED_006",
+     "count": 1
+    },
+    {
      "id": "TRL_126",
      "count": 1
     }
    ],
    "core": [
+    "DED_006",
+    "TOY_511",
     "AT_029",
     "ICC_850",
     "AT_070",
@@ -93170,9 +93183,9 @@
   {
    "id": "LOOTA_802",
    "text": {
-    "enUS": "<b>Passive</b>\nYour Hero Power is upgraded and costs (1) less.",
-    "esES": "<b>Pasivo</b>\nTu poder de héroe se mejora y cuesta (1) menos.",
-    "esMX": "<b>Pasivo</b>\nTu Poder de héroe se mejora y cuesta (1) menos."
+    "enUS": "<b>Passive</b>\nYour Hero Power costs (1) less.",
+    "esES": "<b>Pasivo</b>\nTu poder de héroe cuesta (1) menos.",
+    "esMX": "<b>Pasivo</b>\nTu Poder de héroe cuesta (1) menos."
    }
   },
   {

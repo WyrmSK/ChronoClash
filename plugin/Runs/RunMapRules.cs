@@ -33,6 +33,8 @@ public sealed class RunMapRules
     public int EnhancedChance, EnhancedFirstRound = 3, EnhancedTierBonus = 1, EnhancedHealthPercent = 50, EnhancedMana = 1,
         EnhancedAffixPoints = 4, EnhancedRelics = 1, EnhancedGoldPercent = 150;
     public bool EnhancedRelic = true;
+    // Balance: false: only a round that pays a relic of its own gives the enhanced boss's in its place; the others pay the active alone.
+    public bool EnhancedRelicExtra = true;
     // remix 8.53 (the user: no more elites, they are too much like the enhanced boss), both read only for a run started on layout 8
     // or later (RunMapLayout.ElitesOffVersion): Elites false takes the elites off the map (true when absent), and EnhancedMax over 0
     // makes the map hold EnhancedMin to EnhancedMax enhanced bosses in place of EnhancedChance per row.
@@ -56,7 +58,7 @@ public sealed class RunMapRules
 
     private static readonly string[] Keys = { "eliteChance", "eliteFirstRound", "eliteTierBonus", "eliteGoldPercent", "eliteRelic", "optionalGoldPercent", "optionalHealth", "optionalRewards", "optionalFights",
         "enhancedChance", "enhancedFirstRound", "enhancedTierBonus", "enhancedHealthPercent", "enhancedMana", "enhancedAffixPoints", "enhancedRelics",
-        "enhancedGoldPercent", "enhancedRelic", "elites", "enhancedMin", "enhancedMax", "enhancedRarity", "visits", "samePower" };
+        "enhancedGoldPercent", "enhancedRelic", "enhancedRelicExtra", "elites", "enhancedMin", "enhancedMax", "enhancedRarity", "visits", "samePower" };
 
     internal static RunMapRules Parse(IDictionary<string, object> row)
     {
@@ -94,6 +96,7 @@ public sealed class RunMapRules
         rules.EnhancedAffixPoints = Read(row, "enhancedAffixPoints", rules.EnhancedAffixPoints, 0, 30);
         rules.EnhancedRelics = Read(row, "enhancedRelics", rules.EnhancedRelics, 0, 3);
         rules.EnhancedGoldPercent = Read(row, "enhancedGoldPercent", rules.EnhancedGoldPercent, 0, 500);
+        rules.EnhancedRelicExtra = NpcWorldJson.Boolean(row, "enhancedRelicExtra", true);
         if (row.TryGetValue("enhancedRelic", out object enhancedRelic) && enhancedRelic != null)
             rules.EnhancedRelic = enhancedRelic is bool e ? e : throw new InvalidDataException("map.enhancedRelic must be true or false");
         if (row.TryGetValue("elites", out object elites) && elites != null)

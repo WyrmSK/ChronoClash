@@ -7,4 +7,6 @@ internal static class RemixDefaults
 #else
     internal const bool On = false;
 #endif
+    // The home screen with the shop, the collection and the gold for playing is still being tried (the user, 22/12): players do not have it.
+    internal const bool HomeMenu = false;
 }

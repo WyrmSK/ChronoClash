@@ -24,6 +24,7 @@ try {
     PetGrowthTests.Run(Check, Reject, Fresh, root);
     if (args.Contains("--pets-only")) { Console.WriteLine($"PASS {assertions} pet checks"); return; }
     CoinTests.Run(root, Check, Reject, Fresh);
+    RunShopTests.Run(Check, Reject, Fresh);
     NativeShopLedgerTests.Run(Check, Reject, Fresh);
     NativeShopArtTests.Run(Check);
     NativeShopOpenTests.Run(Check);

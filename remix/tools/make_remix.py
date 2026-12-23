@@ -941,6 +941,7 @@ def main():
         from archetypes import pilot_draw
         boss_lines += pilot_draw(run)
 
+
     out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     # remix 8.86: el texto del remix de las cartas de jefe que cambió, con los jefes ya puestos.

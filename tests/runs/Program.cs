@@ -117,6 +117,7 @@ internal static class Program
         checks += RunAffixesOffTests.Run(Playable, Labelled, ClassCards);
         checks += RunHeroPowerChoiceOffTests.Run(Playable, Labelled, ClassCards);
         checks += RunGoldenOffTests.Run(Playable, Labelled, ClassCards);
+        checks += RunFabledTests.Run(Playable, Labelled, ClassCards);
         checks += RunArchetypeTests.Run(Playable, Labelled, ClassCards);
         checks += RunOtherClassesTests.Run(Playable, Labelled, ClassCards);
         checks += RunOffers853Tests.Run(Playable, Labelled, ClassCards);
@@ -1397,7 +1398,9 @@ internal static class Program
                     engine.Choose(run, k % RunAdmission.OfferSize);
                     k++;
                 }
-                Check(k == 10 && run.Deck.Count == 10 && run.Deck.Distinct().Count() == 10 && run.Offer == null && run.BossesDefeated == 0,
+                // A Fabled pick brings its companions on top of the ten (RunFabledTests).
+                int brought = run.Deck.Count(FabledRules.IsCompanion);
+                Check(k == 10 && run.Deck.Count == 10 + brought && run.Deck.Distinct().Count() == 10 + brought && run.Offer == null && run.BossesDefeated == 0,
                     "draft " + cls + ": ten picks make a ten-card deck before the first fight");
                 RunState again = engine.Start(cls, "HERO_08", seed);
                 for (int i = 0; again.Offer?.Kind == RunRewardKind.Draft; i++)
@@ -1406,7 +1409,7 @@ internal static class Program
                     engine.Choose(again, i % RunAdmission.OfferSize);
                 }
                 Check(again.Deck.SequenceEqual(run.Deck), "draft: the same seed and choices draft the same deck");
-                Check(engine.NextEncounter(run).Deck.Count == 10, "draft: the first fight plays the drafted deck");
+                Check(engine.NextEncounter(run).Deck.Count == 10 + brought, "draft: the first fight plays the drafted deck");
                 while (run.Status == RunStatus.Active)
                 {
                     if (run.Offer != null) TakeReward(engine, run, 0);

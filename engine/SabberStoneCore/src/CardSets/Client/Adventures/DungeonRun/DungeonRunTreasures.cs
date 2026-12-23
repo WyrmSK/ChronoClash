@@ -62,10 +62,9 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
             register(46923, "LOOTA_818", card => Passive(card, s => TreasureCostRules.Start(s, s.Controller)));
             register(46924, "LOOTA_818e", card => Enchantment(card, Effects.SetCost(1)));
 
-            // Justicar's Ring: Your Hero Power is upgraded and costs (1) less (Genn's Worgen shape: the class power upgrades, then
-            // the current power costs (1) less). remix 9.22 (the user: "debería ser cost 1 less y listo"): it was set to (1), or to
-            // (0) for a power with no upgrade (most of the run's alternative powers), which made a (1)-cost power free.
-            register(46408, "LOOTA_802", card => Passive(card, JusticarsRing));
+            // Justicar's Ring: Your Hero Power costs (1) less, and nothing else (the user, twice: "debería ser cost 1 less y listo").
+            // The client's also upgrades it. Until 9.22 it was set to (1) or (0), until 0.1.3 it still upgraded the power.
+            register(46408, "LOOTA_802", card => Passive(card, s => Generic.AddEnchantmentBlock(s.Game, Cards.FromId("LOOTA_802e"), s, s.Controller.Hero.HeroPower)));
             register(47443, "LOOTA_802e", card => {
                 card.Power = new Power { Enchant = new Enchant(Effects.ReduceCost(1)) };
                 DungeonRunCards.Plain(card);
@@ -115,34 +114,6 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
 
         internal static void PlayerEnchant(IPlayable source, string id) =>
             Generic.AddEnchantmentBlock(source.Game, Cards.FromId(id), source, source.Controller);
-
-        // The powers the client's data gives no upgrade for (tag 1086) but that have an upgraded printing in the facts file
-        // map like Justicar Trueheart's. HERO_01bp carries tag 1086 in today's facts; its entry stays for older data.
-        // No adventure, Death Knight or Monster Hunt power in the run's pool (remix/heropowers/heropowers.json) has an
-        // upgraded printing, and the AT_132 powers are already the upgrade: those cost (0) instead.
-        internal static readonly IReadOnlyDictionary<string, string> Upgrades = new Dictionary<string, string> {
-            { "HERO_01bp", "AT_132_WARRIOR" }, { "HERO_08bp", "AT_132_MAGE" }
-        };
-
-        // The power the ring turns this one into, or null when there is none.
-        internal static Card RingUpgrade(Card power)
-        {
-            int upgradeDbf = power[(GameTag)1086];
-            if (upgradeDbf != 0 && Cards.FromAssetId(upgradeDbf) is Card byTag) return byTag;
-            return Upgrades.TryGetValue(power.Id, out string id) ? Cards.FromId(id) : null;
-        }
-
-        private static void JusticarsRing(IPlayable source)
-        {
-            var c = source.Controller;
-            Card upgraded = RingUpgrade(c.Hero.HeroPower.Card);
-            if (upgraded != null)
-            {
-                new ReplaceHeroPower(upgraded).Process(c.Game, c, source, null);
-                BasicHeroPowerRules.ActivateGiven(c, c.Hero.HeroPower);
-            }
-            Generic.AddEnchantmentBlock(c.Game, Cards.FromId("LOOTA_802e"), source, c.Hero.HeroPower);
-        }
 
         internal static bool IsTomeSecret(Card card) =>
             card.IsSecret && card.Collectible && card.Implemented && !card.ExcludeFromLegacyRandomPools

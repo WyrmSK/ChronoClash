@@ -20,6 +20,11 @@ internal static class NativeRunRoute
     private static readonly FieldInfo MapChest = AccessTools.Field(typeof(global::LettuceMap), "m_finalBossChest");
 
     internal static bool Standalone { get; private set; }
+    // ChronoClash 0.2 (the user, 22/12: "el menú pasaría a estar activo... play arriba", shop and skins with the client's own screens): the
+    // standalone game has a home screen again, with Play (the run), the shop and the collection. NativeHomeUI.RunHome draws it.
+    internal static bool HomeMenu { get; private set; }
+    // The standalone game without that home screen: it goes straight to the run and nothing leads back.
+    internal static bool NoHome => Standalone && !HomeMenu;
 
     internal static void Install(Harmony harmony, ManualLogSource logger, ConfigFile config)
     {
@@ -30,14 +35,27 @@ internal static class NativeRunRoute
                 "The game is only the Dungeon Run: it opens straight on the hero selection, or on the saved run, and never shows the main menu or a way back to it (Escape keeps Options and Quit). A run pays no gold, dust, packs or other rewards to the profile. Off: the full game.").Value;
         }
         catch (Exception error) { log.LogWarning("RUN_ROUTE config unavailable, the full game stays: " + error.Message); }
-        covering = Standalone;
+        try
+        {
+            // A key of its own: the betas that tried it wrote HomeMenu = true, and it is off for everyone for now (the user, 22/12).
+            HomeMenu = Standalone && config.Bind("Remix", "ShopHome", RemixDefaults.HomeMenu,
+                "The standalone Dungeon Run opens on a home screen with Play, the shop and the collection. Off: it opens straight on the run. Read when the game starts.").Value;
+            LocalShop.CosmeticsFree = HomeMenu && config.Bind("Remix", "FreeShop", RemixDefaults.On,
+                "Everything in the standalone game's shop costs 0 gold (a test, until runs pay gold). Read when the game starts.").Value;
+        }
+        catch (Exception error) { log.LogWarning("RUN_ROUTE home menu config unavailable, straight to the run: " + error.Message); }
+        NativeHomeUI.RunHome = LocalShop.RunShop = HomeMenu;
+        covering = NoHome;
         LocalProfile.RunRewardsOff = Standalone;
+        LocalProfile.RunGoldOnly = HomeMenu;
         Hook(harmony, typeof(AdventureDungeonCrawlPlayMat), "ShowNextBoss", prefix: nameof(NextBossAsked));
         Hook(harmony, typeof(AdventureDungeonCrawlDisplay), "RunEndCompleted", postfix: nameof(RunEndShown));
         Hook(harmony, typeof(DeckPickerTrayDisplay), "OnNavigateBackImplementation", prefix: nameof(PickerBackAsked));
+        if (NoHome) Hook(harmony, typeof(AbsDeckPickerTrayDisplay), "SetBackButtonEnabled", prefix: nameof(PickerBackTurnedOn));
         if (Standalone) Hook(harmony, typeof(LettuceMapDisplay), "OnBackButtonReady", postfix: nameof(MapBackReady));
+        if (HomeMenu) NativeLooksScreen.Install(harmony, logger);
         NativeRunCurtain.Install(harmony, logger);
-        log.LogInfo("RUN_ROUTE on, standalone=" + Standalone);
+        log.LogInfo("RUN_ROUTE on, standalone=" + Standalone + " home=" + HomeMenu);
         NativeRunBugButton.Install(harmony, logger, config, Standalone);
     }
 
@@ -62,6 +80,7 @@ internal static class NativeRunRoute
             TickStart();
             TickNextBoss();
             TickButtons();
+            NativeLooksScreen.Update();
         }
         catch (Exception error)
         {
@@ -140,14 +159,16 @@ internal static class NativeRunRoute
     private static bool PickerBackAsked(DeckPickerTrayDisplay __instance, ref bool __result)
     {
         if (!NativeRunModes.OnHeroPicker || !__instance.m_backButton.IsEnabled()) return true;
-        __result = !Standalone;
-        if (!Standalone) { NativeRunModes.Trace("hero picker back: modes"); NativeModesMenu.Open(); }
+        __result = !NoHome;
+        if (HomeMenu) { NativeRunModes.Trace("hero picker back: home"); NativeUIProbe.Navigate(SceneMgr.Mode.HUB); }
+        else if (!Standalone) { NativeRunModes.Trace("hero picker back: modes"); NativeModesMenu.Open(); }
         return false;
     }
 
     private static GameObject mapBack;
     private static void MapBackReady(Hearthstone.UI.VisualController __0)
     {
+        if (HomeMenu) return;   // the map's Back goes home (NativeRunMapProbe.BackOut)
         if (__0 != null && NativeRunMapProbe.RunMapOpen) (mapBack = __0.gameObject).SetActive(false);
     }
 
@@ -170,7 +191,7 @@ internal static class NativeRunRoute
         if (Time.realtimeSinceStartup - buttonsAt < 0.2f) return;
         buttonsAt = Time.realtimeSinceStartup;
         TickPicker();
-        if (!Standalone) return;
+        if (!NoHome) return;
         if (mapBack != null && mapBack.activeSelf && NativeRunMapProbe.RunMapOpen) mapBack.SetActive(false);
         AdventureDungeonCrawlDisplay display = AdventureDungeonCrawlDisplay.Get();
         if (display != null && display.m_BackButton != null && NativeRunModes.OnRunScreen) Hidden(display.m_BackButton, NativeRunModes.RunActive);
@@ -184,6 +205,25 @@ internal static class NativeRunRoute
     private static bool placed;
     private const float AscensionWidth = 1.6f;
 
+    // The standalone game's Back leads nowhere and Ascension stands in its place. A mode without Ascension has nothing for that place:
+    // not drawing Back bares the hole under it (the user, 22/12: "tiene una marca roja y no hay nada"), so Back stays turned off, its
+    // blank side up, as the client shows a button it has switched off.
+    private static bool PickerPlaceEmpty => NoHome && NativeRunModes.OnHeroPicker && NativeRunModes.Current is { } mode && mode.Remix.MaxAscension == 0;
+
+    private static void PickerBackTurnedOn(ref bool enable)
+    {
+        try { if (PickerPlaceEmpty) enable = false; }
+        catch (Exception error) { log?.LogWarning("RUN_ROUTE the hero picker's Back: " + error.Message); }
+    }
+
+    private static void BlankSideUp(UIBButton back)
+    {
+        if (!back.IsEnabled()) return;
+        back.SetEnabled(false);
+        back.Flip(false, true);
+        log?.LogInfo("RUN_ROUTE no Ascension in this mode: the hero picker's Back shows its blank side");
+    }
+
     // Once the picker is in its place: above Back, or in Back's place in the standalone game.
     private static void TickPicker()
     {
@@ -191,9 +231,14 @@ internal static class NativeRunRoute
         DeckPickerTrayDisplay tray = DeckPickerTrayDisplay.Get();
         if (tray == null) return;
         if (picker != tray) { picker = tray; ascension = null; placed = false; backReady = 0; }
+        if (PickerPlaceEmpty)
+        {
+            if (PickerBack?.GetValue(tray) is UIBButton unused && unused != null) BlankSideUp(unused);
+            return;
+        }
         AdventureScene scene = AdventureScene.Get();
         if (placed || scene == null || scene.IsTransitioning() || !(PickerBack?.GetValue(tray) is UIBButton back) || back == null) return;
-        if (Standalone) Hidden(back, true);
+        if (NoHome) Hidden(back, true);
         // The client turns Back face up as it switches it on: a copy made before that has ended would keep a tilted face.
         if (!back.IsEnabled()) { backReady = 0; return; }
         if (backReady <= 0) backReady = Time.realtimeSinceStartup;
@@ -204,14 +249,14 @@ internal static class NativeRunRoute
             if ((NativeRunModes.Current?.Remix.MaxAscension ?? 0) > 0)
             {
                 ascension = NativeRunOfferButtons.Create(back, "SoloStonePickerAscensionButton", PressAscension);
-                NativeRunOfferButtons.Place(ascension, back, Standalone ? 0 : 1);
+                NativeRunOfferButtons.Place(ascension, back, NoHome ? 0 : 1);
                 ascension.gameObject.SetActive(true);
                 ascension.SetEnabled(true);
                 LabelAscension();
             }
         }
         catch (Exception error) { log?.LogWarning("RUN_ROUTE the Ascension button is not on the hero picker: " + error.Message); }
-        if (!Standalone) return;
+        if (!NoHome) return;
         foreach (Collider collider in back.GetComponentsInChildren<Collider>(true)) collider.enabled = false;
     }
 
@@ -233,7 +278,7 @@ internal static class NativeRunRoute
         LabelAscension();
     }
 
-    // ---- The standalone game: straight in, never the home screen.
+    // ---- The standalone game without a home menu: straight in, never the home screen.
 
     private static bool covering, uncovering;
     private static float coverSince, homeSince;
@@ -242,11 +287,11 @@ internal static class NativeRunRoute
     // The loading screen stays up over what loads behind it (NativeUIProbe.Navigate and Update).
     internal static bool KeepsSplash => covering && !uncovering;
     // The standalone game is passing through the home screen, which is nobody's first screen (NativeLoadingScreen).
-    internal static bool OnItsWay => Standalone && homeTries < RunRouteRules.HomeTries && SceneMgr.Get().GetMode() == SceneMgr.Mode.HUB;
+    internal static bool OnItsWay => NoHome && homeTries < RunRouteRules.HomeTries && SceneMgr.Get().GetMode() == SceneMgr.Mode.HUB;
 
     private static void TickStart()
     {
-        if (!Standalone) return;
+        if (!NoHome) return;
         if (coverSince <= 0) coverSince = Time.realtimeSinceStartup;
         SceneMgr.Mode mode = SceneMgr.Get().GetMode();
         bool still = NativeUIProbe.SceneStill;

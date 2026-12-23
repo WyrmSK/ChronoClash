@@ -353,7 +353,36 @@ internal static class NativeHomeTests
         drawerParent.gameObject.SetActive(false);
         Check(!NativeHomeUI.DrawerFeatsPresent(feats), "Feats disappears with the drawer hierarchy");
         NativeAchievements.HomeJournalReady = false;
+        RunHome();
         Console.WriteLine("PASS native home disabled modes, tooltip, decorative plate, drawer labels, spacing and pack badge adapter");
+    }
+    // ChronoClash's home screen: Play, the shop and the collection, and nothing else to press.
+    private static void RunHome()
+    {
+        NativeHomeUI.RunHome = true;
+        try
+        {
+            var box = new Box();
+            var store = box.m_StoreButton.transform.parent; var packs = box.m_OpenPacksButton.transform.parent;
+            var collection = box.m_CollectionButton.transform.parent;
+            store.position = new UnityEngine.Vector3(-20, 2, 3);
+            packs.position = new UnityEngine.Vector3(4, 2, 3);
+            collection.position = new UnityEngine.Vector3(8, 2, 3);
+            box.m_Drawer = new BoxDrawer { Mesh = new UnityEngine.Renderer {
+                bounds = new UnityEngine.Bounds { center = new UnityEngine.Vector3(-6, 0, 0), size = new UnityEngine.Vector3(30, 1, 1) } } };
+            for (int refresh = 0; refresh < 2; refresh++)
+            {
+                NativeHomeUI.ApplyModePolicy(box, null);
+                NativeHomeUI.RefreshDrawer(box, 10);
+                Check(store.position.x == -14 && collection.position.x == 2 && !packs.gameObject.activeSelf,
+                    "the run's drawer: shop and collection on their engraved places, no packs, and no drift");
+            }
+            Check(box.m_PlayButton.GetText() == "Play" && box.m_PlayButton.IsEnabled(UIEventType.RELEASE), "Play is there and can be pressed");
+            foreach (var button in new[] { box.m_ArenaButton, box.m_BattleGroundsButton, box.m_GameModesButton })
+                Check(button.GetText() == "" && !button.IsEnabled(UIEventType.PRESS) && !button.IsEnabled(UIEventType.RELEASE)
+                    && !NativeHomeUI.ShowModeTooltip(box, button) && !button.Tooltip.Visible, "the other plates are blank, unpressable and say nothing");
+        }
+        finally { NativeHomeUI.RunHome = false; }
     }
     private static void Check(bool passed, string message) { if (!passed) throw new Exception(message); }
 }

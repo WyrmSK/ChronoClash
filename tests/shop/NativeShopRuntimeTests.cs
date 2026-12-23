@@ -415,6 +415,31 @@ partial class NativeBundleHarness
             PrepareColdStartOffers();
             check(EvaluatePackPrerequisite() != null,
                 "cold-start shop still fails closed when no usable pack offers remain");
+            // ChronoClash's shop has no pack at all (0.1.3-beta.1 stayed shut for it).
+            LocalShop.RunShop = true;
+            try
+            {
+                NativeShopPurchase.Seed(null, null);
+                PrepareColdStartOffers();
+                check(EvaluatePackPrerequisite() == null && NativeShopPurchase.Products.Count != 0
+                    && NativeShopPurchase.Products.All(p => LocalShop.RunShopKind(p.Kind)), "the run's shop opens without packs");
+                check(NativeShopTabs.OpenTab(NativeShopPurchase.Products.Select(p => p.Kind)) == NativeShopTabs.Skins1, "on its hero skins");
+                var runSections = NativeBundleHarness.BuildSections();
+                var runTabs = runSections.Where(s => s.Attributes.ContainsKey("tab_id")).Select(s => s.InternalName).ToArray();
+                check(runTabs.SequenceEqual(new[] { "skins_1", "skins_2", "cosmetics" }), "hero skins in two categories, then the other looks");
+                var runSubs = runSections.Where(s => s.Attributes.ContainsKey("subtab_id")).ToArray();
+                check(runSubs.Select(s => s.InternalName).SequenceEqual(NativeShopTabs.DeckClasses.Select(c => NativeShopTabs.SkinId(c.Id))
+                    .Concat(new[] { "card_backs", "coin_list", "theme_list" })), "one sub-tab a class, and no mixed one");
+                foreach (var hero in NativeShopTabs.DeckClasses)
+                {
+                    var rows = runSections.SkipWhile(s => s.InternalName != NativeShopTabs.SkinId(hero.Id)).Skip(1)
+                        .TakeWhile(s => !s.Attributes.ContainsKey("tab_id") && !s.Attributes.ContainsKey("subtab_id"))
+                        .SelectMany(s => s.ProductOrder).Select(x => NativeShopPurchase.Product(x.Item1)).ToArray();
+                    check(rows.Length != 0 && rows.All(p => p.Kind == "HeroSkin" && p.Class == hero.Hero)
+                        && rows.Length == NativeShopPurchase.Products.Count(p => p.Kind == "HeroSkin" && p.Class == hero.Hero), hero.Label + ": all its skins and only its own");
+                }
+            }
+            finally { LocalShop.RunShop = false; NativeShopPurchase.Seed(null, null); }
             GameDbf.Booster.MissingStorePrefab.Clear();
             PrepareColdStartOffers();
             check(EvaluatePackPrerequisite() == null && NativeShopPurchase.Products.Any(p => p.Id == standardPack.Id),

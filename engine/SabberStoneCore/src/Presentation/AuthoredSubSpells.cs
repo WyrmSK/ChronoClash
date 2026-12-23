@@ -105,14 +105,27 @@ namespace SabberStoneCore.Presentation
         // Whether the client starts an effect of its own for this block: nothing is added to it.
         private static bool ShowsItself(string[][] slots, PowerHistoryBlockStart block)
         {
-            string At(int slot, int index) => index >= 0 && slots[slot] != null && index < slots[slot].Length ? Name(slots[slot][index]) : "";
-            int effect = block.EffectIndex.GetValueOrDefault();
-            string own = block.BlockType == BlockType.TRIGGER ? At(Trigger, effect)
-                : block.Index >= 0 ? At(SubOption, block.Index)
-                : effect == 0 ? (At(Play, 0).Length > 0 ? At(Play, 0) : At(Additional, 0)) : At(Additional, effect - 1);
+            string own = StartedBy(slots, block.BlockType, block.Index, block.EffectIndex.GetValueOrDefault());
             // A Questline's stage plays its completion beside whatever its reward does.
             return own.Length > 0 && !ChargeOnly.IsMatch(own) && !own.Contains("QuestlineComplete");
         }
+
+        // The name of the effect the client starts by itself for a block of the card, or "".
+        private static string StartedBy(string[][] slots, BlockType type, int option, int effect)
+        {
+            string At(int slot, int index) => index >= 0 && slots[slot] != null && index < slots[slot].Length ? Name(slots[slot][index]) : "";
+            return type == BlockType.TRIGGER ? At(Trigger, effect)
+                : option >= 0 ? At(SubOption, option)
+                : effect == 0 ? (At(Play, 0).Length > 0 ? At(Play, 0) : At(Additional, 0)) : At(Additional, effect - 1);
+        }
+
+        /// <summary>Whether the effect sends new cards to a hand. The client's finds those cards by itself, and shrinks and moves anything
+        /// else it is given as a target, which stays like that (a player, 22/12: Abyssal Curse and the boss's portrait).</summary>
+        public static bool IsHandSpawn(string prefab) => ToHand.IsMatch(Name(prefab));
+
+        /// <summary>The same for the effect the client starts by itself for a POWER or TRIGGER block of the card.</summary>
+        public static bool StartsHandSpawn(string cardId, BlockType type, int option, int effect) =>
+            (type == BlockType.POWER || type == BlockType.TRIGGER) && Slots(cardId) is string[][] slots && ToHand.IsMatch(StartedBy(slots, type, option, effect));
 
         // The client's shared effect for a drawn card that strikes at once (Shred of Time's own): shadow on the card held up from the draw.
         internal const string DrawnBlow = "ReuseFX_Shadow_DrawAndHold_Cast_Damage_Super:e6596bf1b5430d44ab78f3e608b081bd";

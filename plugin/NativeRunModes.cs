@@ -23,9 +23,9 @@ internal static class NativeRunModes
     internal static bool IsVisible(RunDefinition definition)
     {
         if (definition == null) return false;
-        // Remix: only the remix's Dungeon Run ("loot") is shown, so the Solo Adventures row still opens straight onto it.
+        // Remix: only the remix's Dungeon Run (RemixMode: "loot" or "balance") is shown, so the Solo Adventures row still opens straight onto it.
         // Upstream's Monster Hunt ("gil") ships in the build but stays hidden until the remix decides to offer it.
-        if (RemixLootOnly && definition.Id != "loot") return false;
+        if (RemixLootOnly && definition.Id != RemixMode.Definition) return false;
 #if !ENGINE_SOURCE
         return false;
 #elif SOLOSTONE_RELEASE
@@ -67,7 +67,7 @@ internal static class NativeRunModes
         get
         {
             IReadOnlyList<RunDefinition> visible = VisibleDefinitions();
-            return visible.FirstOrDefault(d => d.Id == "loot") ?? visible.FirstOrDefault();
+            return visible.FirstOrDefault(d => d.Id == RemixMode.Definition) ?? visible.FirstOrDefault();
         }
     }
 
@@ -302,7 +302,7 @@ internal static class NativeRunModes
     {
         if (!InRunMode) return true;
         if (UseChooser) { Trace("display back: chooser"); AdventureConfig.Get().SubSceneGoBack(); return false; }
-        string way = NativeRunVisitTest.Active ? "modes" : RunRouteRules.Back(RunActive, NativeRunRoute.Standalone);
+        string way = NativeRunVisitTest.Active ? "modes" : RunRouteRules.Back(RunActive, NativeRunRoute.NoHome);
         Trace("display back: " + way);
         if (way == "stay") return false;
         if (way == "picker") { ToHeroPicker("the run's end was left"); return false; }
@@ -321,7 +321,7 @@ internal static class NativeRunModes
         var playMat = AdventureDungeonCrawlDisplay.Get().m_playMat;
         if (playMat != null && playMat.GetPlayMatState() == AdventureDungeonCrawlPlayMat.PlayMatState.TRANSITIONING_FROM_PREV_STATE) return true;
         if (UseChooser) { Trace("navigation back: chooser"); AdventureConfig.Get().SubSceneGoBack(); __result = true; return false; }
-        string way = NativeRunVisitTest.Active ? "modes" : RunRouteRules.Back(RunActive, NativeRunRoute.Standalone);
+        string way = NativeRunVisitTest.Active ? "modes" : RunRouteRules.Back(RunActive, NativeRunRoute.NoHome);
         Trace("navigation back: " + way);
         if (way == "stay") { __result = false; return false; }
         if (way == "picker") { ToHeroPicker("the run's end was left"); __result = true; return false; }
@@ -1536,7 +1536,7 @@ internal static class NativeRunModes
 
     private static void QueueRunRewards(RunDefinition definition, bool afterRetire = false)
     {
-        if (definition != null && !LocalProfile.RunRewardsOff) rewardsWaiting = (definition, afterRetire);
+        if (definition != null && (!LocalProfile.RunRewardsOff || LocalProfile.RunGoldOnly)) rewardsWaiting = (definition, afterRetire);
     }
 
     private static void PresentWaitingRunRewards()
@@ -1768,6 +1768,8 @@ internal static class NativeRunModes
     private static void DrawCosmetics(RunCosmeticOptions look, string baseHero, long seed, out string skin, out int cardBack, out int coin)
     {
         skin = null; cardBack = 0; coin = 0;
+        // With a shop, a run shows what the player chose in the collection (none drawn: the profile's own show).
+        if (NativeRunRoute.HomeMenu) return;
         try
         {
             if (look.RandomHeroSkin) skin = RunHeroSkins.Roll(baseHero, seed, ClientBridge.ClientKnowsCard);
@@ -1782,9 +1784,11 @@ internal static class NativeRunModes
     // client script voices the boss (bossVoices). The engine and the run's rules are untouched.
     private static void DressFight(RunCosmeticOptions look, RunState run, string bossId, EncounterSpec encounter)
     {
-        encounter.PlayerHeroSkin = run?.HeroSkin;
-        encounter.PlayerCardBack = run?.CardBack ?? 0;
-        encounter.PlayerCoin = run?.Coin ?? 0;
+        // A run begun before there was a shop keeps what it drew in the save, and its next fight shows what the player chose too.
+        RunState drawn = NativeRunRoute.HomeMenu ? null : run;
+        encounter.PlayerHeroSkin = drawn?.HeroSkin;
+        encounter.PlayerCardBack = drawn?.CardBack ?? 0;
+        encounter.PlayerCoin = drawn?.Coin ?? 0;
         try
         {
             if (look.ThemedBoards)

@@ -203,11 +203,30 @@ public sealed partial class DeckPlanEvaluator : IStateEvaluator
     {
         if (Brain?.HandFlat == null)
             return cards.Sum(c => c.Unknown ? 5.5 * k.UnknownCard : HandCard(c)) * k.Hand;
-        int count = cards.Count();
-        return (Math.Min(4, count) * Brain.HandFlat.Value + Math.Max(0, Math.Min(7, count) - 4) * Brain.HandTail) * k.Hand;
+        int count = cards.Count(c => HeldHarm(c) == 0);
+        return (Math.Min(4, count) * Brain.HandFlat.Value + Math.Max(0, Math.Min(7, count) - 4) * Brain.HandTail) * k.Hand
+            - cards.Sum(HeldHarm) * HeldHarmPrice * k.Hand;
     }
+    // A card that only hurts its holder each turn it is held, and does nothing when played (Abyssal Curse, Cursed!, Brood Affliction:
+    // Red; the only ones): holding it costs Health, so playing it, or nothing better to do with the mana, is a gain. The damage a turn.
+    internal static int HeldHarm(FairCard c)
+    {
+        if (c.Unknown) return 0;
+        switch (c.CardId)
+        {
+            case "TSC_955t": return Math.Max(1, Tag(c, GameTag.TAG_SCRIPT_DATA_NUM_1));
+            case "LOE_007t": return 2;
+            case "BRMA12_3": return 1;
+            case "BRMA12_3H": return 3;
+            default: return 0;
+        }
+    }
+    // Three turns of that damage, at the plan's price for its own Health.
+    private double HeldHarmPrice => 3 * W.OwnLife * k.OwnLife;
     private double HandCard(FairCard card)
     {
+        int harm = HeldHarm(card);
+        if (harm > 0) return -harm * HeldHarmPrice;
         double generic = 2 + Math.Min(8, Math.Max(card.Cost, Cards.FromId(card.CardId).Cost)) * W.Hand;
         if (DeathHeld && card.Held != null) return Math.Max(generic, HeldValue(card, true));
         // A held attack weapon promises the same charges as an equipped one, but still costs mana to equip.

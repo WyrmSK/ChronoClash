@@ -144,7 +144,15 @@ internal static class RunMapScreen
 
     internal static string Header(RunMapKind kind, string locale, bool route = false) => IsSpanish(locale) ? Coin(kind, route).HeaderEs : Coin(kind, route).HeaderEn;
 
-    internal static string Body(RunMapKind kind, string locale, bool route = false) => IsSpanish(locale) ? Coin(kind, route).BodyEs : Coin(kind, route).BodyEn;
+    internal static string Body(RunMapKind kind, string locale, bool route = false)
+    {
+        // What Balance tells otherwise (RunTipRules.Balanced).
+        if (RemixMode.Balanced && kind == RunMapKind.Enhanced)
+            return IsSpanish(locale) ? "Más duro. Paga una activa; sus reliquias son legendarias." : "Tougher. Pays an active relic; its relics are Legendary.";
+        if (RemixMode.Balanced && kind == RunMapKind.Lab && !route)
+            return IsSpanish(locale) ? "Duplicá cartas con tu oro o desencantá una." : "Duplicate cards with your gold, or disenchant one.";
+        return IsSpanish(locale) ? Coin(kind, route).BodyEs : Coin(kind, route).BodyEn;
+    }
 
     // The button of a visit node (a fight's button is the client's own Play).
     internal static string Play(RunMapKind kind, string locale) => RunMapKinds.IsFight(kind) || kind == RunMapKind.Start ? ""

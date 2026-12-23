@@ -182,7 +182,8 @@ internal static partial class NativeUIProbe
         try {
             if (!active || !ready || Profile == null) throw new InvalidOperationException("Local cosmetics are not ready.");
             if (string.IsNullOrEmpty(NativeMatch.NativeCoinCard(__0))) throw new InvalidOperationException("Unknown cosmetic coin.");
-            Profile.SetCoinFavorite(__0, __1);
+            if (__1 && LocalShop.RunShop) Profile.SelectCoin(__0);
+            else Profile.SetCoinFavorite(__0, __1);
             saved = true;
             RefreshCoins();
         } catch (Exception error) { CosmeticSelectionFailed(error, saved); }

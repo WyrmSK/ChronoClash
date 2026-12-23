@@ -39,6 +39,13 @@ internal static class RunAffixDisplayTests
         var active = RunAffixDisplay.RelicFace("DALA_721", new Dictionary<string, string> { { "enUS", "Mirror Legion" } },
             new Dictionary<string, string> { { "enUS", "Summon a copy of each friendly minion." } }, keepCost: true);
         Check(active.Cost == null && !active.SetTags.ContainsKey(CardDefOverrideRules.HideCost), "an active relic face keeps its cost");
+        // A face states what the card does here: a language it has no text for reads the English one, never the client's old rule.
+        var devour = RunAffixDisplay.RelicFace("LOOTA_BOSS_34p", null, new Dictionary<string, string> { { "enUS", "New rule." }, { "esES", "Regla nueva." } }, keepCost: true);
+        Check(CardDefOverrideRules.Text(devour, "esES", "Regla vieja.", tag => null) == "Regla nueva."
+            && CardDefOverrideRules.Text(devour, "frFR", "Ancienne règle.", tag => null) == "New rule.", "a face reads English where it has no text of its own");
+        var plain = new CardDefOverride { CardId = "LOOTA_BOSS_34p" };
+        Check(CardDefOverrideRules.Text(RunRemixScreen.Merge(new[] { plain, devour }).Single(), "frFR", "Ancienne règle.", tag => null) == "New rule.",
+            "and still does after the table's merge");
         // remix 8.44: the class frame. One class: that class's frame; two: the client's split frame (MULTIPLE_CLASSES); three or
         // more: the frame of the class the player plays; neutral: untouched.
         var one = RunAffixDisplay.RelicFrame("ULDA_036", new[] { "SHAMAN" }, "SHAMAN");

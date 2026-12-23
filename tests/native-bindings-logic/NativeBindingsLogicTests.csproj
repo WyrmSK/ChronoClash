@@ -17,6 +17,7 @@
     <Compile Include="../../plugin/SkullPreviewRules.cs" Link="SkullPreviewRules.cs" />
     <Compile Include="../../plugin/RunQuoteRules.cs" Link="RunQuoteRules.cs" />
     <Compile Include="../../plugin/RunTipRules.cs" Link="RunTipRules.cs" />
+    <Compile Include="../../plugin/RemixMode.cs" Link="RemixMode.cs" />
     <Compile Include="../../plugin/LoadingScreenRules.cs" Link="LoadingScreenRules.cs" />
     <Compile Include="../../plugin/CardFxSpeedRules.cs" Link="CardFxSpeedRules.cs" />
     <Compile Include="../../plugin/AlternateCostVisualRules.cs" Link="AlternateCostVisualRules.cs" />

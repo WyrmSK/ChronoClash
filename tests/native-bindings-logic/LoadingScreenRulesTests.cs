@@ -40,13 +40,38 @@ internal static class LoadingScreenRulesTests
         Check(LoadingScreenRules.SoundLevel(0) == 0 && LoadingScreenRules.SoundLevel(0.4) is > 0.4f and < 0.6f && LoadingScreenRules.SoundLevel(5) == 1, "the game's sound comes up from nothing to the player's own volume");
         string native = File.ReadAllText(Path.Combine(root, "plugin", "NativeLoadingScreen.cs"));
         Check(native.IndexOf("NativeLoadingSound.Silence(log);", StringComparison.Ordinal) > native.IndexOf("screen = new LoadingScreenWindow(", StringComparison.Ordinal)
-            && native.Contains("if (!screen.Running) { screen = null; NativeLoadingSound.Return(); return; }") && native.Contains("closing.Close();\n        NativeLoadingSound.Return();".Replace("\n", native.Contains("\r\n") ? "\r\n" : "\n")),
+            && native.Contains("if (!screen.Running) { screen = null; EndMusic(); NativeLoadingSound.Return(); return; }") && native.Contains("closing.Close();\n        EndMusic();\n        NativeLoadingSound.Return();".Replace("\n", native.Contains("\r\n") ? "\r\n" : "\n")),
             "silence only with the screen up, and the sound is back however the screen goes");
 
         string music = File.ReadAllText(Path.Combine(root, "plugin", "HubMusic.cs"));
         Check(File.ReadAllText(Path.Combine(root, "plugin", "NativeLoadingSound.cs")).Contains("!SoundUtils.IsMusicCategory(cat)")
             && music.Contains("NativeRunRoute.Standalone && (NativeLoadingScreen.Up || mode == SceneMgr.Mode.ADVENTURE || mode == SceneMgr.Mode.LETTUCE_MAP)"),
             "music plays under it, and the hero picker is never without any");
+
+        // 0.1.3: its own music, from a wave file, and only then the menu's.
+        static byte[] Wave(short channels, int rate, short bits, short[] samples)
+        {
+            var bytes = new MemoryStream(); var w = new BinaryWriter(bytes);
+            w.Write("RIFF"u8); w.Write(36 + samples.Length * 2); w.Write("WAVE"u8); w.Write("fmt "u8); w.Write(16); w.Write((short)1); w.Write(channels);
+            w.Write(rate); w.Write(rate * channels * bits / 8); w.Write((short)(channels * bits / 8)); w.Write(bits);
+            w.Write("data"u8); w.Write(samples.Length * 2); foreach (short s in samples) w.Write(s);
+            return bytes.ToArray();
+        }
+        var loop = LoadingScreenRules.ReadLoop(Wave(2, 44100, 16, new short[] { 1000, -1000, 2000, -2000, 3000, -3000 }));
+        Check(loop != null && loop.Rate == 44100 && loop.Channels == 2 && loop.Samples.Length == 6, "a plain wave file is read");
+        byte[] cut = Wave(2, 44100, 16, new short[] { 1, 2, 3, 4 }); Array.Resize(ref cut, cut.Length - 2);
+        Check(LoadingScreenRules.ReadLoop(null) == null && LoadingScreenRules.ReadLoop(new byte[60]) == null && LoadingScreenRules.ReadLoop(cut) == null
+            && LoadingScreenRules.ReadLoop(Wave(2, 44100, 8, new short[] { 1, 2 })) == null && LoadingScreenRules.ReadLoop(Wave(6, 44100, 16, new short[6])) == null
+            && LoadingScreenRules.ReadLoop(Wave(2, 44100, 16, Array.Empty<short>())) == null, "anything else is no music, never an error");
+        var part = new short[8]; int at = 0; float level = 1;
+        LoadingScreenRules.Fill(loop!, part, ref at, ref level, 1, 0.1f);
+        Check(part.SequenceEqual(new short[] { 1000, -1000, 2000, -2000, 3000, -3000, 1000, -1000 }) && at == 2, "it goes round without a gap");
+        LoadingScreenRules.Fill(loop!, part, ref at, ref level, 0, 0.3f);
+        Check(level == 0 && part[6] == 0 && part[7] == 0 && part[0] == 1400, "and fades to nothing step by step");
+        Check(LoadingScreenRules.SavedLevel("0") == 0 && LoadingScreenRules.SavedLevel("0.25") == 0.25f && LoadingScreenRules.SavedLevel(null) == 1 && LoadingScreenRules.SavedLevel("7") == 1,
+            "the player's volume of the last start, silence included");
+        Check(music.IndexOf("if (NativeLoadingScreen.OwnMusic)", StringComparison.Ordinal) is > 0 and var held && held < music.IndexOf("box.PlayBoxMusic();", StringComparison.Ordinal)
+            && System.Text.RegularExpressions.Regex.Matches(native, @"EndMusic\(\);\s+NativeLoadingSound\.Return\(\);").Count == 2, "the menu's music waits for it, and it ends however the screen goes");
 
         string probe = File.ReadAllText(Path.Combine(root, "plugin", "OfflineProbe.cs"));
         int begin = probe.IndexOf("NativeLoadingScreen.Begin(", StringComparison.Ordinal);

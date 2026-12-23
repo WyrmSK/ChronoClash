@@ -80,7 +80,8 @@ internal static class NativeRunAffixDisplay
             // remix 8.44: each class relic's frame (RunAffixDisplay.RelicFrame), merged into its face when it has one.
             var frames = (definition?.Relics.Classes ?? new Dictionary<string, IReadOnlyList<string>>())
                 .Select(p => RunAffixDisplay.RelicFrame(p.Key, p.Value, run.Class)).Where(f => f != null);
-            var extra = (extras ?? Enumerable.Empty<CardDefOverride>()).Concat(faces.Select(Face)).Concat(frames).ToList();
+            var extra = (extras ?? Enumerable.Empty<CardDefOverride>()).Concat(faces.Select(Face)).Concat(frames)
+                .Concat(BossFaces(definition)).ToList();
             string extraSignature = RunRemixScreen.ExtrasSignature(extra);
             string deckSignature = "";
             Dictionary<string, CardDefOverride> deckEntries = run.Offer == null ? new Dictionary<string, CardDefOverride>()
@@ -127,13 +128,18 @@ internal static class NativeRunAffixDisplay
         Lead = (entry.Lead ?? new List<Dictionary<string, string>>()).ToList(),
         Panels = (entry.Panels ?? new List<CardDefPanel>()).ToList(),
         Plates = (entry.Plates ?? new List<CardDefPlate>()).ToList(),
-        NameKeywords = entry.NameKeywords,
+        NameKeywords = entry.NameKeywords, EnglishElsewhere = entry.EnglishElsewhere,
         Text = new Dictionary<string, string>(entry.Text ?? new Dictionary<string, string>(), StringComparer.Ordinal),
         Name = new Dictionary<string, string>(entry.Name ?? new Dictionary<string, string>(), StringComparer.Ordinal),
     };
 
     // remix 8.4: a remix treasure's face (RunRelicFace): its name and text over the client card it plays on, no cost shown.
     private static CardDefOverride Face(RunRelicFace face) => RunAffixDisplay.RelicFace(face.Card, face.Name, face.Text, face.KeepCost);
+
+    // The boss's cards on the run screen, where its Hero Power is read before the fight: the remix's text there too (the
+    // fight's own table, SetOpponent, is only filled when the fight starts). The client's cost stays.
+    private static IEnumerable<CardDefOverride> BossFaces(RunDefinition definition) =>
+        (definition?.Remix.BossFaces ?? new RunRelicFace[0]).Select(f => RunAffixDisplay.RelicFace(f.Card, f.Name, f.Text, true));
 
     // A replaced text drops the entry's lines (CardDefOverrideRules.Text), so a face's own lines go into
     // its text, for each locale the face writes.

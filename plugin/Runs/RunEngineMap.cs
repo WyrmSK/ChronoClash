@@ -246,12 +246,12 @@ public sealed partial class RunEngine
     // remix 9.8 (the user: it "gave me 1 legendary and 2 commons... always 3 legendaries"): the round's own relic offer came first and the
     // enhanced boss's after every other reward. Now its pick is the win's one passive offer, where the round's was, or first.
     // remix 9.16 (the user: the elites should also give active treasures): then one active offer, the win's only one.
-    internal static void EnhancedRelic(List<RunRewardKind> rewards)
+    internal static void EnhancedRelic(List<RunRewardKind> rewards, bool extra = true)
     {
         rewards.RemoveAll(k => k == RunRewardKind.ActiveTreasure);
         int at = rewards.IndexOf(RunRewardKind.PassiveTreasure);
         rewards.RemoveAll(k => k == RunRewardKind.PassiveTreasure);
-        rewards.InsertRange(Math.Max(0, at), new[] { RunRewardKind.BossRelic, RunRewardKind.ActiveTreasure });
+        rewards.InsertRange(Math.Max(0, at), extra || at >= 0 ? new[] { RunRewardKind.BossRelic, RunRewardKind.ActiveTreasure } : new[] { RunRewardKind.ActiveTreasure });
     }
 
     private int FightGold(RunState state, RunMapNode node)

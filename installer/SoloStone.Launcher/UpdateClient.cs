@@ -180,6 +180,11 @@ namespace SoloStone
         [DataMember(Name="checkForUpdates")] public bool CheckForUpdates=true;
         // The release the player chose to skip. Any newer release is offered again.
         [DataMember(Name="skippedVersion")] public string SkippedVersion;
+        // ChronoClash's mode, chosen on its window: "balance", or absent for the normal one.
+        [DataMember(Name="mode",EmitDefaultValue=false)] public string Mode;
+        public const string Balance="balance";
+        // What the game is started with (plugin/RemixMode.cs).
+        public static string ModeArgument(string root) => Load(root).Mode==Balance?" -chronoclash-mode "+Balance:"";
         static string PathOf(string root) => Path.Combine(root,"state","settings.json");
         // Absent means on. A damaged file means off, so a player's "off" is never overridden by accident.
         public static Settings Load(string root) {
@@ -191,6 +196,7 @@ namespace SoloStone
         public static void Save(string root,Settings value) => Atomic.Save(PathOf(root),value);
         // The switch changes only itself: a skipped version stays.
         public static void SaveChecks(string root,bool on) { var s=Load(root); s.CheckForUpdates=on; Save(root,s); }
+        public static void SaveMode(string root,bool balance) { var s=Load(root); s.Mode=balance?Balance:null; Save(root,s); }
         public static void SaveSkipped(string root,string version) { var s=Load(root); s.SkippedVersion=version; Save(root,s); }
     }
 }

@@ -83,14 +83,14 @@ namespace SoloStone
         protected abstract void Render();
         protected abstract void ToClassic(string problem);
 
-        protected WebPageForm(string root, string page, string name, string title) {
+        protected WebPageForm(string root, string page, string name, string title, int pageWidth = 1280) {
             this.root = root; this.page = page;
             Name = name; Text = title; FormBorderStyle = FormBorderStyle.None; StartPosition = FormStartPosition.Manual; AutoScaleMode = AutoScaleMode.None;
             BackColor = web.DefaultBackgroundColor = Color.FromArgb(13, 11, 20);
             string icon = Path.Combine(root, "chronoclash.ico");
             try { Icon = File.Exists(icon) ? new Icon(icon) : Ui.AppIcon(); } catch (Exception e) when (e is ArgumentException || e is IOException) { Icon = Ui.AppIcon(); }
             var area = Screen.FromPoint(Cursor.Position).WorkingArea;
-            int width = (int)Math.Min(1280 * DeviceDpi / 96.0, Math.Min(area.Width * 0.94, area.Height * 0.94 * 16 / 9)), height = width * 9 / 16;
+            int width = (int)Math.Min(pageWidth * DeviceDpi / 96.0, Math.Min(area.Width * 0.94, area.Height * 0.94 * pageWidth / 720)), height = width * 720 / pageWidth;
             Bounds = new Rectangle(area.X + (area.Width - width) / 2, area.Y + (area.Height - height) / 2, width, height);
             Controls.Add(web);
             patience.Tick += (s, e) => { patience.Stop(); if (!started) ToClassic("the page did not answer"); };
@@ -162,6 +162,7 @@ namespace SoloStone
     {
         [DataMember(Name = "version")] public string Version;
         [DataMember(Name = "original")] public string Original;      // the SoloStone release installed on its own, or null
+        [DataMember(Name = "mode")] public string Mode;              // the page's side: "chrono" or "balance"
         [DataMember(Name = "phase")] public string Phase;
         [DataMember(Name = "update")] public string Update;
         [DataMember(Name = "updateText")] public string UpdateText;
@@ -179,13 +180,15 @@ namespace SoloStone
         // Remix 9.7: from START to the game's first window.
         readonly System.Windows.Forms.Timer game = new System.Windows.Forms.Timer { Interval = 100 };
         readonly string original;
+        bool balance;
         internal int ExitCode => model.ExitCode;
 
-        internal WebLauncherForm(WindowsLauncherOps ops, string root, bool warningPreAccepted) : base(root, "index.html", "launcher", "ChronoClash") {
+        internal WebLauncherForm(WindowsLauncherOps ops, string root, bool warningPreAccepted) : base(root, "index.html", "launcher", "ChronoClash", 1504) {
             this.ops = ops;
             model = new LauncherModel(warningPreAccepted);
             runner = new LauncherRunner(model, ops, a => Ui.Post(this, () => { a(); Render(); }));
             original = OriginalVersion();
+            balance = Balanced(root);
             game.Tick += (s, e) => { if (GameShown()) { game.Stop(); WindowState = FormWindowState.Minimized; } };
             FormClosing += (s, e) => {
                 if (Classic || model.CanClose && model.Phase != LauncherPhase.Running) return;
@@ -206,6 +209,7 @@ namespace SoloStone
                 case "skip": if (model.CanOffer) runner.Later(); else if (model.CanSkip) skipUpdate.Cancel(); break;
                 case "classic": ToClassic(null); break;
                 case "original": OpenOriginal(); break;
+                case "mode:chrono": case "mode:balance": SetMode(message == "mode:balance"); break;
                 case "minimize": WindowState = FormWindowState.Minimized; break;
                 case "close": Close(); break;
             }
@@ -216,6 +220,17 @@ namespace SoloStone
                 try { work(); }
                 catch (Exception e) { string message = Messages.Friendly(e); Ui.Post(this, () => { model.Failure(message); model.Ready(); Render(); }); }
             });
+        }
+
+        // The next START opens the game in this mode; a game already open keeps its own.
+        void SetMode(bool on) {
+            if (model.Phase == LauncherPhase.Launching || model.Phase == LauncherPhase.Running) return;
+            try { Settings.SaveMode(root, on); }
+            catch (Exception e) when (Messages.Expected(e)) { InstallerLog.Write(root, "The mode was not saved: " + e.Message); }
+            balance = Balanced(root); Render();
+        }
+        static bool Balanced(string root) {
+            try { return Settings.Load(root).Mode == Settings.Balance; } catch (Exception e) when (Messages.Expected(e)) { return false; }
         }
 
         void Play() {
@@ -270,7 +285,7 @@ namespace SoloStone
             if (broken) { if (model.Idle) ToClassic("the page stopped"); return; }
             if (!started || web.CoreWebView2 == null) return;
             var state = new WebLauncherState {
-                Version = model.Report?.ReleaseVersion, Original = original, Phase = model.Phase.ToString(), Update = model.Update.ToString(), UpdateText = model.UpdateText, Offered = model.OfferedVersion,
+                Version = model.Report?.ReleaseVersion, Original = original, Mode = balance ? "balance" : "chrono", Phase = model.Phase.ToString(), Update = model.Update.ToString(), UpdateText = model.UpdateText, Offered = model.OfferedVersion,
                 Notice = model.Notice, Problem = model.NoticeIsProblem, CanPlay = model.CanPlay,
                 Classic = model.Phase == LauncherPhase.NotInstalled || model.Idle && !model.CanPlay || model.FirewallProblem || model.OffersBackup,
             };

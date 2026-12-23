@@ -9,7 +9,7 @@ using EngineCards = SabberStoneCore.Model.Cards;
 
 // The engine's answers for run affixes (SabberStoneCore.Actions.RunAffixes), and the run deck as the engine plays it: every
 // copy of an affixed card id is the one variant card. Builds against a prebuilt engine have no affixes.
-public sealed class RunAffixCards : IRunAffixCards, IRunCardClasses, IRunClassMechanics, IRunCardRarity, IRunCardDeckClass, IRunCardNames, IRunHeroPowers
+public sealed class RunAffixCards : IRunAffixCards, IRunCardClasses, IRunClassMechanics, IRunCardRarity, IRunCardDeckClass, IRunCardNames, IRunHeroPowers, IRunCardCompanions
 {
     public static readonly RunAffixCards Engine = new RunAffixCards();
 
@@ -48,6 +48,8 @@ public sealed class RunAffixCards : IRunAffixCards, IRunCardClasses, IRunClassMe
 
     public int CostOf(string cardId) => Find(cardId)?.Cost ?? 0;
 
+    public IReadOnlyList<string> CompanionsOf(string cardId) => FabledRules.Bundle(cardId);
+
     public string TextOf(string cardId) => Find(cardId)?.Text;
 
     // remix 8.46 (the user, 8.39: Aegis of Light in a Warrior offer, its Imbue did nothing): whether the card's key part works for a
@@ -78,7 +80,9 @@ public sealed class RunAffixCards : IRunAffixCards, IRunCardClasses, IRunClassMe
 
     public string ClassOf(string cardId) => Find(cardId)?.Class.ToString();
 
-    public string RarityOf(string cardId) => Find(cardId)?.Rarity.ToString();
+    // A Fabled card's companion has no rarity of its own in the card data; it is as legendary as the card that brings it, so the run never
+    // duplicates it nor trades it for a "better" common.
+    public string RarityOf(string cardId) => FabledRules.IsCompanion(cardId) ? "LEGENDARY" : Find(cardId)?.Rarity.ToString();
 
     // remix 8.31: archetype rules by name (RunCardRule.Name).
     public string NameOf(string cardId) => Find(cardId)?.Name;

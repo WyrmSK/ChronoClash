@@ -271,7 +271,7 @@ public sealed partial class RunEngine
             case RunEventChoices.Card:
                 // A new copy with its affixes.
                 if (!Admission.CanPlay(item.Card)) throw new InvalidOperationException("Event card refused: " + item.Card);
-                RunCopies.Add(state, item.Card, NewCopyAffixes(state, item.Card, RunShopPages.Pack(item.Affixes)));
+                AddCard(state, item.Card, NewCopyAffixes(state, item.Card, RunShopPages.Pack(item.Affixes)));
                 break;
             case RunEventChoices.Relic:
                 state.Passives.Add(item.Card);
@@ -287,7 +287,7 @@ public sealed partial class RunEngine
                 // One copy (RunCopies.Remove's: a plain one first) becomes the other card; the new copy takes the old copy's
                 // affixes it can hold.
                 RunCopy old = RunCopies.Remove(state, item.Card) ?? throw new InvalidOperationException("No " + item.Card + " in the deck.");
-                RunCopies.Add(state, item.Target, NewCopyAffixes(state, item.Target, RunShopPages.Pack(old.Affixes)));
+                AddCard(state, item.Target, NewCopyAffixes(state, item.Target, RunShopPages.Pack(old.Affixes)));
                 break;
             case RunEventChoices.Upgrade:
             {
@@ -310,7 +310,7 @@ public sealed partial class RunEngine
                 break;
             case RunEventChoices.Swap:
                 RunCopies.Remove(state, item.Target);
-                if (Admission.CanPlay(item.Card)) RunCopies.Add(state, item.Card);
+                if (Admission.CanPlay(item.Card)) AddCard(state, item.Card);
                 break;
             case RunEventChoices.Duplicate:
                 Duplicate(state, entry.Card, entry.Copy);
