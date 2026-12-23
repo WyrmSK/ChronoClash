@@ -1,0 +1,26 @@
+{
+  "forum": "1585037352684888234",
+  "reports": [
+    {
+      "id": "rafaam-0.1.3",
+      "thread": "1585057297036742898",
+      "title": "Timethief Rafaam doesn`t work from draft",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.3! Timethief Rafaam and the other Fabled cards now bring their full set when you pick them. Thanks for the report!"
+    },
+    {
+      "id": "abyssal-curse-0.1.3",
+      "thread": "1585059657137922101",
+      "title": "Bugged Abyssal Curse interaction Opponent doesn`t play Abyssal Curse",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.3! Bosses now play their Abyssal Curses, and the portrait no longer shrinks when a minion gives one. Thanks for the report!"
+    },
+    {
+      "id": "vulpera-battlecry-0.1.3",
+      "thread": "1585055571940479047",
+      "title": "Battlecry bug",
+      "status": "resolved",
+      "reply": "Fixed in 0.1.3! Vulpera Scoundrel now works with relics that double Battlecries, and so do Envoy of Lazul, Chromatic Egg and Body Wrapper. Thanks for the report!"
+    }
+  ]
+}
