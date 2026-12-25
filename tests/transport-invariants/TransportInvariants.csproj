@@ -27,6 +27,7 @@
     <Compile Include="../../plugin/Runs/*.cs" LinkBase="Runs" />
     <!-- NativeMatch shows a legendary or mythic affix as the Signature or Diamond look (remix.8). -->
     <Compile Include="../../plugin/RunRemixScreen.cs" Link="RunRemixScreen.cs" />
+    <Compile Include="../../plugin/PluginText.cs" Link="PluginText.cs" />
     <Compile Include="../../plugin/CardDefOverrideRules.cs" Link="CardDefOverrideRules.cs" />
     <Compile Include="../../plugin/NativePetReactions.cs" Link="NativePetReactions.cs" />
     <Compile Include="../../plugin/NativePetLikes.cs" Link="NativePetLikes.cs" />

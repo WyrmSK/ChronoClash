@@ -129,11 +129,16 @@ internal static class LoadingScreenRules
         "Roping the final boss...", "Saying \"Well Played\" before we win...", "Looking for the missing candle...", "Nerfing your favorite card...",
     };
 
+    // The built-in lines in the requested client language. The English array above stays the fallback and source text.
+    internal static string[] LocalizedDefaultLines(string locale) =>
+        DefaultLines.Select((line, index) => PluginText.Get(locale, "run.loading.line." + index, line)).ToArray();
+
     // The player's own file, one line each ("#" starts a note); none or an empty one keeps the built-in lines. Shuffled per start.
-    internal static string[] Lines(IEnumerable<string> file, int seed)
+    // `locale` is optional for the existing tests; the loading screen passes the language the next start will use.
+    internal static string[] Lines(IEnumerable<string> file, int seed, string locale = null)
     {
         string[] own = (file ?? Enumerable.Empty<string>()).Select(line => line.Trim()).Where(line => line.Length > 0 && line[0] != '#').ToArray();
-        var lines = (own.Length == 0 ? DefaultLines : own).ToArray();
+        var lines = (own.Length == 0 ? LocalizedDefaultLines(locale) : own).ToArray();
         var random = new Random(seed);
         for (int i = lines.Length - 1; i > 0; i--)
         {

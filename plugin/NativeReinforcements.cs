@@ -150,7 +150,10 @@ internal static class NativeReinforcements
     {
         if (options == null || !enabled.Value || options.PlayerAt(run.Seed, run.Class, run.Round - 1) != null) return;
         if (!(RemixReinforcements.Named(options.PlayerAt(run.Seed, run.Class, run.Round)) is ReinforcementKind kind)) return;
-        NativeCompanions.Announce(RemixReinforcements.Body(kind), all[(int)kind].Name + " joins the battle!", run.Remix.Map, RunTipRules.Reinforcement, () => { Told = true; Speak((int)kind); });
+        string locale = LocalNativeText.ClientLocale(), body = RemixReinforcements.Body(kind);
+        string who = PluginText.Get(locale, "card." + body + ".name", all[(int)kind].Name);
+        string tells = PluginText.Get(locale, "run.reinforcement.joined", "{0} joins the battle!", who);
+        NativeCompanions.Announce(body, tells, run.Remix.Map, RunTipRules.Reinforcement, () => { Told = true; Speak((int)kind); });
     }
 
     // ---- On the board.

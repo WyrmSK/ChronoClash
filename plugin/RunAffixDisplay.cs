@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -332,6 +332,11 @@ internal static class RunAffixDisplay
     // (the user, 2026-12-05: drop "(Legendary)" and "(Mythic)").
     internal static string Title(string affix, int times, string tier, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            string chinese = PluginText.Get(locale, "affix.name." + affix, EnglishName(affix));
+            return times > 1 ? chinese + " x" + times : chinese;
+        }
         bool es = locale == "esES" || locale == "esMX";
         string name = Names.TryGetValue(affix, out string[] names) ? names[es ? 1 : 0] : affix;
         if (times > 1) name += " x" + times;
@@ -374,6 +379,11 @@ internal static class RunAffixDisplay
     {
         if (keyword && KeywordOnly.TryGetValue(affix, out int tag))
             return K(tag) + (tag == SpellPower ? " +" + times * (affix == "empowered" ? 2 : 1) : "");
+        if (PluginText.IsChinese(locale))
+        {
+            string chinese = PluginText.Get(locale, "affix.name." + affix, EnglishName(affix));
+            return times > 1 ? chinese + " x" + times : chinese;
+        }
         bool es = locale == "esES" || locale == "esMX";
         string name = Names.TryGetValue(affix, out string[] names) ? names[es ? 1 : 0] : affix;
         return times > 1 ? name + " x" + times : name;
@@ -402,7 +412,46 @@ internal static class RunAffixDisplay
         }
     }
 
-    private static readonly string[] Locales = { "enUS", "esES", "esMX" };
+    private static readonly string[] Locales = { "enUS", "esES", "esMX", "zhCN" };
+
+    // The English name above is also the fallback if a zhCN resource is missing. Each localized name is a semantic
+    // affix.name.<id> catalog entry, including keyword-only affixes whose golden/partial plate uses their own title.
+    private static string EnglishName(string affix) => Names.TryGetValue(affix, out string[] names) ? names[0] : affix;
+
+    private static string BodyZh(string affix)
+    {
+        return PluginText.TryGet("zhCN", "affix.body." + affix, out string text) ? text : null;
+    }
+
+    private static string NumbersZh(string affix, int times)
+    {
+        switch (affix)
+        {
+            case "spell-damage": return "<b>" + K(SpellPower) + " +" + times + "</b>";
+            case "empowered": return "<b>" + K(SpellPower) + " +" + 2 * times + "</b>";
+            case "potent": return "<b>" + K(SpellPower) + " +" + times + "</b>" + PluginText.Get("zhCN", "affix.number.potent.suffix", " for this spell only.");
+            case "overcharged": return "<b>" + K(SpellPower) + " +" + 3 * times + "</b>" + PluginText.Get("zhCN", "affix.number.overcharged.suffix", " for this spell only.");
+            case "cost-1": case "lightened": return PluginText.Get("zhCN", "affix.number.cost", "Costs ({0}) less.", times);
+            case "cost-2": return PluginText.Get("zhCN", "affix.number.cost", "Costs ({0}) less.", 2 * times);
+            case "cost-0": return PluginText.Get("zhCN", "affix.number.cost-zero", "Costs (0).");
+            case "durability": return PluginText.Get("zhCN", "affix.number.durability", "+{0} Durability.", times);
+            case "veteran": return PluginText.Get("zhCN", "affix.number.veteran", "+{0}/+{1}.", times, times);
+            case "reinforced": return PluginText.Get("zhCN", "affix.number.health", "+{0} Health.", 2 * times);
+            case "sharpened": return PluginText.Get("zhCN", "affix.number.attack", "+{0} Attack.", times);
+            default: return null;
+        }
+    }
+
+    // The zhCN "+" body. The English/Spanish PlusText stays the source for those languages. A missing type-specific entry
+    // falls back to affix.plus.<id>, then to the English body; the completeness test insists every shipped affix is present.
+    internal static string PlusZh(string affix, string type)
+    {
+        string key = "affix.plus." + affix;
+        string suffix = type == "WEAPON" ? ".weapon" : type == "SPELL" ? ".spell" : type == "MINION" ? ".minion" : "";
+        if (suffix.Length > 0 && PluginText.TryGet("zhCN", key + suffix, out string typed)) return typed;
+        if (PluginText.TryGet("zhCN", key, out string text)) return text;
+        return null;
+    }
 
     // One affix's panel (held `times` times): its name, then what it does: the keywords it gives, its numbers, its own
     // lines, in English and Spanish. plus: its "+" version (PlusText, by the card's type); share: "2/3" for an affix only
@@ -415,6 +464,25 @@ internal static class RunAffixDisplay
         string[] plusText = plus ? PlusText(affix, type) : null;
         foreach (string locale in Locales)
         {
+            if (PluginText.IsChinese(locale))
+            {
+                string chineseName = plus ? PlusTitle(affix, times, locale) : Title(affix, times, tier, locale);
+                panel.Title[locale] = chineseName + Share(share);
+                var chineseParts = new List<string>();
+                string chinesePlusText = plus ? PlusZh(affix, type) : null;
+                if (chinesePlusText != null) chineseParts.Add(chinesePlusText);
+                else
+                {
+                    if (keywords.Length > 0)
+                        chineseParts.Add(PluginText.Get(locale, "affix.panel.has", "Has {0}.", string.Join("、", keywords.Select(k => "<b>" + K(k) + "</b>"))));
+                    string chineseNumbers = NumbersZh(affix, plus && PlusDoubles.Contains(affix) ? 2 * times : times);
+                    if (chineseNumbers != null) chineseParts.Add(chineseNumbers);
+                    string body = BodyZh(affix);
+                    if (!string.IsNullOrEmpty(body)) chineseParts.Add(body);
+                }
+                panel.Body[locale] = string.Join("", chineseParts);
+                continue;
+            }
             bool es = locale != "enUS";
             var parts = new List<string>();
             if (plusText != null) parts.Add(plusText[es ? 1 : 0]);

@@ -22,16 +22,20 @@ internal static class NativePowerDress
     // renamed for a player who has the power.
     internal static IEnumerable<CardDefOverride> Faces(RunState run)
     {
-        var name = new Dictionary<string, string> { { "enUS", "Illidari Rebirth" }, { "esES", "Renacer Illidari" }, { "esMX", "Renacer Illidari" } };
+        var name = new Dictionary<string, string> {
+            { "enUS", "Illidari Rebirth" }, { "esES", "Renacer Illidari" }, { "esMX", "Renacer Illidari" },
+            { "zhCN", PluginText.Get("zhCN", "card." + Rebirth + ".name", "Illidari Rebirth") } };
         yield return RunAffixDisplay.RelicFace(Rebirth, name, new Dictionary<string, string> {
             { "enUS", "<b>Hero Power</b>\nGive a friendly minion \"<b>Deathrattle:</b> Resummon this minion with 1 Health.\"" },
             { "esES", "<b>Poder de héroe</b>\nOtorga a un esbirro amistoso: «<b>Último aliento:</b> Vuelve a invocar a este esbirro con 1 p. de salud»." },
-            { "esMX", "<b>Poder de héroe</b>\nOtorga a un esbirro aliado: \"<b>Estertor:</b> Vuelve a invocar a este esbirro con 1 de Salud\"." } }, keepCost: true);
+            { "esMX", "<b>Poder de héroe</b>\nOtorga a un esbirro aliado: \"<b>Estertor:</b> Vuelve a invocar a este esbirro con 1 de Salud\"." },
+            { "zhCN", PluginText.Get("zhCN", "card." + Rebirth + ".text", "<b>Hero Power</b>\nGive a friendly minion \"<b>Deathrattle:</b> Resummon this minion with 1 Health.\"") } }, keepCost: true);
         if (run.Remix.HeroPower == Rebirth)
             yield return RunAffixDisplay.RelicFace(RebirthMark, name, new Dictionary<string, string> {
                 { "enUS", "<b>Deathrattle:</b> Resummon this minion with 1 Health." },
                 { "esES", "<b>Último aliento:</b> Vuelve a invocar a este esbirro con 1 p. de salud." },
-                { "esMX", "<b>Estertor:</b> Vuelve a invocar a este esbirro con 1 de Salud." } }, keepCost: true);
+                { "esMX", "<b>Estertor:</b> Vuelve a invocar a este esbirro con 1 de Salud." },
+                { "zhCN", PluginText.Get("zhCN", "card." + RebirthMark + ".text", "<b>Deathrattle:</b> Resummon this minion with 1 Health.") } }, keepCost: true);
     }
 
     internal static void Install(Harmony harmony, ManualLogSource logger)

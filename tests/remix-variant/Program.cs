@@ -1499,9 +1499,11 @@ internal static class Program
         Check(def.Remix.BossFaces.Any(f => f.Card == "TRLA_170" && f.Text.ContainsKey("esMX")), area, "Akali's War Drum has the remix's text (bossFaces)");
         Check(def.Remix.BossFaces.Any(f => f.Card == "ULDA_BOSS_60p" && f.Text["enUS"].Contains("resets after use")), area, "Zaraam's hero power says it resets (bossFaces)");
         Check(def.Remix.BossFaces.Any(f => f.Card == "KARA_04_02hp" && f.Text["enUS"].Contains("Deal 20 damage")), area, "the Crone's hero power says 20 (bossFaces)");
+        Check(def.Remix.BossFaces.All(f => f.Text.TryGetValue("zhCN", out string bossZh) && !string.IsNullOrWhiteSpace(bossZh)),
+            area, "every remix boss face has its Simplified Chinese text");
         // remix 9.2: every boss power the remix changed says what it does, with the mark it leaves on a minion.
         foreach (string id in new[] { "DALA_BOSS_53p", "DALA_BOSS_53e", "ULDA_BOSS_65p", "LOOTA_BOSS_30p", "LOOTA_BOSS_30e", "LOOTA_BOSS_34p" })
-            Check(def.Bosses.All(b => b.HeroPower != id.Substring(0, id.Length - 1) + "p") || def.Remix.BossFaces.Any(f => f.Card == id && new[] { "enUS", "esES", "esMX" }.All(f.Text.ContainsKey)), area, id + " has the remix's text (bossFaces)");
+            Check(def.Bosses.All(b => b.HeroPower != id.Substring(0, id.Length - 1) + "p") || def.Remix.BossFaces.Any(f => f.Card == id && new[] { "enUS", "esES", "esMX", "zhCN" }.All(f.Text.ContainsKey)), area, id + " has the remix's text (bossFaces)");
         // remix 9.2 (the user: "the prices are different in different places... all of them 30"): a Legendary costs the same everywhere.
         Check(def.Remix.Shop.RarityPrice("LEGENDARY") == 30 && def.Remix.Lab.CraftPrice("LEGENDARY") == 30
             && def.Remix.Places.Library.RarityPrice("LEGENDARY") == 30, area, "a Legendary costs 30 in the shop, the library and the lab");
@@ -1522,7 +1524,7 @@ internal static class Program
             // A face is only written for a relic in the pool (RunRelicFace.ParseAll): a dropped one is shown with the card's own text.
             Check((face != null) != relicDropped, area, "relic " + id + (relicDropped ? " has no face (it is out of the pool)" : " has its face (relicFaces)"));
             if (face == null) continue;
-            foreach (string locale in new[] { "enUS", "esES", "esMX" })
+            foreach (string locale in new[] { "enUS", "esES", "esMX", "zhCN" })
             {
                 Check(face.Name.TryGetValue(locale, out string name) && name.Length > 0, area, "relic " + id + " has a " + locale + " name");
                 Check(face.Text.TryGetValue(locale, out string text) && text.Length > 0, area, "relic " + id + " has a " + locale + " text");

@@ -171,6 +171,8 @@ SUITES = [
     Suite('facts-drift', 'python', 'the card drift file (facts/drift/) is well formed and agrees with the card file', folder='tests/facts-drift'),
     Suite('log-triage', 'python', 'remix/tools/log_triage.py on synthetic logs: the run balance lines become its Runs section, the bug signals its Posibles bugs section',
           folder='tests/log-triage'),
+    Suite('localization', 'python', 'ChronoClash zhCN catalog integrity, referenced keys, custom cards and synced relic faces',
+          folder='tests/localization'),
     Suite('installer-python', 'python', 'the installer build tools (stage and loader checks; not on Windows)', folder='installer',
           unix_only=True),
 ]

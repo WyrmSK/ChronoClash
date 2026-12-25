@@ -32,7 +32,17 @@ internal static class NativeOptionsPace
 
     internal static void Sync()
     {
-        try { if (button != null && Wanted()) button.SetText(NativeOptionsPaceText.Label(LocalLadder.Profile.GrindTier.Name)); }
+        try
+        {
+            if (button != null && Wanted())
+            {
+                string locale = LocalNativeText.ClientLocale(), tier = LocalLadder.Profile.GrindTier.Name;
+                string label = PluginText.IsChinese(locale)
+                    ? PluginText.Get(locale, "option.plank.pace", "Pace: {0}", PluginText.Get(locale, "option.pace.tier." + tier, tier))
+                    : NativeOptionsPaceText.Label(tier);
+                button.SetText(label);
+            }
+        }
         catch (Exception error) { log?.LogWarning("OPTIONS_PACE sync: " + error.Message); }
     }
 

@@ -41,5 +41,12 @@ internal static class RunTipRules
         { Lab, "Duplicate as much as your gold allows. But you can only disenchant one card per visit!" },
     };
 
-    internal static string Text(string id) => RemixMode.Balanced && Balanced.TryGetValue(id, out string own) ? own : All.First(t => t.Key == id).Value;
+    // The text shown by the innkeeper. The ids above are persisted in "InnkeeperTipsSeen" and never translated.
+    internal static string Text(string id, string locale = null)
+    {
+        string own = null;
+        bool balanced = RemixMode.Balanced && Balanced.TryGetValue(id, out own);
+        string english = balanced ? own : All.First(t => t.Key == id).Value;
+        return PluginText.Get(locale, "tip." + id + (balanced ? ".balanced" : ""), english);
+    }
 }

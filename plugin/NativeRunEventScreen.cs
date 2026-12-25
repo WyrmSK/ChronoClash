@@ -113,6 +113,14 @@ internal static class NativeRunEventScreen
     // What a choice costs, on its plate: its price (red with what is missing), what it pays, or «Gratis».
     private static string Cost(RunShopEntry entry, int gold, bool locked)
     {
+        if (PluginText.IsChinese(Locale))
+        {
+            if (entry.Earn) return PluginText.Get(Locale, "run.event.cost.earn", "+{0} gold", entry.Price);
+            if (entry.Price <= 0) return entry.Amount < 0
+                ? PluginText.Get(Locale, "run.event.unit.max-health-negative", "{0} max Health", entry.Amount)
+                : PluginText.Get(Locale, "run.event.choice.free", "Free");
+            return locked ? RunShopCounter.ShortPrice(entry.Price, gold, Locale, entry.Currency) : RunShopScreen.Price(entry.Price, Locale, entry.Currency);
+        }
         if (entry.Earn) return "+" + entry.Price + (Es ? " de oro" : " gold");
         if (entry.Price <= 0) return entry.Amount < 0 ? entry.Amount + (Es ? " vida máx." : " max Health") : Es ? "Gratis" : "Free";
         return locked ? RunShopCounter.ShortPrice(entry.Price, gold, Locale, entry.Currency) : RunShopScreen.Price(entry.Price, Locale, entry.Currency);
