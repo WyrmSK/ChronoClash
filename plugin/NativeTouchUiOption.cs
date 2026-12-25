@@ -538,7 +538,17 @@ internal static class NativeTouchUiOption
         try
         {
             if (button != null && settings != null)
-                button.SetText(TouchUiMode.Label(running, settings.Mode));
+            {
+                string locale = LocalNativeText.ClientLocale();
+                if (!PluginText.IsChinese(locale)) button.SetText(TouchUiMode.Label(running, settings.Mode));
+                else
+                {
+                    string current = TouchUiMode.Parse(running), next = TouchUiMode.Parse(settings.Mode);
+                    string mode = PluginText.Get(locale, "option.ui-mode." + next.ToLowerInvariant(), next);
+                    button.SetText(PluginText.Get(locale, "option.plank.ui-mode", "UI Mode: {0}",
+                        mode + (next == current ? "" : PluginText.Get(locale, "option.language.restart", " (restart)"))));
+                }
+            }
         }
         catch (Exception error)
         {

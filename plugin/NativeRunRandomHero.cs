@@ -74,7 +74,7 @@ internal static class NativeRunRandomHero
     internal static IEnumerable<string> Missing(IEnumerable<string> run, IEnumerable<string> shown) => run.Except(shown).ToList();
 
     // The label in the client's language.
-    internal static string Label(string locale) => locale != null && locale.StartsWith("es", StringComparison.Ordinal) ? "Al azar" : "Random";
+    internal static string Label(string locale) => PluginText.Pick(locale, "run.random-hero", "Random", "Al azar");
 
     // The index of a random entry of `count` other than `current` when there is another; -1 with none.
     internal static int Pick(int count, int current, System.Random dice)

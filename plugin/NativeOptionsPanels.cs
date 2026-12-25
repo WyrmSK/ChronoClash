@@ -126,7 +126,7 @@ internal static class NativeOptionsPanels
         UIBButton plank = clone.GetComponent<UIBButton>();
         if (plank == null) { UnityEngine.Object.Destroy(clone); throw new InvalidOperationException("clone has no plank"); }
         plank.ClearEventListeners();
-        plank.SetText(label);
+        plank.SetText(OptionText("option.button." + key, label));
         plank.AddEventListener(UIEventType.RELEASE, _ => Open(key));
         clone.SetActive(false);
         return plank;
@@ -393,7 +393,7 @@ internal static class NativeOptionsPanels
             panel.Frame = root.transform.Find("OptionFrame") ?? root.transform;
             panel.Bar = TopChild(root.transform, (back ?? done).transform);
             Component title = FirstText(panel.Header);
-            if (title != null) ProfileFormKit.SetText(title, OptionsPanelText.Title(key));
+            if (title != null) ProfileFormKit.SetText(title, OptionText("option.title." + key, OptionsPanelText.Title(key)));
             else log?.LogWarning("OPTIONS_PANEL " + key + " header text not found; the title stays as shipped");
             if (back != null) back.AddEventListener(UIEventType.RELEASE, _ => GoBack(panel));
             if (done != null) done.AddEventListener(UIEventType.RELEASE, _ => { if (back == null) GoBack(panel); else Close(panel); });
@@ -505,7 +505,8 @@ internal static class NativeOptionsPanels
             clone.name = objectName;
             box = clone.GetComponent<CheckBox>();
             if (box == null) { UnityEngine.Object.Destroy(clone); throw new InvalidOperationException("clone has no checkbox"); }
-            box.ClearEventListeners(); box.SetButtonText(label);
+            box.ClearEventListeners();
+            box.SetButtonText(OptionText("option.check." + (id != null && id.StartsWith("options.", StringComparison.Ordinal) ? id.Substring("options.".Length) : id), label));
             clone.SetActive(true);
             attach(box);
             panel.Rows.Add(new Row { Name = name, Id = id, Control = box, Column = column, Check = true, Sync = sync, Visible = visible ?? (() => true),
@@ -540,6 +541,8 @@ internal static class NativeOptionsPanels
             log?.LogWarning("OPTIONS_PANEL " + panel.Key + " row " + name + " unavailable: " + error.Message);
         }
     }
+
+    private static string OptionText(string key, string english) => PluginText.Get(LocalNativeText.ClientLocale(), key, english);
 
     // ---- Layout inside a panel.
 

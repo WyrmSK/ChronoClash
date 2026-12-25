@@ -128,8 +128,9 @@ internal static class NativeRunBugButton
     private static void Tooltip(BnetBarMenuButton __instance, ref string tooltipHeader, ref string tooltipDescription)
     {
         if (button == null || __instance != button) return;
-        tooltipHeader = BugButtonRules.TipHeader;
-        tooltipDescription = BugButtonRules.TipText;
+        string locale = LocalNativeText.ClientLocale();
+        tooltipHeader = PluginText.Get(locale, "bug.tip.header", BugButtonRules.TipHeader);
+        tooltipDescription = PluginText.Get(locale, "bug.tip.text", BugButtonRules.TipText);
     }
 
     // NativeRunRoute.Update, every frame: shown and pressable when the gear is, and lit only under the mouse (the copy would also light

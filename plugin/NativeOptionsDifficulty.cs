@@ -25,7 +25,16 @@ internal static class NativeOptionsDifficulty
 
     internal static void Sync()
     {
-        try { if (button != null && Wanted()) button.SetText("NPC Difficulty: " + NpcDifficultyIds.Name(LocalLadder.Profile.NpcDifficulty)); }
+        try
+        {
+            if (button != null && Wanted())
+            {
+                string locale = LocalNativeText.ClientLocale(), id = LocalLadder.Profile.NpcDifficulty, name = NpcDifficultyIds.Name(id);
+                button.SetText(PluginText.IsChinese(locale)
+                    ? PluginText.Get(locale, "option.plank.difficulty", "NPC Difficulty: {0}", PluginText.Get(locale, "option.difficulty." + id, name))
+                    : "NPC Difficulty: " + name);
+            }
+        }
         catch (Exception error) { log?.LogWarning("OPTIONS_DIFFICULTY sync: " + error.Message); }
     }
 

@@ -229,8 +229,8 @@ internal static class RunRemixScreenTests
         var setEntry = new CardDefOverride { CardId = "A" };
         setEntry.Lines.Add(new Dictionary<string, string> { { "enUS", "set" } });
         var merged = RunRemixScreen.Merge(new[] { affixed, setEntry, named });
-        Check(merged.Count == 2 && merged[0].Cost == 1 && merged[0].Lines.Count == 2 && merged[0].Lead.Count == 1 && merged[0].Panels.Count == 1 && merged[1].Name.Count == 3,
-            "entries of one card become one with both lines and the affix's names and panel");
+        Check(merged.Count == 2 && merged[0].Cost == 1 && merged[0].Lines.Count == 2 && merged[0].Lead.Count == 1 && merged[0].Panels.Count == 1 && merged[1].Name.Count == 4,
+            "entries of one card become one with both lines and the affix's names and panel (four display locales)");
         Check(RunRemixScreen.ExtrasSignature(new[] { named }) == RunRemixScreen.ExtrasSignature(new[] { new CardDefOverride { CardId = "DAL_366t1", Cost = 0, Name = RunRemixScreen.ChallengeName("lean-deck") } })
             && RunRemixScreen.ExtrasSignature(new[] { named }) != RunRemixScreen.ExtrasSignature(new[] { new CardDefOverride { CardId = "DAL_366t1", Cost = 0, Name = RunRemixScreen.ChallengeName("no-treasure") } })
             && RunRemixScreen.ExtrasSignature(null) == "", "the signature changes with what is shown and only then");

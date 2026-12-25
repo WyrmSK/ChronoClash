@@ -14,11 +14,30 @@ internal static class RunShopCounter
 
     // ---- Texts (design: T1 title, T5 subtitle, T2 counter, T6 markers, T7 details).
 
-    internal static string Title(string locale) => IsSpanish(locale) ? "Tienda de la run" : "Run shop";
+    internal static string Title(string locale) => PluginText.Pick(locale, "run.shop.counter.title", "Run shop", "Tienda de la run");
 
     // The one line under the title: what the tab on screen asks.
     internal static string Subtitle(string tab, string locale, string affix = null, int affixPrice = 0)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "Affixes":
+                    return string.IsNullOrEmpty(affix)
+                        ? PluginText.Get(locale, "run.shop.counter.subtitle.affixes", "Choose an affix, then the card that takes it (+1 copy).")
+                        : PluginText.Get(locale, "run.shop.counter.subtitle.affix", "{0} affix for {1}: choose the card that takes it (+1 copy).", RunShopScreen.Gold(affixPrice, locale), affix);
+                case "Remove": return PluginText.Get(locale, "run.shop.counter.subtitle.remove", "Choose a card to take out of your deck.");
+                case "Relics": return PluginText.Get(locale, "run.shop.counter.subtitle.relics", "Choose a relic: it lasts the whole run.");
+                case "Golden": return PluginText.Get(locale, "run.shop.counter.subtitle.golden", "Gild a card: its affixes go +, and it rolls up to 3.");
+                case "Innate": return PluginText.Get(locale, "run.shop.counter.subtitle.innate", "Choose a card: it always starts in your opening hand.");
+                case "Lighten": return PluginText.Get(locale, "run.shop.counter.subtitle.lighten", "Choose a card: all its copies cost (1) less for the whole run.");
+                case "CampRemove": return PluginText.Get(locale, "run.shop.counter.subtitle.camp-remove", "One choice: take a card out of your deck.");
+                case "CampPower": return PluginText.Get(locale, "run.shop.counter.subtitle.camp-power", "One choice: upgrade your hero power.");
+                case "CampDiscount": return PluginText.Get(locale, "run.shop.counter.subtitle.camp-discount", "Your Hero Power costs (1) less for the rest of the run.");
+                default: return PluginText.Get(locale, "run.shop.counter.subtitle.default", "Spend the run's gold. What is left stays for the next shop.");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (tab)
         {
@@ -45,12 +64,39 @@ internal static class RunShopCounter
     // that asks nothing shows the title alone. Short: the gold is on the same line.
     internal static string Header(string title, string tab, string locale)
     {
-        string ask = Ask(tab, IsSpanish(locale));
+        string ask = Ask(tab, locale);
         return ask == null ? title : title + RunLabScreen.Dash + ask;
     }
 
-    private static string Ask(string tab, bool es)
+    private static string Ask(string tab, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "Affixes": return PluginText.Get(locale, "run.shop.counter.ask.affixes", "Choose an affix, then its card");
+                case "Remove": return PluginText.Get(locale, "run.shop.counter.ask.remove", "Choose a card to remove");
+                case "Relics": return PluginText.Get(locale, "run.shop.counter.ask.relics", "Choose a relic");
+                case "Golden": return PluginText.Get(locale, "run.shop.counter.ask.golden", "Choose a card to gild");
+                case "Innate": return PluginText.Get(locale, "run.shop.counter.ask.innate", "Choose a card: it starts in your hand");
+                case "Lighten": return PluginText.Get(locale, "run.shop.counter.ask.lighten", "Choose a card: copies cost (1) less");
+                case "CampRemove": return PluginText.Get(locale, "run.shop.counter.ask.camp-remove", "One choice: remove a card");
+                case "CampPower": return PluginText.Get(locale, "run.shop.counter.ask.camp-power", "One choice: upgrade your power");
+                case "CampDiscount": return PluginText.Get(locale, "run.shop.counter.ask.camp-discount", "Your Hero Power costs (1) less");
+                case "MarketCurse": return PluginText.Get(locale, "run.shop.counter.ask.market-curse", "Pay in curses");
+                case "MarketBlood": return PluginText.Get(locale, "run.shop.counter.ask.market-blood", "Pay in max Health");
+                case "MarketPact": return PluginText.Get(locale, "run.shop.counter.ask.market-pact", "Pay in pacts");
+                case "Library": return PluginText.Get(locale, "run.shop.counter.ask.library", "Cards of other classes");
+                case "Gamble": return PluginText.Get(locale, "run.shop.counter.ask.gamble", "Bet gold: double, nothing or a card");
+                case "Trade": return PluginText.Get(locale, "run.shop.counter.ask.trade", "Trade a card for a rarer one");
+                case "Stranger": return PluginText.Get(locale, "run.shop.counter.ask.stranger", "Max Health for gold");
+                case "Blessing": return PluginText.Get(locale, "run.shop.counter.ask.blessing", "Free: choose a blessing");
+                case "Transfer": return PluginText.Get(locale, "run.shop.counter.ask.transfer", "Sacrifice a card: its affix moves");
+                case "Purify": return PluginText.Get(locale, "run.shop.counter.ask.purify", "Choose a curse to remove");
+                default: return null;
+            }
+        }
+        bool es = IsSpanish(locale);
         switch (tab)
         {
             case "Affixes": return es ? "Elegí un afijo y su carta" : "Choose an affix, then its card";
@@ -83,17 +129,20 @@ internal static class RunShopCounter
     internal static string Marker(string tab, int left, string locale) => RunShopScreen.TabLabel(tab, locale) + " · " + Math.Max(0, left);
 
     // Reroll on the shop: free once per offer, then grey with "used".
-    internal static string RerollLabel(bool used, string locale) => IsSpanish(locale)
-        ? "Volver a tirar · " + (used ? "usado" : "gratis")
-        : "Reroll · " + (used ? "used" : "free");
+    internal static string RerollLabel(bool used, string locale) => PluginText.IsChinese(locale)
+        ? PluginText.Get(locale, used ? "run.shop.counter.reroll.used" : "run.shop.counter.reroll.free", used ? "Reroll · used" : "Reroll · free")
+        : IsSpanish(locale) ? "Volver a tirar · " + (used ? "usado" : "gratis")
+            : "Reroll · " + (used ? "used" : "free");
 
     // A price the run cannot pay: the price and what is missing ("45 de oro · faltan 8"); it shows in red.
     internal static string ShortPrice(int price, int balance, string locale, string currency = "gold") =>
-        RunShopScreen.Amount(price, currency, locale) + (IsSpanish(locale) ? " · faltan " : " · short ") + Math.Max(0, price - balance);
+        PluginText.IsChinese(locale)
+            ? PluginText.Get(locale, "run.shop.counter.short-price", "{0} · {1} short", RunShopScreen.Amount(price, currency, locale), Math.Max(0, price - balance))
+            : RunShopScreen.Amount(price, currency, locale) + (IsSpanish(locale) ? " · faltan " : " · short ") + Math.Max(0, price - balance);
 
     internal static bool CanPay(int price, int balance, bool earn) => earn || price <= balance;
 
-    internal static string MerchantName(string locale) => IsSpanish(locale) ? "El mercader" : "The merchant";
+    internal static string MerchantName(string locale) => PluginText.Pick(locale, "run.shop.counter.merchant", "The merchant", "El mercader");
 
     private static readonly string[] LinesEs = {
         "¡Todo fresco, recién llegado de las minas!", "Mirá, tocá, pero pagá antes de llevarte nada.",
@@ -107,8 +156,8 @@ internal static class RunShopCounter
     // The merchant's greeting when the shop opens: one line per visit, the same line for the same visit.
     internal static string MerchantLine(long seed, int visit, string locale)
     {
-        string[] lines = IsSpanish(locale) ? LinesEs : LinesEn;
         long mix = seed * 31 + visit;
-        return lines[(int)(((mix % lines.Length) + lines.Length) % lines.Length)];
+        int index = (int)(((mix % LinesEn.Length) + LinesEn.Length) % LinesEn.Length);
+        return PluginText.Pick(locale, "run.shop.counter.line." + index, LinesEn[index], LinesEs[index]);
     }
 }

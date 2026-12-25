@@ -13,6 +13,7 @@ internal sealed class LoadingScreenWindow
     private const double Limit = 120;        // whatever happens, it is gone after this
     private readonly string background, logo;
     private readonly string[] lines;
+    private readonly string locale;
     private readonly double expected;
     private readonly uint gameThread;
     private readonly Action<string> log;
@@ -27,9 +28,9 @@ internal sealed class LoadingScreenWindow
     internal double Seconds => clock.Elapsed.TotalSeconds;
 
     // Made on the game's own thread: its window belongs to it.
-    internal LoadingScreenWindow(string background, string logo, string[] lines, double expected, Action<string> log)
+    internal LoadingScreenWindow(string background, string logo, string[] lines, double expected, Action<string> log, string locale = "")
     {
-        this.background = background; this.logo = logo; this.lines = lines; this.expected = expected; this.log = log;
+        this.background = background; this.logo = logo; this.lines = lines; this.expected = expected; this.log = log; this.locale = locale;
         gameThread = GetCurrentThreadId();
         thread = new Thread(Run) { IsBackground = true, Name = "ChronoClash loading screen" };
         thread.Start();
@@ -69,7 +70,7 @@ internal sealed class LoadingScreenWindow
                 }
                 var corner = new Point();
                 ClientToScreen(game, ref corner);
-                bool fresh = canvas.Size(window, client.Right, client.Bottom, background, logo);
+                bool fresh = canvas.Size(window, client.Right, client.Bottom, background, logo, locale);
                 IntPtr above = GetWindow(game, 3);
                 uint flags = 0x10 | 0x40 | (above == window ? 0x4u : 0);   // no activation, shown, and no change of order when it is in place
                 SetWindowPos(window, above == window ? IntPtr.Zero : above, corner.X, corner.Y, client.Right, client.Bottom, flags);
@@ -131,7 +132,7 @@ internal sealed class LoadingScreenWindow
         private IntPtr still, stillBitmap, stillOld, strip, stripBitmap, stripOld, font, family, format;
         private LoadingScreenRules.Box part;
 
-        internal bool Size(IntPtr window, int w, int h, string background, string logo)
+        internal bool Size(IntPtr window, int w, int h, string background, string logo, string locale = "")
         {
             if (w == width && h == height) return false;
             Dispose();
@@ -157,7 +158,17 @@ internal sealed class LoadingScreenWindow
             }
             finally { GdipDeleteGraphics(graphics); }
             int style = 0;
-            if (GdipCreateFontFamilyFromName("Segoe UI Semibold", IntPtr.Zero, out family) != 0)
+            if (PluginText.IsChinese(locale))
+            {
+                // GDI+ does not reliably substitute a missing CJK face in a layered window. Use a face Windows already has,
+                // without bundling a font in the repository; the Latin faces remain the fallback for every other language.
+                foreach (string name in new[] { "Microsoft YaHei UI", "Microsoft YaHei", "SimHei" })
+                {
+                    if (GdipCreateFontFamilyFromName(name, IntPtr.Zero, out family) == 0) break;
+                    family = IntPtr.Zero;
+                }
+            }
+            if (family == IntPtr.Zero && GdipCreateFontFamilyFromName("Segoe UI Semibold", IntPtr.Zero, out family) != 0)
             {
                 style = 1;
                 if (GdipCreateFontFamilyFromName("Segoe UI", IntPtr.Zero, out family) != 0) Check(GdipGetGenericFontFamilySansSerif(out family), "font");

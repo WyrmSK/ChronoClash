@@ -24,7 +24,7 @@ internal static class NativeStarterDecks
     // The panel's row, built once; it stays for the session. The panel shows it while Wanted.
     internal static void Attach(UIBButton plank)
     {
-        plank.SetText(NativeStarterText.OptionsLabel);
+        plank.SetText(PluginText.Get(LocalNativeText.ClientLocale(), "option.restore-starters.button", NativeStarterText.OptionsLabel));
         plank.AddEventListener(UIEventType.RELEASE, _ => ConfirmRestore());
         button = plank;
     }
@@ -33,10 +33,13 @@ internal static class NativeStarterDecks
     {
         try
         {
+            string locale = LocalNativeText.ClientLocale(), confirm = PluginText.Get(locale, "option.restore-starters.confirm", NativeStarterText.RestoreLabel);
             DialogManager.Get()?.ShowUniquePopup(new AlertPopup.PopupInfo {
-                m_id = NativeStarterText.RestorePopupId, m_headerText = NativeStarterText.RestoreHeader, m_text = NativeStarterText.RestoreBody,
-                m_showAlertIcon = false, m_responseDisplay = AlertPopup.ResponseDisplay.CONFIRM_CANCEL,
-                m_confirmText = NativeStarterText.RestoreLabel, m_cancelText = NativeStrings.Get("GLOBAL_CANCEL", NativeStarterText.CancelLabel).ToUpperInvariant(), m_keyboardEscIsCancel = true,
+            m_id = NativeStarterText.RestorePopupId,
+            m_headerText = PluginText.Get(locale, "option.restore-starters.header", NativeStarterText.RestoreHeader),
+            m_text = PluginText.Get(locale, "option.restore-starters.body", NativeStarterText.RestoreBody),
+            m_showAlertIcon = false, m_responseDisplay = AlertPopup.ResponseDisplay.CONFIRM_CANCEL,
+            m_confirmText = confirm, m_cancelText = NativeStrings.Get("GLOBAL_CANCEL", NativeStarterText.CancelLabel).ToUpperInvariant(), m_keyboardEscIsCancel = true,
                 m_responseCallback = (response, data) => { if (response == AlertPopup.Response.CONFIRM) Restore(); }
             });
         }

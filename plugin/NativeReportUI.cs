@@ -58,11 +58,35 @@ internal static class NativeReportUI
     // The preview is built and verified but not saved: SAVE ZIP is offered; the save toggle rebuilds it.
     internal static bool PreviewPending => result != null && result.Pending;
     internal static bool IncludeSave { get; private set; }
-    internal static string Body => NativeReportText.Guidance; // The report id travels inside the zip (report.json).
-    internal static string Status => exporting ? "Preparing the preview..." : error != null ? "Export failed: " + error
-        : result == null ? ""
-        : result.Pending ? NativeReportText.Preview(PreviewFiles(result), result.IncludeSave, result.Replaced)
-        : "Exported. Attach this zip:\n" + NativeReportText.WrapPath(displayPath);
+    internal static string Body => Local("report.body", NativeReportText.Guidance); // The report id travels inside the zip (report.json).
+    internal static string Local(string key, string english, params object[] args) => PluginText.Get(LocalNativeText.ClientLocale(), key, english, args);
+    internal static string Status
+    {
+        get
+        {
+            if (!PluginText.IsChinese(LocalNativeText.ClientLocale()))
+                return exporting ? "Preparing the preview..." : error != null ? "Export failed: " + error
+                    : result == null ? ""
+                    : result.Pending ? NativeReportText.Preview(PreviewFiles(result), result.IncludeSave, result.Replaced)
+                    : "Exported. Attach this zip:\n" + NativeReportText.WrapPath(displayPath);
+            string locale = LocalNativeText.ClientLocale();
+            if (exporting) return PluginText.Get(locale, "report.status.preparing", "Preparing the preview...");
+            if (error != null) return PluginText.Get(locale, "report.status.failed", "Export failed: {0}", error);
+            if (result == null) return "";
+            if (result.Pending)
+            {
+                var files = PreviewFiles(result);
+                long total = 0;
+                foreach (var file in files) total += file.Value;
+                return PluginText.Get(locale, "report.status.preview", "The zip holds {0} files, {1}.\n{2}\n{3} personal details replaced.\nNothing is uploaded.",
+                    files.Count, NativeReportText.Size(total),
+                    result.IncludeSave ? PluginText.Get(locale, "report.preview.save.included", "Your save is included.")
+                        : PluginText.Get(locale, "report.preview.save.excluded", "Your save is not included."),
+                    result.Replaced);
+            }
+            return PluginText.Get(locale, "report.status.exported", "Exported. Attach this zip:\n{0}", NativeReportText.WrapPath(displayPath));
+        }
+    }
     private static List<KeyValuePair<string, long>> PreviewFiles(ReportExport.Result preview)
     {
         var files = new List<KeyValuePair<string, long>>();
@@ -123,7 +147,9 @@ internal static class NativeReportUI
         }));
         menuButton.SetText(RowText);
     });
-    private static string RowText => NativeRunBugButton.Active ? BugButtonRules.Row : "Report Issue";
+    private static string RowText => NativeRunBugButton.Active
+        ? PluginText.Get(LocalNativeText.ClientLocale(), "bug.menu.row", BugButtonRules.Row)
+        : PluginText.Get(LocalNativeText.ClientLocale(), "report.menu.row", "Report Issue");
     // The standalone game's form in the browser (NativeRunBugButton), or this window.
     internal static void Report() { if (!Active && !NativeRunBugButton.OpenForm(launch.LaneId)) Open(); }
     private static void ListRow(GameMenu __instance, ref List<UIBButton> __result)
@@ -406,23 +432,25 @@ internal sealed class NativeReportMenu : ButtonListMenu
         foreach (var item in owned) if (item != null) { item.SetActive(false); UnityEngine.Object.Destroy(item); }
         owned.Clear(); rows.Clear(); controls.Clear(); slices.Clear();
         var header = AccessTools.Field(typeof(ButtonListMenuDef), "m_headerText").GetValue(m_menu) as Component;
-        ProfileFormKit.SetText(header, NativeReportText.Header);
-        var toggle = Row("report.include-save", NativeReportText.IncludeSaveLabel(NativeReportUI.IncludeSave),
+        ProfileFormKit.SetText(header, NativeReportUI.Local("report.header", NativeReportText.Header));
+        var toggle = Row("report.include-save", NativeReportUI.IncludeSave ? NativeReportUI.Local("report.include-save.on", NativeReportText.IncludeSaveLabel(true))
+                : NativeReportUI.Local("report.include-save.off", NativeReportText.IncludeSaveLabel(false)),
             NativeReportUI.ToggleSave, NativeReportUI.CanToggleSave);
         // The profile form's native plank-toggle fallback is synchronous, including on a frozen presentation queue.
         Text(NativeReportUI.Body, toggle, 3f);
         var guidance = slices[slices.Count - 1]; slices.RemoveAt(slices.Count - 1); slices.Insert(0, guidance);
         // Preview first: SAVE ZIP writes exactly what the preview verified; the save toggle or closing throws it away.
         if (NativeReportUI.PreviewPending)
-            Row("report.save", NativeReportText.SaveLabel, NativeReportUI.Save);
+            Row("report.save", NativeReportUI.Local("report.save", NativeReportText.SaveLabel), NativeReportUI.Save);
         else if (NativeReportUI.CanExport || NativeReportUI.Exporting)
-            Row("report.export", NativeReportUI.Exporting ? "Preparing..." : NativeReportText.PreviewLabel, NativeReportUI.Export,
+            Row("report.export", NativeReportUI.Exporting ? NativeReportUI.Local("report.export.preparing", "Preparing...") : NativeReportUI.Local("report.preview", NativeReportText.PreviewLabel), NativeReportUI.Export,
                 NativeReportUI.CanExport);
-        Row("report.discord", NativeReportText.DiscordLabel, NativeReportUI.Discord, NativeReportText.DiscordEnabled);
+        Row("report.discord", NativeReportText.DiscordEnabled ? NativeReportUI.Local("report.discord.open", NativeReportText.DiscordLabel)
+                : NativeReportUI.Local("report.discord.coming-soon", NativeReportText.DiscordLabel), NativeReportUI.Discord, NativeReportText.DiscordEnabled);
         string status = NativeReportUI.Status;
         // Under the guidance, not low in the panel, where the native board darkens text.
         if (status.Length != 0) { Text(status, toggle, 5f); var line = slices[slices.Count - 1]; slices.RemoveAt(slices.Count - 1); slices.Insert(1, line); }
-        if (NativeReportUI.CopyVisible) Row("report.copy-path", "COPY PATH", NativeReportUI.CopyPath);
+        if (NativeReportUI.CopyVisible) Row("report.copy-path", NativeReportUI.Local("report.copy-path", "COPY PATH"), NativeReportUI.CopyPath);
         Row("report.close", NativeStrings.Get("GLOBAL_BUTTON_CLOSE", "CLOSE").ToUpperInvariant(), NativeReportUI.Close);
     }
     public override void Show(bool playSound = true)

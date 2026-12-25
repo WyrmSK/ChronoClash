@@ -97,7 +97,7 @@ public sealed class RunChallenge
         return tier != null && order.IndexOf(tier) >= order.IndexOf(AffixTier);
     }
 
-    // The card's text in the client's markup, per client locale (enUS, esES, esMX), with the gift's tier and what the run adds
+    // The card's text in the client's markup, per client locale (enUS, esES, esMX, zhCN), with the gift's tier and what the run adds
     // to it (RunChallengeOptions.Extra; null: nothing).
     public IReadOnlyDictionary<string, string> Texts(string giftTier, RunChallengeExtra extra = null)
     {
@@ -107,7 +107,44 @@ public sealed class RunChallenge
         string es = "<b>Desafío:</b> " + (AtWin > 0 ? "Al ganar la ronda " + AtWin : "Al ganar alguna ronda hasta la " + ByWin) + ", " + Condition(true)
             + ".\n<b>Premio:</b> un afijo " + Tier(giftTier) + " para 1 de 3 cartas de tu mazo"
             + (extra?.Gold > 0 ? " y " + extra.Gold + " de oro" : extra?.Relic == true ? ", y después una reliquia" : "") + ".";
-        return new Dictionary<string, string>(StringComparer.Ordinal) { { "enUS", en }, { "esES", es }, { "esMX", es } };
+        string zh = "<b>挑战：</b>" + (AtWin > 0
+                ? PluginText.Get("zhCN", "run.challenge.time.at", "After you win round {0}, ", AtWin)
+                : PluginText.Get("zhCN", "run.challenge.time.by", "After you win any round up to {0}, ", ByWin))
+            + ConditionZh() + "。\n<b>奖励：</b>"
+            + PluginText.Get("zhCN", "run.challenge.reward", "Add a {0} affix to 1 of 3 cards in your deck{1}.", TierZh(giftTier),
+                extra?.Gold > 0 ? PluginText.Get("zhCN", "run.challenge.reward.gold", " and {0} gold", extra.Gold)
+                : extra?.Relic == true ? PluginText.Get("zhCN", "run.challenge.reward.relic", ", then a relic") : "");
+        return new Dictionary<string, string>(StringComparer.Ordinal) { { "enUS", en }, { "esES", es }, { "esMX", es }, { "zhCN", zh } };
+    }
+
+    private string ConditionZh()
+    {
+        if (DeckAtMost.HasValue)
+            return PluginText.Get("zhCN", "run.challenge.condition.deck", "have {0} or fewer cards in your deck", DeckAtMost);
+        if (PassivesAtMost.HasValue)
+            return PassivesAtMost == 0
+                ? PluginText.Get("zhCN", "run.challenge.condition.passives.none", "have no passive treasure")
+                : PluginText.Get("zhCN", "run.challenge.condition.passives", "have {0} or fewer passive treasures", PassivesAtMost);
+        if (GoldenAtLeast.HasValue)
+            return GoldenAtLeast == 1
+                ? PluginText.Get("zhCN", "run.challenge.condition.golden.one", "have a golden card")
+                : PluginText.Get("zhCN", "run.challenge.condition.golden", "have {0} golden cards", GoldenAtLeast);
+        if (AffixTier != null)
+            return PluginText.Get("zhCN", "run.challenge.condition.affix.tier", "have {0} cards with a {1} or better affix in your deck", AffixedAtLeast, TierZh(AffixTier));
+        return PluginText.Get("zhCN", "run.challenge.condition.affix", "have {0} cards with an affix in your deck", AffixedAtLeast);
+    }
+
+    private static string TierZh(string tier)
+    {
+        switch (tier)
+        {
+            case "common": return PluginText.Get("zhCN", "run.remix.tier.common", "common");
+            case "rare": return PluginText.Get("zhCN", "run.remix.tier.rare", "rare");
+            case "epic": return PluginText.Get("zhCN", "run.remix.tier.epic", "epic");
+            case "legendary": return PluginText.Get("zhCN", "run.remix.tier.legendary", "legendary");
+            case "mythic": return PluginText.Get("zhCN", "run.remix.tier.mythic", "mythic");
+            default: return tier;
+        }
     }
 
     private string Condition(bool spanish)

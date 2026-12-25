@@ -33,9 +33,10 @@ internal static class NativeLoadingScreen
                 "The ChronoClash loading screen while the game starts. It needs its pictures in the \"loading\" folder next to the client.").Value) return;
             string background = RemixMedia.Loading("background.jpg"), logo = RemixMedia.Loading("logo.png"), lines = RemixMedia.Loading("lines.txt");
             if (!File.Exists(background) || !File.Exists(logo)) { log.LogInfo("LOADING_SCREEN off: no pictures in the loading folder"); return; }
+            string locale = StartupLocale(config);
             screen = new LoadingScreenWindow(background, logo,
-                LoadingScreenRules.Lines(File.Exists(lines) ? File.ReadAllLines(lines) : null, Environment.TickCount),
-                LoadingScreenRules.Estimate(File.Exists(LastStart) ? File.ReadAllText(LastStart) : null), text => log.LogInfo(text));
+                LoadingScreenRules.Lines(File.Exists(lines) ? File.ReadAllLines(lines) : null, Environment.TickCount, locale),
+                LoadingScreenRules.Estimate(File.Exists(LastStart) ? File.ReadAllText(LastStart) : null), text => log.LogInfo(text), locale);
             UnityEngine.Application.quitting += Stop;
             NativeLoadingSound.Silence(log);
             string track = RemixMedia.Loading("music.wav");
@@ -98,4 +99,22 @@ internal static class NativeLoadingScreen
     }
 
     private static void Stop() { screen?.Stop(); screen = null; }
+
+    // The language this start will use, before the client has read its own locale. Same rule as NativeLanguageOption:
+    // the saved choice if this copy has its files, else the client's configured language, else its first installed one.
+    // A copy that only has the Chinese client files therefore gets Chinese loading lines even with Language empty.
+    private static string StartupLocale(ConfigFile config)
+    {
+        string saved = "";
+        try { saved = new LanguageSettings(config).Locale; } catch (Exception) { }
+        try
+        {
+            string root = BepInEx.Paths.GameRootPath;
+            System.Collections.Generic.List<string> installed = GameLanguage.Installed(root);
+            string configured = null;
+            try { configured = GameLanguage.ConfigLocale(File.ReadAllLines(Path.Combine(root, "client.config"))); } catch (Exception) { }
+            return GameLanguage.Running(GameLanguage.StartLocale(saved, configured, installed), configured) ?? saved;
+        }
+        catch (Exception) { return saved; }
+    }
 }
