@@ -145,8 +145,8 @@ internal static partial class Program
                 "Reckless Apprentice fires an untargeted boosted Wisp power once per enemy: " + damage + " damage");
             Check(starts.Length == 6 && starts.Count(s => s.SpellPrefabGuid == crystal) == 3
                 && starts.Count(s => s.SpellPrefabGuid == hop) == 3
-                && starts.All(s => s.SourceEntityId == power.Id && s.TargetEntityIds.Count == 0),
-                "Reckless Apprentice's Wisp volley carries the crystal and Hop sub-spells from the power");
+                && starts.All(s => s.SourceEntityId == owner.Hero.Id && s.TargetEntityIds.Count == 0),
+                "Reckless Apprentice's Wisp volley carries the crystal and Hop sub-spells from the hero");
             capture.SerializeAll();
         }
         Console.WriteLine("PASS Wisp hero-power FX: one no-target Crystal_Quick volley scope from the power, a Hop per Wisp, both seats, full board, bonuses, zero, state/RNG equality");
