@@ -13,8 +13,8 @@ internal static partial class Program
 {
     private static void WispHeroPowerHistory()
     {
-        // Retail 37.2 replay evidence (#746): Blessing of the Wisp (EDR_851p) sends one no-target Crystal_Quick
-        // volley from the power itself per activation, plus one OverrideSpawn_Hop per Wisp it summons.
+        // Retail 37.2 replay evidence (#746): Blessing of the Wisp (EDR_851p) sends no-target Crystal_Quick
+        // sub-spells from the power itself for its hits, plus one OverrideSpawn_Hop per Wisp it summons.
         const string crystal = "ReuseFX_Arcane_Missile_Crystal_Small_Super_Quick:bf8ee57eaa36e41478b9af9d50741670";
         const string hop = "ReuseFX_Arcane_OverrideSpawn_Hop_Super:344d741e42819844da4ea3e8f5087814";
         foreach (bool bot in new[] { false, true })
@@ -72,7 +72,7 @@ internal static partial class Program
             }
             int hits = mode == "bonuses" ? 8 : magnitude;
             int wisps = wisp && mode != "full-board" ? magnitude : 0;
-            int volleys = !wisp || hits == 0 ? 0 : 1;
+            int volleys = !wisp ? 0 : hits;
             var powers = rows.Where(e => e.HasPowerStart && e.PowerStart.Source == source.Id && (int)e.PowerStart.Type == 3).ToArray();
             Check(powers.Length == 1 && powers[0].PowerStart.EffectIndex == 0 && powers[0].PowerStart.SubOption == -1
                 && powers[0].PowerStart.Target == 0 && string.IsNullOrEmpty(powers[0].PowerStart.EffectCardId),
@@ -89,7 +89,7 @@ internal static partial class Program
             var hops = starts.Where(s => s.SpellPrefabGuid == hop).ToArray();
             var crystals = starts.Where(s => s.SpellPrefabGuid == crystal).ToArray();
             Check(starts.Length == wisps + volleys && hops.Length == wisps && crystals.Length == volleys,
-                "Wisp FX: one crystal volley per activation and one hop per summoned Wisp: " + mode);
+                "Wisp FX: one crystal sub-spell per hit and one hop per summoned Wisp: " + mode);
             Check(starts.All(s => s.SourceEntityId == source.Id && s.TargetEntityIds.Count == 0),
                 "Wisp FX starts at the hero power itself with no targets: " + mode);
             int firstVolley = rows.FindIndex(e => e.HasSubSpellStart && e.SubSpellStart.SpellPrefabGuid == crystal);
@@ -114,6 +114,6 @@ internal static partial class Program
             Check(open == 0 && blocks.Count == 0, "balanced viewer blocks");
             capture.SerializeAll();
         }
-        Console.WriteLine("PASS Wisp hero-power FX: retail no-target Crystal_Quick volley from the power, a Hop per Wisp, both seats, full board, bonuses, zero, state/RNG equality");
+        Console.WriteLine("PASS Wisp hero-power FX: retail no-target Crystal_Quick per hit from the power, a Hop per Wisp, both seats, full board, bonuses, zero, state/RNG equality");
     }
 }
