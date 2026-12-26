@@ -140,13 +140,40 @@ internal static partial class Program
             var starts = rows.Where(e => e.HasSubSpellStart
                     && (e.SubSpellStart.SpellPrefabGuid == crystal || e.SubSpellStart.SpellPrefabGuid == hop))
                 .Select(e => e.SubSpellStart).ToArray();
+            Check(rows.Count(e => e.HasPowerStart && e.PowerStart.Source == power.Id
+                    && (int)e.PowerStart.Type == (int)BlockType.POWER) == 3,
+                "Reckless Apprentice puts its three hero-power invocations in the power's own POWER block");
+            var blocks = new Stack<(int Type, int Source)>(); int open = 0; int lastSub = -1; int scopeDepth = -1;
+            for (int ri = 0; ri < rows.Count; ri++)
+            {
+                var row = rows[ri];
+                if (row.HasPowerStart) blocks.Push(((int)row.PowerStart.Type, row.PowerStart.Source));
+                if (row.HasSubSpellStart)
+                {
+                    Check(blocks.Count > 0, "Reckless sub-spell inside a block");
+                    Check(blocks.Peek().Type == (int)BlockType.POWER && blocks.Peek().Source == power.Id,
+                        "Reckless Wisp sub-spell inside the power's own POWER block");
+                    if (open == 0) scopeDepth = blocks.Count;
+                    open++; lastSub = ri;
+                }
+                if (row.HasSubSpellEnd) Check(--open >= 0, "balanced Reckless sub-spell end");
+                if (row.HasPowerEnd)
+                {
+                    Check(blocks.Count > 0, "balanced Reckless block end");
+                    var block = blocks.Pop();
+                    Check(open == 0 || blocks.Count >= scopeDepth,
+                        "Reckless Wisp sub-spell closes before the block it opened in ends: row=" + ri + " subRow=" + lastSub
+                            + " block=" + block.Type + ":" + block.Source + " depth=" + blocks.Count + "/" + scopeDepth + " open=" + open);
+                }
+            }
+            Check(open == 0 && blocks.Count == 0, "balanced Reckless Wisp blocks");
             int damage = foe.Hero.Damage + foe.BoardZone.Sum(m => m.Damage);
             Check(owner.BoardZone.Count(m => m.Card.Id == "EDR_851t") == 3 && damage == 6,
                 "Reckless Apprentice fires an untargeted boosted Wisp power once per enemy: " + damage + " damage");
             Check(starts.Length == 6 && starts.Count(s => s.SpellPrefabGuid == crystal) == 3
                 && starts.Count(s => s.SpellPrefabGuid == hop) == 3
-                && starts.All(s => s.SourceEntityId == owner.Hero.Id && s.TargetEntityIds.Count == 0),
-                "Reckless Apprentice's Wisp volley carries the crystal and Hop sub-spells from the hero");
+                && starts.All(s => s.SourceEntityId == power.Id && s.TargetEntityIds.Count == 0),
+                "Reckless Apprentice's Wisp volley carries the crystal and Hop sub-spells from the power");
             capture.SerializeAll();
         }
         Console.WriteLine("PASS Wisp hero-power FX: one no-target Crystal_Quick volley scope from the power, a Hop per Wisp, both seats, full board, bonuses, zero, state/RNG equality");

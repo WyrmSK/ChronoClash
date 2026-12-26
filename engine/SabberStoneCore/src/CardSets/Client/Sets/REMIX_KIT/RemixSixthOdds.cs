@@ -241,7 +241,7 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 // A Hero Power for a minion hits the enemy minions, a friendly one's too, but never the hero (it transformed him).
                 bool minionsOnly = power.Card.TargetingType is TargetingType.AllMinions or TargetingType.FriendlyMinions or TargetingType.EnemyMinions;
                 foreach (var enemy in targets.Where(t => !(minionsOnly && t is Hero)))
-                    task.Process(game, me, power, power.Card.RequiresTarget ? enemy : null, new TaskStack());
+                    ImbueRules.InvokeDelegatedPower(me, power, power.Card.RequiresTarget ? enemy : null);
             }));
             R.Card(63064, "BAR_547", Cry((game, me, source, target) =>
             {
