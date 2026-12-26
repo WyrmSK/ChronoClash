@@ -196,11 +196,9 @@ namespace SabberStoneCore.Presentation
             Add("TLC_901", VisualPhase.Damage, "TLCFX_901_Fumigate_Super:2781e5badd1556b49bf824643c973f3d");
             Add("CORE_BAR_310", VisualPhase.Heal, "ReuseFX_BuffImpact_HolyLight_Heal_Large_Super_WithIdle:5cf69a120464ec246bc7e14056fc11bc",
                 block: BlockType.TRIGGER, keyword: (int)GameTag.DEATHRATTLE);
-            // No authored effect for these; the closest shared prefab, as the report asked. Blessing of the Wisp (the Mage
-            // Imbue power) shoots Arcane Missiles' crystal missiles, not purple lightning; Flash Flood is a Demon Hunter eye beam,
-            // not a snowball; Sylvanas's Triumph shoots arrows, not shadow bolts; Raptor-Nest Nurse's cards come with a paw,
-            // not arcane runes. Caged Cranium, Amphibian's Spirit and Underbelly Network's Rat played nothing.
-            Add("EDR_851p", VisualPhase.Damage, "ReuseFX_Arcane_Missile_Crystal_Small_Super_Simultaneous_WithIdle:6c662c0f4f538374dbd930f66e205eb3");
+            // No authored effect for these; the closest shared prefab for what the card does. Flash Flood is a Demon Hunter
+            // eye beam, not a snowball; Sylvanas's Triumph shoots arrows, not shadow bolts; Raptor-Nest Nurse's cards come with
+            // a paw, not arcane runes. Caged Cranium, Amphibian's Spirit and Underbelly Network's Rat played nothing.
             Add("CATA_533", VisualPhase.Damage, "ReuseFX_Fel_DemonHunter_Missile_EyeBeam_Small_Super:19f497e56d4024342a2879a13a492eb8");
             Add("CATA_557", VisualPhase.Damage, "ReuseFX_Generic_Missile_Arrow_Super_Simultaneous:bbd7f9a5ebabd8e45b0a22cb4446f1d9");
             Add("DINO_434", VisualPhase.Create, "ReuseFX_Beast_SpawnToHand_Paw_Super:83964ef739d02394ea256915fe551907", VisualTargets.None);
