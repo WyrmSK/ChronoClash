@@ -50,6 +50,7 @@ internal static class HeroTransformProof
             .Select(c => c.Id).OrderBy(id => id == "ICC_481p" ? "" : id, StringComparer.Ordinal).ToArray();
         Check(powers.Contains("ICC_481p") && powers.Contains("DALA_Shaman_HP1"), "the powers that transform are among them (" + powers.Length + ")");
         foreach (string power in powers) Apprentice(power);
+        UntargetedApprentice();
         Refused();
         Console.WriteLine("hero transform: PASS (" + powers.Length + " Hero Powers for minions leave the enemy hero alone; a hero, weapon or Hero Power never becomes a minion)");
     }
@@ -71,6 +72,27 @@ internal static class HeroTransformProof
             Check(foe.Hero.Health == health && g.Process(HeroAttackTask.Any(me, g.IdEntityDic[foe.Hero.Id] as ICharacter)), "the hero is attacked");
             Check(foe.Hero.Health == health - 3, "the hero takes the hit (" + foe.Hero.Health + " of " + health + ")");
         }
+    }
+
+    private static void UntargetedApprentice()
+    {
+        // BAR_544's text is "Fire your Hero Power at all enemies": an untargeted power still runs once for each
+        // enemy in play, with a boosted Hero Power adding to every one of those runs.
+        var g = Start("CS2_034");
+        Controller me = g.Player1, foe = g.Player2;
+        ImbueRules.Imbue(me, me.Hero);
+        me.Hero.HeroPowerDamage = 1;
+        var first = (Minion)Entity.FromCard(foe, Cards.FromId("CS2_186"));
+        var second = (Minion)Entity.FromCard(foe, Cards.FromId("CS2_186"));
+        Generic.SummonBlock(g, first, -1, null);
+        Generic.SummonBlock(g, second, -1, null);
+        me.BaseMana = 10; me.UsedMana = 0;
+        int before = foe.Hero.Damage + first.Damage + second.Damage;
+        Check(g.Process(PlayCardTask.Any(me, Hold(me, "BAR_544"))), "Reckless Apprentice is played with an untargeted power");
+        int damage = foe.Hero.Damage + first.Damage + second.Damage - before;
+        int wisps = me.BoardZone.Count(m => m.Card.Id == "EDR_851t");
+        Check(wisps == 3 && damage == 6,
+            "Reckless Apprentice fires an untargeted boosted Hero Power once per enemy: " + wisps + " Wisps, " + damage + " damage (want 3, 6)");
     }
 
     // Whatever effect asks for it.
