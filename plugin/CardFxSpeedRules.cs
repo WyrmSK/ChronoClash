@@ -21,6 +21,7 @@ internal static class CardFxSpeedRules
         ["MEND_300"] = 2f,       // Tame Pet: named by the user ("por ejemplo Tame Pet y esas").
         ["ULDA_BOSS_74p"] = 2f,  // Burst of Light (Uldum boss hero power): client busy >= 3.6 s from an idle board.
         ["OG_100"] = 2f,         // Shadow Word: Horror: client busy >= 2.6 s from an idle board.
+        ["EDR_851p"] = 2f,       // Blessing of the Wisp: its single volley scope holds one client cue per hit; run at 2x.
     };
 
     // A listed block that is still running after this much real time gives the time scale back and is not sped up again: a

@@ -50,8 +50,15 @@ namespace SabberStoneCore.CardSets.Client.Sets
             card.Power = new Power { PowerTask = new CustomTask((g, c, s, t, stack) => {
                 int n = s[GameTag.TAG_SCRIPT_DATA_NUM_1];
                 var ctx = new EffectContext(g, c.Id, s.Id, stack: stack);
-                for (int i = 0; i < n && !c.BoardZone.IsFull; i++) ctx.Summon("EDR_851t");
+                for (int i = 0; i < n && !c.BoardZone.IsFull; i++)
+                {
+                    using var hop = Presentation.ImbueHistory.Cue(g, (HeroPower)s, Presentation.ImbueHistory.WispHop);
+                    ctx.Summon("EDR_851t");
+                }
                 int damage = (n + c.Hero.HeroPowerDamage) * (int)Math.Pow(2, c.ControllerAuraEffects[GameTag.HERO_POWER_DOUBLE]);
+                using var volley = damage > 0
+                    ? Presentation.ImbueHistory.Cue(g, (HeroPower)s, Presentation.ImbueHistory.WispVolley)
+                    : null;
                 for (int i = 0; i < damage; i++)
                 {
                     var enemies = IncludeTask.GetEntities(EntityType.ENEMIES, c, s, null, null)

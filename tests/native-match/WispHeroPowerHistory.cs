@@ -72,7 +72,7 @@ internal static partial class Program
             }
             int hits = mode == "bonuses" ? 8 : magnitude;
             int wisps = wisp && mode != "full-board" ? magnitude : 0;
-            int volleys = !wisp ? 0 : hits;
+            int volleys = !wisp || hits == 0 ? 0 : 1;
             var powers = rows.Where(e => e.HasPowerStart && e.PowerStart.Source == source.Id && (int)e.PowerStart.Type == 3).ToArray();
             Check(powers.Length == 1 && powers[0].PowerStart.EffectIndex == 0 && powers[0].PowerStart.SubOption == -1
                 && powers[0].PowerStart.Target == 0 && string.IsNullOrEmpty(powers[0].PowerStart.EffectCardId),
@@ -89,12 +89,19 @@ internal static partial class Program
             var hops = starts.Where(s => s.SpellPrefabGuid == hop).ToArray();
             var crystals = starts.Where(s => s.SpellPrefabGuid == crystal).ToArray();
             Check(starts.Length == wisps + volleys && hops.Length == wisps && crystals.Length == volleys,
-                "Wisp FX: one crystal sub-spell per hit and one hop per summoned Wisp: " + mode);
+                "Wisp FX: one crystal volley per activation and one hop per summoned Wisp: " + mode);
             Check(starts.All(s => s.SourceEntityId == source.Id && s.TargetEntityIds.Count == 0),
                 "Wisp FX starts at the hero power itself with no targets: " + mode);
             int firstVolley = rows.FindIndex(e => e.HasSubSpellStart && e.SubSpellStart.SpellPrefabGuid == crystal);
             int lastHop = rows.FindLastIndex(e => e.HasSubSpellStart && e.SubSpellStart.SpellPrefabGuid == hop);
             Check(volleys == 0 || lastHop < firstVolley, "Wisp hops play before the crystal volley: " + mode);
+            if (volleys > 0)
+            {
+                int volleyEnd = rows.FindIndex(firstVolley, e => e.HasSubSpellEnd);
+                int lastHit = rows.FindLastIndex(e => e.HasMetaData && (int)e.MetaData.Type == 1);
+                Check(firstVolley < lastHit && volleyEnd > lastHit,
+                    "the single crystal volley scope spans every damage hit: " + mode);
+            }
             var blocks = new Stack<int>(); int open = 0;
             foreach (var row in rows)
             {
@@ -114,6 +121,34 @@ internal static partial class Program
             Check(open == 0 && blocks.Count == 0, "balanced viewer blocks");
             capture.SerializeAll();
         }
-        Console.WriteLine("PASS Wisp hero-power FX: retail no-target Crystal_Quick per hit from the power, a Hop per Wisp, both seats, full board, bonuses, zero, state/RNG equality");
+        foreach (bool bot in new[] { false, true })
+        {
+            var (match, capture) = AnimationMatch(bot);
+            var game = match.Game; var owner = game.CurrentPlayer; var foe = owner.Opponent;
+            ImbueRules.Imbue(owner, owner.Hero);
+            owner.Hero.HeroPowerDamage = 1;
+            EngineEntity.FromCard(foe, Cards.FromId("CS2_186"), zone: foe.BoardZone);
+            EngineEntity.FromCard(foe, Cards.FromId("CS2_186"), zone: foe.BoardZone);
+            FlushFieldHistory(match);
+            var rider = EngineEntity.FromCard(owner, Cards.FromId("BAR_544"), zone: owner.HandZone);
+            int cursor = capture.Packets.Count;
+            InvokeProcess(match, owner.Options().First(t => t.PlayerTaskType == PlayerTaskType.PLAY_CARD
+                && t.Source?.Id == rider.Id));
+            FlushFieldHistory(match);
+            var rows = History(capture, cursor);
+            var power = owner.Hero.HeroPower;
+            var starts = rows.Where(e => e.HasSubSpellStart
+                    && (e.SubSpellStart.SpellPrefabGuid == crystal || e.SubSpellStart.SpellPrefabGuid == hop))
+                .Select(e => e.SubSpellStart).ToArray();
+            int damage = foe.Hero.Damage + foe.BoardZone.Sum(m => m.Damage);
+            Check(owner.BoardZone.Count(m => m.Card.Id == "EDR_851t") == 3 && damage == 6,
+                "Reckless Apprentice fires an untargeted boosted Wisp power once per enemy: " + damage + " damage");
+            Check(starts.Length == 6 && starts.Count(s => s.SpellPrefabGuid == crystal) == 3
+                && starts.Count(s => s.SpellPrefabGuid == hop) == 3
+                && starts.All(s => s.SourceEntityId == power.Id && s.TargetEntityIds.Count == 0),
+                "Reckless Apprentice's Wisp volley carries the crystal and Hop sub-spells from the power");
+            capture.SerializeAll();
+        }
+        Console.WriteLine("PASS Wisp hero-power FX: one no-target Crystal_Quick volley scope from the power, a Hop per Wisp, both seats, full board, bonuses, zero, state/RNG equality");
     }
 }

@@ -196,12 +196,6 @@ namespace SabberStoneCore.Presentation
             Add("TLC_901", VisualPhase.Damage, "TLCFX_901_Fumigate_Super:2781e5badd1556b49bf824643c973f3d");
             Add("CORE_BAR_310", VisualPhase.Heal, "ReuseFX_BuffImpact_HolyLight_Heal_Large_Super_WithIdle:5cf69a120464ec246bc7e14056fc11bc",
                 block: BlockType.TRIGGER, keyword: (int)GameTag.DEATHRATTLE);
-            // Retail 37.2 replay evidence (#746): the Mage Imbue power sends no-target Crystal_Quick sub-spells from
-            // the power itself and one OverrideSpawn_Hop per Wisp it summons. The damage recipe stays per hit.
-            Add("EDR_851p", VisualPhase.Damage, "ReuseFX_Arcane_Missile_Crystal_Small_Super_Quick:bf8ee57eaa36e41478b9af9d50741670",
-                VisualTargets.None, source: VisualSource.Effect);
-            Add("EDR_851p", VisualPhase.Summon, "ReuseFX_Arcane_OverrideSpawn_Hop_Super:344d741e42819844da4ea3e8f5087814",
-                VisualTargets.None, source: VisualSource.Effect);
             // No authored effect for these; the closest shared prefab for what the card does. Flash Flood is a Demon Hunter
             // eye beam, not a snowball; Sylvanas's Triumph shoots arrows, not shadow bolts; Raptor-Nest Nurse's cards come with
             // a paw, not arcane runes. Caged Cranium, Amphibian's Spirit and Underbelly Network's Rat played nothing.

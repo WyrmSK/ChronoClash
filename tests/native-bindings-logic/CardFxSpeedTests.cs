@@ -23,6 +23,7 @@ internal static class CardFxSpeedTests
         Check(CardFxSpeedRules.DefaultOn, "on by default");
         Check(CardFxSpeedRules.SlowCards.Count > 0 && CardFxSpeedRules.SlowCards.Count <= 12, "a short list");
         Check(CardFxSpeedRules.Factor("MEND_300") > 1f, "Tame Pet (named by the user) is listed");
+        Check(CardFxSpeedRules.Factor("EDR_851p") == 2f, "Blessing of the Wisp's grouped volley runs at 2x");
         Check(CardFxSpeedRules.SlowCards.Values.All(f => f > 1f && f <= 4f), "every listed speed is above 1 and at most 4x");
         Check(CardFxSpeedRules.Factor("CS2_029") == 1f && CardFxSpeedRules.Factor(null) == 1f && CardFxSpeedRules.Factor("") == 1f,
             "an unlisted card keeps normal speed");
