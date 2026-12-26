@@ -236,20 +236,25 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 Trigger = On(TriggerType.TURN_END, (game, me, source, target) => ((Enchantment)source).Remove())
             });
 
-            // Wildheart Guff. The engine stops at ten crystals, so the higher maximum becomes a second crystal.
+            // Wildheart Guff: the cap is the controller's MAXRESOURCES tag, so it can be raised to 20. "Set your maximum
+            // Mana to 20" also lowers an existing higher cap (the official 30.2 fix), keeping the same amount of available
+            // Mana when spent crystals are removed.
             R.Card(66953, "AV_205", Cry((game, me, source, target) =>
             {
-                int gained = Math.Min(Controller.MaxResources - me.BaseMana, 2);
-                me.BaseMana += gained;
-                me.UsedMana += gained;
+                if (me.BaseMana > 20)
+                {
+                    me.UsedMana = Math.Max(0, me.UsedMana - (me.BaseMana - 20));
+                    me.BaseMana = 20;
+                }
+                me[GameTag.MAXRESOURCES] = 20;
+                Generic.ChangeManaCrystal(me, 1, false);
                 Generic.Draw(me);
             }));
             R.Card(66954, "AV_205p", new Power());
             R.Card(72839, "AV_205a", Cry((game, me, source, target) =>
             {
-                if (me.BaseMana >= Controller.MaxResources) return;
-                me.BaseMana += 1;
-                me.UsedMana += 1;
+                if (me.BaseMana >= me[GameTag.MAXRESOURCES]) return;
+                Generic.ChangeManaCrystal(me, 1, false);
             }));
             R.Card(72840, "AV_205pb", Cry((game, me, source, target) => Generic.Draw(me)));
 
