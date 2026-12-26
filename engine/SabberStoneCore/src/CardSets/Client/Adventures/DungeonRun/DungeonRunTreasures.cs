@@ -64,9 +64,11 @@ namespace SabberStoneCore.CardSets.Client.Adventures.DungeonRun
 
             // Justicar's Ring: Your Hero Power costs (1) less, and nothing else (the user, twice: "debería ser cost 1 less y listo").
             // The client's also upgrades it. Until 9.22 it was set to (1) or (0), until 0.1.3 it still upgraded the power.
-            register(46408, "LOOTA_802", card => Passive(card, s => Generic.AddEnchantmentBlock(s.Game, Cards.FromId("LOOTA_802e"), s, s.Controller.Hero.HeroPower)));
+            // The enchantment lives on the controller with a HEROPOWER aura: its discount then follows every replacement
+            // (Imbue, hero cards, Justicar); an enchantment on the old power entity went to the setaside zone with it.
+            register(46408, "LOOTA_802", card => Passive(card, s => Generic.AddEnchantmentBlock(s.Game, Cards.FromId("LOOTA_802e"), s, s.Controller)));
             register(47443, "LOOTA_802e", card => {
-                card.Power = new Power { Enchant = new Enchant(Effects.ReduceCost(1)) };
+                card.Power = new Power { Aura = new Aura(AuraType.HEROPOWER, Effects.ReduceCost(1)) };
                 DungeonRunCards.Plain(card);
             });
 
