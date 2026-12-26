@@ -52,6 +52,10 @@ namespace SabberStoneCore.CardSets.Client.Sets
                 var ctx = new EffectContext(g, c.Id, s.Id, stack: stack);
                 for (int i = 0; i < n && !c.BoardZone.IsFull; i++) ctx.Summon("EDR_851t");
                 int damage = (n + c.Hero.HeroPowerDamage) * (int)Math.Pow(2, c.ControllerAuraEffects[GameTag.HERO_POWER_DOUBLE]);
+                // A volley is one retail no-target sub-spell, not one targeted cue per missile.
+                using var volley = g.History && damage > 0
+                    ? g.PowerHistory.Visual(g, SabberStoneCore.Presentation.VisualPhase.DamageGroup, (IPlayable)s)
+                    : null;
                 for (int i = 0; i < damage; i++)
                 {
                     var enemies = IncludeTask.GetEntities(EntityType.ENEMIES, c, s, null, null)
