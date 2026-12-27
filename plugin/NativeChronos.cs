@@ -128,6 +128,10 @@ internal static class NativeChronos
         var entry = new CardDefOverride { CardId = card };
         entry.Name["enUS"] = name; entry.Name["esES"] = entry.Name["esMX"] = spanish;
         entry.Text["enUS"] = text.En; entry.Text["esES"] = entry.Text["esMX"] = text.Es;
+        // All custom characters, companions and reinforcements pass through Add. Their catalog keys are the borrowed card
+        // id, which is stable; the generated card definitions carry the Chinese while English and Spanish stay above.
+        entry.Name["zhCN"] = PluginText.Get("zhCN", "card." + card + ".name", name);
+        entry.Text["zhCN"] = PluginText.Get("zhCN", "card." + card + ".text", text.En);
         entry.SetTags[CardDefOverrideRules.Class] = frame;
         texts[card] = entry;
     }
@@ -198,7 +202,10 @@ internal static class NativeChronos
             offset?.Invoke(null, new object[] { __instance.m_descriptionMesh, "_SecondTex", true });
             offset?.Invoke(null, new object[] { __instance.m_watermarkMesh, "_MainTex", true });
             text.gameObject.SetActive(visible == null || (bool)visible.GetValue(__instance));
-            text.GetType().GetProperty("Text").SetValue(text, RemixChronos.IsDragon(card) ? "Chrono Dragon" : "Chrono");
+            string locale = LocalNativeText.ClientLocale();
+            string label = PluginText.Get(locale, RemixChronos.IsDragon(card) ? "chrono.label.dragon" : "chrono.label",
+                RemixChronos.IsDragon(card) ? "Chrono Dragon" : "Chrono");
+            text.GetType().GetProperty("Text").SetValue(text, label);
         }
         catch (Exception error) { Once("label", "no label: " + error.Message); }
     }

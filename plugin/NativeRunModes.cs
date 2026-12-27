@@ -478,11 +478,11 @@ internal static class NativeRunModes
         if (phase == FightPhase.Staged && fightMatch.Game?.State != SabberStoneCore.Enums.State.COMPLETE) return false;
         if (!TrySettleFight())
         {
-            if (++saveRefusals < SaveAttempts) Notice("The fight result could not be saved. Select Continue again to retry.");
+            if (++saveRefusals < SaveAttempts) Notice(NoticeText("run.mode.notice.save.retry", "The fight result could not be saved. Select Continue again to retry."));
             else
             {
                 GiveUpFight();
-                Notice("The fight result could not be saved, so this fight does not count. Select Continue to go back.");
+                Notice(NoticeText("run.mode.notice.save.discard", "The fight result could not be saved, so this fight does not count. Select Continue to go back."));
             }
             return false;
         }
@@ -525,7 +525,7 @@ internal static class NativeRunModes
             if (engine == null) return false;
             engine.ReviveEnabled = true;
             if (run == null || !engine.CanRevive(run)) return false;
-            bool es = (LocalNativeText.ClientLocale() ?? "").StartsWith("es", StringComparison.OrdinalIgnoreCase);
+            string locale = LocalNativeText.ClientLocale();
             void Answer(bool revive)
             {
                 try
@@ -550,11 +550,12 @@ internal static class NativeRunModes
             DialogManager dialogs = DialogManager.Get();
             if (dialogs == null) return false;
             dialogs.ShowPopup(new AlertPopup.PopupInfo {
-                m_headerText = es ? "DERROTA" : "DEFEAT",
-                m_text = es ? "Te queda 1 vida en esta run" : "You have 1 life left in this run",
+                m_headerText = PluginText.Pick(locale, "run.mode.revive.header", "DEFEAT", "DERROTA"),
+                m_text = PluginText.Pick(locale, "run.mode.revive.body", "You have 1 life left in this run", "Te queda 1 vida en esta run"),
                 m_showAlertIcon = false, m_iconSet = AlertPopup.PopupInfo.IconSet.None,
                 m_responseDisplay = AlertPopup.ResponseDisplay.CONFIRM_CANCEL,
-                m_confirmText = es ? "Revivir" : "Revive", m_cancelText = es ? "Terminar run" : "End run",
+                m_confirmText = PluginText.Pick(locale, "run.mode.revive.confirm", "Revive", "Revivir"),
+                m_cancelText = PluginText.Pick(locale, "run.mode.revive.cancel", "End run", "Terminar run"),
                 m_keyboardEscIsCancel = false,
                 m_responseCallback = (response, data) => Answer(response == AlertPopup.Response.CONFIRM)
             });
@@ -762,17 +763,23 @@ internal static class NativeRunModes
         if (display != null) display.EnablePlayButton();
         var bonus = UnityEngine.Object.FindFirstObjectByType<AdventureBonusChallengeDisplay>();
         if (bonus != null) bonus.m_playButton?.Enable();
-        Notice("The fight could not start. Select Play to try again.");
+        Notice(NoticeText("run.mode.notice.start-failed", "The fight could not start. Select Play to try again."));
     }
 
     private static void Notice(string text, Action dismissed = null)
     {
+        string locale = LocalNativeText.ClientLocale();
+        string header = Shown?.Name ?? fightEngine?.Definition.Name ?? "Solo Adventures";
+        if (PluginText.IsChinese(locale)) header = PluginText.Get(locale, "run.mode.name", header);
         var info = new AlertPopup.PopupInfo {
-            m_id = "solostone.run.notice", m_headerText = Shown?.Name ?? fightEngine?.Definition.Name ?? "Solo Adventures",
+            m_id = "solostone.run.notice", m_headerText = header,
             m_text = text, m_responseDisplay = AlertPopup.ResponseDisplay.OK };
         if (dismissed != null) info.m_responseCallback = (response, data) => dismissed();
         DialogManager.Get()?.ShowPopup(info);
     }
+
+    private static string NoticeText(string key, string english, params object[] args) =>
+        PluginText.Get(LocalNativeText.ClientLocale(), key, english, args);
 
     // The run mode the adventure scene has selected, or null.
     private static RunDefinition Shown
@@ -1089,7 +1096,7 @@ internal static class NativeRunModes
         catch (Exception error)
         {
             log?.LogError("RUNMODE fight from the map not started: " + error);
-            Notice("The fight could not start. Select Play to try again.");
+        Notice(NoticeText("run.mode.notice.start-failed", "The fight could not start. Select Play to try again."));
             return false;
         }
         finally { startingFromMap = false; }
@@ -1149,7 +1156,7 @@ internal static class NativeRunModes
         // Play on the run screen itself with a choice waiting (its save was stale): the screen reads the save again when it
         // is opened next.
         AdventureDungeonCrawlDisplay.Get()?.EnablePlayButton();
-        Notice("Choose your reward first: go back and open the run again to see it.");
+        Notice(NoticeText("run.mode.notice.reward-first", "Choose your reward first: go back and open the run again to see it."));
     }
 
     // A start refused after the hero picker's Play leaves the picker up while the subscene stack already stands on the run
@@ -1724,18 +1731,22 @@ internal static class NativeRunModes
     // still owed, exactly like a popup still on screen. If even the notice cannot show, the receipts stay unshown and are
     // re-presented the next time the scene settles.
     private static void FallbackNotice(RunDefinition definition, List<string> receiptIds, List<int> backs, string summary) =>
-        Notice("The run's rewards were already added to your profile: " + summary + ".",
+        Notice(NoticeText("run.mode.notice.fallback", "The run's rewards were already added to your profile: {0}.", summary),
             () => RunPresented(definition, receiptIds, backs));
 
     // What the fallback notice says the batch credited.
     private static string Summary(int gold, int dust, int packs, List<int> backs)
     {
         var parts = new List<string>();
-        if (gold > 0) parts.Add(gold + " Gold");
-        if (dust > 0) parts.Add(dust + " Arcane Dust");
-        if (packs > 0) parts.Add(packs + (packs == 1 ? " card pack" : " card packs"));
-        if (backs.Count > 0) parts.Add(backs.Count == 1 ? "card back " + backs[0] : "card backs " + string.Join(",", backs));
-        return parts.Count == 0 ? "nothing" : string.Join(", ", parts);
+        string locale = LocalNativeText.ClientLocale();
+        bool zh = PluginText.IsChinese(locale);
+        if (gold > 0) parts.Add(zh ? PluginText.Get(locale, "run.mode.summary.gold", "{0} Gold", gold) : gold + " Gold");
+        if (dust > 0) parts.Add(zh ? PluginText.Get(locale, "run.mode.summary.dust", "{0} Arcane Dust", dust) : dust + " Arcane Dust");
+        if (packs > 0) parts.Add(zh ? PluginText.Get(locale, packs == 1 ? "run.mode.summary.pack.one" : "run.mode.summary.pack", packs == 1 ? "{0} card pack" : "{0} card packs", packs)
+            : packs + (packs == 1 ? " card pack" : " card packs"));
+        if (backs.Count > 0) parts.Add(zh ? PluginText.Get(locale, backs.Count == 1 ? "run.mode.summary.back.one" : "run.mode.summary.back", backs.Count == 1 ? "card back {0}" : "card backs {0}",
+                string.Join(",", backs)) : backs.Count == 1 ? "card back " + backs[0] : "card backs " + string.Join(",", backs));
+        return parts.Count == 0 ? PluginText.Get(locale, "run.mode.summary.nothing", "nothing") : string.Join(zh ? "、" : ", ", parts);
     }
 
     // A pack type's native booster id with the same safety as the match reward boxes (LocalRewardSafety): a booster whose

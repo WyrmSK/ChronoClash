@@ -80,7 +80,7 @@ internal static class NativeRunTips
 
             string due = RunTipRules.Due(seen.Value, id => Now(id, definition, run, fight));
             if (due == null) return;
-            Notification tip = NotificationManager.Get()?.CreateInnkeeperQuote(UserAttentionBlocker.NONE, RunTipRules.Text(due), "", Shown);
+            Notification tip = NotificationManager.Get()?.CreateInnkeeperQuote(UserAttentionBlocker.NONE, RunTipRules.Text(due, LocalNativeText.ClientLocale()), "", Shown);
             if (tip == null) return;
             // Inside what is seen of the map (at 3440x1440 the corner is behind the box's frame), and readable.
             string moved = NativeRunMapCounters.Place(tip, NativeCompanions.SmallQuote);

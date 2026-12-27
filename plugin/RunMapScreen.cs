@@ -142,10 +142,24 @@ internal static class RunMapScreen
 
     internal static bool UsesGameplayScene(RunMapKind kind) => RunMapKinds.IsFight(kind);
 
-    internal static string Header(RunMapKind kind, string locale, bool route = false) => IsSpanish(locale) ? Coin(kind, route).HeaderEs : Coin(kind, route).HeaderEn;
+    internal static string Header(RunMapKind kind, string locale, bool route = false)
+    {
+        if (PluginText.IsChinese(locale))
+            return PluginText.Get(locale, "run.map." + kind + (route ? ".route" : "") + ".header", Coin(kind, route).HeaderEn);
+        return IsSpanish(locale) ? Coin(kind, route).HeaderEs : Coin(kind, route).HeaderEn;
+    }
 
     internal static string Body(RunMapKind kind, string locale, bool route = false)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            // What Balance tells otherwise (RunTipRules.Balanced).
+            if (RemixMode.Balanced && kind == RunMapKind.Enhanced)
+                return PluginText.Get(locale, "run.map.enhanced.balanced", "Tougher. Pays an active relic; its relics are Legendary.");
+            if (RemixMode.Balanced && kind == RunMapKind.Lab && !route)
+                return PluginText.Get(locale, "run.map.lab.balanced", "Duplicate cards with your gold, or disenchant one.");
+            return PluginText.Get(locale, "run.map." + kind + (route ? ".route" : "") + ".body", Coin(kind, route).BodyEn);
+        }
         // What Balance tells otherwise (RunTipRules.Balanced).
         if (RemixMode.Balanced && kind == RunMapKind.Enhanced)
             return IsSpanish(locale) ? "Más duro. Paga una activa; sus reliquias son legendarias." : "Tougher. Pays an active relic; its relics are Legendary.";
@@ -156,5 +170,6 @@ internal static class RunMapScreen
 
     // The button of a visit node (a fight's button is the client's own Play).
     internal static string Play(RunMapKind kind, string locale) => RunMapKinds.IsFight(kind) || kind == RunMapKind.Start ? ""
+        : PluginText.IsChinese(locale) ? PluginText.Get(locale, "run.map." + kind + ".play", Coin(kind).PlayEn)
         : IsSpanish(locale) ? Coin(kind).PlayEs : Coin(kind).PlayEn;
 }

@@ -57,6 +57,7 @@ public sealed class OfflineProbe : BaseUnityPlugin
     private void Awake()
     {
         StartupTiming.Begin(message => Logger.LogInfo(message), Time.realtimeSinceStartup);
+        PluginText.Warn = message => Logger.LogWarning(message);
         NativeLoadingScreen.Begin(Logger, Config, RunningUnderWine());
         try { InitializeProbe(); StartupTiming.End(); }
         catch (Exception error) { Fatal(error); }

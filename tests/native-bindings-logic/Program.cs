@@ -29,6 +29,7 @@ TrackerSizingTests.Run();
 BoardCornerListsTests.Run();
 BoardSceneTests.Run();
 CardDefOverrideRulesTests.Run();
+PluginTextTests.Run(root);
 RunAffixDisplayTests.Run(root);
 RunAffixPlatesTests.Run();
 RunArchetypePlatesTests.Run(root);

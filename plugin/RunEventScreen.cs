@@ -10,6 +10,23 @@ internal static class RunEventScreen
     // Who shows up; the boss event names the boss (bossName, the client's name for its hero).
     internal static string Title(string id, string locale, string bossName = null)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            if (id == "boss") return string.IsNullOrEmpty(bossName) ? PluginText.Get(locale, "run.event.title.boss", "A beaten boss") : bossName;
+            string key = "run.event.title." + id, english = null;
+            switch (id)
+            {
+                case "innkeeper": english = "The innkeeper"; break;
+                case "devil": english = "The devil"; break;
+                case "gambler": english = "The gambler"; break;
+                case "alchemist": english = "The alchemist"; break;
+                case "smith": english = "The smith"; break;
+                case "thief": english = "The thief"; break;
+                case "mirror": english = "The mirror"; break;
+                case "fountain": english = "The fountain"; break;
+            }
+            return english == null ? id : PluginText.Get(locale, key, english);
+        }
         bool es = IsSpanish(locale);
         switch (id)
         {
@@ -29,6 +46,22 @@ internal static class RunEventScreen
     // The character's line.
     internal static string Line(string id, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (id)
+            {
+                case "innkeeper": return PluginText.Get(locale, "run.event.line.innkeeper", "It's on the house! What'll it be?");
+                case "boss": return PluginText.Get(locale, "run.event.line.boss", "You beat me fair. Take something of mine.");
+                case "devil": return PluginText.Get(locale, "run.event.line.devil", "Everything has a price, traveller.");
+                case "gambler": return PluginText.Get(locale, "run.event.line.gambler", "Care for a little wager?");
+                case "alchemist": return PluginText.Get(locale, "run.event.line.alchemist", "Give me a card and see what comes out.");
+                case "smith": return PluginText.Get(locale, "run.event.line.smith", "That affix could be better.");
+                case "thief": return PluginText.Get(locale, "run.event.line.thief", "This is mine now!");
+                case "mirror": return PluginText.Get(locale, "run.event.line.mirror", "Look closely... which one would you see twice?");
+                case "fountain": return PluginText.Get(locale, "run.event.line.fountain", "Leave in the water what weighs you down.");
+                default: return "";
+            }
+        }
         bool es = IsSpanish(locale);
         switch (id)
         {
@@ -49,12 +82,25 @@ internal static class RunEventScreen
     internal static string Quote(string id, string locale)
     {
         string line = Line(id, locale);
-        return line.Length == 0 ? "" : "«" + line + "»";
+        return line.Length == 0 ? "" : PluginText.IsChinese(locale) ? "“" + line + "”" : "«" + line + "»";
     }
 
     // remix 8.12: what to do, the line under the quote. stolen: the thief's card (its name).
     internal static string Ask(string id, string locale, string stolen = null)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (id)
+            {
+                case "mirror": return PluginText.Get(locale, "run.event.ask.mirror", "Choose a card to COPY with its affixes.") + "。";
+                case "fountain": return PluginText.Get(locale, "run.event.ask.fountain", "Choose cards to REMOVE, each costs max Health.") + "。";
+                case "thief":
+                    return string.IsNullOrEmpty(stolen)
+                        ? PluginText.Get(locale, "run.event.ask.thief.none", "Choose") + "。"
+                        : PluginText.Get(locale, "run.event.ask.thief", "He took {0}: get it back or take his loot.", stolen) + "。";
+                default: return PluginText.Get(locale, "run.event.ask.default", "Make your choice") + "。";
+            }
+        }
         bool es = IsSpanish(locale);
         string ask;
         switch (id)
@@ -72,7 +118,8 @@ internal static class RunEventScreen
 
     // remix 8.12: a choice the run's gold does not cover: its ribbon, and what is missing ("Apostar 10 de oro · faltan 4").
     internal static string ShortLabel(string label, int missing, string locale) =>
-        label + (IsSpanish(locale) ? " · faltan " + missing : " · " + missing + " short");
+        PluginText.IsChinese(locale) ? PluginText.Get(locale, "run.event.short-label", "{0} · {1} short", label, missing)
+            : label + (IsSpanish(locale) ? " · faltan " + missing : " · " + missing + " short");
 
     // remix 8.12: the ribbon is red when the choice costs max Health or cannot be paid, gold otherwise.
     internal static bool CostsSomething(int amount, int price, int balance) => amount < 0 || price > balance;
@@ -81,6 +128,27 @@ internal static class RunEventScreen
     // other card); outcome is never shown before the choice.
     internal static string ChoiceLabel(string choice, int amount, int price, string affix, string other, bool cursed, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            string chineseHealth = (amount > 0 ? "+" : "") + amount + PluginText.Get(locale, "run.event.unit.max-health", " max Health");
+            string chineseGold = PluginText.Get(locale, "run.event.unit.gold", "{0} gold", price);
+            switch (choice)
+            {
+                case "affix": return "+ " + affix;
+                case "health": return chineseHealth;
+                case "card": return PluginText.Get(locale, "run.event.choice.free", "Free");
+                case "relic": return cursed ? PluginText.Get(locale, "run.event.choice.cursed", "+ a cursed card") : amount != 0 ? chineseHealth : PluginText.Get(locale, "run.event.choice.relic", "Relic");
+                case "gamble": return PluginText.Get(locale, "run.event.choice.gamble", "Bet {0}", chineseGold);
+                case "transform": return "→ " + other;
+                case "upgrade": return affix + " → " + other;
+                case "temper": return "+1 " + affix;
+                case "ransom": return PluginText.Get(locale, "run.event.choice.ransom", "Get it back: {0}", chineseGold);
+                case "swap": return PluginText.Get(locale, "run.event.choice.swap", "In exchange for {0}", other);
+                case "duplicate": return PluginText.Get(locale, "run.event.choice.duplicate", "Copy");
+                case "cleanse": return chineseHealth;
+                default: return choice;
+            }
+        }
         bool es = IsSpanish(locale);
         string health = (amount > 0 ? "+" : "") + amount + (es ? " vida máx." : " max Health");
         string gold = price + (es ? " de oro" : " gold");
@@ -103,19 +171,30 @@ internal static class RunEventScreen
     }
 
     internal static string ConfirmText(string what, string label, string locale) =>
-        what + ": " + label + (IsSpanish(locale) ? ". ¿Aceptás?" : ". Deal?");
+        PluginText.IsChinese(locale) ? PluginText.Get(locale, "run.event.confirm", "{0}: {1}. Deal?", what, label)
+            : what + ": " + label + (IsSpanish(locale) ? ". ¿Aceptás?" : ". Deal?");
 
-    internal static string AcceptLabel(string locale) => IsSpanish(locale) ? "Aceptar" : "Accept";
+    internal static string AcceptLabel(string locale) => PluginText.Pick(locale, "run.event.accept", "Accept", "Aceptar");
 
     // Skip on an event: going on (the thief keeps his card). remix 8.12: «Seguir el camino», as the approved design says.
     internal static string LeaveLabel(string id, string locale) => id == "thief"
-        ? (IsSpanish(locale) ? "Dejarlo ir" : "Let him go")
-        : IsSpanish(locale) ? "Seguir el camino" : "Move on";
+        ? PluginText.Pick(locale, "run.event.leave.thief", "Let him go", "Dejarlo ir")
+        : PluginText.Pick(locale, "run.event.leave", "Move on", "Seguir el camino");
 
     // What a bet brought (shown after it): double, nothing, a card for the deck (remix 8.39, the tavern's) or a golden card (an
     // event's, or a bet saved before; card: its name).
     internal static string GambleResult(string outcome, int stake, string card, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (outcome)
+            {
+                case "double": return PluginText.Get(locale, "run.event.gamble.double", "Double! You win {0} gold.", stake * 2);
+                case "card": return PluginText.Get(locale, "run.event.gamble.card", "You win {0}! It joins your deck.", card);
+                case "golden": return PluginText.Get(locale, "run.event.gamble.golden", "{0} is golden now!", card);
+                default: return PluginText.Get(locale, "run.event.gamble.nothing", "Nothing this time. The house wins.");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (outcome)
         {

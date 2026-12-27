@@ -52,6 +52,17 @@ internal static class NativeMatchTracker
     private static OwnDeckLedger ledger;
 #endif
 
+    // ChronoClash's own tracker chrome follows the client language; English remains the fallback for every other locale.
+    private static string TrackerText(string key, string english, params object[] args) =>
+        PluginText.Get(LocalNativeText.ClientLocale(), key, english, args);
+    private static bool TrackerChinese => PluginText.IsChinese(LocalNativeText.ClientLocale());
+    private static string DisplayClass(string engineClass)
+    {
+        string english = DeckStatsText.ClassName(engineClass);
+        return !TrackerChinese || string.IsNullOrEmpty(engineClass) ? english
+            : PluginText.Get(LocalNativeText.ClientLocale(), "tracker.class." + engineClass.ToLowerInvariant(), english);
+    }
+
     internal static void Initialize(ManualLogSource logger) { log = logger; settings = MatchOverlay.Settings; NativeCardChips.Initialize(logger); NativeSecretHelper.Initialize(logger); NativeCardHistory.Initialize(logger); NativeTrackerPreview.Initialize(logger); }
 
     // Called from OfflineProbe.Update, once per frame.
@@ -71,7 +82,7 @@ internal static class NativeMatchTracker
             if (!ReferenceEquals(match, tracked))
             {
                 Forget(); tracked = match;
-                deckName = string.IsNullOrWhiteSpace(match.PlayerDeckName) ? "Deck" : match.PlayerDeckName.Trim();
+                deckName = string.IsNullOrWhiteSpace(match.PlayerDeckName) ? TrackerText("tracker.deck", "Deck") : match.PlayerDeckName.Trim();
                 view = DeckTrackerRows.Decklist(game.Player1.DeckCards.Select(c => c.Id).ToList(), Describe);
                 friendlyHand = game.Player1.HandZone?.Count ?? 0;
 #if ENGINE_SOURCE
@@ -80,8 +91,8 @@ internal static class NativeMatchTracker
                 string startingClass = game.Player2?.Hero?.Card?.Class.ToString();
 #endif
                 LoadStats(startingClass);
-                opponentName = string.IsNullOrWhiteSpace(match.OpponentName) ? "Opponent" : match.OpponentName.Trim();
-                opponentClass = DeckStatsText.ClassName(startingClass);
+                opponentName = string.IsNullOrWhiteSpace(match.OpponentName) ? TrackerText("tracker.opponent", "Opponent") : match.OpponentName.Trim();
+                opponentClass = DisplayClass(startingClass);
                 opponent = OpponentTrackerRows.Build(null, null, game.Player2?.HandZone?.Count ?? 0, game.Player2?.DeckZone?.Count ?? 0, Describe);
             }
 #if ENGINE_SOURCE
@@ -152,7 +163,7 @@ internal static class NativeMatchTracker
         RunState run = definition == null ? null : LocalLadder.Profile?.RunOf(definition);
         if (run == null)
         {
-            if (mapDeck != null) { mapDeck = mapDrawn = null; onRunMap = false; view = null; measuredView = null; drawnWidth = 0f; panelShown = scrollDragging = false; listScroll = 0f; fittedWidth = -1f; deckName = title = "Deck"; CardArt.Clear(); }
+            if (mapDeck != null) { mapDeck = mapDrawn = null; onRunMap = false; view = null; measuredView = null; drawnWidth = 0f; panelShown = scrollDragging = false; listScroll = 0f; fittedWidth = -1f; deckName = title = TrackerText("tracker.deck", "Deck"); CardArt.Clear(); }
             return false;
         }
         string deck = string.Join(",", run.Deck);
@@ -160,7 +171,7 @@ internal static class NativeMatchTracker
         {
             Forget();
             mapDeck = deck;
-            deckName = title = "Your deck";
+            deckName = title = TrackerText("tracker.your-deck", "Your deck");
             view = DeckTrackerRows.Decklist(run.Deck, Describe);
             log.LogInfo("DECK_TRACKER run map " + view.Summary);
         }
@@ -220,8 +231,20 @@ internal static class NativeMatchTracker
             string deck = profile?.Pending?.Deck;
             if (profile == null || deck == null) return;
             stats = profile.DeckStatsFor(deck);
-            string against = DeckStatsText.Against(opponentClass, stats.Against(opponentClass));
-            recordLine = DeckStatsText.Record(stats.Wins, stats.Losses) + (against == null ? "" : "   " + against);
+            if (TrackerChinese)
+            {
+                int[] record = stats.Against(opponentClass);
+                recordLine = stats.Wins + stats.Losses == 0 ? TrackerText("tracker.stats.none", "No games yet")
+                    : TrackerText("tracker.stats.record", "{0}–{1} · {2}", stats.Wins, stats.Losses,
+                        DeckStatsText.Rate(stats.Wins, stats.Wins + stats.Losses));
+                if (record != null) recordLine += "   " + TrackerText("tracker.stats.vs", "vs {0} {1}–{2}",
+                    DisplayClass(opponentClass), record[0], record[1]);
+            }
+            else
+            {
+                string against = DeckStatsText.Against(opponentClass, stats.Against(opponentClass));
+                recordLine = DeckStatsText.Record(stats.Wins, stats.Losses) + (against == null ? "" : "   " + against);
+            }
             log.LogInfo("DECK_STATS deck=" + deck + " record=" + stats.Wins + "-" + stats.Losses + " tracked=" + stats.TrackedGames
                 + " cards=" + stats.Cards.Count + " opponent=" + opponentClass);
         }
@@ -232,10 +255,10 @@ internal static class NativeMatchTracker
     {
         if (tracked == null) return;
         CardArt.Clear();
-        tracked = null; view = null; observedHistory = -1; lastSummary = null; measuredView = null; drawnWidth = 0f; deckName = title = "Deck";
+        tracked = null; view = null; observedHistory = -1; lastSummary = null; measuredView = null; drawnWidth = 0f; deckName = title = TrackerText("tracker.deck", "Deck");
         panelShown = resizing = scrollDragging = false; listScroll = 0f; fittedWidth = -1f;
         stats = null; recordLine = null;
-        opponent = null; opponentName = opponentTitle = "Opponent"; opponentClass = ""; measuredOpponent = null; opponentWidth = 0f;
+        opponent = null; opponentName = opponentTitle = TrackerText("tracker.opponent", "Opponent"); opponentClass = ""; measuredOpponent = null; opponentWidth = 0f;
         NativeCardChips.Forget();
         NativeSecretHelper.Forget();
         NativeCardHistory.Forget();
@@ -266,7 +289,15 @@ internal static class NativeMatchTracker
     private static DeckTrackerRows.Card Describe(string id)
     {
         var card = SabberStoneCore.Model.Cards.FromId(id);
-        return new DeckTrackerRows.Card { Name = card?.Name ?? id, Cost = card?.Cost ?? 0, Legendary = card?.Rarity == SabberStoneCore.Enums.Rarity.LEGENDARY };
+        string name = card?.Name ?? id;
+        if (TrackerChinese)
+            try
+            {
+                string localized = DefLoader.Get()?.GetEntityDef(id)?.GetName();
+                if (!string.IsNullOrEmpty(localized)) name = localized;
+            }
+            catch (Exception) { }
+        return new DeckTrackerRows.Card { Name = name, Cost = card?.Cost ?? 0, Legendary = card?.Rarity == SabberStoneCore.Enums.Rarity.LEGENDARY };
     }
 
     private static void Fail(Exception error)
@@ -301,7 +332,10 @@ internal static class NativeMatchTracker
     // stats columns are this many text lines wide.
     internal const float ArtStart = .28f, FadeShare = .5f, ColumnRows = 2.4f, StatsLine = .9f, TileGap = .08f;
     internal static readonly Color TileColor = new Color(.08f, .09f, .12f, 1f);
-    internal static readonly string[] ColumnNames = { "Mulligan", "Drawn", "Played" };
+    private static readonly string[] EnglishColumnNames = { "Mulligan", "Drawn", "Played" };
+    internal static string[] ColumnNames => TrackerChinese
+        ? new[] { TrackerText("tracker.column.mulligan", "Mulligan"), TrackerText("tracker.column.drawn", "Drawn"), TrackerText("tracker.column.played", "Played") }
+        : EnglishColumnNames;
     // The panel is as wide as its longest name needs, between WidthRows and MaxWidthRows rows; measured once per list and size.
     private static DeckTrackerView measuredView;
     private static int measuredRow;
@@ -366,7 +400,7 @@ internal static class NativeMatchTracker
             float handleSize = line * .8f, buttonSize = line * 1.1f, headerRoom = handleSize + pad + buttonSize;
             if (!ReferenceEquals(measuredView, view) || measuredRow != styleRow)
             {
-                nameWidth = view.Unknown > 0 ? Measure("Unknown card", name).x : 0f;
+                nameWidth = view.Unknown > 0 ? Measure(TrackerText("tracker.unknown-card", "Unknown card"), name).x : 0f;
                 foreach (var entry in view.Rows) nameWidth = Mathf.Max(nameWidth, Measure(entry.Name, name).x);
                 // Row(): cost badge, a gap, the name, then the count column. The header: the deck's name. The last line: the counts.
                 float needed = Mathf.Max(pad * 2 + row * .86f + line * .35f + nameWidth + row * 1.2f,
@@ -445,23 +479,22 @@ internal static class NativeMatchTracker
                     }
                     ly += row;
                 }
-                if (view.Unknown > 0 && ly + row > 0 && ly < viewHeight) Row(pad, ly, listWidth, row, null, "?", "Unknown card", view.Unknown, false);
+                if (view.Unknown > 0 && ly + row > 0 && ly < viewHeight) Row(pad, ly, listWidth, row, null, "?", TrackerText("tracker.unknown-card", "Unknown card"), view.Unknown, false);
             }
             finally { GUI.EndGroup(); }
             y += viewHeight;
             DrawScrollbar(list, line, pad);
             if (view.UnseenRemoved > 0)
             {
-                Text(new Rect(x + pad, y, inner, line), view.UnseenRemoved + (view.UnseenRemoved == 1 ? " card" : " cards") + " left unseen", note, Align.Left);
+                Text(new Rect(x + pad, y, inner, line), UnseenText(view.UnseenRemoved), note, Align.Left);
                 y += line;
             }
             if (columns)
             {
-                Text(new Rect(x + pad, y, inner, line * StatsLine), stats.TrackedGames == 0 ? "Win rates start with your next game"
-                    : "Win rates over " + stats.TrackedGames + (stats.TrackedGames == 1 ? " game" : " games") + " (" + settings.StatsKey + " hides them)", small, Align.Left);
+                Text(new Rect(x + pad, y, inner, line * StatsLine), WinRatesLine(stats, settings.StatsKey), small, Align.Left);
                 y += line * StatsLine;
             }
-            Text(new Rect(x + pad, y, inner, line), map ? view.Remaining + (view.Remaining == 1 ? " card" : " cards") : Counts(friendlyHand, view.Remaining), name, Align.Left);
+            Text(new Rect(x + pad, y, inner, line), map ? RemainingText(view.Remaining) : Counts(friendlyHand, view.Remaining), name, Align.Left);
             Preview(panelArea, !map);
         }
         catch (Exception error) { Fail(error); }
@@ -604,7 +637,7 @@ internal static class NativeMatchTracker
         string counts = opponentClass ?? "";
         if (!ReferenceEquals(measuredOpponent, seen) || measuredOpponentRow != styleRow)
         {
-            float names = Measure("No cards seen yet", note).x;
+            float names = Measure(TrackerText("tracker.no-cards-seen", "No cards seen yet"), note).x;
             foreach (var entry in seen.Deck.Concat(seen.Created)) names = Mathf.Max(names, Measure(entry.Name, name).x);
             float needed = Mathf.Max(pad * 2 + row * .86f + line * .35f + names + row * 1.2f,
                 pad * 2 + Mathf.Max(Measure(counts, small).x, Measure(Counts(10, 99), name).x));
@@ -620,11 +653,11 @@ internal static class NativeMatchTracker
         y += line * 1.3f;
         Text(new Rect(x + pad, y, listWidth, line * StatsLine), counts, small, Align.Left);
         y += line * StatsLine;
-        if (seen.Deck.Count == 0) { Text(new Rect(x + pad, y, listWidth, row), "No cards seen yet", note, Align.Left); y += row; }
+        if (seen.Deck.Count == 0) { Text(new Rect(x + pad, y, listWidth, row), TrackerText("tracker.no-cards-seen", "No cards seen yet"), note, Align.Left); y += row; }
         foreach (var entry in seen.Deck) { Row(x + pad, y, listWidth, row, entry.Id, entry.Cost.ToString(), entry.Name, entry.Count, entry.Legendary); Hover(entry.Id, new Rect(x + pad, y, listWidth, row)); y += row; }
         if (created)
         {
-            Text(new Rect(x + pad, y, listWidth, line * StatsLine), "Created", small, Align.Left);
+            Text(new Rect(x + pad, y, listWidth, line * StatsLine), TrackerText("tracker.created", "Created"), small, Align.Left);
             y += line * StatsLine;
             foreach (var entry in seen.Created) { Row(x + pad, y, listWidth, row, entry.Id, entry.Cost.ToString(), entry.Name, entry.Count, entry.Legendary); Hover(entry.Id, new Rect(x + pad, y, listWidth, row)); y += row; }
         }
@@ -633,7 +666,20 @@ internal static class NativeMatchTracker
     }
 
     // A tracker's last line: "4 cards in hand  ·  25 in deck".
-    private static string Counts(int hand, int deck) => hand + (hand == 1 ? " card in hand" : " cards in hand") + "  ·  " + deck + " in deck";
+    private static string RemainingText(int count) => TrackerChinese
+        ? TrackerText("tracker.remaining", "{0} cards", count)
+        : count + (count == 1 ? " card" : " cards");
+    private static string UnseenText(int count) => TrackerChinese
+        ? TrackerText("tracker.left-unseen", "{0} cards left unseen", count)
+        : count + (count == 1 ? " card" : " cards") + " left unseen";
+    private static string WinRatesLine(DeckStats stats, KeyCode key) => TrackerChinese
+        ? stats.TrackedGames == 0 ? TrackerText("tracker.win-rates-start", "Win rates start with your next game")
+            : TrackerText("tracker.win-rates-over", "Win rates over {0} games ({1} hides them)", stats.TrackedGames, key)
+        : stats.TrackedGames == 0 ? "Win rates start with your next game"
+            : "Win rates over " + stats.TrackedGames + (stats.TrackedGames == 1 ? " game" : " games") + " (" + key + " hides them)";
+    private static string Counts(int hand, int deck) => TrackerChinese
+        ? TrackerText("tracker.counts", "{0} cards in hand  ·  {1} in deck", hand, deck)
+        : hand + (hand == 1 ? " card in hand" : " cards in hand") + "  ·  " + deck + " in deck";
 
     // The tile under the mouse in this frame's panels, shown full size beside its panel (NativeTrackerPreview).
     private static string hoveredId;
@@ -688,12 +734,13 @@ internal static class NativeMatchTracker
             var stat = stats.For(card.GetEntity()?.GetCardId());
             var area = new Rect(rect.center.x - line * 3.3f, rect.yMax + line * .3f, line * 6.6f, line * 2.1f);
             GUI.DrawTexture(area, panel);
-            string kept = stat == null || stat.OfferedGames == 0 ? "Kept: never offered" : "Kept " + stat.KeptGames + " of " + stat.OfferedGames;
+            string kept = stat == null || stat.OfferedGames == 0 ? TrackerText("tracker.kept-never", "Kept: never offered")
+                : TrackerText("tracker.kept-of", "Kept {0} of {1}", stat.KeptGames, stat.OfferedGames);
             Text(new Rect(area.x, area.y + line * .1f, area.width, line), kept, small, Align.Center);
             int wins = stat?.OpeningWins ?? 0, games = stat?.OpeningGames ?? 0;
             float[] shade = DeckStatsText.Shade(wins, games);
             number.normal.textColor = new Color(shade[0], shade[1], shade[2]);
-            Text(new Rect(area.x, area.y + line, area.width, line), "Mulligan win rate " + DeckStatsText.Rate(wins, games), number, Align.Center);
+            Text(new Rect(area.x, area.y + line, area.width, line), TrackerText("tracker.mulligan-win-rate", "Mulligan win rate {0}", DeckStatsText.Rate(wins, games)), number, Align.Center);
             number.normal.textColor = Color.white;
         }
     }
@@ -704,8 +751,9 @@ internal static class NativeMatchTracker
     {
         if (attack < 0 || hero.width <= 0) return;
         var color = attack > 0 ? new Color(1f, .62f, .55f) : new Color(.85f, .86f, .9f);
-        if (opposing) NativeCardChips.Badge("Attack " + attack, color, hero.center.x, hero.yMax, NativeCardChips.Anchor.Centre);
-        else NativeCardChips.Badge("Attack " + attack, color, hero.xMin - Screen.height * TextShare * .4f, hero.center.y, NativeCardChips.Anchor.Right);
+        string label = TrackerText("tracker.attack", "Attack {0}", attack);
+        if (opposing) NativeCardChips.Badge(label, color, hero.center.x, hero.yMax, NativeCardChips.Anchor.Centre);
+        else NativeCardChips.Badge(label, color, hero.xMin - Screen.height * TextShare * .4f, hero.center.y, NativeCardChips.Anchor.Right);
     }
 
     // A card tile for another screen (NativeStatsScreen): the tracker's row at that height, with text sized to match.

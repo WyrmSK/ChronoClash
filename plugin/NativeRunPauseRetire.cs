@@ -26,8 +26,9 @@ internal static class NativeRunPauseRetire
         harmony.Patch(AccessTools.Method(typeof(GameMenu), "GetButtons"), postfix: new HarmonyMethod(typeof(NativeRunPauseRetire), nameof(ListRow)));
     }
 
-    private static bool Spanish => (LocalNativeText.ClientLocale() ?? "").StartsWith("es", StringComparison.OrdinalIgnoreCase);
-    internal static string Label(bool spanish) => spanish ? "Retirar la run" : "Retire run";
+    private static string Locale => LocalNativeText.ClientLocale();
+    internal static string Label(bool spanish) => Label(spanish ? "esES" : "enUS");
+    internal static string Label(string locale) => PluginText.Pick(locale, "run.retire.button", "Retire run", "Retirar la run");
 
     // Where the row shows: a run is on and its map or its run screen is up (never in a fight: the menu has Concede there).
     private static bool Shown()
@@ -43,7 +44,7 @@ internal static class NativeRunPauseRetire
         try
         {
             row = null;
-            row = __instance.CreateMenuButton(RowName, Label(Spanish), _ => Pressed(__instance));
+            row = __instance.CreateMenuButton(RowName, Label(Locale), _ => Pressed(__instance));
             Material red = RedMaterial?.GetValue(__instance) as Material;
             if (MakeRed != null && red != null) MakeRed.Invoke(__instance, new object[] { row, red });
             row.gameObject.SetActive(false);
@@ -58,7 +59,7 @@ internal static class NativeRunPauseRetire
             if (row == null || __result == null || !row.transform.IsChildOf(__instance.transform.root)) return;
             __result.Remove(row);
             if (!Shown()) { row.gameObject.SetActive(false); return; }
-            row.SetText(Label(Spanish));
+            row.SetText(Label(Locale));
             __result.Insert(0, row);
         }
         catch (Exception error) { log?.LogWarning("RUN_RETIRE_MENU menu: " + error.Message); }
@@ -70,14 +71,14 @@ internal static class NativeRunPauseRetire
         {
             var bar = BnetBar.Get();
             if (bar != null) bar.HideGameMenu(); else menu.GameMenuHide();
-            bool es = Spanish;
+            string locale = Locale;
             DialogManager.Get()?.ShowPopup(new AlertPopup.PopupInfo {
-                m_headerText = es ? "¿Retirar la run?" : "Retire the run?",
-                m_text = es ? "La run termina ahora y se cobra lo ganado hasta acá. No se puede deshacer."
-                    : "The run ends now and pays what it has earned so far. This cannot be undone.",
+                m_headerText = PluginText.Pick(locale, "run.retire.confirm.header", "Retire the run?", "¿Retirar la run?"),
+                m_text = PluginText.Pick(locale, "run.retire.confirm.body", "The run ends now and pays what it has earned so far. This cannot be undone.",
+                    "La run termina ahora y se cobra lo ganado hasta acá. No se puede deshacer."),
                 m_showAlertIcon = true,
                 m_responseDisplay = AlertPopup.ResponseDisplay.CONFIRM_CANCEL,
-                m_confirmText = Label(es),
+                m_confirmText = Label(locale),
                 m_keyboardEscIsCancel = true,
                 m_responseCallback = (response, data) => { if (response == AlertPopup.Response.CONFIRM) Retire(); },
             });

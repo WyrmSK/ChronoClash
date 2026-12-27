@@ -79,8 +79,25 @@ internal static class NativeLanguageOption
 
     internal static void Sync()
     {
-        try { if (button != null && settings != null) button.SetText(GameLanguage.Label(Running, Next())); }
+        try
+        {
+            if (button == null || settings == null) return;
+            string running = Running, next = Next();
+            button.SetText(PluginText.IsChinese(running) ? LabelText(running, next) : GameLanguage.Label(running, next));
+        }
         catch (Exception error) { log?.LogWarning("GAME_LANGUAGE_OPTION sync: " + error.Message); }
+    }
+
+    private static string LabelText(string running, string next) => PluginText.Get(running, "option.plank.language", "Language: {0}",
+        GameLanguage.Name(next) + (next == running ? "" : PluginText.Get(running, "option.language.restart", " (restart)")));
+
+    private static string OnlyBodyText(string locale, IList<string> installed)
+    {
+        string has = installed == null || installed.Count == 0
+            ? PluginText.Get(locale, "option.language.only.none", "no language files SoloStone can check")
+            : PluginText.Get(locale, "option.language.only.one", "{0} only", GameLanguage.Name(installed[0]));
+        return PluginText.Get(locale, "option.language.only.body", "This copy of the game has {0}. {1}", has,
+            PluginText.Get(locale, "option.language.only.help", "To add a language, choose it as Hearthstone's text language in Battle.net and let it download, then uninstall SoloStone and install it again (your saves stay). Options then offers every language the new copy has."));
     }
 
     private static void Press()
@@ -92,17 +109,21 @@ internal static class NativeLanguageOption
             var info = new AlertPopup.PopupInfo {
                 m_id = GameLanguage.PopupId, m_headerText = GameLanguage.Header, m_showAlertIcon = false, m_keyboardEscIsCancel = true
             };
+            bool zh = PluginText.IsChinese(running);
+            if (zh) info.m_headerText = PluginText.Get(running, "option.language.header", GameLanguage.Header);
             if (offer == null)
             {
-                info.m_text = GameLanguage.OnlyBody(installed);
+                info.m_text = zh ? OnlyBodyText(running, installed) : GameLanguage.OnlyBody(installed);
                 info.m_responseDisplay = AlertPopup.ResponseDisplay.OK;
                 info.m_okText = GameStrings.Get("GLOBAL_OKAY");
             }
             else
             {
-                info.m_text = GameLanguage.SwitchBody(running, offer);
+                info.m_text = zh ? PluginText.Get(running, "option.language.switch", "Play in {0}? It applies the next time you start SoloStone; {1} stays until then. SoloStone's own menus may still contain untranslated English.", GameLanguage.Name(offer), GameLanguage.Name(running))
+                    : GameLanguage.SwitchBody(running, offer);
                 info.m_responseDisplay = AlertPopup.ResponseDisplay.CONFIRM_CANCEL;
-                info.m_confirmText = GameLanguage.SwitchLabel; info.m_cancelText = NativeStrings.Get("GLOBAL_CANCEL", GameLanguage.CancelLabel).ToUpperInvariant();
+                info.m_confirmText = zh ? PluginText.Get(running, "option.language.switch.confirm", "SWITCH") : GameLanguage.SwitchLabel;
+                info.m_cancelText = NativeStrings.Get("GLOBAL_CANCEL", GameLanguage.CancelLabel).ToUpperInvariant();
                 info.m_responseCallback = (response, data) => { if (response == AlertPopup.Response.CONFIRM) Choose(offer); };
             }
             DialogManager.Get()?.ShowUniquePopup(info);

@@ -12,6 +12,16 @@ internal static class RunPlaceScreen
 
     internal static string Title(string place, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (place)
+            {
+                case "market": return PluginText.Get(locale, "run.place.title.market", "Black market");
+                case "library": return PluginText.Get(locale, "run.place.title.library", "Forbidden library");
+                case "tavern": return PluginText.Get(locale, "run.place.title.tavern", "Tavern");
+                default: return PluginText.Get(locale, "run.place.title.sanctuary", "Sanctuary");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (place)
         {
@@ -24,6 +34,16 @@ internal static class RunPlaceScreen
 
     internal static string LeaveLabel(string place, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (place)
+            {
+                case "market": return PluginText.Get(locale, "run.place.leave.market", "Leave the market");
+                case "library": return PluginText.Get(locale, "run.place.leave.library", "Leave the library");
+                case "tavern": return PluginText.Get(locale, "run.place.leave.tavern", "Leave the tavern");
+                default: return PluginText.Get(locale, "run.place.leave.sanctuary", "Leave the sanctuary");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (place)
         {
@@ -37,6 +57,23 @@ internal static class RunPlaceScreen
     // A place's tab; null for any other tab.
     internal static string TabLabel(string tab, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "MarketCurse": return PluginText.Get(locale, "run.place.tab.market-curse", "Curses");
+                case "MarketBlood": return PluginText.Get(locale, "run.place.tab.market-blood", "Blood");
+                case "MarketPact": return PluginText.Get(locale, "run.place.tab.market-pact", "Pacts");
+                case "Library": return PluginText.Get(locale, "run.place.tab.library", "Shelves");
+                case "Gamble": return PluginText.Get(locale, "run.place.tab.gamble", "Bets");
+                case "Trade": return PluginText.Get(locale, "run.place.tab.trade", "Trades");
+                case "Stranger": return PluginText.Get(locale, "run.place.tab.stranger", "Stranger");
+                case "Blessing": return PluginText.Get(locale, "run.place.tab.blessing", "Blessing");
+                case "Transfer": return PluginText.Get(locale, "run.place.tab.transfer", "Transfer");
+                case "Purify": return PluginText.Get(locale, "run.place.tab.purify", "Purify");
+                default: return null;
+            }
+        }
         bool es = IsSpanish(locale);
         switch (tab)
         {
@@ -59,6 +96,16 @@ internal static class RunPlaceScreen
     // A black market price: "1 maldición", "6 de vida máx.", "1 pacto". Null for the wallet's currencies.
     internal static string Amount(int amount, string currency, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (currency)
+            {
+                case "curse": return PluginText.Get(locale, "run.place.amount.curse", "{0} curses", N(amount));
+                case "health": return PluginText.Get(locale, "run.place.amount.health", "{0} max Health", N(amount));
+                case "pact": return PluginText.Get(locale, "run.place.amount.pact", "{0} pacts", N(amount));
+                default: return null;
+            }
+        }
         bool es = IsSpanish(locale);
         switch (currency)
         {
@@ -72,6 +119,15 @@ internal static class RunPlaceScreen
     // The plate beside the gold on a black market tab: what is left to pay with.
     internal static string Counter(string currency, int balance, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (currency)
+            {
+                case "curse": return PluginText.Get(locale, "run.place.counter.curse", "Room for {0}", Amount(balance, currency, locale));
+                case "health": return PluginText.Get(locale, "run.place.counter.health", "You can give {0}", Amount(balance, currency, locale));
+                default: return PluginText.Get(locale, "run.place.counter.default", "{0} left", Amount(balance, currency, locale));
+            }
+        }
         bool es = IsSpanish(locale);
         switch (currency)
         {
@@ -84,6 +140,23 @@ internal static class RunPlaceScreen
     // The one line under the cards: what the tab on screen asks. fights: the sanctuary's blessing's length.
     internal static string Subtitle(string tab, string locale, int fights = 3)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "MarketCurse": return PluginText.Get(locale, "run.place.subtitle.market-curse", "Pay in curses: cards that join your deck and hurt you from your hand.");
+                case "MarketBlood": return PluginText.Get(locale, "run.place.subtitle.market-blood", "Pay in max Health, for the rest of the run.");
+                case "MarketPact": return PluginText.Get(locale, "run.place.subtitle.market-pact", "Pay in pacts: every boss starts with 1 more mana crystal.");
+                case "Library": return PluginText.Get(locale, "run.place.subtitle.library", "Cards of other classes, common to legendary, for gold.");
+                case "Gamble": return PluginText.Get(locale, "run.place.subtitle.gamble", "Bet gold: double, nothing or a rare or better card for your deck.");
+                case "Trade": return PluginText.Get(locale, "run.place.subtitle.trade", "Trade a deck card for one of its cost and a higher rarity.");
+                case "Stranger": return PluginText.Get(locale, "run.place.subtitle.stranger", "A stranger offers max Health for gold.");
+                case "Blessing": return PluginText.Get(locale, "run.place.subtitle.blessing", "Free: choose one for your next {0} won fights.", fights);
+                case "Transfer": return PluginText.Get(locale, "run.place.subtitle.transfer", "Sacrifice a card: its affix moves to the card shown.");
+                case "Purify": return PluginText.Get(locale, "run.place.subtitle.purify", "Choose a curse to take out of your deck.");
+                default: return "";
+            }
+        }
         bool es = IsSpanish(locale);
         switch (tab)
         {
@@ -103,6 +176,15 @@ internal static class RunPlaceScreen
 
     internal static string BlessingLabel(string blessing, int health, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (blessing)
+            {
+                case "health": return PluginText.Get(locale, "run.place.blessing.health", "+{0} Health at the start of each fight", health);
+                case "mana": return PluginText.Get(locale, "run.place.blessing.mana", "The Coin in your opening hand (1 extra mana)");
+                default: return PluginText.Get(locale, "run.place.blessing.divine-shield", "Divine Shield on your first minion");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (blessing)
         {
@@ -115,6 +197,16 @@ internal static class RunPlaceScreen
     // What paying costs the run, after the question (a black market price says what it does; gold, what is left).
     private static string Consequence(int price, string currency, int balance, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (currency)
+            {
+                case "curse": return PluginText.Get(locale, "run.place.consequence.curse", "{0} join your deck.", Amount(price, currency, locale));
+                case "health": return PluginText.Get(locale, "run.place.consequence.health", "Your max Health drops by {0} for the run.", N(price));
+                case "pact": return PluginText.Get(locale, "run.place.consequence.pact", "Every boss starts with {0} more mana.", N(price));
+                default: return PluginText.Get(locale, "run.place.consequence.default", "{0} left.", RunShopScreen.Gold(balance - price, locale));
+            }
+        }
         bool es = IsSpanish(locale);
         switch (currency)
         {
@@ -132,6 +224,21 @@ internal static class RunPlaceScreen
     internal static string ConfirmText(string choice, string what, string affix, string other, int price, string currency, int balance, int amount,
         string blessing, int fights, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            string chineseCost = Cost(price, currency, locale), chineseThen = "\n" + Consequence(price, currency, balance, locale);
+            switch (choice)
+            {
+                case "affix": return PluginText.Get(locale, "run.place.confirm.affix", "Give {0} to {1} for {2}?", affix, what, chineseCost) + chineseThen;
+                case "health": return PluginText.Get(locale, "run.place.confirm.health", "+{0} max Health for {1}?", amount, chineseCost) + chineseThen;
+                case "gamble": return PluginText.Get(locale, "run.place.confirm.gamble", "Bet {0}?", chineseCost) + chineseThen;
+                case "trade": return PluginText.Get(locale, "run.place.confirm.trade", "Trade {0} for {1} for {2}?", other, what, chineseCost) + chineseThen;
+                case "blessing": return PluginText.Get(locale, "run.place.confirm.blessing", "Take the blessing: {0}, for {1} won fights?", blessing, fights) + chineseThen;
+                case "transfer": return PluginText.Get(locale, "run.place.confirm.transfer", "Sacrifice {0} and move {1} to {2} for {3}?", other, affix, what, chineseCost) + chineseThen;
+                case "purify": return PluginText.Get(locale, "run.place.confirm.purify", "Purify {0} for {1}?", what, chineseCost) + chineseThen;
+                default: return PluginText.Get(locale, "run.place.confirm.take", "Take {0} for {1}?", what, chineseCost) + chineseThen;
+            }
+        }
         bool es = IsSpanish(locale);
         string cost = Cost(price, currency, locale), then = "\n" + Consequence(price, currency, balance, locale);
         switch (choice)
@@ -151,6 +258,16 @@ internal static class RunPlaceScreen
     // The popup when the price cannot be paid.
     internal static string ShortText(int price, int balance, string currency, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (currency)
+            {
+                case "curse": return PluginText.Get(locale, "run.place.short.curse", "You carry as many curses as the market allows. Purify one at a sanctuary.");
+                case "health": return PluginText.Get(locale, "run.place.short.health", "Your max Health cannot drop that far: you can give {0}.", N(balance));
+                case "pact": return PluginText.Get(locale, "run.place.short.pact", "You have made as many pacts as the market allows.");
+                default: return RunShopScreen.ShortText(price, balance, locale);
+            }
+        }
         bool es = IsSpanish(locale);
         switch (currency)
         {
@@ -164,6 +281,19 @@ internal static class RunPlaceScreen
     // The popup's confirm button.
     internal static string BuyLabel(string tab, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "MarketCurse": case "MarketBlood": case "MarketPact": return PluginText.Get(locale, "run.place.buy.deal", "Deal");
+                case "Gamble": return PluginText.Get(locale, "run.place.buy.gamble", "Bet");
+                case "Trade": return PluginText.Get(locale, "run.place.buy.trade", "Trade");
+                case "Blessing": return PluginText.Get(locale, "run.place.buy.blessing", "Take");
+                case "Transfer": return PluginText.Get(locale, "run.place.buy.transfer", "Transfer");
+                case "Purify": return PluginText.Get(locale, "run.place.buy.purify", "Purify");
+                default: return PluginText.Get(locale, "run.place.buy.default", "Buy");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (tab)
         {

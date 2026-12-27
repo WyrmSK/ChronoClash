@@ -240,9 +240,14 @@ internal static class RunArchetypePlates
         { "trigger", new[] { "Disparadores", "Triggers" } }, { "location", new[] { "Lugares", "Locations" } },
     };
 
-    // A remix tag's name in the client's language (Spanish when the locale starts with "es"); null for a tag not listed.
-    internal static string Label(string tag, string locale) =>
-        tag != null && TagLabels.TryGetValue(tag, out string[] names) ? names[locale != null && locale.StartsWith("es", StringComparison.Ordinal) ? 0 : 1] : null;
+    // A remix tag's name in the client's language (Spanish when the locale starts with "es", zhCN from PluginText);
+    // null for a tag not listed.
+    internal static string Label(string tag, string locale)
+    {
+        if (tag == null || !TagLabels.TryGetValue(tag, out string[] names)) return null;
+        if (PluginText.IsChinese(locale)) return PluginText.Get(locale, "archetype." + tag, names[1]);
+        return names[locale != null && locale.StartsWith("es", StringComparison.Ordinal) ? 0 : 1];
+    }
 
     // The plate a card shows: its key (the colour) and label. leaning: the card's remix tags that lean the offers toward it, the
     // one that leans it most first (RunDeckProfile.LeaningTags, the weighting's own sum); count: deck cards of a tag

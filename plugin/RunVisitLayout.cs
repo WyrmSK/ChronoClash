@@ -348,10 +348,17 @@ internal static class RunVisitTexts
     private static bool Es(string locale) => locale != null && locale.StartsWith("es", StringComparison.Ordinal);
 
     // The run's info, top left: «Ronda 3 de 8» and «Vida máx. 35 · Mazo 22».
-    internal static string Round(int round, int rounds, string locale) =>
-        rounds > 0 ? (Es(locale) ? "Ronda " + round + " de " + rounds : "Round " + round + " of " + rounds) : (Es(locale) ? "Ronda " + round : "Round " + round);
-    internal static string RunLine(int maxHealth, int deck, string locale) =>
-        (Es(locale) ? "Vida máx. " : "Max Health ") + maxHealth + " · " + (Es(locale) ? "Mazo " : "Deck ") + deck;
+    internal static string Round(int round, int rounds, string locale)
+    {
+        if (PluginText.IsChinese(locale))
+            return rounds > 0
+                ? PluginText.Get(locale, "run.visit.round.of", "Round {0} of {1}", round, rounds)
+                : PluginText.Get(locale, "run.visit.round", "Round {0}", round);
+        return rounds > 0 ? (Es(locale) ? "Ronda " + round + " de " + rounds : "Round " + round + " of " + rounds) : (Es(locale) ? "Ronda " + round : "Round " + round);
+    }
+    internal static string RunLine(int maxHealth, int deck, string locale) => PluginText.IsChinese(locale)
+        ? PluginText.Get(locale, "run.visit.run-line", "Max Health {0} · Deck {1}", maxHealth, deck)
+        : (Es(locale) ? "Vida máx. " : "Max Health ") + maxHealth + " · " + (Es(locale) ? "Mazo " : "Deck ") + deck;
 
     // A counter's number.
     internal static string Count(int amount) => Math.Max(0, amount).ToString(CultureInfo.InvariantCulture);
@@ -361,28 +368,40 @@ internal static class RunVisitTexts
     // A price plate: «15» when it can be paid, «45 · faltan 8» when not, «+5» for what a disenchant pays.
     internal static string Price(int price, int balance, bool earn, string locale) =>
         earn ? "+" + price : price <= balance ? price.ToString(CultureInfo.InvariantCulture)
-        : price + (Es(locale) ? " · faltan " : " · short ") + (price - balance);
+        : PluginText.IsChinese(locale) ? PluginText.Get(locale, "run.visit.price.short", "{0} · short {1}", price, price - balance)
+            : price + (Es(locale) ? " · faltan " : " · short ") + (price - balance);
 
     // A marker with how many offers it has left: the client draws the number on the plate («Cartas  5»).
     internal static string Marker(string label, int left) => left > 0 ? label + "  " + left : label;
 
-    internal static string Reroll(bool used, string locale) => Es(locale) ? "Volver a tirar · " + (used ? "usado" : "gratis") : "Reroll · " + (used ? "used" : "free");
+    internal static string Reroll(bool used, string locale) => PluginText.Pick(locale, used ? "run.shop.counter.reroll.used" : "run.shop.counter.reroll.free",
+        "Reroll · " + (used ? "used" : "free"), "Volver a tirar · " + (used ? "usado" : "gratis"));
 
-    internal static string Leave(string locale) => Es(locale) ? "Salir" : "Leave";
-    internal static string Continue(string locale) => Es(locale) ? "Continuar" : "Continue";
-    internal static string Received(string locale) => Es(locale) ? "Recibiste" : "You received";
-    internal static string Sold(string locale) => Es(locale) ? "COMPRADA" : "SOLD";
-    internal static string TapToBuy(string locale) => Es(locale) ? "Tocá para comprar." : "Tap to buy.";
-    internal static string TapToChoose(string locale) => Es(locale) ? "Tocá para elegir." : "Tap to choose.";
-    internal static string TapToCraft(string locale) => Es(locale) ? "Tocá para fabricar." : "Tap to craft.";
-    internal static string Short(int missing, string currency, string locale) =>
-        Es(locale) ? "Te faltan " + RunShopScreen.Amount(missing, currency, locale) + "." : "You are " + RunShopScreen.Amount(missing, currency, locale) + " short.";
+    internal static string Leave(string locale) => PluginText.Pick(locale, "run.visit.leave", "Leave", "Salir");
+    internal static string Continue(string locale) => PluginText.Pick(locale, "run.visit.continue", "Continue", "Continuar");
+    internal static string Received(string locale) => PluginText.Pick(locale, "run.visit.received", "You received", "Recibiste");
+    internal static string Sold(string locale) => PluginText.Pick(locale, "run.visit.sold", "SOLD", "COMPRADA");
+    internal static string TapToBuy(string locale) => PluginText.Pick(locale, "run.visit.tap.buy", "Tap to buy.", "Tocá para comprar.");
+    internal static string TapToChoose(string locale) => PluginText.Pick(locale, "run.visit.tap.choose", "Tap to choose.", "Tocá para elegir.");
+    internal static string TapToCraft(string locale) => PluginText.Pick(locale, "run.visit.tap.craft", "Tap to craft.", "Tocá para fabricar.");
+    internal static string Short(int missing, string currency, string locale) => PluginText.IsChinese(locale)
+        ? PluginText.Get(locale, "run.visit.short", "You are {0} short.", RunShopScreen.Amount(missing, currency, locale))
+        : Es(locale) ? "Te faltan " + RunShopScreen.Amount(missing, currency, locale) + "." : "You are " + RunShopScreen.Amount(missing, currency, locale) + " short.";
 
     // The deck list's heading in the lab and in the affixes' second step.
-    internal static string DeckHeading(int cards, string locale) => (Es(locale) ? "Tu mazo · " : "Your deck · ") + cards;
-    internal static string WhichCard(string affix, string locale) => Es(locale) ? "¿Qué carta recibe " + affix + "?" : "Which card takes " + affix + "?";
+    internal static string DeckHeading(int cards, string locale) => PluginText.Pick(locale, "run.visit.deck-heading", "Your deck · {0}", "Tu mazo · {0}", cards);
+    internal static string WhichCard(string affix, string locale) => PluginText.Pick(locale, "run.visit.which-card", "Which card takes {0}?", "¿Qué carta recibe {0}?", affix);
     internal static string PickFromDeck(string tab, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "Disenchant": return PluginText.Get(locale, "run.visit.pick.disenchant", "Tap a card of your deck to see the gold it gives.");
+                case "Duplicate": return PluginText.Get(locale, "run.visit.pick.duplicate", "Tap a card of your deck to see its copy and its price.");
+                default: return PluginText.Get(locale, "run.visit.pick.default", "Tap a card of your deck that can take it.");
+            }
+        }
         bool es = Es(locale);
         switch (tab)
         {
@@ -391,15 +410,21 @@ internal static class RunVisitTexts
             default: return es ? "Tocá una carta de tu mazo que pueda llevarlo." : "Tap a card of your deck that can take it.";
         }
     }
-    internal static string DisenchantPays(int gold, string locale) => Es(locale) ? "Te da +" + gold + " de oro." : "Gives +" + gold + " gold.";
+    internal static string DisenchantPays(int gold, string locale) => PluginText.IsChinese(locale)
+        ? PluginText.Get(locale, "run.visit.disenchant-pays", "Gives +{0} gold.", gold)
+        : Es(locale) ? "Te da +" + gold + " de oro." : "Gives +" + gold + " gold.";
     internal static string DisenchantNote(string locale) => Es(locale)
         ? "Las cartas grises no se pueden desencantar: los tesoros, y ninguna si el mazo quedaría por debajo del mínimo."
-        : "Grey cards cannot be disenchanted: treasures, and none when the deck would drop below its minimum.";
-    internal static string DuplicateNote(int price, string locale) => Es(locale)
-        ? "La copia lleva sus mejoras. Precio: " + RunShopScreen.Gold(price, locale) + "." : "The copy keeps its upgrades. Price: " + RunShopScreen.Gold(price, locale) + ".";
-    internal static string DisenchantButton(int gold, string locale) => (Es(locale) ? "Desencantar · +" : "Disenchant · +") + gold;
-    internal static string DuplicateButton(int price, string locale) => (Es(locale) ? "Duplicar · " : "Duplicate · ") + price;
-    internal static string BuyButton(int price, string locale) => (Es(locale) ? "Comprar · " : "Buy · ") + price;
-    internal static string Crafted(string locale) => Es(locale) ? "YA FABRICASTE EN ESTA VISITA" : "ALREADY CRAFTED THIS VISIT";
-    internal static string Locked(string locale) => Es(locale) ? "bloqueado" : "locked";
+        : PluginText.Get(locale, "run.visit.disenchant-note", "Grey cards cannot be disenchanted: treasures, and none when the deck would drop below its minimum.");
+    internal static string DuplicateNote(int price, string locale) => PluginText.IsChinese(locale)
+        ? PluginText.Get(locale, "run.visit.duplicate-note", "The copy keeps its upgrades. Price: {0}.", RunShopScreen.Gold(price, locale))
+        : Es(locale) ? "La copia lleva sus mejoras. Precio: " + RunShopScreen.Gold(price, locale) + "." : "The copy keeps its upgrades. Price: " + RunShopScreen.Gold(price, locale) + ".";
+    internal static string DisenchantButton(int gold, string locale) => Es(locale)
+        ? "Desencantar · +" + gold : PluginText.Get(locale, "run.visit.disenchant-button", "Disenchant · +{0}", gold);
+    internal static string DuplicateButton(int price, string locale) => Es(locale)
+        ? "Duplicar · " + price : PluginText.Get(locale, "run.visit.duplicate-button", "Duplicate · {0}", price);
+    internal static string BuyButton(int price, string locale) => Es(locale)
+        ? "Comprar · " + price : PluginText.Get(locale, "run.visit.buy-button", "Buy · {0}", price);
+    internal static string Crafted(string locale) => PluginText.Pick(locale, "run.visit.crafted", "ALREADY CRAFTED THIS VISIT", "YA FABRICASTE EN ESTA VISITA");
+    internal static string Locked(string locale) => PluginText.Pick(locale, "run.visit.locked", "locked", "bloqueado");
 }

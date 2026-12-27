@@ -14,6 +14,16 @@ internal static class RunLabScreen
     // The rarity as a button names it: "Común", "Legendaria" / "Common", "Legendary".
     internal static string RarityName(string rarity, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (rarity)
+            {
+                case "RARE": return PluginText.Get(locale, "run.lab.rarity.rare", "Rare");
+                case "EPIC": return PluginText.Get(locale, "run.lab.rarity.epic", "Epic");
+                case "LEGENDARY": return PluginText.Get(locale, "run.lab.rarity.legendary", "Legendary");
+                default: return PluginText.Get(locale, "run.lab.rarity.common", "Common");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (rarity)
         {
@@ -31,6 +41,13 @@ internal static class RunLabScreen
     // "Épica · 20" / "Legendaria · faltan 15"; "Epic · 20" / "Legendary · 15 short".
     internal static string RarityLabel(string rarity, int price, int gold, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            string chineseName = RarityName(rarity, locale);
+            return gold >= price
+                ? PluginText.Get(locale, "run.lab.rarity-label", "{0} · {1}", chineseName, price)
+                : PluginText.Get(locale, "run.lab.rarity-label.short", "{0} · {1} short", chineseName, price - gold);
+        }
         bool es = IsSpanish(locale);
         string name = RarityName(rarity, locale);
         if (gold >= price) return name + " · " + price.ToString(CultureInfo.InvariantCulture);
@@ -43,6 +60,17 @@ internal static class RunLabScreen
     // "minimum", "empty") or null.
     internal static string TabLabel(string tab, int left, string blocked, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            string chineseName = RunShopScreen.TabLabel(tab, locale);
+            switch (blocked)
+            {
+                case "done": return PluginText.Get(locale, "run.lab.tab.done", "{0}: done", chineseName);
+                case "minimum": return PluginText.Get(locale, "run.lab.tab.minimum", "{0}: deck at minimum", chineseName);
+                case "empty": return PluginText.Get(locale, "run.lab.tab.empty", "{0}: no cards", chineseName);
+            }
+            return left > 0 ? PluginText.Get(locale, "run.lab.tab.count", "{0} ({1})", chineseName, left) : chineseName;
+        }
         bool es = IsSpanish(locale);
         string name = RunShopScreen.TabLabel(tab, locale);
         switch (blocked)
@@ -75,6 +103,15 @@ internal static class RunLabScreen
     // What the tab asks, short: "Choose a rarity to craft" (the mock-up's line), "Choose a card to disenchant", "... to duplicate".
     internal static string Subtitle(string tab, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "Disenchant": return PluginText.Get(locale, "run.lab.subtitle.disenchant", "Choose a card to disenchant");
+                case "Duplicate": return PluginText.Get(locale, "run.lab.subtitle.duplicate", "Choose a card to duplicate");
+                default: return PluginText.Get(locale, "run.lab.subtitle.craft", "Choose a rarity to craft");
+            }
+        }
         bool es = IsSpanish(locale);
         switch (tab)
         {
@@ -88,12 +125,24 @@ internal static class RunLabScreen
     internal static string Header(string tab, string locale) => Title(locale) + Dash + Subtitle(tab, locale);
 
     // The play mat's header on the lab: the screen's title (remix 8.12; the gold is its counter, what the tab asks the hint).
-    internal static string Title(string locale) => IsSpanish(locale) ? "Laboratorio" : "Lab";
+    internal static string Title(string locale) => PluginText.Pick(locale, "run.lab.title", "Lab", "Laboratorio");
 
     // The hint line under the rows: what the tab asks. gold: the run's; rarity: the craft page's (null when unknown);
     // price: its craft price.
     internal static string Hint(string tab, int gold, string rarity, int price, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            switch (tab)
+            {
+                case "Disenchant": return PluginText.Get(locale, "run.lab.hint.disenchant", "Choose a card of your deck to disenchant: it pays gold.");
+                case "Duplicate": return PluginText.Get(locale, "run.lab.hint.duplicate", "Choose a card to duplicate: the copy keeps its upgrades.");
+            }
+            if (rarity == null) return PluginText.Get(locale, "run.lab.hint.any", "Choose 1 of 3 cards.");
+            string chineseCost = RunShopScreen.Gold(price, locale)
+                + (gold < price ? PluginText.Get(locale, "run.lab.hint.short", " ({0} short)", price - gold) : "");
+            return PluginText.Get(locale, "run.lab.hint.card", "Choose 1 {1} card: {0}.", chineseCost, RarityName(rarity, locale));
+        }
         bool es = IsSpanish(locale);
         switch (tab)
         {

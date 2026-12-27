@@ -62,11 +62,16 @@ internal static class RunRemixScreen
     internal static int NextAscension(int current, int unlocked) => unlocked <= 0 || current >= unlocked || current < 0 ? 0 : current + 1;
 
     internal static string AscensionLabel(int level, string locale) =>
-        (IsSpanish(locale) ? "Ascensión " : "Ascension ") + Math.Max(0, level);
+        PluginText.IsChinese(locale) ? PluginText.Get(locale, "run.remix.ascension.label", "Ascension {0}", Math.Max(0, level))
+        : (IsSpanish(locale) ? "Ascensión " : "Ascension ") + Math.Max(0, level);
 
     // What the button says when no higher level is unlocked yet.
     internal static string AscensionLockedHint(int unlocked, int max, string locale)
     {
+        if (PluginText.IsChinese(locale))
+            return unlocked >= max
+                ? PluginText.Get(locale, "run.remix.ascension.all-unlocked", "Every Ascension level is unlocked.")
+                : PluginText.Get(locale, "run.remix.ascension.unlock", "Win a run at Ascension {0} to unlock Ascension {1}.", unlocked, unlocked + 1);
         if (unlocked >= max)
             return IsSpanish(locale) ? "Todos los niveles de Ascensión están desbloqueados." : "Every Ascension level is unlocked.";
         return IsSpanish(locale)
@@ -117,6 +122,12 @@ internal static class RunRemixScreen
     // The tier's name in front of an affix line, in the line's language.
     internal static string TierLabel(string tier, string locale)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            if (tier == Mythic) return PluginText.Get(locale, "run.remix.tier.mythic", "Mythic");
+            if (tier == Legendary) return PluginText.Get(locale, "run.remix.tier.legendary", "Legendary");
+            return null;
+        }
         bool es = IsSpanish(locale);
         if (tier == Mythic) return es ? "Mítico" : "Mythic";
         if (tier == Legendary) return es ? "Legendario" : "Legendary";
@@ -130,6 +141,29 @@ internal static class RunRemixScreen
     // starting draft); 0 for none.
     internal static string OfferHeader(string kind, string giftTier, string locale, int pick = 0, int of = 0)
     {
+        if (PluginText.IsChinese(locale))
+        {
+            string chineseCount = pick > 0 && of > 1 && pick <= of
+                ? PluginText.Get(locale, "run.remix.offer.count", " ({0} of {1})", pick, of) : "";
+            switch (kind)
+            {
+                case "HeroPower": return PluginText.Get(locale, "run.remix.offer.hero-power", "Choose your Hero Power");
+                case "Training": return PluginText.Get(locale, "run.remix.offer.training", "Choose a special Hero Power");
+                case "Challenge": return PluginText.Get(locale, "run.remix.offer.challenge", "Choose a Challenge");
+                case "Anomaly": return PluginText.Get(locale, "run.remix.offer.anomaly", "Choose an Anomaly");
+                case "Draft":
+                case "LootPick":
+                case "CardPick": return PluginText.Get(locale, "run.remix.offer.card", "Choose a card to ADD to your deck") + chineseCount;
+                case "PassiveTreasure":
+                case "ActiveTreasure": return PluginText.Get(locale, "run.remix.offer.treasure", "Choose a Treasure");
+                case "BossRelic": return PluginText.Get(locale, "run.remix.offer.boss-relic", "Choose a Legendary Relic");
+                case "CardRemove": return PluginText.Get(locale, "run.remix.offer.card-remove", "Choose a card to REMOVE from your deck");
+                case "LegendaryGift":
+                    string chineseTier = TierLabel(giftTier == Mythic ? Mythic : Legendary, locale);
+                    return PluginText.Get(locale, "run.remix.offer.legendary-gift", "Choose a card to get a {0} affix", chineseTier);
+                default: return null;
+            }
+        }
         bool es = IsSpanish(locale);
         string count = pick > 0 && of > 1 && pick <= of ? (es ? " (" + pick + " de " + of + ")" : " (" + pick + " of " + of + ")") : "";
         switch (kind)
@@ -177,10 +211,10 @@ internal static class RunRemixScreen
         before >= 0 && after - before > (loot ? Math.Max(0, optionCards - 1) : optionCards);
 
     // The treasure screen's Skip button on an anomaly offer: declining it plays the run with none.
-    internal static string NoAnomalyLabel(string locale) => IsSpanish(locale) ? "Sin anomalía" : "No anomaly";
+    internal static string NoAnomalyLabel(string locale) => PluginText.Pick(locale, "run.remix.no-anomaly", "No anomaly", "Sin anomalía");
 
     // remix 9.3: and on the map's training: leaving it keeps the power the run has.
-    internal static string KeepPowerLabel(string locale) => IsSpanish(locale) ? "Dejar el mío" : "Keep mine";
+    internal static string KeepPowerLabel(string locale) => PluginText.Pick(locale, "run.remix.keep-power", "Keep mine", "Dejar el mío");
 
     // A run fight's anomaly on the game entity (NativeMatch.WithRunAnomaly): GAME_TAG ANOMALY1 holds the entity id of the
     // human's copy. AnomalyFightBanner follows the config flag Remix.AnomalyFightBanner (NativeRunAnomalyDisplay, on by
@@ -191,8 +225,8 @@ internal static class RunRemixScreen
 
     // The mulligan's anomaly banner in a run fight (NativeRunAnomalyDisplay): its headline and, in place of the client's
     // "Random Effect in Play", that the run chose it for every fight.
-    internal static string AnomalyBannerHeadline(string locale) => IsSpanish(locale) ? "Anomalía" : "Anomaly";
-    internal static string AnomalyBannerCaption(string locale) => IsSpanish(locale) ? "Activa en toda la run" : "Active for the whole run";
+    internal static string AnomalyBannerHeadline(string locale) => PluginText.Pick(locale, "run.remix.anomaly.headline", "Anomaly", "Anomalía");
+    internal static string AnomalyBannerCaption(string locale) => PluginText.Pick(locale, "run.remix.anomaly.caption", "Active for the whole run", "Activa en toda la run");
 
     // Offers of single cards that join the deck: each option shows its archetypes under the card.
     internal static bool ShowsArchetypes(string kind) => kind == "Draft" || kind == "CardPick" || kind == "LootPick";
@@ -243,7 +277,7 @@ internal static class RunRemixScreen
         "TRL_156", "TRL_527", "UNG_061", "UNG_856" };
 
     // The Thief archetype's name in the client's language.
-    internal static string ThiefName(string locale) => IsSpanish(locale) ? "Ladrón" : "Thief";
+    internal static string ThiefName(string locale) => PluginText.Pick(locale, "run.remix.thief", "Thief", "Ladrón");
 
     // The archetypes an offered card shares with the deck: each of its keys with how many deck cards (copies count) have it,
     // the biggest first (ties keep the card's own order), at most `max`; keys no deck card has are left out. An "All" minion
@@ -315,8 +349,10 @@ internal static class RunRemixScreen
     {
         string[] names = id != null && ChallengeNames.TryGetValue(id, out var known) ? known
             : new[] { Spelled(id), Spelled(id) };
+        string zhName = PluginText.Get("zhCN", "run.challenge.name." + id, Spelled(id));
         return new Dictionary<string, string>(StringComparer.Ordinal) {
-            { "enUS", "Challenge: " + names[0] }, { "esES", "Desafío: " + names[1] }, { "esMX", "Desafío: " + names[1] } };
+            { "enUS", "Challenge: " + names[0] }, { "esES", "Desafío: " + names[1] }, { "esMX", "Desafío: " + names[1] },
+            { "zhCN", "挑战：" + zhName } };
     }
 
     private static string Spelled(string id) => string.Join(" ", (id ?? "").Split('-').Where(w => w.Length > 0)
@@ -327,9 +363,12 @@ internal static class RunRemixScreen
     {
         var result = new Dictionary<string, string>(StringComparer.Ordinal);
         foreach (var text in texts ?? new Dictionary<string, string>())
-            result[text.Key] = text.Value + "\n" + (IsSpanish(text.Key)
-                ? (done ? "<b>¡Cumplido!</b> El premio ya te tocó." : "<i>Aceptado: en curso.</i>")
-                : (done ? "<b>Done!</b> The reward was yours." : "<i>Accepted: in progress.</i>"));
+            result[text.Key] = text.Value + "\n" + (PluginText.IsChinese(text.Key)
+                ? (done ? PluginText.Get(text.Key, "run.remix.challenge.done", "<b>Done!</b> The reward was yours.")
+                    : PluginText.Get(text.Key, "run.remix.challenge.accepted", "<i>Accepted: in progress.</i>"))
+                : IsSpanish(text.Key)
+                    ? (done ? "<b>¡Cumplido!</b> El premio ya te tocó." : "<i>Aceptado: en curso.</i>")
+                    : (done ? "<b>Done!</b> The reward was yours." : "<i>Accepted: in progress.</i>"));
         return result;
     }
 

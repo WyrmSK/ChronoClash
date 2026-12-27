@@ -90,6 +90,13 @@ internal static class NativeCompanions
         return card == null ? null : Each().First(c => RemixCompanions.Id(c.Kind, c.Form) == card).Name;
     }
 
+    private static string NameFor(string key, string locale)
+    {
+        string card = RemixCompanions.Id(key);
+        if (card == null) return null;
+        return PluginText.Get(locale, "card." + card + ".name", NameOf(key));
+    }
+
     private static IEnumerable<(CompanionKind Kind, int Form, string Name)> Each()
     {
         for (int kind = 0; kind < RemixCompanions.Kinds; kind++)
@@ -183,7 +190,11 @@ internal static class NativeCompanions
         if (options == null || failed || !enabled.Value) return;
         string before = options.PlayerAt(run.Seed, run.Round - 1), now = options.PlayerAt(run.Seed, run.Round);
         if (now == before) return;
-        Announce(RemixCompanions.Id(now), before == null ? NameOf(now) + " joined your journey!" : "Your " + NameOf(before) + " evolved into " + NameOf(now) + "!", run.Remix.Map, RunTipRules.Companion,
+        string locale = LocalNativeText.ClientLocale();
+        string text = before == null
+            ? PluginText.Get(locale, "run.companion.joined", "{0} joined your journey!", NameFor(now, locale))
+            : PluginText.Get(locale, "run.companion.evolved", "Your {0} evolved into {1}!", NameFor(before, locale), NameFor(now, locale));
+        Announce(RemixCompanions.Id(now), text, run.Remix.Map, RunTipRules.Companion,
             () => { Told = true; Sound(now); });
     }
 
