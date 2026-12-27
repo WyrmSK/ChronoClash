@@ -7,6 +7,9 @@ using static Core2026Proof;
 // The Alterac Valley heroes, Reno the Lone Ranger and the last cards without a definition.
 internal static partial class Remix2019Proof
 {
+    [GroupProof("alterac-heroes")]
+    private static void AlteracHeroesGroup() => Heroes();
+
     private static void Choose(Game game, Controller me)
     {
         if (me.Choice != null) game.Process(ChooseTask.Pick(me, me.Choice.Choices[0]));
@@ -102,7 +105,8 @@ internal static partial class Remix2019Proof
             var guff = Add(me, "AV_205");
             me.BaseMana = 7; me.UsedMana = 0;
             Check(game.Process(PlayCardTask.Any(me, guff)), "AV_205 is played");
-            Check(me.BaseMana == 9 && me.Hero.HeroPower.Card.Id == "AV_205p", "AV_205 ramps");
+            Check(me[GameTag.MAXRESOURCES] == 20 && me.BaseMana == 8 && me.RemainingMana == 2
+                && me.Hero.HeroPower.Card.Id == "AV_205p", "AV_205 sets the cap to 20 and gains one empty crystal");
             me.UsedMana = 0; me.Hero.HeroPower.IsExhausted = false;
             int held = me.HandZone.Count;
             Check(game.Process(HeroPowerTask.Any(me, chooseOne: 2)), "AV_205p is a choice");
@@ -110,6 +114,22 @@ internal static partial class Remix2019Proof
             me.BaseMana = 5;
             me.UsedMana = 0; me.Hero.HeroPower.IsExhausted = false;
             Check(game.Process(HeroPowerTask.Any(me, chooseOne: 1)) && me.BaseMana == 6, "AV_205p gains a crystal");
+            me.BaseMana = 10;
+            me.UsedMana = 0; me.Hero.HeroPower.IsExhausted = false;
+            Check(game.Process(HeroPowerTask.Any(me, chooseOne: 1)) && me.BaseMana == 11,
+                "AV_205p gains a crystal past the old ten-crystal cap");
+            me.BaseMana = 20;
+            me.UsedMana = 0; me.Hero.HeroPower.IsExhausted = false;
+            Check(game.Process(HeroPowerTask.Any(me, chooseOne: 1)) && me.BaseMana == 20,
+                "AV_205p respects the twenty-crystal cap");
+        }
+        {
+            var game = New(CardClass.DRUID); var me = game.Player1;
+            var guff = Add(me, "AV_205");
+            me[GameTag.MAXRESOURCES] = 25; me.BaseMana = 22; me.UsedMana = 5;
+            Check(game.Process(PlayCardTask.Any(me, guff)), "AV_205 is played above a 25 cap");
+            Check(me[GameTag.MAXRESOURCES] == 20 && me.BaseMana == 20 && me.RemainingMana == 12,
+                "AV_205 resets a higher maximum Mana to 20 without losing available Mana");
         }
         {
             var game = New(CardClass.PALADIN); var me = game.Player1; var them = game.Player2;
